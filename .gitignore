@@ -6,6 +6,11 @@
 *.rpa
 *.rpymc
 *.pyc
+# Excepción: los .rpyc de la última versión publicada (old-game) SÍ se versionan.
+# Guardan los nombres de sentencia que usan las partidas de los jugadores
+# (ver docs/GUIA_RENPY.md, «old-game»). Los de game/ siguen ignorados.
+!**/old-game/**/*.rpyc
+!**/old-game/**/*.rpymc
 
 **/game/cache/
 **/game/saves/

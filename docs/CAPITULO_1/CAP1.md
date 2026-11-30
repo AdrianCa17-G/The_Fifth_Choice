@@ -190,8 +190,7 @@ Ganchos narrativos sembrados a propósito:
 - Pendientes de cada hermana para el Capítulo 2: el talento matemático y la obra de Ichika, la moda de Nino, el club de atletismo de Yotsuba y el lado glotón de Itsuki.
 
 **Dirección del Capítulo 2:** vida cotidiana, no exámenes. Los hubs son citas con
-las hermanas. Cuando exista, el rol de créditos del Capítulo 1 debe saltar a
-`cap2_inicio`.
+las hermanas. El paso del Capítulo 1 al 2 está en el §9.
 
 ---
 
@@ -201,3 +200,57 @@ Cerrado: no se añaden CG. Los CG están en `images/cg/` (`cap1_apertura/`,
 `cap1_hubs/`, `cap1_beats/`, `cap1_mov6/`, `cap1_final_malo/`) y la Galería
 (`GALERIA` en `08_extras.rpy`) los agrupa por capítulo y por hermana. Los fondos
 nuevos del capítulo están en `bg/cap1_hubs/` y `bg/cap1_beats/`.
+
+---
+
+## 9. Continuidad con el Cap. 2
+
+`cap1_continuara` (`16_creditos.rpy`) terminaba con `renpy.full_restart()`, que
+borra el estado de la partida. Ahora, **antes del rol de créditos**, guarda una
+copia de lo que lee el Cap. 2 en `persistent.cap1_estado` (`guardar_estado_cap1()`,
+`17_continuidad.rpy`). Después de «Continuará»:
+
+- `CAP2_DISPONIBLE = False` (hoy): vuelve al menú como antes.
+- `CAP2_DISPONIBLE = True`: `jump cap2_inicio` (`03_cap2_inicio.rpy`) con el
+  estado de la partida tal cual.
+
+**Qué se copia** (`CAP1_ESTADO_VARS`): `nombre_jugador`, `puntos_*`,
+`primera_conexion`, `primera_decision_hecha`, `<h>_rama_cap1`,
+`<h>_visitada_cap1`, `nino_rama_beat`, `clima_cap1`, `desaires_cap1`,
+`e6_estado_entrada`, `e6_promesas`, `e6_disculpa_pendiente`, `e6_domingo`,
+`e6_domingo_hermana`, `chat_opcion`, `mc_motivo`, `hub_visitadas` y los cinco
+`eco_*`. Las listas se copian con `list(...)`. Para una variable nueva: añadirla a
+`CAP1_ESTADO_VARS` con su `default`.
+
+**Ecos de nivel 2** (`CAP2_DEFINICION.md` §6): cinco menús del Cap. 1 llevan como
+primera línea de cada opción `$ eco_… = "…"`, con `default None` en
+`00_definiciones.rpy`. No cambia ningún texto.
+
+| Variable | Menú | Valores |
+|---|---|---|
+| `eco_rendirse` | «¿Por qué no me rindo?» (`01_prologo.rpy`) | `pagan` / `problemas` / `silencio` |
+| `eco_azotea` | «Uno de los dos va a tener que romper esto. O ninguno.» (`01_prologo.rpy`) | `apuntes` / `explicar` |
+| `eco_cena` | «¿Cuánto les cuento?» (`02_cap1_apertura.rpy`) | `verdad` / `va_bien` / `otra` |
+| `eco_almuerzo` | «¿Qué le pido?» (`02_cap1_conexiones.rpy`) | `curry` / `cafe` / `nada` |
+| `eco_fechas` | «Cinco fechas en un papel. Y yo aquí parado.» (`02_cap1_conexiones.rpy`) | `dos_veces` / `dedos` / `fingir` |
+
+En una partida de la v1.1 que ya había pasado uno de esos menús, su eco vale
+`None`: el Cap. 2 no lo menciona.
+
+**Replays.** Ningún Repetir de Extras llega a `cap1_continuara` (`evento_6` hace
+`end_replay` antes), y además `guardar_estado_cap1()` no hace nada con `_in_replay`:
+repetir el Cap. 1 nunca pisa la copia.
+
+**Menú principal.** «Empezar el Capítulo 2» aparece solo con `CAP2_DISPONIBLE` y
+`persistent.cap1_estado`. Entra por `cap2_desde_menu`, que devuelve la copia al
+store (`cargar_estado_cap1()`) y salta a `cap2_inicio`. Quien no tenga copia
+rejuega el Cap. 1 (el texto leído se salta).
+
+**Ramas por capítulo.** `rama_cap(h, cap)` lee `<h>_rama_cap1` o `<h>_rama_cap2`.
+`rama_de(h)` y `contar_ramas()` siguen leyendo solo el Cap. 1.
+
+**Partidas viejas.** `old-game/` guarda los `.rpyc` de la v1.1 publicada para que
+las partidas sigan cargando (ver `GUIA_RENPY.md`, «old-game»).
+
+Prueba (consola, al terminar el Cap. 1): `persistent.cap1_estado` y
+`cap1_estado_faltan()` (`[]` = están todas).

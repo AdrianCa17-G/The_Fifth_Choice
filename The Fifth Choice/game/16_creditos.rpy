@@ -429,13 +429,21 @@ screen continuara():
 
 ## Final del Capítulo 1 fuera de un Replay (evento_6 salta aquí tras end_replay).
 ## persistent.cap1_completado ya lo marca e6_retrato antes de la tarjeta de fin.
-## Cuando exista el Capítulo 2: saltar a cap2_inicio después del rol.
+## Antes del rol guarda la copia del Cap. 1 para el Cap. 2 (17_continuidad.rpy).
+## Con CAP2_DISPONIBLE, después de «Continuará» sigue en cap2_inicio.
 label cap1_continuara:
     $ quick_menu = False
+
+    ## Repetir (Extras) nunca llega aquí, pero la copia no se toca en un Replay.
+    if not _in_replay:
+        $ guardar_estado_cap1()
 
     call creditos_rol from _call_creditos_rol_1
 
     $ renpy.block_rollback()
     call screen continuara with Dissolve(0.8)
+
+    if CAP2_DISPONIBLE:
+        jump cap2_inicio
 
     $ renpy.full_restart()

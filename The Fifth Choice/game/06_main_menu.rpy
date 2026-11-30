@@ -230,11 +230,21 @@ screen main_menu():
         at t_tag
 
     ## --- LAS CINCO CINTAS ---
+    ## «Empezar el Capítulo 2» (neutra: no es de ninguna hermana) solo con el Cap. 2
+    ## disponible y la copia del Cap. 1 guardada (17_continuidad.rpy). Con ella las
+    ## cintas se juntan un poco para no pisar el logo.
+    $ menu_cap2 = CAP2_DISPONIBLE and persistent.cap1_estado
+    $ menu_espacio = 25
+    if menu_cap2:
+        $ menu_espacio = 14
+
     vbox:
         xpos 0.06
         yalign 0.88
-        spacing 25
+        spacing menu_espacio
 
+        if menu_cap2:
+            use cinta_boton(_("Empezar el Capítulo 2"), Start("cap2_desde_menu"), "", 440, 68, 30)
         use boton_menu(_("Comenzar"), Start(), "ichika")
         use boton_menu(_("Cargar"), ShowMenu("load"), "nino")
         use boton_menu(_("Galería"), ShowMenu("galeria"), "miku")

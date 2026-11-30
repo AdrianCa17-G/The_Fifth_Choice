@@ -488,6 +488,8 @@ label prologo:
         
         "Sacar los apuntes. No le debo conversación.":
 
+            $ eco_azotea = "apuntes"
+
             narrador "Saqué mis apuntes de la mochila y me puse a lo mío."
 
             show itsuki molesta at pj(0.5)
@@ -504,6 +506,8 @@ label prologo:
             itsuki_inicio "No me extraña en lo absoluto."
 
         "Explicarle por qué fui tan seco.":
+
+            $ eco_azotea = "explicar"
 
             narrador "La chica dejó escapar un pequeño suspiro y se cruzó de brazos, mirando al horizonte."
 
@@ -1237,6 +1241,8 @@ label prologo:
 
         "Porque me pagan.":
 
+            $ eco_rendirse = "pagan"
+
             mc "Porque me pagan."
 
             show itsuki molesta at pj(0.5)
@@ -1251,6 +1257,8 @@ label prologo:
 
         "Porque no dejo problemas sin resolver.":
 
+            $ eco_rendirse = "problemas"
+
             mc "Porque nunca he dejado un problema sin resolver."
 
             show itsuki molesta at pj(0.5)
@@ -1262,6 +1270,8 @@ label prologo:
             mc "Todavía no sé lo que son."
 
         "No contestarle. Recoger los cuadernos.":
+
+            $ eco_rendirse = "silencio"
 
             narrador "No dije nada. Recogí los cuadernos uno por uno."
 

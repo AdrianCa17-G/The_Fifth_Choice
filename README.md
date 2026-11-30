@@ -65,17 +65,19 @@ The_Fifth_Choice/
 ├── README.md
 ├── CREDITOS.md
 ├── .gitignore
+├── tools/                 revisar_traduccion.py, referencia_traduccion.py
 ├── docs/
-│   ├── GUIA_ARTE.md · GUIA_AUDIO.md · GUIA_RENPY.md · GUIA_UI.md
-│   ├── PROLOGO.md         (en el repo The_Fifth_Choice_Cap1)
-│   ├── CAPITULO_1/        CAP1.md, apertura, HUBS_HERMANAS/, BEATS_CAP1/, EVENTO_6/ (en el repo The_Fifth_Choice_Cap1)
-│   ├── MINIJUEGOS/        MARCO_COMUN.md y MJ_<hermana>.md
-│   ├── EVAL_SPRITES/      (en el repo The_Fifth_Choice_Cap1)
-│   ├── REVISION_PERSONAJES_CAP1/   (en el repo The_Fifth_Choice_Cap1)
-│   └── superpowers/       (en el repo The_Fifth_Choice_Cap1)
+│   ├── GUIA_ARTE.md · GUIA_AUDIO.md · GUIA_RENPY.md · GUIA_UI.md · IMAGENES_CON_TEXTO.md
+│   ├── CHANGELOG.md · PLAN_TRADUCCION_Y_ENCUESTA.md
+│   ├── GLOSARIO_EN.md · TRANSLATOR_GUIDE_EN.md · CHECKLIST_PRUEBAS_EN.md
+│   ├── CAPITULO_1/        CAP1.md (resumen del capítulo cerrado)
+│   ├── CAPITULO_2/        CAP2_DEFINICION.md (decisiones para escribirlo)
+│   └── MINIJUEGOS/        MARCO_COMUN.md y MJ_<hermana>.md
 └── The Fifth Choice/      el proyecto de Ren'Py
+    ├── old-game/          .rpyc de la v1.1 publicada (ver GUIA_RENPY.md, «old-game»)
     └── game/
         ├── *.rpy          ver la tabla de abajo
+        ├── tl/            english/ (completa) y turkish/ (en curso, fuera de la compilación)
         ├── audio/         bgm/ (13 + bgm_hermanas/ con 5), sfx/ (efectos y cortinillas), ambientes
         ├── images/        bg/, cg/, sprites/, chibis/, hubs/, menu/
         ├── ui/            PNG de la interfaz, generados por script
@@ -88,8 +90,13 @@ sprites, generar la interfaz, el logo, los fondos del collage, las cortinillas y
 mapa de pulsos de Miku) viven en la carpeta local del proyecto y **no están en el
 repositorio**.
 
-`cache/`, `saves/`, `tl/`, `libs/` y los `.rpyc` los genera Ren'Py. No se suben: el
-`.gitignore` ya los excluye.
+`cache/`, `saves/`, `libs/` y los `.rpyc` de `game/` los genera Ren'Py. No se suben: el
+`.gitignore` ya los excluye. Los `.rpyc` de `old-game/` sí se suben: guardan los
+nombres que usan las partidas de los jugadores.
+
+El prólogo, el diseño detallado del Capítulo 1 (hubs, beats, Evento 6), las
+evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
+`ERRATAS_ES.md` se quedaron en el repo archivado `The_Fifth_Choice_Cap1`.
 
 ### Qué va en cada `.rpy`
 
@@ -104,6 +111,7 @@ repositorio**.
 | `02_cap1_conexiones.rpy` | Interconexiones entre bloques, reacciones de la hermana visitada y clima del capítulo |
 | `02_cap1_evento6.rpy` | Evento 6: semana de exámenes y cierre del capítulo |
 | `02_cap1_final_malo.rpy` | Despido temprano, variantes A y B |
+| `03_cap2_inicio.rpy` | Entrada del Capítulo 2 (`cap2_inicio`, `cap2_desde_menu`); aún sin guion |
 | `05_finales.rpy` | Entrada al final malo del Capítulo 1; aquí irá el resto de finales |
 | `06_main_menu.rpy` | Menú principal |
 | `07_ui.rpy`, `07b_collage.rpy` | HUD, cinta del lugar, decisiones con peso; collage del beat casa |
@@ -112,11 +120,12 @@ repositorio**.
 | `hub_mapa.rpy` | Pantalla del mapa de hubs y animación de tarde completada |
 | `10_minijuegos.rpy`, `10_mj_*.rpy` | Marco común, los cinco minijuegos, chibis y transiciones |
 | `11_e6_debug.rpy` | Pruebas del Evento 6 |
-| `12_e6_pantallas.rpy` | Boletín de notas |
+| `12_e6_boletin.rpy` | Boletín de notas |
 | `13_transiciones.rpy` | Cortinillas de capítulo, tarde, examen y finales |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar capítulo |
 | `15_chat_grupo.rpy` | Chat de grupo de las quintillizas |
 | `16_creditos.rpy` | Aviso inicial, créditos (fuente única) y «Continuará» |
+| `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`persistent.cap1_estado`), `rama_cap`, `CAP2_DISPONIBLE` |
 | `gui.rpy`, `options.rpy`, `screens.rpy` | Configuración del motor |
 
 Los archivos de capítulo contienen su `label` y lo que solo ese bloque usa (sus CG,

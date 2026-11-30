@@ -520,6 +520,8 @@ label cap1_apertura:
 
         "La verdad: se pusieron de acuerdo para fallar.":
 
+            $ eco_cena = "verdad"
+
             mc "Sinceramente... hoy fue peor que ayer."
             
             mc "Se pusieron de acuerdo para responder mal a propósito."
@@ -546,6 +548,8 @@ label cap1_apertura:
 
         "Decir que va bien. Para que no se preocupen.":
 
+            $ eco_cena = "va_bien"
+
             mc "Va bien. Dentro de lo que cabe esperar de un segundo día."
 
             isanari "Ya veo. No sonaste muy convencido al decirlo."
@@ -559,6 +563,8 @@ label cap1_apertura:
             raiha "¡A mí no me engañas! ¡Se te nota en la cara que algo pasó!"
 
         "Pedir que hablemos de otra cosa.":
+
+            $ eco_cena = "otra"
 
             mc "¿Podemos hablar de otra cosa?" 
             

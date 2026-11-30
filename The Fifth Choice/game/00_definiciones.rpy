@@ -197,6 +197,15 @@ default desaires_cap1 = 0
 
 default hub_visitadas = []
 
+## --- Ecos del Cap. 1 que cobra el Cap. 2 (CAP2_DEFINICION.md §6, nivel 2) ----
+## Los escribe la primera línea de cada opción de su menú. None = partida de la
+## v1.1 que ya había pasado ese menú: el eco simplemente no aparece.
+default eco_rendirse = None    # 01_prologo, «¿Por qué no me rindo?»
+default eco_azotea = None      # 01_prologo, la azotea con Itsuki
+default eco_cena = None        # 02_cap1_apertura, «¿Cuánto les cuento?»
+default eco_almuerzo = None    # 02_cap1_conexiones, el almuerzo de Raiha
+default eco_fechas = None      # 02_cap1_conexiones, las cinco fechas
+
 ## Nombre de la hermana del hub en curso, para [nombre_h!t] en las interconexiones.
 ## Cada interconexión lo asigna; el default evita la pantalla de error si una línea lo lee antes.
 default nombre_h = ""

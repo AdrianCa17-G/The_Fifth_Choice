@@ -18,3 +18,7 @@ translate english strings:
     old "Finales"
     new "Endings"
 
+    # game/06_main_menu.rpy:247
+    old "Empezar el Capítulo 2"
+    new "Start Chapter 2"
+

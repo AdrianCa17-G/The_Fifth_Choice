@@ -4,9 +4,7 @@
 para el Capítulo 2. Es la referencia para escribirlo. **No es el guion** y no
 contiene código. Si algo de aquí choca con el código ya escrito, manda el código.
 
-Fuentes: instrucciones del proyecto, `claude/ANALISIS_ENCUESTA_CAP1.md` (citado
-como §), el borrador de Adrian, `docs/CAPITULO_1/CAP1.md`, la sección 6 de las
-cinco revisiones de `docs/REVISION_PERSONAJES_CAP1/` (en el repo The_Fifth_Choice_Cap1) y el código del repo.
+Fuentes: instrucciones del proyecto, el análisis de la encuesta (citado como §; vive en el Proyecto de claude.ai como `claude/ANALISIS_ENCUESTA_CAP1.md`, no en el repo), el borrador de Adrian, `docs/CAPITULO_1/CAP1.md`, la sección 6 de las cinco revisiones de personaje (archivadas en el repo `The_Fifth_Choice_Cap1`) y el código.
 
 ---
 

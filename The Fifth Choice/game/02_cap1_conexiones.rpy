@@ -1352,6 +1352,8 @@ label cap1_interconexion_2:
 
         "Lo que sea, menos curry.":
 
+            $ eco_almuerzo = "curry"
+
             mc "Lo que sea, menos curry."
 
             show raiha regano at pj_habla(0.50)
@@ -1362,6 +1364,8 @@ label cap1_interconexion_2:
             mc "A esta hora de la mañana, el amor líquido es una apuesta."
 
         "Café en un tupper. Y listo.":
+
+            $ eco_almuerzo = "cafe"
 
             mc "Café en un tupper. Y listo."
 
@@ -1375,6 +1379,8 @@ label cap1_interconexion_2:
             raiha "¡Nunca!"
 
         "Nada. Con estas ojeras ya voy servido.":
+
+            $ eco_almuerzo = "nada"
 
             mc "Nada. Con estas ojeras ya voy servido."
 
@@ -2658,6 +2664,8 @@ label cap1_interconexion_5:
 
         "Leerlo dos veces, por si por arte de magia cambió algo.":
 
+            $ eco_fechas = "dos_veces"
+
             mc_pensamiento "Obviamente no cambió nada."
 
             mc_pensamiento "Las fechas de los exámenes nunca se retrasan cuando de verdad te hace falta."
@@ -2666,6 +2674,8 @@ label cap1_interconexion_5:
 
         "Contar con los dedos los días que quedan.":
 
+            $ eco_fechas = "dedos"
+
             mc_pensamiento "Contando con los dedos da la sensación de que queda menos."
 
             mc_pensamiento "Y mirando el calendario asusta igual."
@@ -2673,6 +2683,8 @@ label cap1_interconexion_5:
             mc_pensamiento "No por mí, sino por ellas."
 
         "Fingir que no me importa.":
+
+            $ eco_fechas = "fingir"
 
             mc_pensamiento "Intenté poner cara de poca preocupación frente al reflejo de la ventana."
 

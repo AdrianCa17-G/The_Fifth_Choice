@@ -31,6 +31,8 @@ La interfaz vive aparte: `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy` y
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar un capítulo |
 | `15_chat_grupo.rpy` | Chat del grupo y los mensajes de sus tres apariciones |
 | `16_creditos.rpy` | Créditos (fuente única), aviso inicial, rol final y «Continuará» |
+| `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`guardar_estado_cap1`, `cargar_estado_cap1`, `rama_cap`, `CAP2_DISPONIBLE`) |
+| `03_cap2_inicio.rpy` | Entrada del Capítulo 2: `cap2_inicio` y `cap2_desde_menu` |
 
 Los archivos de capítulo contienen su label y lo que solo ese evento usa: 
 sus CG, sus fondos (con su variante _anochecer) y sus audios propios. Si otro 
@@ -260,6 +262,24 @@ juego se cuelga sin error. Ver `GUIA_UI.md` §5.
 
 **Salir de un call sin volver (un final malo desde un beat):** $ renpy.pop_call() y luego 
 jump. Sin el pop_call, la pila queda con un return pendiente.
+
+### Partidas viejas: `old-game/`
+
+Las partidas guardan el nombre interno de la sentencia en la que están, y ese
+nombre vive en el `.rpyc`. `The Fifth Choice/old-game/` tiene los `.rpyc` de la
+última versión publicada (hoy la v1.1, sacados de `scripts.rpa`), con la misma
+estructura que `game/`, y se versiona en git.
+
+1. Al lanzar el juego, cada `.rpy` cambiado se recompila partiendo de su `.rpyc` de
+   `old-game/`: lo que no cambió conserva el nombre de la versión publicada.
+2. Antes de compilar una versión: en el launcher, «Build Distributions», marcar
+   «Force Recompile», pulsar «Update old-game» y después «Build».
+3. Eso recompila todo desde `old-game/` y deja en `old-game/` los `.rpyc` nuevos,
+   que son la base de la versión siguiente: commitearlos con la versión.
+
+Los `image`, `define`, `default` y `screen` cambian de nombre en cada compilación y
+no importa: las partidas solo usan los nombres del guion (diálogo, menús, labels).
+Nunca borrar `old-game/` ni recompilar a la fuerza sin él.
 
 ---
 
