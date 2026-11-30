@@ -37,7 +37,7 @@ Si un día va más lento, se usa el colchón del viernes 4. No se recorta la fas
 
 1. **Congelar el texto en español de la v1.0.** Ren'Py enlaza cada traducción a un hash de la línea original.
    Si se corrige una línea en español, su traducción queda huérfana. Las erratas en español se anotan
-   en `docs/ERRATAS_ES.md` y se corrigen todas juntas al final, regenerando la traducción de esas líneas.
+   en `docs/ERRATAS_ES.md` (en el repo The_Fifth_Choice_Cap1) y se corrigen todas juntas al final, regenerando la traducción de esas líneas.
 2. **Nunca editar los .rpy del juego para traducir.** Todo va en `game/tl/english/`.
 3. Se respeta `docs/GLOSARIO_EN.md` (se crea el día 1): nombres, honoríficos, materias, voz de cada personaje.
 4. Ninguna línea en inglés supera ~100 caracteres (dos líneas de la caja de texto).

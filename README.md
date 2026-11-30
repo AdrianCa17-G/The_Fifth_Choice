@@ -45,14 +45,14 @@ y los finales.
 | [`docs/GUIA_RENPY.md`](docs/GUIA_RENPY.md) | Convenciones de código y trampas del motor ya encontradas |
 | [`docs/GUIA_UI.md`](docs/GUIA_UI.md) | Interfaz: archivos, recetas (decisiones, hub, chat, barra, créditos) y trampas |
 | [`docs/MINIJUEGOS/`](docs/MINIJUEGOS/) | Marco común y estado final de los cinco minijuegos |
-| [`docs/PROLOGO.md`](docs/PROLOGO.md) | Resumen del prólogo cerrado |
+| `docs/PROLOGO.md` (en el repo The_Fifth_Choice_Cap1) | Resumen del prólogo cerrado |
 | [`docs/CAPITULO_1/CAP1.md`](docs/CAPITULO_1/CAP1.md) | Resumen del Capítulo 1 cerrado |
 
 Las guías son **transversales**: valen para los capítulos que faltan. Consultarlas
 antes de generar arte, tocar audio, interfaz o motor.
 
 El resto de `docs/` (guiones de escena, planes del Evento 6, evaluaciones de
-sprites, revisiones de personaje, `superpowers/`) es **material de trabajo**:
+sprites, revisiones de personaje, `superpowers/`) (en el repo The_Fifth_Choice_Cap1) es **material de trabajo**:
 explica la intención, pero no es estado ni regla. **Si un documento y el código no
 coinciden, manda el código.**
 
@@ -67,12 +67,12 @@ The_Fifth_Choice/
 ├── .gitignore
 ├── docs/
 │   ├── GUIA_ARTE.md · GUIA_AUDIO.md · GUIA_RENPY.md · GUIA_UI.md
-│   ├── PROLOGO.md
-│   ├── CAPITULO_1/        CAP1.md, apertura, HUBS_HERMANAS/, BEATS_CAP1/, EVENTO_6/
+│   ├── PROLOGO.md         (en el repo The_Fifth_Choice_Cap1)
+│   ├── CAPITULO_1/        CAP1.md, apertura, HUBS_HERMANAS/, BEATS_CAP1/, EVENTO_6/ (en el repo The_Fifth_Choice_Cap1)
 │   ├── MINIJUEGOS/        MARCO_COMUN.md y MJ_<hermana>.md
-│   ├── EVAL_SPRITES/      evaluaciones de sprites del Cap. 1 (cerradas)
-│   ├── REVISION_PERSONAJES_CAP1/   revisiones narrativas (cerradas)
-│   └── superpowers/       planes y specs de sesiones de Claude Code
+│   ├── EVAL_SPRITES/      (en el repo The_Fifth_Choice_Cap1)
+│   ├── REVISION_PERSONAJES_CAP1/   (en el repo The_Fifth_Choice_Cap1)
+│   └── superpowers/       (en el repo The_Fifth_Choice_Cap1)
 └── The Fifth Choice/      el proyecto de Ren'Py
     └── game/
         ├── *.rpy          ver la tabla de abajo
