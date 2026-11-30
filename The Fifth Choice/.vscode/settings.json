@@ -1,0 +1,220 @@
+{
+    "files.exclude": {
+        "**/*.rpyc": true,
+        "**/*.rpa": true,
+        "**/*.rpymc": true,
+        "**/cache/": true,
+        "game/cache/": true
+    },
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": "renpy.meta.plain",
+                "settings": {
+                    "fontStyle": ""
+                }
+            },
+            {
+                "scope": "renpy.meta.i",
+                "settings": {
+                    "fontStyle": "italic"
+                }
+            },
+            {
+                "scope": "renpy.meta.b",
+                "settings": {
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "renpy.meta.u",
+                    "renpy.meta.a"
+                ],
+                "settings": {
+                    "fontStyle": "underline"
+                }
+            },
+            {
+                "scope": "renpy.meta.s",
+                "settings": {
+                    "fontStyle": "strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.i renpy.meta.b",
+                "settings": {
+                    "fontStyle": "italic bold"
+                }
+            },
+            {
+                "scope": "renpy.meta.i renpy.meta.u",
+                "settings": {
+                    "fontStyle": "italic underline"
+                }
+            },
+            {
+                "scope": "renpy.meta.i renpy.meta.s",
+                "settings": {
+                    "fontStyle": "italic strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.b renpy.meta.u",
+                "settings": {
+                    "fontStyle": "bold underline"
+                }
+            },
+            {
+                "scope": "renpy.meta.b renpy.meta.s",
+                "settings": {
+                    "fontStyle": "bold strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.u renpy.meta.s",
+                "settings": {
+                    "fontStyle": "underline strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.i renpy.meta.b renpy.meta.u",
+                "settings": {
+                    "fontStyle": "italic bold underline"
+                }
+            },
+            {
+                "scope": "renpy.meta.i renpy.meta.b renpy.meta.s",
+                "settings": {
+                    "fontStyle": "italic bold strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.i renpy.meta.u renpy.meta.s",
+                "settings": {
+                    "fontStyle": "italic underline strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.b renpy.meta.u renpy.meta.s",
+                "settings": {
+                    "fontStyle": "bold underline strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.i renpy.meta.b renpy.meta.u  renpy.meta.s",
+                "settings": {
+                    "fontStyle": "italic bold underline strikethrough"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.text",
+                "settings": {
+                    "foreground": "#ffffff"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#9b6fb8",
+                "settings": {
+                    "foreground": "#9b6fb8"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#c39bd3",
+                "settings": {
+                    "foreground": "#c39bd3"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#f2879b",
+                "settings": {
+                    "foreground": "#f2879b"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#ffb7c5",
+                "settings": {
+                    "foreground": "#ffb7c5"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#cfc",
+                "settings": {
+                    "foreground": "#cfc"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#fff",
+                "settings": {
+                    "foreground": "#fff"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#5dade2",
+                "settings": {
+                    "foreground": "#5dade2"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#3d8fc7",
+                "settings": {
+                    "foreground": "#3d8fc7"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#3faf71",
+                "settings": {
+                    "foreground": "#3faf71"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#58d68d",
+                "settings": {
+                    "foreground": "#58d68d"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#ec7063",
+                "settings": {
+                    "foreground": "#ec7063"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#d35443",
+                "settings": {
+                    "foreground": "#d35443"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#9ae6b4",
+                "settings": {
+                    "foreground": "#9ae6b4"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#ff9a9a",
+                "settings": {
+                    "foreground": "#ff9a9a"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#c2185b",
+                "settings": {
+                    "foreground": "#c2185b"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#ad1457",
+                "settings": {
+                    "foreground": "#ad1457"
+                }
+            },
+            {
+                "scope": "renpy.meta.color.#000000",
+                "settings": {
+                    "foreground": "#000000"
+                }
+            }
+        ]
+    }
+}

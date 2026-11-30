@@ -1,0 +1,38 @@
+# Changelog
+
+## v1.1 · 28/11/2026
+
+### Nuevo
+- Traducción completa al inglés: diálogo, menús, interfaz, minijuegos, chat de grupo, boletín y créditos.
+- Selector de idioma (Español / English) en Opciones.
+
+### Diálogos
+- Prólogo y capítulo 1 reescritos en las líneas que sonaban repetitivas o demasiado poéticas, en español e inglés. No cambian las decisiones, las ramas ni los finales.
+- Horarios, tiempos de carrera y cifras que se comparan, ahora en números.
+
+### Música
+- Cortes y cambios de pista para que no se repita tanto: la oferta de Isanari, su llegada en el beat casa, el despertar de Ichika, la víspera de exámenes, la azotea de Itsuki, el camino al instituto y la rama de clima mixto.
+
+### Efectos de sonido
+- Silla, bolsa, papel y taza ya no suenan tan fuerte como un portazo; el lápiz de Itsuki se oye sobre la música.
+- Efectos nuevos en siete momentos que el texto narraba en silencio, y el timbre del examen de Miku suena cuando se menciona.
+
+### Minijuegos
+- Cadena de conversiones de Itsuki más amable: en difícil, 4 pasos y 75 s (antes 5 y 55 s), 4 entregas erróneas y aviso de resultado raro; en media, 3 pasos y 100 s, 6 entregas. La asistida no cambia.
+
+### Correcciones
+- Una variable sin valor inicial podía mostrar la pantalla de error de Ren'Py en un diálogo de las interconexiones.
+- El mapa de tardes ya no tiene que abrir las cinco imágenes para medirlas la primera vez que aparece (carga más ligera al empezar el Capítulo 1).
+
+### Arte
+- Sprites de Yotsuba rehechos, con el lazo completo.
+- Yotsuba e Itsuki ajustadas a la escala del resto de las hermanas.
+- Sprites nuevos de Isanari, con las gafas en la cabeza en las dos expresiones.
+- Logo del menú rehecho con las siluetas nuevas de Yotsuba e Itsuki.
+
+### Correcciones en español
+- Tildes, puntuación y erratas en diálogos y en los títulos de los Extras.
+- El marcador del tiempo ya dice «Queda un examen» (antes «Quedan un examen»).
+- El cartel «Casa de Futaro» usa ahora el nombre que elija quien juega.
+- Ayuda → Teclado: «Re. pág.» y «Av. pág.» estaban intercambiadas.
+- Una línea del encuentro con Itsuki decía «pregunta» en lugar de «respuesta».

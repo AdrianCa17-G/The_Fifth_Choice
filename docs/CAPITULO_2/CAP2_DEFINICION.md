@@ -1,0 +1,644 @@
+# Capítulo 2 — definición
+
+**Sesión de diseño del 30/11/2026.** Este documento recoge las decisiones tomadas
+para el Capítulo 2. Es la referencia para escribirlo. **No es el guion** y no
+contiene código. Si algo de aquí choca con el código ya escrito, manda el código.
+
+Fuentes: instrucciones del proyecto, `claude/ANALISIS_ENCUESTA_CAP1.md` (citado
+como §), el borrador de Adrian, `docs/CAPITULO_1/CAP1.md`, la sección 6 de las
+cinco revisiones de `docs/REVISION_PERSONAJES_CAP1/` y el código del repo.
+
+---
+
+## 1. Premisa y tiempo
+
+**Pregunta central:** «¿Qué es él para ellas cuando ningún contrato lo obliga a
+estar ahí?»
+
+Cada hermana la responde según su rama del capítulo:
+
+| Rama | Qué es él para ella |
+|---|---|
+| Cálida | Alguien a quien eligió |
+| Tibia | Un amigo; está bien que venga |
+| Fría | El tutor, que vino porque tocaba |
+
+**Cuándo pasa:** en primavera.
+- Empieza el día siguiente al cierre del Cap. 1: el domingo del epílogo (`e6_domingo`).
+- Cubre las vacaciones de primavera, el inicio del curso y la Golden Week.
+- Termina el **5 de mayo**, el cumpleaños canónico de las quintillizas.
+- Dura unas cinco semanas.
+
+**Calendario:**
+
+| Bloque | Momento |
+|---|---|
+| Apertura | Domingo siguiente a los exámenes |
+| Hub 1 | Vacaciones de primavera |
+| Beat de Yotsuba | Fin de las vacaciones |
+| Hub 2 | Primeras semanas del curso |
+| Beat de Ichika | Justo antes de la Golden Week |
+| Hub 3 | Golden Week |
+| Beat de Miku | 3 o 4 de mayo |
+| Víspera | Noche del 4 de mayo |
+| Cumpleaños | 5 de mayo |
+
+- **El reloj del capítulo** son los días que faltan para el 5 de mayo, la misma
+  función que tenía «Quedan X» en el Cap. 1 (`tiempo_restante` ya existe). Lo cuenta
+  Yotsuba en voz alta desde su beat.
+- **Las clases del contrato siguen de fondo** («El contrato… habla de una
+  graduación»), pero en pantalla solo sale lo que pasa fuera de ellas.
+- **La obra de primavera de Ichika** se está ensayando en el capítulo. El estreno
+  queda fuera: a mediados de mayo, con una línea en el cierre; el Cap. 3 puede abrir
+  con él.
+- Esto deja el Cap. 1 en febrero-marzo. No choca con el código, que no fija estación.
+  **Pendiente:** comprobarlo contra el viaje escolar del Cap. 3.
+
+**Evento de cierre:** el cumpleaños de las cinco en el departamento, con Maruo,
+Isanari (de fotógrafo) y Raiha.
+
+---
+
+## 2. Sistema de puntos y lo que se arriesga
+
+- **Puntos igual que en el Cap. 1.** Cálida `sumar_punto(h, 3)`, tibia
+  `sumar_punto(h, 1)`, fría 0 y `desaires_cap2 += 1`. Una cita por hermana y
+  capítulo. Los beats no dan puntos. **No hay despido.**
+- **Consecuencia del sistema que conviene tener presente al escribir:**
+  - Con umbral 10 y techo 9, el final romántico de una hermana exige **tres cálidas
+    con ella, una por capítulo**.
+  - Una tibia o una fría en el Cap. 2 cierra la ruta de esa hermana.
+  - Las dos hermanas no visitadas en el Cap. 1 ya tienen la ruta cerrada: como mucho
+    llegan a 7.
+  - Esto no se dice en diálogo; la barra permite deducirlo.
+
+### Clima del capítulo: la lista de invitados
+
+`clima_cap2` se calcula una vez, en la víspera, con las mismas reglas que
+`clima_cap1`:
+
+| Clima | Cuándo | Qué es él en el cumpleaños |
+|---|---|---|
+| `invitado` | 0 frías y al menos 2 cálidas | Lo invitan ellas. Se sienta a la mesa, da sus regalos y sale en medio de la foto |
+| `amigo` | Todo lo demás | Lo invita el grupo (Yotsuba, por el chat). Está, pero en un borde |
+| `tutor` | 2 o más frías | Lo invita Maruo, formal, «por el contrato». Pasa la fiesta en la cocina con Raiha y queda fuera de la foto |
+
+- Las tres variantes funcionan como final del capítulo.
+- Para contener las palabras, solo cambian **la llegada, la mesa y la foto**.
+- Además del clima, cada hermana reacciona en el cumpleaños según su rama del Cap. 2.
+- **Eco de la fría:** una sola línea en el beat siguiente a la cita (por ejemplo,
+  «Nino ya me lo contó»). No hay reproches recurrentes.
+
+### La barra al cerrar el Cap. 2
+
+- Muestra como máximo un 60 % por hermana.
+- Al 60 % entra el sprite `radiante` (ver §10).
+- **Leyenda** (una línea): «Para llegar a su final, ella necesita el 90 %».
+
+---
+
+## 3. Estructura
+
+```
+APERTURA → interc. 1 → HUB 1 → cita → interc. 2 → BEAT Yotsuba
+→ interc. 3 → HUB 2 → cita → interc. 4 → BEAT Ichika
+→ interc. 5 → HUB 3 → cita → interc. 6 → BEAT Miku
+→ VÍSPERA → CUMPLEAÑOS → barra con leyenda → créditos → «Continuará» → cap3_inicio
+```
+
+| Pieza | Qué es |
+|---|---|
+| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto |
+| **Cita** | La escena con la hermana elegida. Lo único que da puntos |
+| **Interconexión** | El tejido entre bloques: pasa el tiempo, la hermana visitada reacciona, las no visitadas se quejan, hay celos (§7) y se prepara lo siguiente |
+
+- **Tres citas por partida.** Dos hermanas se quedan sin cita.
+- **Cada cita funciona en cualquiera de los tres huecos.**
+- **Los beats van en orden fijo: Yotsuba → Ichika → Miku.**
+  - El beat empuja a elegir a esa hermana en el hub siguiente.
+  - Yotsuba (16 % en la primera partida) e Ichika (3,84) lo necesitan; Miku (75 %)
+    no, y por eso va al final.
+- **No hay beat de la casa.** Su papel pasa a la víspera, una escena corta en casa de
+  los Uesugi.
+
+---
+
+## 4. Los tres beats
+
+Reglas comunes:
+- No dan puntos.
+- **Cada beat tiene una decisión con eco** (sin puntos), igual que `nino_rama_beat`.
+- Cada beat lee el estado de su hermana: la rama del Cap. 2 si su cita ya ocurrió;
+  si no, la rama del Cap. 1 o que no fue visitada.
+- **El beat es la hermana con las demás; la cita es la hermana a solas con él.**
+
+### Beat 1 · Yotsuba · «La cuenta atrás»
+- Yotsuba propone organizar el cumpleaños y empieza a contar los días que faltan.
+  Desde aquí, el reloj del capítulo tiene su voz.
+- Hace la lista de regalos de sus cuatro hermanas, pero ella no aparece en la lista.
+- **Decisión:** qué hace él al notarlo (señalarlo, ayudarla con la lista sin decir
+  nada o dejarlo pasar). El eco llega en el cumpleaños.
+- Ecos: 13 (§6). Celos de Yotsuba en la interc. 2 (§7).
+
+### Beat 2 · Ichika · «El horario de las cinco»
+- Hay que cuadrar la Golden Week: los ensayos, el club de Yotsuba, la cocina de Nino,
+  las clases y la fiesta.
+- Ichika lo resuelve de cabeza delante de todas. Es la primera vez que su talento
+  matemático se ve en público, y lo tapa con un chiste.
+- Reparte todos los huecos y no se deja ninguno para ella.
+- **Decisión:** qué hace él con el hueco que no se dejó.
+- Celos de Ichika en la interc. 4 (§7).
+
+### Beat 3 · Miku · «El pastel»
+- Miku hace a escondidas el pastel de cumpleaños de las cinco. Le sale mal, como en
+  el canon, y le pide a él que lo pruebe antes que nadie.
+- Es su arco del Cap. 2: «lo ofrece».
+- Nino aparece en segundo plano, con una línea.
+- **Decisión:** decirle la verdad, mentirle por amabilidad o ayudarla a rehacerlo.
+  Según la elección, el pastel llega a la mesa del cumpleaños en un estado distinto.
+- Celos de Miku en la interc. 6: son el motivo por el que se lanza a hacerlo (§7).
+
+---
+
+## 5. Las cinco citas
+
+### Marco común
+- **Cómo llegan:** cada hermana tiene un pretexto propio que sirve en cualquier
+  estado del Cap. 1.
+  - En el mapa aparecen los cinco planes; aceptar uno es decirles que no a las otras
+    cuatro.
+  - Nadie lo llama «cita» en voz alta, salvo Isanari o Raiha en broma.
+- **Las no visitadas en el Cap. 1:** la cita abre cumpliendo la promesa del E6
+  (`e6_promesas`) y sigue como cualquier otra. Si el jugador ya cumplió esa promesa
+  el domingo (`e6_domingo == "promesa"` y `e6_domingo_hermana`), la cita abre con
+  «Volviste».
+- **Actitud de las hermanas:**
+  - **Base común para todas:** Nino ya no lo odia, pero lo niega; Miku habla más;
+    Ichika duerme menos en público; Yotsuba deja de verse inferior; Itsuki y él
+    quieren disculparse, pero el orgullo los frena.
+  - **Encima, marcas según la rama del Cap. 1:** el «…» de Miku solo desaparece si
+    fue cálida; Yotsuba solo lo llama «tutor» en la fría; etc.
+- **Anatomía:** Llegada → Grieta → Decisión (`decision_peso`, 3 ramas) → Cierre y,
+  solo en la cálida, **un momento romántico**.
+- **Ramas:** la cálida entiende lo que ella no dijo; la tibia es amable pero se queda
+  en la superficie; la fría es el protagonista del día 1, nunca crueldad.
+- **Regla de las opciones: ninguna se delata.**
+  - Las tres opciones son formas de ayudarla. Lo que cambia es a quién ponen en el
+    centro: la cálida, lo que ella necesita; la tibia, lo que parece amable; la fría,
+    lo eficaz.
+  - La cálida nunca suena pasiva ni la fría, cruel.
+  - La cálida no va siempre en la misma posición del menú.
+
+### Romance: una escalera de tres capítulos
+
+| Capítulo | Romance en la cálida |
+|---|---|
+| Cap. 1 | Solo una reacción ambigua |
+| **Cap. 2** | **Un gesto físico de ella, y él sabe lo que siente**, en un pensamiento. Nadie lo dice en voz alta |
+| Cap. 3 | La declaración |
+
+En la tibia y la fría no hay romance. A lo sumo, en la tibia hay un «casi» que se
+corta.
+
+### CG de las citas
+- **4 CG fijos por cita**, todos en el tronco común: Llegada, situación, Grieta y el
+  momento de la decisión.
+- **1 CG más, el 5.º, solo en la cálida.** Es de tono romántico.
+- Con 2 CG por beat, al cerrar el Cap. 2 las cinco hermanas suman **13 CG** cada una
+  en la Galería:
+
+  | | Cap. 1 | Cap. 2 | Total |
+  |---|---|---|---|
+  | Ichika, Miku, Yotsuba | 6 | 7 | 13 |
+  | Nino, Itsuki | 8 | 5 | 13 |
+
+- **Los CG de la apertura y del cumpleaños son de grupo.** Si alguno fuera por
+  hermana, que sea exactamente uno para cada una.
+
+### Ichika · «La escena» · salón de actos del colegio
+- **Pretexto:** su compañero de escena faltó y necesita a alguien que le dé la réplica.
+- **Llegada según el Cap. 1:**
+  - Cálida: «Me debes una tarde sin libros».
+  - Tibia: el dragón.
+  - Fría: «¿Vienes a regañarme?».
+  - No visitada: él llega sin avisar, como prometió.
+- **Comedia:** él actúa fatal.
+- **Grieta:** en la línea romántica, que escribió otra persona, se le cae la
+  exclamación y se queda en blanco. No sabe si lo que sintió es suyo o del guion.
+- **Cálida:** no le sigue el chiste. Dice su línea mal, pero de verdad, y espera.
+- **Tibia:** convierte la escena en comedia. Sale, pero la pregunta queda sin responder.
+- **Fría:** «Es un guion. Dilo como está escrito».
+- **Momento cálido (CG 5):** en el salón de actos ya vacío, ella vuelve a decir la
+  línea, sin exclamación y mirándolo a él. «¿Esa era del guion?» «Adivina.»
+
+### Nino · «La receta» · calle comercial de barrio
+- **Pretexto:** quiere cocinar para el cumpleaños el plato de la tarjeta de receta y
+  necesita a alguien que cargue la compra y lo pruebe.
+- **Lo que se revela:** la tarjeta es de su madre. En el Cap. 1 solo se insinuaba;
+  aquí se confirma, y solo en esta cita.
+- **Llegada:** según `nino_rama_cap1` y `nino_rama_beat` (el táper). Si en el beat
+  eligió «¿Y quién junta los tuyos?», ella se lo devuelve. Si no la visitó, la
+  encuentra en el pasillo de importados.
+- **Grieta:** la tarjeta tiene un ingrediente borroso que nadie recuerda. Está
+  intentando cocinar el cumpleaños como lo haría su madre.
+- **Cálida:** «Preguntarle a qué sabía cuando lo hacía su madre». Termina en «Ponle lo
+  que recuerdes tú», y el plato pasa a ser suyo.
+- **Tibia:** «Recorrer el mercado hasta dar con el ingrediente». El plato queda
+  perfecto y ella sigue cerrada.
+- **Fría:** «Seguir la tarjeta; lo que no se lee, comprarlo hecho».
+- **Momento cálido (CG 5):** volviendo de la compra, le arregla el cuello de la
+  camisa («no vas a venir así al cumpleaños»), dice su nombre sin querer y aparta la
+  cara. De paso siembra su lado de la moda para el Cap. 3.
+- No sale ninguna cocina en pantalla: el plato aparece en la mesa del cumpleaños,
+  junto al pastel de Miku.
+
+### Miku · «La guía» · museo de historia, sala del Sengoku
+- **Pretexto:** una exposición sobre Takeda, y le sobra una entrada.
+- **Llegada:**
+  - Cálida: la soda de matcha.
+  - Tibia: «Todavía estoy pensando qué querías decir».
+  - Fría: «Hoy no».
+  - No visitada: él se sienta en la silla de enfrente, como prometió.
+- **Grieta:** Miku le explica una pieza y se acerca un grupo de desconocidos a
+  escuchar. Al ver sus caras, se congela.
+- **Pensamiento previo:** «Se le cerró la voz. Y todos la están mirando».
+- **Cálida:** «Levantar la mano y preguntarle algo, como uno más del grupo». Le
+  devuelve la palabra: ella le responde a él, ve que las caras son de curiosidad y
+  sigue hablando al grupo.
+- **Tibia:** «Decir que se nos hace tarde y llevármela a otra sala». La protege, pero
+  ella se queda sin terminar.
+- **Fría:** «Terminar yo la explicación. Me sé la fecha». Resuelve el momento, pero
+  le quita la voz.
+- **Momento cálido (CG 5):** en un banco a la salida del museo, le pasa un auricular
+  de sus audífonos.
+- **Regla:** en su cita no hay cocina. La cita va de lo que ama, no de lo que hace.
+
+### Yotsuba · «Un día sin cuenta» · parque de atracciones
+- **Pretexto:** tiene dos entradas.
+- **Llegada:**
+  - Cálida: el número en la muñeca.
+  - Fría: lo llama «tutor».
+  - No visitada: «Me debes dos vueltas; hoy las pago yo».
+- **Comedia:** cuenta sin darse cuenta (escalones, segundos de cola) y él lleva la
+  cuenta de cuántas veces la pilla.
+- **Grieta:** le llega un mensaje del club: alguien se lesionó, y ella se ofrece a
+  cubrirla antes de terminar de leerlo.
+- **Cálida:** «¿Y tú qué quieres hacer hoy?». Por primera vez le dice que no al club,
+  y no sabe qué hacer con las manos.
+- **Tibia:** «Ve, te espero». Ella se va al club y él se queda con el algodón de azúcar.
+- **Fría:** «Es lo lógico, te necesitan». Ella se va y vuelve a contar.
+- **Momento cálido (CG 5):** en la noria, al atardecer, le toma la muñeca y le dibuja
+  un corazón recto con el rotulador. Es lo único que pide para ella.
+
+### Itsuki · «La deuda» · calle de puestos de comida
+- **Pretexto:** los cuatro bocados que le debe del almuerzo de Raiha. Esa deuda
+  existe en todas las rutas.
+- **Llegada:** según su rama del Cap. 1. Si no la visitó, él cumple la promesa de la
+  comida para dos.
+- **Comedia:** «Solo cuatro bocados» acaba siendo una ruta por todos los puestos. Aquí
+  sale su lado glotón, con su registro formal intacto.
+- **Grieta:** la deuda queda saldada, pero la disculpa sigue en el aire. Si
+  `e6_disculpa_pendiente` está activa: «Lo anoté».
+- **Cálida:** «Decir lo de aquel día, sin adornos». Él se disculpa primero y ella
+  responde con la suya, formal.
+- **Tibia:** «Romper el hielo con una broma y el último pincho». Quedan «a mano» con
+  la comida y la disculpa sigue pendiente.
+- **Fría:** «Pagar la cuenta entera. Así quedamos a mano». Es un gesto generoso, pero
+  de transacción: gana el orgullo de los dos.
+- **Momento cálido (CG 5):** después de las dos disculpas, le ofrece el último
+  bocado, con las orejas rojas: «Esto no lo apuntes».
+- Ecos: 9, 10 y 12 (§6).
+
+---
+
+## 6. Ecos del Cap. 1
+
+### Cómo llega el estado del Cap. 1 al Cap. 2
+
+Hoy `cap1_continuara` termina con `renpy.full_restart()` (`16_creditos.rpy`,
+l. 441), que borra todo el estado de la partida. Decisión:
+- **Al final del Cap. 1 se guarda una copia** de las variables que se leen (ver §11)
+  en `persistent.cap1_estado`.
+- **El menú ofrece «Empezar el Capítulo 2»** a partir de esa copia.
+- **`cap1_continuara` salta a `cap2_inicio`** en lugar de reiniciar. Así, quien tenga
+  una partida guardada antes del final la carga, termina el Cap. 1 y entra al Cap. 2
+  con su estado real.
+- Quien no tenga nada rejuega el Cap. 1. El texto ya leído se puede saltar.
+- No hay pantalla para elegir el resultado del Cap. 1.
+- **Hay que probar** que las partidas de la v1.1 cargan bien con el código nuevo.
+
+### Reglas
+- Un eco es una línea o un gesto distinto, nunca un reproche.
+- Ninguna rama fría del Cap. 1 se menciona más de una vez en todo el Cap. 2.
+- Cada elección menor del Cap. 2 también deja su eco más adelante, en el Cap. 2 o en
+  el Cap. 3.
+
+### Nivel 1 · variables que ya existen
+
+| # | Elección del Cap. 1 | Variable | Dónde se cobra |
+|---|---|---|---|
+| 1 | El domingo libre | `e6_domingo`, `e6_domingo_hermana` | Cómo llega a la apertura. Si cumplió la promesa a una hermana, su cita abre con «Volviste» |
+| 2 | Las promesas del E6 | `e6_promesas` | Llegada de las citas de las no visitadas |
+| 3 | Rama de cada evento | `<h>_rama_cap1`, `<h>_visitada_cap1` | Llegadas de las citas y marcas de actitud |
+| 4 | La cocina de Nino | `nino_rama_beat` | Llegada de «La receta» |
+| 5 | El mensaje del chat | `chat_opcion` | Chat del cumpleaños. Con `chat_opcion == 2` («Para eso me pagan»), Nino le pregunta «¿También te pagan por venir?» |
+| 6 | El motivo del prólogo | `mc_motivo` | Víspera (por qué gasta su sueldo en regalos) y la pregunta de Maruo en el cumpleaños |
+| 7 | La disculpa con Itsuki | `e6_disculpa_pendiente` | Grieta de «La deuda» |
+| 8 | Cómo terminó el capítulo | `clima_cap1`, `e6_estado_entrada` | Primera reacción del grupo en la apertura |
+
+### Nivel 2 · menús del Cap. 1 que hoy no guardan nada
+
+A cada opción se le añade una línea `$ eco_… = "…"` en el Cap. 1. **No cambia
+ningún texto, así que no afecta a la traducción.** Cada variable tiene
+`default None`: en las partidas viejas el eco simplemente no aparece.
+
+| # | Menú (archivo, línea) | Variable propuesta y valores | Dónde se cobra |
+|---|---|---|---|
+| 9 | «¿Por qué no me rindo?» (`01_prologo.rpy`, l. 1236) | `eco_rendirse`: `pagan` / `problemas` / `silencio` | En «La deuda», Itsuki le devuelve su respuesta |
+| 10 | La azotea con Itsuki (`01_prologo.rpy`, l. 487) | `eco_azotea`: `apuntes` / `explicar` | Cálida de «La deuda», sobre quién empezó a pedir perdón |
+| 11 | «¿Cuánto les cuento?» (`02_cap1_apertura.rpy`, l. 519) | `eco_cena`: `verdad` / `va_bien` / `otra` | Apertura: con `verdad`, Raiha suelta «¡Ustedes son las que fallaron a propósito!» |
+| 12 | El almuerzo de Raiha (`02_cap1_conexiones.rpy`, l. 1351) | `eco_almuerzo`: `curry` / `cafe` / `nada` | En «La deuda», qué había en los cuatro bocados |
+| 13 | Las cinco fechas (`02_cap1_conexiones.rpy`, l. 2657) | `eco_fechas`: `dos_veces` / `dedos` / `fingir` | Beat de Yotsuba: con `dedos`, ella lo pilla contando los días como ella |
+
+---
+
+## 7. Celos entre hermanas
+
+- **Cómo:** cada celo es un eco de las citas del jugador. Va en la interconexión que
+  lleva al beat de quien lo siente.
+
+  | Interconexión | Quién reacciona | Cómo se le nota |
+  |---|---|---|
+  | Interc. 2 | Yotsuba | Ve una foto o un mensaje en el chat, se alegra demasiado rápido e infla un número |
+  | Interc. 4 | Ichika | Hace un chiste sobre la cita de su hermana que llega un segundo tarde |
+  | Interc. 6 | Miku | Se mueve primero: es lo que la lleva a hacer el pastel |
+
+- **Cuándo se activa:** solo si la cita que acaba de terminar fue **cálida con otra
+  hermana**, y si la que reacciona **no tiene la fría como su última rama**.
+- **Límites:**
+  - Nunca contra la hermana: los celos se vuelven hacia una misma.
+  - Nadie dice «celos» ni «me gustas», y no se mencionan puntos.
+  - Como mucho uno por interconexión. Nunca durante una cita, y en el cumpleaños
+    como mucho una mirada.
+  - **Nino e Itsuki no sienten celos en el Cap. 2**, aunque sí pueden provocarlos.
+    Los de Nino y los celos con decisión quedan para el Cap. 3.
+  - Regla de Yotsuba: nunca gana a costa de una hermana. Lo nota primero y no se lo
+    calla.
+- Cada hueco lleva unas 200 palabras, con una línea propia según la hermana de la
+  cita.
+
+---
+
+## 8. Secundarios
+
+Son color, no tramas (§7.5).
+
+### Raiha
+- **Apertura:** todas las variantes de `e6_domingo` acaban en el acuario.
+  - `raiha`: era la salida prometida.
+  - `dormir`: Raiha lo despierta a mediodía y lo arrastra.
+  - `grupo`: las cinco proponen ir.
+  - `promesa`: él cumple primero lo prometido, con Raiha de acompañante y en el
+    fondo del Cap. 1, y después llegan al acuario.
+- **Allí conoce a las quintillizas, y Yotsuba es la primera en hacerse su amiga**
+  (siembra del Cap. 1 y gancho de Yotsuba antes del hub 1, §7.2). Eco 11.
+- **Víspera:** lo ayuda a elegir los regalos.
+- **Cumpleaños:** Yotsuba la invita en persona: en la víspera pasa por casa de los
+  Uesugi a llevarle la invitación.
+
+### Isanari
+- **Víspera:** prepara la cámara y le toma el pelo por sus «salidas».
+- **Cumpleaños:** Maruo lo contrata como fotógrafo. Se reencuentran dos excompañeros
+  que no se ven desde hace años: el bromista y el formal («Por fin me pagas algo»).
+- **La foto que cierra el capítulo es suya.** Cómo sale el protagonista en ella
+  depende de `clima_cap2`.
+
+### Maruo
+- **Cumpleaños:** vuelve a casa. Es el escalón intermedio entre el pasillo del E6 y
+  la graduación.
+- **La única decisión con un secundario:** «¿Por qué vino usted?». Las opciones se
+  tiñen de `mc_motivo` y la respuesta se guarda para el Cap. 3.
+- En el clima `tutor`, es quien invita al protagonista.
+
+---
+
+## 9. El cumpleaños (cierre)
+
+**Orden:**
+1. Llegada (según el clima).
+2. La mesa: el plato de Nino, el pastel de Miku y los regalos.
+3. Los momentos de cada hermana, con los minijuegos.
+4. Maruo e Isanari.
+5. La pregunta de Maruo.
+6. La foto (según el clima).
+7. El chat del grupo.
+8. Barra con leyenda.
+9. Créditos, «Continuará» y `cap3_inicio`.
+
+**Minijuegos: cinco, uno por hermana, con la misma fórmula que el E6.**
+- Cada hermana tiene su momento en la fiesta. **Su minijuego solo se activa si su
+  cita del Cap. 2 fue cálida**, así que cada partida tiene como mucho tres.
+- No dan puntos. Se pueden saltar y se repiten en Extras.
+- La dificultad viene de pensar, no de hacer cuentas (§7.7).
+- La mecánica de cada uno queda abierta. Esta es la propuesta de partida para la
+  sesión de minijuegos:
+
+  | Hermana | Minijuego (propuesta) | Verbo | Cap. 1, para no repetir |
+  |---|---|---|---|
+  | Ichika | El horario de la fiesta (huecos y restricciones) | Lógica | La máscara se cansa |
+  | Nino | Los pasos de la receta (ordenar con varios fuegos a la vez) | Secuencia | Compras para seis |
+  | Miku | El pastel (probar y deducir qué falló) | Deducción | El compás |
+  | Yotsuba | El juego de las cinco (reconocer a cada hermana por un detalle) | Observación | Relevo de las cinco |
+  | Itsuki | La ruta de los puestos (recordar la cita para armar el menú) | Memoria | Cadena de conversiones |
+
+- El pastel de Miku llega a la mesa según la decisión de su beat; su minijuego, si
+  se activa, es arreglarlo a tiempo.
+- El pastel de bodas del Cap. 3 sería de **construcción** (montar y decorar), un
+  verbo distinto de la deducción del Cap. 2.
+- **Pendiente para la sesión de minijuegos:** la regla de dificultad base del Cap. 2.
+  En el Cap. 1 dependía del beat de Nino.
+
+---
+
+## 10. Producción
+
+### Vestuario
+- **Un atuendo de calle por hermana para todo el capítulo.** Es la regla de «un solo
+  atuendo», ahora aplicada por capítulo. GUIA_ARTE §2 tendrá que recoger el atuendo
+  del Cap. 2.
+- **Set de sprites de calle por hermana:** `neutral`, `sonriendo`, `sonrojada`, una
+  expresión propia y `radiante`.
+  - Siempre existe una cara en reposo (`neutral`, GUIA_ARTE §3). La `neutral` de
+    Miku tiene que verse tranquila, no apagada.
+  - `radiante` es también el sprite del 60 % de la barra.
+
+### Música
+- **Una pista nueva por cita y otra para el cumpleaños.**
+- Dentro de cada cita, la pista nueva suena de la Llegada a la Grieta, y el tema de
+  la hermana entra en la Decisión y el momento cálido.
+- Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
+
+### Interfaz y estilo: «Álbum de primavera»
+- **Se mantiene la identidad transversal** (GUIA_UI §1): los cinco motivos, el color
+  de cada hermana y la sakura de cinco pétalos.
+- **Cambia el «vestido».** El Cap. 1 usaba un lenguaje duro y rápido, a lo
+  Danganronpa (cintas en paralelogramo, bordes inclinados, cortes secos). El Cap. 2 se
+  piensa como el álbum que se completa con la foto de Isanari en el cumpleaños.
+
+| Elemento | Cap. 2 |
+|---|---|
+| Menú principal | Nuevo, con los sprites de calle. Añade «Empezar el Capítulo 2» |
+| Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1 |
+| Cortinillas entre bloques | Obturador de cámara o paso de página |
+| «Hora de decidir» | Un visor que enfoca |
+| Tarjetas de decisión | Polaroids |
+| «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana |
+| Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha |
+| Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan |
+| Barra de progreso | Las páginas del álbum |
+| Chat y «Continuará» | Mismo lenguaje de álbum y fotos |
+
+- **El estilo depende del capítulo:** si se rejuega el Cap. 1 desde Extras, se sigue
+  viendo con el estilo del Cap. 1.
+- **Pensado para Android** (81 % del público): sin partículas a pantalla completa ni
+  capas pesadas. Las reacciones siguen durando entre 0,15 y 0,4 s (MARCO_COMUN).
+- GUIA_UI y MINIJUEGOS/MARCO_COMUN tendrán que recoger el estilo del Cap. 2 cuando se
+  construya.
+
+### Arte de Maruo (para sus sprites y CG)
+- Base en PixAI y **una sola** edición en ChatGPT, siempre desde el original.
+- De lo que devuelva ChatGPT, quedarse solo con la cara y lo que cambió, y pegarlo con
+  máscara sobre el original.
+- Sprites con fondo blanco liso o de croma, recorte propio y
+  `normalizar_sprite.py`.
+
+### Tope de palabras: 40.000
+
+Estimación (palabras de diálogo, todas las ramas):
+
+| Parte | Estimación |
+|---|---|
+| Apertura | 2.500 |
+| 5 citas | 9.500 |
+| 3 beats | 4.800 |
+| 6 interconexiones | 7.000 |
+| Víspera | 1.400 |
+| Cumpleaños (con los 5 minijuegos) | 8.000 |
+| Chat | 600 |
+| **Total** | **~34.000** |
+
+- Como referencia, el Cap. 1 tiene unas 37.000 sin prólogo ni final malo. Las
+  interconexiones son el primer sitio donde recortar.
+- Ninguna línea supera los ~100 caracteres. Las líneas importantes funcionan sin
+  decir el nombre del protagonista (doblaje).
+
+---
+
+## 11. Assets [NUEVO]
+
+Lista de partida. Cada asset se confirma cuando su escena esté escrita.
+
+### Sprites
+
+| Asset | Cantidad |
+|---|---|
+| Set de calle por hermana (`neutral`, `sonriendo`, `sonrojada`, propia, `radiante`) | 25 |
+| Maruo, 2 sprites (con la v1.2, junto al nuevo `cg_maruo_reunion`) | 2 |
+
+### CG
+
+| Asset | Cantidad |
+|---|---|
+| Citas: 4 fijos + 1 cálido por hermana | 25 |
+| Beats: 2 por beat | 6 |
+| Apertura: encuentro en el acuario (grupo) | 1 |
+| Cumpleaños: la mesa (grupo) | 1 |
+| Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo`, `tutor`) | 3 |
+
+Todos los CG respetan la regla del protagonista: nunca se le ve la cara (de espaldas,
+desenfocado o cortado).
+
+### Fondos
+
+| Fondo | Uso |
+|---|---|
+| Acuario | Apertura |
+| Salón de actos | Cita de Ichika |
+| Calle comercial de barrio | Cita de Nino |
+| Museo de historia, sala del Sengoku | Cita de Miku |
+| Parque de atracciones | Cita de Yotsuba |
+| Calle de puestos de comida | Cita de Itsuki |
+| Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
+| (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
+
+Se reutilizan el departamento, la cocina (`bg/cap1_beats`), la casa de los Uesugi
+(`comedor`, `cuarto_mc`) y los fondos del Cap. 1 para la variante `promesa` de la
+apertura.
+
+### Audio, minijuegos e interfaz
+
+| Asset | Cantidad |
+|---|---|
+| Pistas nuevas: una por cita y otra para el cumpleaños | 6 |
+| Minijuegos (más su entrada en Extras) | 5 |
+| Chibis con la ropa de calle, uno por hermana (zoom 1.0, MARCO_COMUN) | 5 |
+| Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
+| Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
+| Texturas de papel y cinta washi en los cinco colores | Set de UI |
+
+---
+
+## 12. Variables
+
+### Del Cap. 1 que lee el Cap. 2
+
+| Variable | Para qué |
+|---|---|
+| `puntos_*`, `primera_conexion` | Siguen acumulando (`sumar_punto`) y alimentan la barra |
+| `<h>_rama_cap1`, `<h>_visitada_cap1` (vía `rama_de`) | Llegadas de las citas, marcas de actitud, celos y beats |
+| `nino_rama_beat` | Llegada de «La receta» |
+| `clima_cap1`, `e6_estado_entrada` | Apertura |
+| `e6_promesas` | Llegada de las citas de las no visitadas |
+| `e6_disculpa_pendiente` | «La deuda» |
+| `e6_domingo`, `e6_domingo_hermana` | Apertura y «Volviste» |
+| `chat_opcion` | Chat del cumpleaños |
+| `mc_motivo` | Víspera y pregunta de Maruo |
+| `eco_rendirse`, `eco_azotea`, `eco_cena`, `eco_almuerzo`, `eco_fechas` | Ecos 9 a 13. Hay que añadirlas al Cap. 1 |
+
+### Nuevas del Cap. 2 (nombres propuestos)
+
+| Variable | Qué guarda |
+|---|---|
+| `<h>_rama_cap2`, `<h>_visitada_cap2` | Cómo terminó cada cita |
+| `hub_visitadas_cap2` | Orden de las citas, para los celos y los ecos |
+| `desaires_cap2`, `clima_cap2` (`invitado` / `amigo` / `tutor`) | Clima del capítulo |
+| `yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2` | Decisión de cada beat |
+| `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
+| `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
+| `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |
+
+### Avisos para el código
+- `rama_de(h)` y `contar_ramas()` leen solo `_rama_cap1` (`00_definiciones.rpy`,
+  l. 546). Para el Cap. 2 hace falta una versión por capítulo **sin romper la
+  actual**.
+- Ningún cambio toca `sumar_punto` ni las reglas del final.
+
+---
+
+## 13. Pendientes que salieron en la sesión
+
+- **Instrucciones del proyecto frente a GUIA_ARTE §2:** las instrucciones dicen
+  Ichika «blazer azul marino» y Nino «blazer negro»; la guía dice Ichika sin blazer y
+  Nino con blazer azul marino. Mandan los sprites; hay que corregir el texto que no
+  coincida antes de pedir arte nuevo.
+- **`00_definiciones.rpy`, §8 (comentario):** dice que «el jugador no ve ningún
+  número». La barra ya muestra los puntos. Solo es documentación.
+- **Calendario:** comprobar la primavera del Cap. 2 contra el viaje escolar del Cap. 3.
+- **Probar las partidas de la v1.1** con el código del Cap. 2 (§6).
+- **Seguridad:** `android.keystore` y `bundle.keystore` están versionados en el repo
+  público del Cap. 1. Guardar una copia segura fuera del repo, hacer privado el repo
+  viejo y dejar `*.keystore` en el `.gitignore` del nuevo. Sin esas llaves no se puede
+  actualizar la app de Android.
+- **Repo nuevo:** el Cap. 2 se desarrolla en un repo limpio. El del Cap. 1 queda
+  archivado como `The_Fifth_Choice_Cap1`. Hay que cambiar a mano la fuente
+  sincronizada del Proyecto en claude.ai.
