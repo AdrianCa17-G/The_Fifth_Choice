@@ -80,6 +80,7 @@ NO_SON_NOMBRES = {"english": {"nine", "mike", "maru", "nina", "mika", "milk", "m
 # Turco guardado como Windows-1254/Latin-1 y releído como UTF-8 (o al revés): Ã¼ Ä± Å Ý Þ Ð ý þ ð, o «�».
 RE_MOJIBAKE = re.compile("[ÃÄÅÝÞÐýþð�]")
 CODIFICACION = {"turkish"}
+NO_LATINOS = {"russian"}
 # [mc]/[nombre_jugador] puede aparecer sin estar en el español cuando allí va «hermanito» o «Futaro» fijo
 # (glosario §3, §12.2 y §13.7).
 RE_MC_SIN_ORIGINAL = re.compile(r"hermanit|futaro", re.I)
@@ -175,6 +176,8 @@ def revisar(e, idioma):
     if es.strip() and not en.strip():
         return [("vacia", "")]
     iguales = IGUALES - {"no"} if idioma == "turkish" else IGUALES  # en turco «No.» es «Hayır.»
+    if idioma in NO_LATINOS:  # en cirílico hasta los nombres cambian: «Nino.» → «Нино.»
+        iguales = {"the", "fifth", "choice", "ok", "ctrl", "escape", "pad"}
 
     def sin_traducir(original):
         palabras = re.findall(r"[^\W\d_]+", visible(original).lower().replace("futaro", " "))
@@ -318,6 +321,15 @@ def autotest():
     assert tr("Hola.", "Merhaba, Yotsubba.") == ["nombre"]
     assert tr("Hola.", "Maruo'ya söyledim. İTSUKİ!") == []
     assert tr("Hola.", "Merhaba, Futaro.") == ["nombre"]
+
+    def ru(es, en, ref=None):
+        d = e(es, en)
+        d["ref"] = ref
+        return [t for t, _ in revisar(d, "russian")]
+
+    assert ru("Hola.", "Hi.", "Hi.") == ["pendiente"]  # relleno con el inglés: sigue pendiente
+    assert ru("Nino.", "Nino.", "Nino.") == ["pendiente"] and ru("Nino.", "Нино.", "Nino.") == []
+    assert ru("...", "...", "...") == [] and ru("Hola, [mc].", "Привет, [mc].", "Hi, [mc].") == []
 
     import tempfile
     with tempfile.TemporaryDirectory() as d:

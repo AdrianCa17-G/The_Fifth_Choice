@@ -30,10 +30,15 @@ define EXTRA_COLOR = {
 ## Una fila sin carpeta en tl/ no se muestra. Si a una fuente le faltan letras del
 ## idioma, se cambia en su bloque «translate <carpeta> python» (abajo).
 ## «Türkçe» ("turkish") vuelve aquí en la T4 del plan, con la traducción integrada.
+## «Русский» lleva su fuente: el botón usa Shippori, que no tiene cirílico.
 define IDIOMAS = [
     ("Español", None),
     ("English", "english"),
+    ("{font=fonts/NotoSerif-SemiBold.ttf}Русский{/font}", "russian"),
 ]
+## Idiomas a medias: solo en modo desarrollador (desde el SDK), nunca en una build.
+## Se quita "russian" de aquí al publicar la v1.2 (tarea R5 del plan).
+define IDIOMAS_EN_PRUEBA = {"russian"}
 
 ## Fuentes por idioma. Se cambian por archivo con config.font_replacement_map: así
 ## alcanza también a las rutas guardadas en constantes (HUD_FUENTE, HUB_FUENTE) y en
@@ -62,6 +67,13 @@ translate turkish python:
         "fonts/KleeOne-SemiBold.ttf": "fonts/MPLUSRounded1c-Medium.ttf",
     })
 
+## En ruso solo falla Shippori: Klee One, M PLUS Rounded, Noto Sans JP y DejaVuSans
+## tienen cirílico (comprobado con fontTools).
+translate russian python:
+    fuentes_idioma({
+        "fonts/ShipporiMinchoB1-SemiBold.ttf": "fonts/NotoSerif-SemiBold.ttf",
+    })
+
 ## Valores por defecto de los ajustes.
 define AJUSTE_MUSICA = 0.7
 define AJUSTE_EFECTOS = 1.0
@@ -71,9 +83,11 @@ define AJUSTE_AUTOAVANCE = 15
 init python:
 
     def idiomas_disponibles():
-        """Filas de IDIOMAS cuya carpeta tl/ existe (el español siempre)."""
+        """Filas de IDIOMAS cuya carpeta tl/ existe (el español siempre); las de
+        IDIOMAS_EN_PRUEBA, solo en modo desarrollador."""
         conocidos = renpy.known_languages()
-        return [i for i in IDIOMAS if i[1] is None or i[1] in conocidos]
+        return [i for i in IDIOMAS if i[1] is None or (i[1] in conocidos and
+                (config.developer or i[1] not in IDIOMAS_EN_PRUEBA))]
 
     def idiomas_autocomprobar():
         """Consola: $ idiomas_autocomprobar()"""

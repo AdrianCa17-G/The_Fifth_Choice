@@ -255,7 +255,7 @@ Cap. 2, sin cambiar su estructura.
 | F1 · Builds y publicación | 🟨 | 28/11 | Parte previa hecha: logo regenerado con los sprites nuevos (`generar_logo.py` compensa los lienzos altos), CHANGELOG al día, versión 1.1, lint sin errores, revisor 0 avisos (6.589), `tl/english` en git. Paquete de prueba de Windows sin `docs`, `tools`, `herramientas` ni keystores. Arreglo de audio/pantalla negra en Android: sin aplicar, no entra en la 1.1. Falta compilar y publicar. |
 | F2 · Página, devlog, encuesta EN | ⬜ | | |
 | R0 · Respuesta del traductor de ruso | ✅ | 28/11 | Respondió. Pendiente: si traduce desde el español o desde el inglés, y su nombre para los créditos |
-| R1 · Preparar tl/russian + fuente + paquete | ⬜ | | Después de F1 |
+| R1 · Preparar tl/russian + fuente + paquete | ✅ | 01/12 | Traductor: **winbed13** (Discord), voluntario, traduce desde el inglés; nombre para los créditos pendiente. `tl/russian` por CLI (36 archivos, 5.391 bloques = español) tras copiar `common.rpy` del SDK (`launcher/game/tl/russian/common.rpy`): 281 cadenas del motor ya en ruso; la generación añadió 77 que no traía (quedan en inglés) y 43 viejas que el juego no usa. `tools/referencia_traduccion.py` ahora **rellena** los huecos sin traducir con el inglés (además del comentario `# english:`; se mantuvo ese marcador y no `# EN:` porque lo leen el revisor y la guía del turco): solo toca líneas iguales al español o al inglés de la pasada anterior, así que vale también para el turco sin pisar lo traducido. Revisor: lo idéntico al inglés ya contaba como pendiente; nuevo: en ruso (`NO_LATINOS`) los nombres y unidades tampoco valen como «iguales» («Nino.» → «Нино.»). Ruso: 6.633 entradas, 6.295 pendientes, 0 avisos; inglés sigue en 0 avisos. **Fuentes:** solo Shippori Mincho no tiene cirílico (faltan 67 de 70); Klee One, M PLUS Rounded, Noto Sans JP, Noto Serif y DejaVuSans sí (fontTools). Decidido: `translate russian python` cambia Shippori → **Noto Serif SemiBold** (ya en el juego y en los créditos: no cambia `CREDITOS.md` ni `16_creditos.rpy`). **Selector:** «Русский» en `IDIOMAS` con `{font=…NotoSerif…}` (el botón usa Shippori) y en `IDIOMAS_EN_PRUEBA`: solo sale con `config.developer` (nunca en una build, que además excluye `tl/russian/**`). Lint sin errores (ruso 5.391 bloques). Prueba en ruso con 11 líneas de prueba en cirílico (prólogo, placa de Raiha, menú principal, opción del primer menú, chat, título del minijuego en mayúsculas, botón «Русский» en español): sin cuadritos; líneas quitadas (archivos iguales byte a byte a los de antes), arnés borrado, partidas restauradas (sumas iguales). **Paquete** `dist_traductores/russian_v1.zip` (fuera de git): 34 archivos de `tl/russian` (sin `common.rpy` ni `showcase_v11.rpy`; sin los 12 bloques `*_prueba` ni el botón «Empezar el Capítulo 2», que no está publicado) + `GLOSSARY_EN.md` (= `docs/GLOSSARY_EN_RU.md`, sacado de `TRANSLATOR_GUIDE_EN.md` §3, §5 y §6; el `GLOSARIO_EN.md` en español no se envía) + `README_TRANSLATOR.md` (= `docs/README_TRANSLATOR_RU.md`). Total: **6.273 líneas, 50.802 palabras en inglés**; prólogo: **435 líneas, 3.849 palabras**. Prueba: `01_prologo.rpy`. |
 | R2 · Prueba (prólogo) revisada | ⬜ | | |
 | R3 · Traducción completa recibida | ⬜ | | Sin fecha fija; a su ritmo |
 | R4 · Integración + build privada de prueba | ⬜ | | |
@@ -279,8 +279,12 @@ Se le respondió que sí, pero que empiece **después de publicar la v1.1 en ing
 colaboración **voluntaria y sin pago**, con crédito en el juego. Quedó pendiente que diga si lee español o si
 traducirá desde el inglés, y por dónde prefiere hablar (itch, Discord o email).
 
+**Actualización (01/12/2026):** el traductor es **winbed13**, se habla por **Discord** y traduce **desde el inglés**
+(no lee español). Falta que diga con qué nombre quiere aparecer en los créditos.
+
 **Qué se le da y qué no**
-- Sí: los archivos de `game/tl/russian/`, `docs/GLOSARIO_EN.md`, las reglas de abajo y, más adelante, una build privada.
+- Sí: los archivos de `game/tl/russian/`, el glosario **en inglés** (`docs/GLOSSARY_EN_RU.md`; el `GLOSARIO_EN.md` está
+  en español y con notas internas, no se envía), las reglas (`docs/README_TRANSLATOR_RU.md`) y, más adelante, una build privada.
   El juego ya lo puede descargar de itch para ver el contexto de cada escena.
 - No: el repo, los .rpy del juego, imágenes, audio ni acceso a la cuenta de itch. El repo sigue sin compartirse hasta terminar el juego.
 - Señal de alerta: que pida dinero por adelantado o acceso a cuentas o al repo.
@@ -305,11 +309,17 @@ traducirá desde el inglés, y por dónde prefiere hablar (itch, Discord o email
    - Imágenes con texto: por ahora quedan en inglés en la versión rusa, salvo que él quiera traducirlas
      (en ese caso se le pasa la lista de `IMAGENES_CON_TEXTO.md` con texto y tamaño).
    - Armar el paquete (zip con `tl/russian/` + glosario + estas reglas) y enviárselo.
+   - **Hecho el 01/12** (detalle en Progreso, R1). Para rehacer el zip: copiar `tl/russian/*.rpy` sin `common.rpy`
+     ni `showcase_v11.rpy`, quitar los bloques `translate russian *_prueba*` y las cadenas aún no publicadas,
+     y añadir `docs/README_TRANSLATOR_RU.md` → `README_TRANSLATOR.md` y `docs/GLOSSARY_EN_RU.md` → `GLOSSARY_EN.md`.
 2. **R2 · Prueba corta:** primero solo el prólogo. Revisar con traductor automático y, si se puede, con alguien
    que hable ruso. Si la calidad convence, sigue con el resto.
 3. **R3 · Traducción completa:** a su ritmo, sin fecha fija. No bloquea el Cap. 2.
 4. **R4 · Integrar:** copiar sus archivos a `game/tl/russian/`, ejecutar `tools/revisar_traduccion.py russian` y lint,
-   generar una build privada (Google Drive, no itch) para que él la pruebe y reporte errores.
+   generar una build privada (Google Drive, no itch) para que él la pruebe y reporte errores. Para esa build, quitar
+   `build.classify("game/tl/russian/**", None)` de `options.rpy` y `"russian"` de `IDIOMAS_EN_PRUEBA`
+   (`09_menus_sistema.rpy`). Después de copiar sus archivos, volver a pasar Generate Translations → "russian" y
+   `tools/referencia_traduccion.py russian`: recuperan los bloques que no se le enviaron (`*_prueba`, «Empezar el Capítulo 2»).
 5. **R5 · Publicar v1.2:** builds en itch, créditos actualizados, devlog mencionándolo.
 
 **Capítulos 2 y 3:** al publicar cada capítulo nuevo se repite el ciclo solo con el texto nuevo. La regla de congelar

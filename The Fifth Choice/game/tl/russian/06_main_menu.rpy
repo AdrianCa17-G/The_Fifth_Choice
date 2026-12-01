@@ -1,0 +1,29 @@
+﻿# TODO: Translation updated at 2026-12-01 07:27
+
+translate russian strings:
+
+    # game/06_main_menu.rpy:206
+    old "¿A quién elegirás?"
+    # english: "Who will you choose?"
+    new "Who will you choose?"
+
+    # game/06_main_menu.rpy:220
+    old "Todas saben algo que no te quieren enseñar. Tú decides a quién escuchas."
+    # english: "Each of them knows something she won't show you. You decide who to listen to."
+    new "Each of them knows something she won't show you. You decide who to listen to."
+
+    # game/06_main_menu.rpy:247
+    old "Empezar el Capítulo 2"
+    # english: "Start Chapter 2"
+    new "Start Chapter 2"
+
+    # game/06_main_menu.rpy:250
+    old "Galería"
+    # english: "Gallery"
+    new "Gallery"
+
+    # game/06_main_menu.rpy:251
+    old "Finales"
+    # english: "Endings"
+    new "Endings"
+
