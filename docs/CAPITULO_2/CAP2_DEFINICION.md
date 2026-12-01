@@ -314,7 +314,7 @@ corta.
 ### Cómo llega el estado del Cap. 1 al Cap. 2
 
 Hoy `cap1_continuara` termina con `renpy.full_restart()` (`16_creditos.rpy`,
-l. 441), que borra todo el estado de la partida. Decisión:
+`label cap1_continuara`), que borra todo el estado de la partida. Decisión:
 - **Al final del Cap. 1 se guarda una copia** de las variables que se leen (ver §11)
   en `persistent.cap1_estado`.
 - **El menú ofrece «Empezar el Capítulo 2»** a partir de esa copia.
@@ -350,13 +350,13 @@ A cada opción se le añade una línea `$ eco_… = "…"` en el Cap. 1. **No ca
 ningún texto, así que no afecta a la traducción.** Cada variable tiene
 `default None`: en las partidas viejas el eco simplemente no aparece.
 
-| # | Menú (archivo, línea) | Variable propuesta y valores | Dónde se cobra |
+| # | Menú (archivo, label y primera opción) | Variable propuesta y valores | Dónde se cobra |
 |---|---|---|---|
-| 9 | «¿Por qué no me rindo?» (`01_prologo.rpy`, l. 1236) | `eco_rendirse`: `pagan` / `problemas` / `silencio` | En «La deuda», Itsuki le devuelve su respuesta |
-| 10 | La azotea con Itsuki (`01_prologo.rpy`, l. 487) | `eco_azotea`: `apuntes` / `explicar` | Cálida de «La deuda», sobre quién empezó a pedir perdón |
-| 11 | «¿Cuánto les cuento?» (`02_cap1_apertura.rpy`, l. 519) | `eco_cena`: `verdad` / `va_bien` / `otra` | Apertura: con `verdad`, Raiha suelta «¡Ustedes son las que fallaron a propósito!» |
-| 12 | El almuerzo de Raiha (`02_cap1_conexiones.rpy`, l. 1351) | `eco_almuerzo`: `curry` / `cafe` / `nada` | En «La deuda», qué había en los cuatro bocados |
-| 13 | Las cinco fechas (`02_cap1_conexiones.rpy`, l. 2657) | `eco_fechas`: `dos_veces` / `dedos` / `fingir` | Beat de Yotsuba: con `dedos`, ella lo pilla contando los días como ella |
+| 9 | «¿Por qué no me rindo?» (`01_prologo.rpy`, `label prologo`, opción «Porque me pagan.») | `eco_rendirse`: `pagan` / `problemas` / `silencio` | En «La deuda», Itsuki le devuelve su respuesta |
+| 10 | La azotea con Itsuki (`01_prologo.rpy`, `label prologo`, opción «Sacar los apuntes. No le debo conversación.») | `eco_azotea`: `apuntes` / `explicar` | Cálida de «La deuda», sobre quién empezó a pedir perdón |
+| 11 | «¿Cuánto les cuento?» (`02_cap1_apertura.rpy`, `label cap1_apertura`, opción «La verdad: se pusieron de acuerdo para fallar.») | `eco_cena`: `verdad` / `va_bien` / `otra` | Apertura: con `verdad`, Raiha suelta «¡Ustedes son las que fallaron a propósito!» |
+| 12 | El almuerzo de Raiha (`02_cap1_conexiones.rpy`, `label cap1_interconexion_2`, opción «Lo que sea, menos curry.») | `eco_almuerzo`: `curry` / `cafe` / `nada` | En «La deuda», qué había en los cuatro bocados |
+| 13 | Las cinco fechas (`02_cap1_conexiones.rpy`, `label cap1_interconexion_5`, opción «Leerlo dos veces, por si por arte de magia cambió algo.») | `eco_fechas`: `dos_veces` / `dedos` / `fingir` | Beat de Yotsuba: con `dedos`, ella lo pilla contando los días como ella |
 
 ---
 
@@ -601,7 +601,7 @@ apertura.
 | `e6_domingo`, `e6_domingo_hermana` | Apertura y «Volviste» |
 | `chat_opcion` | Chat del cumpleaños |
 | `mc_motivo` | Víspera y pregunta de Maruo |
-| `eco_rendirse`, `eco_azotea`, `eco_cena`, `eco_almuerzo`, `eco_fechas` | Ecos 9 a 13. Hay que añadirlas al Cap. 1 |
+| `eco_rendirse`, `eco_azotea`, `eco_cena`, `eco_almuerzo`, `eco_fechas` | Ecos 9 a 13. Ya están en el Cap. 1 (commit 9a4da5e) |
 
 ### Nuevas del Cap. 2 (nombres propuestos)
 
@@ -617,8 +617,8 @@ apertura.
 
 ### Avisos para el código
 - `rama_de(h)` y `contar_ramas()` leen solo `_rama_cap1` (`00_definiciones.rpy`,
-  l. 546). Para el Cap. 2 hace falta una versión por capítulo **sin romper la
-  actual**.
+  §9 «Funciones de apoyo»). La versión por capítulo ya existe sin romper la actual:
+  `rama_cap(h, cap)` y `contar_ramas_cap(tipo, cap)`, en `17_continuidad.rpy` (C01).
 - Ningún cambio toca `sumar_punto` ni las reglas del final.
 
 ---
