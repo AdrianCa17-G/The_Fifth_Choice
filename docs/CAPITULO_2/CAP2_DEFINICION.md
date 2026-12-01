@@ -579,7 +579,7 @@ apertura.
 |---|---|
 | Pistas nuevas: una por cita y otra para el cumpleaños | 6 |
 | Minijuegos (más su entrada en Extras) | 5 |
-| Chibis con la ropa de calle, uno por hermana (zoom 1.0, MARCO_COMUN) | 5 |
+| Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
 | Texturas de papel y cinta washi en los cinco colores | Set de UI |
