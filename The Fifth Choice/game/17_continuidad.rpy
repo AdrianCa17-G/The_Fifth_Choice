@@ -74,3 +74,11 @@ init python:
     def rama_cap(hermana, cap):
         """Rama de una hermana en el capítulo `cap` (1 o 2). rama_de() sigue leyendo solo el Cap. 1."""
         return getattr(store, hermana + "_rama_cap" + str(cap), None)
+
+    def contar_ramas_cap(tipo, cap):
+        """Cuántas hermanas tienen la rama `tipo` en el capítulo `cap`. contar_ramas() sigue leyendo solo el Cap. 1."""
+        total = 0
+        for hermana in ["ichika", "nino", "miku", "yotsuba", "itsuki"]:
+            if rama_cap(hermana, cap) == tipo:
+                total += 1
+        return total

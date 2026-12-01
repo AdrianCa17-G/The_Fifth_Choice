@@ -31,8 +31,9 @@ La interfaz vive aparte: `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy` y
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar un capítulo |
 | `15_chat_grupo.rpy` | Chat del grupo y los mensajes de sus tres apariciones |
 | `16_creditos.rpy` | Créditos (fuente única), aviso inicial, rol final y «Continuará» |
-| `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`guardar_estado_cap1`, `cargar_estado_cap1`, `rama_cap`, `CAP2_DISPONIBLE`) |
+| `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`guardar_estado_cap1`, `cargar_estado_cap1`, `rama_cap`, `contar_ramas_cap`, `CAP2_DISPONIBLE`) |
 | `03_cap2_inicio.rpy` | Entrada del Capítulo 2: `cap2_inicio` y `cap2_desde_menu` |
+| `03_cap2_*.rpy` | Capítulo 2: `_apertura`, `_conexiones` (interc. 1–6), `_hubs` (elección con `hub_visitadas_cap2`), `_<Hermana>` (citas, `cap2_cita_<h>`), `_beat_<Hermana>`, `_vispera`, `_cumpleanos` y `_cierre` (barra, créditos, «Continuará», `cap3_inicio` provisional) |
 
 Los archivos de capítulo contienen su label y lo que solo ese evento usa: 
 sus CG, sus fondos (con su variante _anochecer) y sus audios propios. Si otro 

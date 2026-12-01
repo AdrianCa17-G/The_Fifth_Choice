@@ -206,6 +206,29 @@ default eco_cena = None        # 02_cap1_apertura, «¿Cuánto les cuento?»
 default eco_almuerzo = None    # 02_cap1_conexiones, el almuerzo de Raiha
 default eco_fechas = None      # 02_cap1_conexiones, las cinco fechas
 
+## --- Capítulo 2 (CAP2_DEFINICION.md §12) -------------------------------------
+## Rama de cada cita ("calida", "tibia", "fria"; se lee con rama_cap(h, 2)) y si hubo cita.
+default ichika_rama_cap2  = None
+default nino_rama_cap2    = None
+default miku_rama_cap2    = None
+default yotsuba_rama_cap2 = None
+default itsuki_rama_cap2  = None
+
+default ichika_visitada_cap2  = False
+default nino_visitada_cap2    = False
+default miku_visitada_cap2    = False
+default yotsuba_visitada_cap2 = False
+default itsuki_visitada_cap2  = False
+
+default hub_visitadas_cap2 = []      # hermanas de las citas, en orden de hub (celos y ecos)
+default desaires_cap2 = 0            # frías del Cap. 2; no hay despido
+default clima_cap2 = "amigo"         # "invitado" / "amigo" / "tutor": se calcula en la víspera
+default yotsuba_beat_cap2 = None     # decisión de cada beat (eco sin puntos)
+default ichika_beat_cap2 = None
+default miku_beat_cap2 = None
+default maruo_respuesta_cap2 = None  # «¿Por qué vino usted?», para el Cap. 3
+default cumple_mj = {}               # resultados de los minijuegos del cumpleaños (como e6_mj)
+
 ## Nombre de la hermana del hub en curso, para [nombre_h!t] en las interconexiones.
 ## Cada interconexión lo asigna; el default evita la pantalla de error si una línea lo lee antes.
 default nombre_h = ""

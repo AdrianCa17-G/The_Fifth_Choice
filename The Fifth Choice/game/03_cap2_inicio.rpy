@@ -14,6 +14,10 @@ label cap2_desde_menu:
     jump cap2_inicio
 
 
+## Mientras CAP2_DISPONIBLE sea False, aquí solo se llega por consola (jump cap2_inicio).
+## Recorrido del esqueleto (C01): apertura → interc. 1 → hub 1 → … → cap3_inicio
+## (03_cap2_apertura, _conexiones, _hubs, _<Hermana>, _beat_<Hermana>, _vispera,
+## _cumpleanos y _cierre).
 label cap2_inicio:
-    ## El Capítulo 2 aún no está escrito: de momento vuelve al menú principal.
-    $ renpy.full_restart()
+    $ save_name = _("Capítulo 2")
+    jump cap2_apertura
