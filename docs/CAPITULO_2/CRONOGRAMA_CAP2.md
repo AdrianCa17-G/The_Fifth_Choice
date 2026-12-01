@@ -355,7 +355,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | ID | Tarea | Fase | Depende de | Semana | Estado | Notas |
 |---|---|---|---|---|---|---|
 | V02 | Arreglo de Android (segundo plano y volumen) | F1 | — | — | ✅ | Hecho antes de empezar el Cap. 2 |
-| P00 | Keystores fuera del repo y `.gitignore` | F0 | — | S1 | ✅ | 01/12: ningún `.keystore` en el índice ni en la historia de este repo; `*.keystore` ya estaba en `.gitignore`. El repo del Cap. 1 sigue pendiente de hacerse privado (Manual) |
+| P00 | Keystores fuera del repo y `.gitignore` | F0 | — | S1 | ✅ | 01/12: ningún `.keystore` en el índice ni en la historia de este repo; `*.keystore` ya estaba en `.gitignore`. Repo del Cap. 1 hecho privado (Adrian, 01/12) |
 | D01 | Subir cronograma + CAP2_DEFINICION (chibis 25) | F0 | — | S1 | ✅ | 01/12: §11 dice «5 expresiones por hermana» (25). Ninguna otra mención de «5 chibis» en `docs/` |
 | C01 | Estructura del Cap. 2 en código | F0 | — | S1 | ✅ | 01/12: 14 archivos `03_cap2_*.rpy` con marcadores «[CAP2 · pendiente G0X]»; hub provisional con menú de nombres (sin texto nuevo) hasta C03a; `contar_ramas_cap(tipo, cap)` junto a `rama_cap`. Los ecos 9–13 ya estaban desde 9a4da5e. Lint limpio; esqueleto recorrido con dos testcases temporales (las 5 citas, sin repetir) |
 | G01 | Apertura | F2 | — | S1 | ⬜ | |
