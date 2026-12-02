@@ -224,6 +224,11 @@ chop it up." · "You won't last a week." · "Battles are won by whoever moves th
 "Only time will prove it." The three group-chat messages that Futaro can choose on Saturday are also shown as
 chat bubbles: same text in both places.
 
+**Futaro's notebook quote, final Turkish version** (first seen in `02_cap1_apertura.rpy`, line 2080). It comes back
+in Event 6 and in the bad ending: copy it word for word.
+"Head-on, all five at once, I always lose. They're a wall and I'm just one person." →
+**"Kafa kafaya, beşiyle birden karşılaştığımda hep yeniliyorum. Onlar duvar gibi, ben ise tek başımayım."**
+
 ---
 
 ## 6. Character voices

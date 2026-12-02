@@ -19,7 +19,7 @@ translate turkish cap1_apertura_5719ba63:
 
     # mc_pensamiento "Cinco caras idénticas y cinco formas distintas de decirme que sobro."
     # english: mc_pensamiento "Five identical faces, five different ways of telling me I'm in the way."
-    mc_pensamiento "Özdeş olan beş yüz ve bana bir engel olduğumu söylemenin beş yolu. "
+    mc_pensamiento "Özdeş olan beş yüz ve bana bir engel olduğumu söylemenin beş yolu."
 
 # game/02_cap1_apertura.rpy:43
 translate turkish cap1_apertura_981dafca:
@@ -40,7 +40,7 @@ translate turkish cap1_apertura_57b6efaf:
 
     # narrador "Llegué al instituto antes que casi nadie, como siempre. Esta vez no fue por costumbre."
     # english: narrador "I got to school before almost anyone, as usual. This time it wasn't out of habit."
-    narrador "Her zamanki gibi okula neredeyse herkesden önce geldim. Ama bu sefer alışkanlık yüzünden değildi."
+    narrador "Her zamanki gibi okula neredeyse herkesten önce geldim. Ama bu sefer alışkanlık yüzünden değildi."
 
 # game/02_cap1_apertura.rpy:51
 translate turkish cap1_apertura_8f983d1a:
@@ -313,7 +313,7 @@ translate turkish cap1_apertura_ec22ccc0:
 
     # narrador "Las cinco estaban sentadas en fila frente a la mesa."
     # english: narrador "All five were sitting in a row in front of the table."
-    narrador "Beşide arka arka masanın önünde oturuyordu."
+    narrador "Beşi de arka arkaya masanın önünde oturuyordu."
 
 # game/02_cap1_apertura.rpy:179
 translate turkish cap1_apertura_41b18aee:
@@ -390,7 +390,7 @@ translate turkish cap1_apertura_0590fa32:
 
     # nino "¿Vas a quedarte parado o vas a dar la clase?"
     # english: nino "Are you going to stand there, or are you going to teach?"
-    nino "Orda öylece duracak mısın? yoksa bir şeyler öğretecek misin?"
+    nino "Orda öylece duracak mısın? Yoksa bir şeyler öğretecek misin?"
 
 # game/02_cap1_apertura.rpy:201
 translate turkish cap1_apertura_e2c26f82:
@@ -502,7 +502,7 @@ translate turkish cap1_apertura_c844a511:
 
     # narrador "En solo cuatro minutos ya me habían devuelto las cinco hojas resueltas sobre la mesa."
     # english: narrador "In just four minutes, all five sheets were back on the table, completed."
-    narrador "Sadece dört dakika içerisinde, beş kağıdın beşide masadaydı. Bitirilmiş bir halde."
+    narrador "Sadece dört dakika içerisinde, beş kağıdın beşi de masadaydı. Bitirilmiş bir halde."
 
 # game/02_cap1_apertura.rpy:235
 translate turkish cap1_apertura_99991902:
@@ -516,14 +516,14 @@ translate turkish cap1_apertura_33a69617:
 
     # narrador "Corregí la primera hoja. Seis de seis mal."
     # english: narrador "I graded the first sheet. Six out of six wrong."
-    narrador "İlk kağıdı puanladım. Altısının altısıda yanlıştı."
+    narrador "İlk kağıdı puanladım. Altısının altısı da yanlıştı."
 
 # game/02_cap1_apertura.rpy:241
 translate turkish cap1_apertura_4eee37f5:
 
     # narrador "Corregí la segunda hoja. Seis de seis mal."
     # english: narrador "I graded the second sheet. Six out of six wrong."
-    narrador "İkinci kağıdı da puanladım. Altısının altısıda yanlıştı."
+    narrador "İkinci kağıdı da puanladım. Altısının altısı da yanlıştı."
 
 # game/02_cap1_apertura.rpy:243
 translate turkish cap1_apertura_6cd18920_1:
@@ -621,7 +621,7 @@ translate turkish cap1_apertura_cd3d4e6b:
 
     # nino "Mi padre va a leer esas hojas."
     # english: nino "My father is going to read those sheets."
-    nino "O kağıtları babam okuyacak."
+    nino "O kâğıtları babam okuyacak."
 
 # game/02_cap1_apertura.rpy:279
 translate turkish cap1_apertura_ea6f144d:
@@ -656,7 +656,7 @@ translate turkish cap1_apertura_ac0f536b:
 
     # nino "El último duró cuatro días. Tú llevas uno."
     # english: nino "The last one lasted four days. You've lasted one."
-    nino "En son ki hocamız dört dün dayanabildi. Sen ise bir."
+    nino "En son ki hocamız dört gün dayanabildi. Sen ise bir."
 
 # game/02_cap1_apertura.rpy:296
 translate turkish cap1_apertura_faa7ce1c:
@@ -761,7 +761,7 @@ translate turkish cap1_apertura_4066771f:
 
     # narrador "Cuando volví a levantar la vista, Ichika ya tenía los ojos cerrados."
     # english: narrador "When I looked up again, Ichika already had her eyes closed."
-    narrador "Tekrar yukarı baktığımda, Ichika gözlerini zaten kapatmıştı.."
+    narrador "Tekrar yukarı baktığımda, Ichika gözlerini zaten kapatmıştı."
 
 # game/02_cap1_apertura.rpy:345
 translate turkish cap1_apertura_7343a675:
@@ -803,7 +803,7 @@ translate turkish cap1_apertura_4453415a:
 
     # mc_pensamiento "No participó en el plan, pero tampoco pensaba ayudarme."
     # english: mc_pensamiento "She hadn't joined the plan, but she wasn't going to help me either."
-    mc_pensamiento "No participó en el plan, pero tampoco pensaba ayudarme."
+    mc_pensamiento "Plana dahil olmadı ama bana yardım etmeyecekti de."
 
 # game/02_cap1_apertura.rpy:357
 translate turkish cap1_apertura_351131e9:
@@ -817,7 +817,7 @@ translate turkish cap1_apertura_a74650f1:
 
     # mc "Última pregunta y me voy. La pregunta siete no está en la hoja."
     # english: mc "Last question and I'm going. Question seven isn't on the sheet."
-    mc "Son bir soru ve sonra gidiyorum. Yedinci soru kağıtta değil."
+    mc "Son bir soru ve sonra gidiyorum. Yedinci soru kâğıtta değil."
 
 # game/02_cap1_apertura.rpy:361
 translate turkish cap1_apertura_f04531b1:
@@ -901,7 +901,7 @@ translate turkish cap1_apertura_b08282e8:
 
     # narrador "Se levantó y se encerró de un portazo, igual que el día anterior, solo que esta vez se llevó su cuaderno con ella."
     # english: narrador "She got up and slammed herself into her room like yesterday, except this time she took her notebook."
-    narrador "dün olduğu gibi ayağa kalktı ve kendini odaya kapattı. Ancak düne nazaran bu sefer defterinide aldı."
+    narrador "Dün olduğu gibi ayağa kalktı ve kendini odaya kapattı. Ancak düne nazaran bu sefer defterini de aldı."
 
 # game/02_cap1_apertura.rpy:402
 translate turkish cap1_apertura_73b937d8:
@@ -971,7 +971,7 @@ translate turkish cap1_apertura_c96d08c2:
 
     # mc_pensamiento "Si pide perdón por decir la verdad, es que ya le salió caro antes."
     # english: mc_pensamiento "If she apologizes for telling the truth, it's cost her before."
-    mc_pensamiento "Eğer doğruyu söylediği için özür diliyorsa, belli ki bu ona önceden pahalıya patlamış"
+    mc_pensamiento "Eğer doğruyu söylediği için özür diliyorsa, belli ki bu ona önceden pahalıya patlamış."
 
 # game/02_cap1_apertura.rpy:428
 translate turkish cap1_apertura_d2fb33a5:
@@ -999,7 +999,7 @@ translate turkish cap1_apertura_985a1e1e:
 
     # maruo "Vi las hojas."
     # english: maruo "I saw the sheets."
-    maruo "Kağıtları gördüm."
+    maruo "Kâğıtları gördüm."
 
 # game/02_cap1_apertura.rpy:447
 translate turkish cap1_apertura_29b09b65:
@@ -1055,7 +1055,7 @@ translate turkish cap1_apertura_4f658afd:
 
     # narrador "Me miró más rato que el día anterior."
     # english: narrador "He looked at me longer than he had the day before."
-    narrador "Bana bir önce ki gün baktığından daha uzun baktı."
+    narrador "Bana bir önceki gün baktığından daha uzun baktı."
 
 # game/02_cap1_apertura.rpy:463
 translate turkish cap1_apertura_394e1530:
@@ -1069,7 +1069,7 @@ translate turkish cap1_apertura_ae2333fd:
 
     # maruo "Cinco asignaturas. Las cinco tienen que aprobarlas todas."
     # english: maruo "Five subjects. All five of them must pass every one."
-    maruo "Beş konu. Beşide her birini geçmeli."
+    maruo "Beş konu. Beşi de her birini geçmeli."
 
 # game/02_cap1_apertura.rpy:467
 translate turkish cap1_apertura_0a947382:
@@ -1146,7 +1146,7 @@ translate turkish cap1_apertura_265e5ae8:
 
     # mc "Un poco de las dos cosas."
     # english: mc "A bit of both."
-    mc "İkisindende biraz."
+    mc "İkisinden de biraz."
 
 # game/02_cap1_apertura.rpy:514
 translate turkish cap1_apertura_d6871d44:
@@ -1195,7 +1195,7 @@ translate turkish cap1_apertura_04ff9120:
 
     # isanari "Cinco cabezas puestas de acuerdo contra una... suena a un problema serio."
     # english: isanari "Five of them against you... sounds like a serious problem."
-    isanari "Beşide sana karşı... ciddi bir soruna benziyor."
+    isanari "Beşi de sana karşı... ciddi bir soruna benziyor."
 
 # game/02_cap1_apertura.rpy:541
 translate turkish cap1_apertura_5776ad29:
@@ -1286,7 +1286,7 @@ translate turkish cap1_apertura_caf46305:
 
     # isanari "Y que le di mi palabra a Maruo."
     # english: isanari "And that I gave Maruo my word."
-    isanari "Ve Maruo ya söz verdiğimi."
+    isanari "Ve Maruo'ya söz verdiğimi."
 
 # game/02_cap1_apertura.rpy:584
 translate turkish cap1_apertura_85a5a5c8:
@@ -1321,7 +1321,7 @@ translate turkish cap1_apertura_93d7d23b:
 
     # narrador "Terminada la cena, subí a mi habitación con las cinco hojas bajo el brazo."
     # english: narrador "After dinner, I went up to my room with the five sheets under my arm."
-    narrador "Akşam yemeğinden sonra, beş kağıtta kolumun altında odama çıktım."
+    narrador "Akşam yemeğinden sonra, beş kâğıtta kolumun altında odama çıktım."
 
 # game/02_cap1_apertura.rpy:610
 translate turkish cap1_apertura_8e22470c:
@@ -1363,7 +1363,7 @@ translate turkish cap1_apertura_478b6054:
 
     # raiha "Hermanito, llevas media hora mirando unos papeles en blanco."
     # english: raiha "Big brother, you've been staring at some blank papers for half an hour."
-    raiha "Abi, yarım saatdir boş kağıtlara dik dik bakıyordun."
+    raiha "Abi, yarım saattir boş kâğıtlara dik dik bakıyordun."
 
 # game/02_cap1_apertura.rpy:630
 translate turkish cap1_apertura_3877ce2b:
@@ -1573,7 +1573,7 @@ translate turkish cap1_adivinanza_hermanas_82a974fd:
 
     # raiha "Si anda con audiciones, seguro se pasa las horas ensayando en la {color=#AD1457}{b}sala de ensayo{/b}{/color} del colegio."
     # english: raiha "If she's got auditions, she's probably spending hours rehearsing in the school's {color=#AD1457}{b}rehearsal room{/b}{/color}."
-    raiha "Eğer seçmelerine katılıyorsa, muhtemelen okulun {color=#AD1457}{b}sala de ensayo{/b}{/color}'da saatlerce prova yapıyordur."
+    raiha "Eğer seçmelerine katılıyorsa, muhtemelen okulun {color=#AD1457}{b}prova odası{/b}{/color}nda saatlerce prova yapıyordur."
 
 # game/02_cap1_apertura.rpy:718
 translate turkish cap1_adivinanza_hermanas_9fe6d749:
@@ -1629,28 +1629,28 @@ translate turkish cap1_adivinanza_hermanas_b5d14cec:
 
     # mc "Y es muy rigurosa con las cosas."
     # english: mc "And she's very strict about things."
-    mc "Ayrıca bazı konularda çok katıdır.."
+    mc "Ayrıca bazı konularda çok katıdır."
 
 # game/02_cap1_apertura.rpy:738
 translate turkish cap1_adivinanza_hermanas_986693cb:
 
     # mc "Hasta me corrigió mi pronunciación en inglés."
     # english: mc "She even corrected my English pronunciation."
-    mc "Hatta ingilizce telavvuzumdaki hatayı bile düzeltti."
+    mc "Hatta İngilizce telaffuzumdaki hatayı bile düzeltti."
 
 # game/02_cap1_apertura.rpy:740
 translate turkish cap1_adivinanza_hermanas_c91163b2:
 
     # raiha "¡Uy, esa suena a hermana mayor de verdad!"
     # english: raiha "Ooh, that sounds like a real big sister!"
-    raiha "Ooh! bu gerçek bir büyük kız kardeşe benziyor!"
+    raiha "Ooh! Bu gerçek bir büyük kız kardeşe benziyor!"
 
 # game/02_cap1_apertura.rpy:742
 translate turkish cap1_adivinanza_hermanas_eb572624:
 
     # raiha "Es como yo cuando te regaño. ¡Pero enojona todo el día!"
     # english: raiha "She's like me when I scold you. But cranky all day long!"
-    raiha "seni azarladığım zamanki halime benziyor. Ama bütün gün huysuz!"
+    raiha "Seni azarladığım zamanki halime benziyor. Ama bütün gün huysuz!"
 
 # game/02_cap1_apertura.rpy:744
 translate turkish cap1_adivinanza_hermanas_4f0cbbf2:
@@ -1664,7 +1664,7 @@ translate turkish cap1_adivinanza_hermanas_f52fed51:
 
     # raiha "Capaz la encuentras en el {color=#9B6FB8}{b}centro comercial{/b}{/color}, comprando lo que las demás olvidaron."
     # english: raiha "You might find her at the {color=#9B6FB8}{b}shopping mall{/b}{/color}, buying what the others forgot."
-    raiha "Belki onu {color=#9B6FB8}{b}centro comercial{/b}{/color}'de bulabilirsin, diğerlerinin unuttuğu şeyleri satın alırken.."
+    raiha "Belki onu {color=#9B6FB8}{b}alışveriş merkezi{/b}{/color}nde bulabilirsin, diğerlerinin unuttuğu şeyleri satın alırken."
 
 # game/02_cap1_apertura.rpy:749
 translate turkish cap1_adivinanza_hermanas_46fb98f6:
@@ -1713,7 +1713,7 @@ translate turkish cap1_adivinanza_hermanas_18845728:
 
     # raiha "Con lo calladita que es, seguro se esconde entre libros en la {color=#3D8FC7}{b}biblioteca{/b}{/color}, sin que nadie la moleste."
     # english: raiha "As quiet as she is, she's probably hiding among books in the {color=#3D8FC7}{b}library{/b}{/color}, where nobody bothers her."
-    raiha "Muhtemelen {color=#3D8FC7}{b}biblioteca{/b}{/color}'da kitapların arasına saklanıyordur. Kimsenin rahatsız edemeyeceği bir yer."
+    raiha "Muhtemelen {color=#3D8FC7}{b}kütüphane{/b}{/color}de kitapların arasına saklanıyordur. Kimsenin rahatsız edemeyeceği bir yer."
 
 # game/02_cap1_apertura.rpy:768
 translate turkish cap1_adivinanza_hermanas_756eb8be:
@@ -1790,7 +1790,7 @@ translate turkish cap1_adivinanza_hermanas_29dc50ab:
 
     # raiha "Puede que se la pase entrenando en alguna {color=#3FAF71}{b}pista de atletismo{/b}{/color}."
     # english: raiha "She might spend all her time training on some {color=#3FAF71}{b}track{/b}{/color}."
-    raiha "Belki de tüm zamanını {color=#3FAF71}{b}pista de atletismo{/b}{/color}'da antrenman yaparak geçiriyordur."
+    raiha "Belki de tüm zamanını {color=#3FAF71}{b}yarış pisti{/b}{/color}nde antrenman yaparak geçiriyordur."
 
 # game/02_cap1_apertura.rpy:795
 translate turkish cap1_adivinanza_hermanas_469e99ca:
@@ -1895,7 +1895,7 @@ translate turkish cap1_adivinanza_hermanas_cb0c501e:
 
     # raiha "Seguro sigue en el {color=#D35443}{b}aula vacía{/b}{/color}, después de clases, sola con sus apuntes."
     # english: raiha "She's probably still in the {color=#D35443}{b}empty classroom{/b}{/color} after class, alone with her notes."
-    raiha "O muhtemelen dersten sonra hâlâ {color=#D35443}{b}aula vacía{/b}{/color}'da kalıyordur. Notları ile baş başa."
+    raiha "O muhtemelen dersten sonra hâlâ {color=#D35443}{b}boş sınıf{/b}{/color}ta kalıyordur. Notları ile baş başa."
 
 # game/02_cap1_apertura.rpy:837
 translate turkish cap1_adivinanza_hermanas_7925ded2:
@@ -2084,7 +2084,7 @@ translate turkish cap1_adivinanza_hermanas_59317b51:
 
     # mc_pensamiento "Así que no voy a ir de frente."
     # english: mc_pensamiento "So I won't go head-on."
-    mc_pensamiento "O yüzden doğrudan saldırmayacağım."
+    mc_pensamiento "O yüzden kafa kafaya gitmeyeceğim."
 
 # game/02_cap1_apertura.rpy:900
 translate turkish cap1_adivinanza_hermanas_27f9ac46:
@@ -2141,7 +2141,7 @@ translate turkish strings:
     # game/02_cap1_apertura.rpy:117
     old "Agradecer el silencio."
     # english: "Welcome the silence."
-    new "Sessizliği selamla."
+    new "Sessizliğin tadını çıkar."
 
     # game/02_cap1_apertura.rpy:522
     old "La verdad: se pusieron de acuerdo para fallar."
