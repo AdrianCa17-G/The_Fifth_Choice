@@ -41,6 +41,8 @@ Cada hermana la responde según su rama del capítulo:
 | Víspera | Noche del 4 de mayo |
 | Cumpleaños | 5 de mayo |
 
+- **La apertura (G01, 01/12/2026):** el acuario siempre lo elige Raiha (la excursión
+  que no pagó) y las cinco llegan por el chat del grupo. Estructura en §8.
 - **El reloj del capítulo** son los días que faltan para el 5 de mayo, la misma
   función que tenía «Quedan X» en el Cap. 1 (`tiempo_restante` ya existe). Lo cuenta
   Yotsuba en voz alta desde su beat.
@@ -202,16 +204,25 @@ corta.
 - **4 CG fijos por cita**, todos en el tronco común: Llegada, situación, Grieta y el
   momento de la decisión.
 - **1 CG más, el 5.º, solo en la cálida.** Es de tono romántico.
-- Con 2 CG por beat, al cerrar el Cap. 2 las cinco hermanas suman **13 CG** cada una
-  en la Galería:
-
-  | | Cap. 1 | Cap. 2 | Total |
-  |---|---|---|---|
-  | Ichika, Miku, Yotsuba | 6 | 7 | 13 |
-  | Nino, Itsuki | 8 | 5 | 13 |
-
-- **Los CG de la apertura y del cumpleaños son de grupo.** Si alguno fuera por
-  hermana, que sea exactamente uno para cada una.
+- Con 2 CG por beat y el CG individual del acuario (G01), al cerrar el Cap. 2 las
+  cinco hermanas suman **14 CG** cada una en la Galería (antes 13):
+  | | Cap. 1 | Cap. 2 (citas y beats) | Acuario | Total |
+  |---|---|---|---|---|
+  | Ichika, Miku, Yotsuba | 6 | 7 | 1 | 14 |
+  | Nino, Itsuki | 8 | 5 | 1 | 14 |
+- **La apertura tiene 8 CG nuevos.**
+  - **5 individuales**, `cg_<hermana>_acuario`, en la sección de cada hermana de la
+    Galería. Cada una pasa de 13 a 14 CG.
+  - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
+    `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
+- **La sección «Capítulo 2» necesita al menos 9 CG:** los 3 de la apertura, la víspera
+  (Raiha eligiendo regalos con él), el reencuentro de Maruo e Isanari, la mesa del
+  cumpleaños y las 3 fotos. Se reutiliza `cg_cinco_aprobadas`.
+- **Nunca seis personajes en un solo prompt de PixAI.**
+- **Duración en pantalla:** los CG individuales de hermana duran 11-23 líneas; los
+  demás, al menos 10.
+- **Los CG del cumpleaños son de grupo.** Si alguno fuera por hermana, que sea
+  exactamente uno para cada una.
 
 ### Ichika · «La escena» · salón de actos del colegio
 - **Pretexto:** su compañero de escena faltó y necesita a alguien que le dé la réplica.
@@ -331,6 +342,20 @@ Hoy `cap1_continuara` termina con `renpy.full_restart()` (`16_creditos.rpy`,
 - Cada elección menor del Cap. 2 también deja su eco más adelante, en el Cap. 2 o en
   el Cap. 3.
 
+### Decisiones de la apertura (G01, 01/12/2026)
+
+- **Cobra** los ecos 1, 2, 8 y 11 (§8 describe cómo).
+- **Siembra:**
+  - el llavero del tiburón ballena (beat de Yotsuba y cumpleaños);
+  - la foto del acuario (foto de Isanari según `clima_cap2`);
+  - la obra de Ichika;
+  - la disculpa pendiente entre Itsuki y él.
+- **Menús de atuendo:** uno por hermana, sin puntos, con 4 líneas por opción.
+  - Variable nueva `atuendo_cap2` (dict, `default {}`; valores `detalle` / `bonito` /
+    `practico`).
+  - El eco llega en el cumpleaños (G12). El de Nino siembra su lado de la moda para el
+    Cap. 3.
+
 ### Nivel 1 · variables que ya existen
 
 | # | Elección del Cap. 1 | Variable | Dónde se cobra |
@@ -398,11 +423,28 @@ Son color, no tramas (§7.5).
   - `grupo`: las cinco proponen ir.
   - `promesa`: él cumple primero lo prometido, con Raiha de acompañante y en el
     fondo del Cap. 1, y después llegan al acuario.
+- **El acuario siempre lo elige Raiha** (la excursión que no pagó); las cinco llegan
+  por el chat del grupo.
+- **Variante `promesa` (G01):** el instituto abre el domingo para clubes y Raiha
+  espera fuera. La promesa es un gesto rápido: no se repite el evento del Cap. 1. La
+  hermana sale con el uniforme y el sprite del Cap. 1 (Nino, solo voz en el centro
+  comercial).
 - **Allí conoce a las quintillizas, y Yotsuba es la primera en hacerse su amiga**
   (siembra del Cap. 1 y gancho de Yotsuba antes del hub 1, §7.2). Eco 11.
 - **Víspera:** lo ayuda a elegir los regalos.
 - **Cumpleaños:** Yotsuba la invita en persona: en la víspera pasa por casa de los
   Uesugi a llevarle la invitación.
+
+### Estructura de la apertura (G01)
+
+| Bloque | Qué pasa |
+|---|---|
+| A1 · El domingo | Las variantes de `e6_domingo` y la llegada al acuario |
+| A2 · Yotsuba en la entrada | La primera hermana en hacerse amiga de Raiha |
+| A3 · Las otras cuatro, una a una | Ichika en los delfines, Nino en las medusas, Miku en el celacanto, Itsuki en la cafetería de los atunes |
+| A4 · El gran tanque | Reacción según `e6_estado_entrada` y eco 11 |
+| A5 · Yotsuba y Raiha | **Gancho:** Yotsuba le regala el último llavero del tiburón ballena; Raiha se lo presta «hasta que sepa qué quiere ella» |
+| A6 · La foto, la despedida y el cierre | La pregunta del capítulo, una sola vez, en el tren |
 
 ### Isanari
 - **Víspera:** prepara la cámara y le toma el pelo por sus «salidas».
@@ -469,12 +511,33 @@ Son color, no tramas (§7.5).
   - Siempre existe una cara en reposo (`neutral`, GUIA_ARTE §3). La `neutral` de
     Miku tiene que verse tranquila, no apagada.
   - `radiante` es también el sprite del 60 % de la barra.
+- **Regla de estreno:** en el Cap. 2, cada hermana estrena la ropa de calle en su CG
+  del acuario; su sprite de calle sale después.
+- **Atuendos decididos (A00, 02/12/2026):**
+
+  | Hermana | Atuendo | Rasgo fijo | Expresión propia |
+  |---|---|---|---|
+  | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
+  | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
+  | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto, rebeca celeste hasta la rodilla, falda azul marino, medias oscuras | Audífonos al cuello | `c2_escondida` |
+  | Yotsuba | «Peto verde»: peto corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
+  | Itsuki | «Cerezas»: blusa crema de volante, falda larga roja con cerezas | Horquillas de estrella y ahoge | `c2_orgullosa` |
+
+  Descripción completa en GUIA_ARTE §2; prompts en `FICHAS_VESTUARIO_CAP2.md`.
+- **Sprites de calle: sin LoRA de serie**, solo el de personaje a 0.8 (GUIA_ARTE §1),
+  igual que los sprites del Cap. 1, del menú y del hub.
+- **Lo que el guion ya da por hecho** (no cambiar el atuendo sin revisar estas líneas):
+  Yotsuba no lleva tacón y la ropa se la eligió Ichika; Ichika la eligió ella («Parece
+  tuya»); Nino lleva algo que abriga; Miku tiene manga larga, cuello alto que se sube y
+  una prenda que se cierra; Itsuki va «normal» y lleva sus horquillas.
 
 ### Música
 - **Una pista nueva por cita y otra para el cumpleaños.**
 - Dentro de cada cita, la pista nueva suena de la Llegada a la Grieta, y el tema de
   la hermana entra en la Decisión y el momento cálido.
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
+- **Pendiente:** falta la pista del acuario (hoy suenan `main_theme` y los temas de
+  cada hermana, provisionales). Decidir si es la 7.ª pista nueva.
 
 ### Interfaz y estilo: «Álbum de primavera»
 - **Se mantiene la identidad transversal** (GUIA_UI §1): los cinco motivos, el color
@@ -510,7 +573,7 @@ Son color, no tramas (§7.5).
 - Sprites con fondo blanco liso o de croma, recorte propio y
   `normalizar_sprite.py`.
 
-### Tope de palabras: 40.000
+### Tope de palabras: 50.000
 
 Estimación (palabras de diálogo, todas las ramas):
 
@@ -525,6 +588,9 @@ Estimación (palabras de diálogo, todas las ramas):
 | Chat | 600 |
 | **Total** | **~34.000** |
 
+- **Actualizado el 01/12/2026 (G01):** la apertura tiene ~4.500 palabras sumando
+  ramas (~3.000 por partida), no las 2.500 previstas. El tope del capítulo sube a
+  **50.000**. Las interconexiones no se recortan por adelantado.
 - Como referencia, el Cap. 1 tiene unas 37.000 sin prólogo ni final malo. Las
   interconexiones son el primer sitio donde recortar.
 - Ninguna línea supera los ~100 caracteres. Las líneas importantes funcionan sin
@@ -540,7 +606,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 
 | Asset | Cantidad |
 |---|---|
-| Set de calle por hermana (`neutral`, `sonriendo`, `sonrojada`, propia, `radiante`) | 25 |
+| Set de calle por hermana (`c2_neutral`, `c2_sonriendo`, `c2_sonrojada`, propia, `c2_radiante`). Propias: `c2_guino`, `c2_arreglandose`, `c2_escondida`, `c2_saludando`, `c2_orgullosa` | 25 |
 | Maruo, 2 sprites (con la v1.2, junto al nuevo `cg_maruo_reunion`) | 2 |
 
 ### CG
@@ -549,7 +615,8 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 |---|---|
 | Citas: 4 fijos + 1 cálido por hermana | 25 |
 | Beats: 2 por beat | 6 |
-| Apertura: encuentro en el acuario (grupo) | 1 |
+| Apertura: 5 individuales (`cg_<hermana>_acuario`) | 5 |
+| Apertura: `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` (sección «Capítulo 2») | 3 |
 | Cumpleaños: la mesa (grupo) | 1 |
 | Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo`, `tutor`) | 3 |
 
@@ -614,12 +681,21 @@ apertura.
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |
+| `atuendo_cap2` (dict, `default {}`; `detalle` / `bonito` / `practico`) | Menús de atuendo de la apertura; eco en el cumpleaños (G12) |
 
 ### Avisos para el código
 - `rama_de(h)` y `contar_ramas()` leen solo `_rama_cap1` (`00_definiciones.rpy`,
   §9 «Funciones de apoyo»). La versión por capítulo ya existe sin romper la actual:
   `rama_cap(h, cap)` y `contar_ramas_cap(tipo, cap)`, en `17_continuidad.rpy` (C01).
 - Ningún cambio toca `sumar_punto` ni las reglas del final.
+- **Código de la apertura (G01):**
+  - Hablante nuevo `miku_c2` (añade «...» si la rama de Miku no fue cálida).
+  - Sprite nuevo `raiha emocionada`.
+  - Sprites de calle con prefijo `c2_` (`yotsuba c2_neutral`…).
+  - Escenas con las seis: Raiha en 0.10 y las cinco de 0.40 a 0.88.
+- **Pendientes para C02 (jueves):** `stop music` al empezar `cap2_apertura`; definir
+  `miku_c2` y `raiha emocionada`; tarjeta `cortinilla_cap2_inicio` (el título del
+  Cap. 2 sigue sin definir).
 
 ---
 

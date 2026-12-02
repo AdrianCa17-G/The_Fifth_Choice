@@ -281,7 +281,7 @@ interconexiones.
 
 | Día | Tarea | Herramienta | Modelo · esfuerzo | Sesiones |
 |---|---|---|---|---|
-| Lun 11 | RV6 · Revisión narrativa del MC y los secundarios · *Code:* G16 · Cierre: aplicar los cambios de las revisiones y comprobar palabras ≤ 40.000 y líneas ≤ 100 caracteres | Chat + Code | Opus 5.5 · alto · Sonnet 5.5 · medio | 1 + 1 |
+| Lun 11 | RV6 · Revisión narrativa del MC y los secundarios · *Code:* G16 · Cierre: aplicar los cambios de las revisiones y comprobar palabras ≤ 50.000 y líneas ≤ 100 caracteres | Chat + Code | Opus 5.5 · alto · Sonnet 5.5 · medio | 1 + 1 |
 | Mar 12 | **Español congelado.** A14b · CG de los beats de Ichika y Miku (1.ª parte) · *Code:* T06 · Rehacer en inglés las líneas huérfanas + inglés de la interfaz, minijuegos y créditos + revisor (`revisar_traduccion.py english`) | Manual + Code | — · Opus 5.5 · alto | 1 |
 | Mié 13 | A14b · CG de los beats (2.ª parte) · *Code:* C09 · Continuidad: `CAP2_DISPONIBLE = True`, `cap2_desde_menu`, partidas de la v1.1 (old-game), `cap3_inicio` provisional | Manual + Code | — · Opus 5.5 · alto | 1 |
 | Jue 14 | A17 · `cg_maruo_reunion` rehecho · *Code:* P01 · Checklist de rutas del Cap. 2 en ES y EN + pruebas automáticas (lint, revisor, saltos de depuración por clima) | Manual + Code | — · Opus 5.5 · alto | 1 |
@@ -392,18 +392,18 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | ID | Tarea | Fase | Depende de | Semana | Estado | Notas |
 |---|---|---|---|---|---|---|
 | V02 | Arreglo de Android (segundo plano y volumen) | F1 | — | — | ✅ | Hecho antes de empezar el Cap. 2 |
-| P00 | Keystores fuera del repo y `.gitignore` | F0 | — | S1 | ⬜ | |
-| D01 | Subir cronograma + CAP2_DEFINICION (chibis 25) | F0 | — | S1 | ⬜ | |
-| C01 | Estructura del Cap. 2 en código | F0 | — | S1 | ⬜ | |
-| G01 | Apertura | F2 | — | S1 | ⬜ | |
-| A00 | Fichas de vestuario de calle | F0 | — | S1 | ⬜ | |
+| P00 | Keystores fuera del repo y `.gitignore` | F0 | — | S1 | ✅ | |
+| D01 | Subir cronograma + CAP2_DEFINICION (chibis 25) | F0 | — | S1 | ✅ | |
+| C01 | Estructura del Cap. 2 en código | F0 | — | S1 | ✅ | |
+| G01 | Apertura | F2 | — | S1 | ✅ | borrador corregido; pulido final tras las revisiones narrativas |
+| A00 | Fichas de vestuario de calle | F0 | — | S1 | ✅ | |
 | G02 | Cita de Yotsuba | F2 | G01 | S1–S2 | ⬜ | |
-| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ⬜ | |
+| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ⬜ | Mapear las expresiones propias en la apertura (Miku `c2_escondida`, Nino `c2_arreglandose`, Ichika `c2_guino`, Itsuki `c2_orgullosa`, Yotsuba `c2_saludando`); quitar "Aquí dentro hace frío" de la opción práctica de Nino; definir `c2_<propia>` y `c2_radiante` de las cinco |
 | X01 | Aviso de corte a traductores y fandub | F0 | — | S1 | ⬜ | |
 | V01 | Rollback (`fix_rollback` + «Atrás») | F0 | — | S1 | ⬜ | |
 | A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ⬜ | |
 | A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ⬜ | |
-| D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ⬜ | |
+| D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | Texto de las fichas (§4) copiado al final de GUIA_ARTE §2 |
 | G03 | Cita de Ichika | F2 | G01 | S2 | ⬜ | |
 | G04 | Cita de Miku | F2 | G01 | S2 | ⬜ | |
 | G05 | Cita de Nino | F2 | G01 | S2 | ⬜ | |
