@@ -397,8 +397,8 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | C01 | Estructura del Cap. 2 en código | F0 | — | S1 | ✅ | |
 | G01 | Apertura | F2 | — | S1 | ✅ | borrador corregido; pulido final tras las revisiones narrativas |
 | A00 | Fichas de vestuario de calle | F0 | — | S1 | ✅ | |
-| G02 | Cita de Yotsuba | F2 | G01 | S1–S2 | ⬜ | |
-| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ⬜ | Mapear las expresiones propias en la apertura (Miku `c2_escondida`, Nino `c2_arreglandose`, Ichika `c2_guino`, Itsuki `c2_orgullosa`, Yotsuba `c2_saludando`); quitar "Aquí dentro hace frío" de la opción práctica de Nino; definir `c2_<propia>` y `c2_radiante` de las cinco |
+| G02 | Cita de Yotsuba | F2 | G01 | S1–S2 | ✅ | 6 movimientos; ~2.100 palabras sumando ramas; integrada en la sesión de C02 |
+| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ✅ | Verificada con testcases (variantes de `e6_domingo`, ecos 1, 8 y 11, `miku_c2`); `miku_c2` y los cinco `c2_radiante` definidos en `03_cap2_apertura.rpy` (pendiente subirlos a 00_definiciones). Sigue abierto: "Aquí dentro hace frío" está en la opción práctica de **Miku** (no de Nino); se decide en el pulido |
 | X01 | Aviso de corte a traductores y fandub | F0 | — | S1 | ⬜ | |
 | V01 | Rollback (`fix_rollback` + «Atrás») | F0 | — | S1 | ⬜ | |
 | A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ⬜ | |
@@ -410,7 +410,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G06 | Cita de Itsuki | F2 | G01 | S2–S3 | ⬜ | |
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S2 | ⬜ | |
 | U02 | Cortinillas | F1 | U01 | S2 | ⬜ | |
-| C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | ⬜ | |
+| C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | ⬜ | La cita de Yotsuba ya está integrada |
 | U03 | «Hora de decidir» + tarjetas polaroid | F1 | U01 | S2 | ⬜ | |
 | T01 | Inglés, tanda 1 | F4 | C02, C03 | S2 | ⬜ | |
 | A03 | Sprites de calle · Miku | F1 | A00 | S2 | ⬜ | |

@@ -16,7 +16,7 @@ Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, �
 | Ichika | A · «El suéter, ahora puesto» |
 | Nino | B · «Pichi y torera» |
 | Miku | A · «Cuello alto y rebeca larga» |
-| Yotsuba | A · «Peto verde» |
+| Yotsuba | A · «Overol verde» |
 | Itsuki | A · «Cerezas» |
 | LoRA de los sprites | Lo que dice GUIA_ARTE §1: **sin LoRA de serie**, solo el de personaje a **0.8**, en Tsubaki.2 |
 | 4.ª expresión (propia) | Gestos de la apertura: Ichika `c2_guino`, Nino `c2_arreglandose`, Miku `c2_escondida`, Yotsuba `c2_saludando`, Itsuki `c2_orgullosa` |
@@ -27,7 +27,7 @@ Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, �
   plumíferos. Lo que abriga es siempre de punto: la torera de Nino y la rebeca larga de
   Miku.
 - **En fila tienen que distinguirse sin verles la cara:**
-  - Torso: amarillo, lila, celeste largo, peto verde y falda roja.
+  - Torso: amarillo, lila, celeste largo, overol verde y falda roja.
   - Piernas: pantalón blanco, rodillas al aire, medias oscuras, muslos al aire y falda
     hasta el tobillo.
 - **El sprite se corta por debajo de la rodilla** (GUIA §8). Por eso los zapatos no van
@@ -91,15 +91,15 @@ tres gestos de la apertura:
 **Por qué no la sudadera:** en el Cap. 1 era la única que no iba de uniforme (GUIA §2).
 Con las cinco de calle, otra sudadera no dejaría notar el cambio de capítulo.
 
-### Yotsuba · «Peto verde»
+### Yotsuba · «Overol verde»
 
 **Idea:** la ropa se la eligió Ichika y es cómoda para caminar todo el día, sin tacón
 (Ichika quería que se pusiera tacón). El toque de Ichika son las mangas remangadas. Va a
-juego con el peto vaquero de Raiha: de la mano parecen del mismo equipo.
+juego con el overol vaquero de Raiha: de la mano parecen del mismo equipo.
 
 | Prenda | Descripción |
 |---|---|
-| Peto | Corto (de pantalón corto), verde fresco #58D68D, con tirantes abotonados y bolsillo en el pecho |
+| Overol | Corto (de pantalón corto), verde fresco #58D68D, con tirantes abotonados y bolsillo en el pecho |
 | Camiseta | Blanca, holgada, de manga larga remangada hasta el codo (antebrazos al aire) |
 | Piernas | Al aire |
 | Calzado *(solo en CG, chibi y menú)* | Calcetines blancos cortos y zapatillas altas verdes y blancas |
@@ -301,7 +301,7 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
   se regenera. Al normalizar, siempre con `--extra-arriba 50`.
 - **`saludando` con las manos a la altura de la cabeza, no por encima.** Todo lo que
   quede más arriba que la línea de ojos más 199 px se corta al normalizar.
-- **El peto** puede salir vaquero azul, como el de Raiha, o verde oscuro oliva, como su
+- **El overol** puede salir vaquero azul, como el de Raiha, o verde oscuro oliva, como su
   referencia ①. Tiene que ser verde fresco. Si sale azul, la tanda se descarta.
 - **La LoRA vuelve al uniforme** (chaleco amarillo y lazo al cuello). Si sale amarillo,
   se descarta: además, el amarillo es de Ichika en este capítulo.
@@ -385,17 +385,17 @@ que el calzado solo aparece en CG, chibis, menú y polaroids.
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo, mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino. | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto. | Jersey fino de canalé gris perla de cuello alto; rebeca larga celeste #5DADE2 hasta la rodilla, abierta, mangas hasta media mano; falda plisada azul marino; medias oscuras. | Mocasines azul marino |
-| Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Peto corto verde fresco #58D68D con tirantes abotonados y bolsillo; camiseta blanca holgada de manga larga, remangada al codo; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
+| Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto verde fresco #58D68D con tirantes abotonados y bolsillo; camiseta blanca holgada de manga larga, remangada al codo; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (plan B: lunares blancos); cinturón ancho rojo oscuro. | Calcetines blancos cortos y mocasines marrones |
 
-**En fila:** torso amarillo / lila / celeste largo / peto verde / falda roja; piernas
+**En fila:** torso amarillo / lila / celeste largo / overol verde / falda roja; piernas
 pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un render
 nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
 caído de los dos hombros. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
-fundidos. Yotsuba → peto vaquero azul o el chaleco amarillo del uniforme. Itsuki →
+fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme. Itsuki →
 cerezas que cambian de forma, falda rosa o magenta, dos ahoges.
 
 **Set de sprites de calle** (`<h>_sprites/cap2/<h>_c2_<expresión>.png`): `c2_neutral`,
@@ -419,7 +419,7 @@ las cinco expresiones de una hermana. Prompts completos: `docs/CAPITULO_2/FICHAS
   | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
   | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
   | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto, rebeca celeste hasta la rodilla, falda azul marino, medias oscuras | Audífonos al cuello | `c2_escondida` |
-  | Yotsuba | «Peto verde»: peto corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
+  | Yotsuba | «Overol verde»: overol corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
   | Itsuki | «Cerezas»: blusa crema de volante, falda larga roja con cerezas | Horquillas de estrella y ahoge | `c2_orgullosa` |
 
   Descripción completa en GUIA_ARTE §2; prompts en `FICHAS_VESTUARIO_CAP2.md`.

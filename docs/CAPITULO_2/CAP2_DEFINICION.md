@@ -178,8 +178,15 @@ Reglas comunes:
     quieren disculparse, pero el orgullo los frena.
   - **Encima, marcas según la rama del Cap. 1:** el «…» de Miku solo desaparece si
     fue cálida; Yotsuba solo lo llama «tutor» en la fría; etc.
-- **Anatomía:** Llegada → Grieta → Decisión (`decision_peso`, 3 ramas) → Cierre y,
-  solo en la cálida, **un momento romántico**.
+- **Anatomía: las cinco citas tienen 6 movimientos.**
+  1. Llegada (CG 1).
+  2. La cita: solo pasarlo bien antes de la Grieta (CG 2).
+  3. Grieta (CG 3).
+  4. Decisión (`decision_peso`, 3 ramas): el CG del momento de decidir va antes del
+     sprite y las tarjetas (CG 4).
+  5. Lo que queda de la tarde, según la rama.
+  6. Despedida (CG 5 solo en la cálida, con **el momento romántico**).
+  - Cada CG dura al menos 10 líneas.
 - **Ramas:** la cálida entiende lo que ella no dijo; la tibia es amable pero se queda
   en la superficie; la fría es el protagonista del día 1, nunca crueldad.
 - **Regla de las opciones: ninguna se delata.**
@@ -282,7 +289,8 @@ corta.
   de sus audífonos.
 - **Regla:** en su cita no hay cocina. La cita va de lo que ama, no de lo que hace.
 
-### Yotsuba · «Un día sin cuenta» · parque de atracciones
+### Yotsuba · «Un día sin cuenta» · parque de diversiones
+- Escrita (G02, 03/12/2026): ver `03_cap2_Yotsuba.rpy`.
 - **Pretexto:** tiene dos entradas.
 - **Llegada:**
   - Cálida: el número en la muñeca.
@@ -296,7 +304,7 @@ corta.
   y no sabe qué hacer con las manos.
 - **Tibia:** «Ve, te espero». Ella se va al club y él se queda con el algodón de azúcar.
 - **Fría:** «Es lo lógico, te necesitan». Ella se va y vuelve a contar.
-- **Momento cálido (CG 5):** en la noria, al atardecer, le toma la muñeca y le dibuja
+- **Momento cálido (CG 5):** en la rueda de la fortuna, al atardecer, le toma la muñeca y le dibuja
   un corazón recto con el rotulador. Es lo único que pide para ella.
 
 ### Itsuki · «La deuda» · calle de puestos de comida
@@ -513,6 +521,8 @@ Son color, no tramas (§7.5).
   - `radiante` es también el sprite del 60 % de la barra.
 - **Regla de estreno:** en el Cap. 2, cada hermana estrena la ropa de calle en su CG
   del acuario; su sprite de calle sale después.
+- **`c2_radiante`** se estrena en la cita de cada hermana, en un momento que ven las tres
+  ramas, y se repite una vez solo en la cálida. No sale en la apertura.
 - **Atuendos decididos (A00, 02/12/2026):**
 
   | Hermana | Atuendo | Rasgo fijo | Expresión propia |
@@ -520,7 +530,7 @@ Son color, no tramas (§7.5).
   | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
   | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
   | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto, rebeca celeste hasta la rodilla, falda azul marino, medias oscuras | Audífonos al cuello | `c2_escondida` |
-  | Yotsuba | «Peto verde»: peto corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
+  | Yotsuba | «Overol verde»: overol corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
   | Itsuki | «Cerezas»: blusa crema de volante, falda larga roja con cerezas | Horquillas de estrella y ahoge | `c2_orgullosa` |
 
   Descripción completa en GUIA_ARTE §2; prompts en `FICHAS_VESTUARIO_CAP2.md`.
@@ -533,8 +543,9 @@ Son color, no tramas (§7.5).
 
 ### Música
 - **Una pista nueva por cita y otra para el cumpleaños.**
-- Dentro de cada cita, la pista nueva suena de la Llegada a la Grieta, y el tema de
-  la hermana entra en la Decisión y el momento cálido.
+- En cada cita: la pista nueva suena de la Llegada a la Grieta; en la Grieta, silencio;
+  el tema de la hermana entra con el CG 4 y sigue en el Mov. 5 y el momento cálido.
+  `descubrimiento` no suena en las citas del Cap. 2.
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
 - **Pendiente:** falta la pista del acuario (hoy suenan `main_theme` y los temas de
   cada hermana, provisionales). Decidir si es la 7.ª pista nueva.
@@ -595,6 +606,9 @@ Estimación (palabras de diálogo, todas las ramas):
   interconexiones son el primer sitio donde recortar.
 - Ninguna línea supera los ~100 caracteres. Las líneas importantes funcionan sin
   decir el nombre del protagonista (doblaje).
+- Vocabulario global y sencillo (rueda de la fortuna, overol, parque de diversiones, fila,
+  celular, bus). Rotulador se mantiene: es el término publicado del Cap. 1. Números largos
+  en cifras (104, 360, 1:14); las cuentas cortas del MC, en letras.
 
 ---
 
@@ -620,6 +634,10 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Cumpleaños: la mesa (grupo) | 1 |
 | Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo`, `tutor`) | 3 |
 
+CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
+(la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y
+`cg_yotsuba_rueda` (cálida).
+
 Todos los CG respetan la regla del protagonista: nunca se le ve la cara (de espaldas,
 desenfocado o cortado).
 
@@ -631,7 +649,7 @@ desenfocado o cortado).
 | Salón de actos | Cita de Ichika |
 | Calle comercial de barrio | Cita de Nino |
 | Museo de historia, sala del Sengoku | Cita de Miku |
-| Parque de atracciones | Cita de Yotsuba |
+| Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida | Cita de Itsuki |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
@@ -693,9 +711,12 @@ apertura.
   - Sprite nuevo `raiha emocionada`.
   - Sprites de calle con prefijo `c2_` (`yotsuba c2_neutral`…).
   - Escenas con las seis: Raiha en 0.10 y las cinco de 0.40 a 0.88.
-- **Pendientes para C02 (jueves):** `stop music` al empezar `cap2_apertura`; definir
-  `miku_c2` y `raiha emocionada`; tarjeta `cortinilla_cap2_inicio` (el título del
-  Cap. 2 sigue sin definir).
+- **C02 (03/12/2026):** `miku_c2` y `raiha emocionada` ya están definidos en
+  `03_cap2_apertura.rpy`. `stop music` al empezar `cap2_apertura` no hace falta: cada
+  variante del domingo arranca con `play music hogar`. Sigue pendiente la tarjeta
+  `cortinilla_cap2_inicio` (el título del Cap. 2 sigue sin definir).
+- Sprites `c2_` (incluidos los cinco `c2_radiante`) definidos en `03_cap2_apertura.rpy`.
+  Pendiente: subirlos a `00_definiciones.rpy`.
 
 ---
 

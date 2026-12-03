@@ -109,7 +109,7 @@ Ichika va sin blazer para no parecerse a Nino, que es la única con blazer.
 |---|---|---|
 | Futaro | Negro corto, con un mechón levantado. | **Cárdigan gris claro abierto**, manga larga, camisa blanca de cuello debajo, pantalón azul marino. No es el blazer azul de las hermanas: son prendas distintas y no hay que mezclarlas. |
 | Isanari | Rubio arena apagado, corto y en pinchos, gafas de sol apoyadas en la cabeza (en las dos expresiones). Ojos verdes. Atlético, brazos marcados. | Camiseta gris oscuro de manga corta, cinturón marrón, pantalón beige, zapatos marrones. |
-| Raiha | Pelo negro con tinte azul marino, muy largo, flequillo recto, coleta alta que sube y se curva hacia un lado, lazo lila pequeño en la base. **Ojos turquesa, piel clara.** | Camiseta de rayas blancas y rosa coral de manga corta, peto vaquero azul con bajos remangados, sandalias. |
+| Raiha | Pelo negro con tinte azul marino, muy largo, flequillo recto, coleta alta que sube y se curva hacia un lado, lazo lila pequeño en la base. **Ojos turquesa, piel clara.** | Camiseta de rayas blancas y rosa coral de manga corta, overol vaquero azul con bajos remangados, sandalias. |
 
 La marca en negrita de Raiha es una corrección que costó tandas: el modelo tira a
 oscurecerle la piel y no cede sin tokens redundantes.
@@ -134,17 +134,17 @@ que el calzado solo aparece en CG, chibis, menú y polaroids.
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo, mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino. | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto. | Jersey fino de canalé gris perla de cuello alto; rebeca larga celeste #5DADE2 hasta la rodilla, abierta, mangas hasta media mano; falda plisada azul marino; medias oscuras. | Mocasines azul marino |
-| Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Peto corto verde fresco #58D68D con tirantes abotonados y bolsillo; camiseta blanca holgada de manga larga, remangada al codo; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
+| Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto verde fresco #58D68D con tirantes abotonados y bolsillo; camiseta blanca holgada de manga larga, remangada al codo; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (plan B: lunares blancos); cinturón ancho rojo oscuro. | Calcetines blancos cortos y mocasines marrones |
 
-**En fila:** torso amarillo / lila / celeste largo / peto verde / falda roja; piernas
+**En fila:** torso amarillo / lila / celeste largo / overol verde / falda roja; piernas
 pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un render
 nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
 caído de los dos hombros. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
-fundidos. Yotsuba → peto vaquero azul o el chaleco amarillo del uniforme. Itsuki →
+fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme. Itsuki →
 cerezas que cambian de forma, falda rosa o magenta, dos ahoges.
 
 **Set de sprites de calle** (`<h>_sprites/cap2/<h>_c2_<expresión>.png`): `c2_neutral`,

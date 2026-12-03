@@ -119,6 +119,10 @@ En el juego hay **cinco materias**, una por hermana (Evento 6, de lunes a vierne
 | soda de matcha | **matcha soda** | |
 | audífonos (de Miku) | **headphones** | |
 | cronómetro (de Yotsuba) | **stopwatch** | |
+| rueda de la fortuna | **Ferris wheel** | Cap. 2, cita de Yotsuba. |
+| overol | **overalls** | Ropa de calle de Yotsuba (Cap. 2). |
+| parque de diversiones | **amusement park** | Cap. 2, cita de Yotsuba. |
+| tazas (atracción) | **teacups** | Cap. 2, cita de Yotsuba. |
 | «jajaja» (chat) | **"hahaha"** | Decidido. Se adapta al momento y a quien escribe (p. ej. "haha" más seco, "HAHAHA" si es Yotsuba eufórica). |
 
 ---
