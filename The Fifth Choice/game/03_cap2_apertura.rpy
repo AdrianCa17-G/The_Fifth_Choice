@@ -63,6 +63,16 @@ init python:
             ("yotsuba", _("¡¿Dónde?! ¡¡Decide tú!!")),
         ]
 
+    ## Hablante de Miku en el Cap. 2: sus líneas van sin «...» y se lo añade al
+    ## decirlas si su rama del Cap. 1 no fue cálida (misma regla que los chats).
+    class HablanteMikuC2(ADVCharacter):
+        def __call__(self, what, *args, **kwargs):
+            if rama_de("miku") != "calida":
+                what = "..." + what
+            return ADVCharacter.__call__(self, what, *args, **kwargs)
+
+define miku_c2 = HablanteMikuC2(kind=miku)
+
 ################################################################################
 ##  CG PROPIOS DE LA APERTURA
 ##  Ilustraciones de momentos concretos de estas escenas.
@@ -120,6 +130,11 @@ image nino c2_arreglandose    = "sprites/nino_sprites/cap2/nino_c2_arreglandose.
 image miku c2_escondida       = "sprites/miku_sprites/cap2/miku_c2_escondida.png"
 image yotsuba c2_saludando    = "sprites/yotsuba_sprites/cap2/yotsuba_c2_saludando.png"
 image itsuki c2_orgullosa     = "sprites/itsuki_sprites/cap2/itsuki_c2_orgullosa.png"
+image ichika c2_radiante  = "sprites/ichika_sprites/cap2/ichika_c2_radiante.png"
+image nino c2_radiante    = "sprites/nino_sprites/cap2/nino_c2_radiante.png"
+image miku c2_radiante    = "sprites/miku_sprites/cap2/miku_c2_radiante.png"
+image yotsuba c2_radiante = "sprites/yotsuba_sprites/cap2/yotsuba_c2_radiante.png"
+image itsuki c2_radiante  = "sprites/itsuki_sprites/cap2/itsuki_c2_radiante.png"
 
 ## Sprite nuevo de Raiha (mismo tamaño y línea de ojos que raiha_hablando).
 ## Code puede moverlo a 00_definiciones.rpy junto a los otros tres.
