@@ -398,7 +398,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G01 | Apertura | F2 | — | S1 | ✅ | borrador corregido; pulido final tras las revisiones narrativas |
 | A00 | Fichas de vestuario de calle | F0 | — | S1 | ✅ | |
 | G02 | Cita de Yotsuba | F2 | G01 | S1–S2 | ✅ | 6 movimientos; ~2.100 palabras sumando ramas; integrada en la sesión de C02 |
-| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ✅ | Verificada con testcases (variantes de `e6_domingo`, ecos 1, 8 y 11, `miku_c2`); `miku_c2` y los cinco `c2_radiante` definidos en `03_cap2_apertura.rpy` (pendiente subirlos a 00_definiciones). Sigue abierto: "Aquí dentro hace frío" está en la opción práctica de **Miku** (no de Nino); se decide en el pulido |
+| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ✅ | Verificada con testcases (variantes de `e6_domingo`, ecos 1, 8 y 11, `miku_c2`); `miku_c2` y los cinco `c2_radiante` definidos en `03_cap2_apertura.rpy` (pendiente subirlos a 00_definiciones). "Aquí dentro hace frío" (opción práctica de Miku) se queda: el código es el definitivo |
 | X01 | Aviso de corte a traductores y fandub | F0 | — | S1 | ⬜ | |
 | V01 | Rollback (`fix_rollback` + «Atrás») | F0 | — | S1 | ⬜ | |
 | A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ⬜ | |

@@ -177,7 +177,8 @@ Reglas comunes:
     Ichika duerme menos en público; Yotsuba deja de verse inferior; Itsuki y él
     quieren disculparse, pero el orgullo los frena.
   - **Encima, marcas según la rama del Cap. 1:** el «…» de Miku solo desaparece si
-    fue cálida; Yotsuba solo lo llama «tutor» en la fría; etc.
+    fue cálida; Yotsuba solo lo llama «tutor» en la fría (en la Llegada, la del Cap. 1; después,
+    la de su cita del Cap. 2); etc.
 - **Anatomía: las cinco citas tienen 6 movimientos.**
   1. Llegada (CG 1).
   2. La cita: solo pasarlo bien antes de la Grieta (CG 2).
@@ -293,17 +294,21 @@ corta.
 - Escrita (G02, 03/12/2026): ver `03_cap2_Yotsuba.rpy`.
 - **Pretexto:** tiene dos entradas.
 - **Llegada:**
-  - Cálida: el número en la muñeca.
+  - Promesa cumplida el domingo: «¡Volviste!»; las dos vueltas ya están pagadas.
+  - Cálida: el número en la muñeca. Saca el rotulador y lo vuelve a tapar: «Hoy no cuento nada».
+  - Tibia: «¡1:14!»: lo cronometró desde que bajó del bus.
   - Fría: lo llama «tutor».
-  - No visitada: «Me debes dos vueltas; hoy las pago yo».
-- **Comedia:** cuenta sin darse cuenta (escalones, segundos de cola) y él lleva la
-  cuenta de cuántas veces la pilla.
+  - No visitada: «Me debes dos vueltas. ¡Hoy te las cobro!».
+- **Comedia:** cuenta sin darse cuenta (escalones, la fila, la subida de la montaña rusa)
+  y él lleva la cuenta de cuántas veces la pilla.
 - **Grieta:** le llega un mensaje del club: alguien se lesionó, y ella se ofrece a
   cubrirla antes de terminar de leerlo.
 - **Cálida:** «¿Y tú qué quieres hacer hoy?». Por primera vez le dice que no al club,
   y no sabe qué hacer con las manos.
-- **Tibia:** «Ve, te espero». Ella se va al club y él se queda con el algodón de azúcar.
-- **Fría:** «Es lo lógico, te necesitan». Ella se va y vuelve a contar.
+- **Tibia:** «Decirle que vaya tranquila. La espero aquí.» Ella se va al club y él se
+  queda con el algodón de azúcar.
+- **Fría:** «Buscarle el bus más rápido para que llegue a tiempo.» Ella se va, lo llama
+  «tutor» y vuelve a contar.
 - **Momento cálido (CG 5):** en la rueda de la fortuna, al atardecer, le toma la muñeca y le dibuja
   un corazón recto con el rotulador. Es lo único que pide para ella.
 
@@ -544,7 +549,9 @@ Son color, no tramas (§7.5).
 ### Música
 - **Una pista nueva por cita y otra para el cumpleaños.**
 - En cada cita: la pista nueva suena de la Llegada a la Grieta; en la Grieta, silencio;
-  el tema de la hermana entra con el CG 4 y sigue en el Mov. 5 y el momento cálido.
+  el tema de la hermana entra con el CG 4. En la cálida sigue en el Mov. 5 y el momento
+  cálido; en la tibia y la fría se corta al empezar el Mov. 5 (la tibia lo retoma cuando
+  ella vuelve).
   `descubrimiento` no suena en las citas del Cap. 2.
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
 - **Pendiente:** falta la pista del acuario (hoy suenan `main_theme` y los temas de
