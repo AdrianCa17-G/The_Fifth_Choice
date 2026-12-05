@@ -6,9 +6,11 @@
 - Al terminar el Capítulo 1, antes del rol de créditos, la partida guarda una copia de las decisiones que leerá el Capítulo 2 (puntos, ramas, promesas, domingo, chat, motivo y ecos). Repetir el Capítulo 1 desde Extras no la toca.
 - Cinco menús del prólogo y del Capítulo 1 recuerdan qué se eligió (la azotea, «¿Por qué no me rindo?», la cena, el almuerzo de Raiha y las cinco fechas). No cambia ningún texto.
 - Botón «Empezar el Capítulo 2» en el menú principal, oculto hasta que el Capítulo 2 exista.
+- Botón «Atrás» en el menú rápido (también el botón atrás de Android, la rueda y Re Pág): se puede volver a leer, pero las decisiones ya tomadas no se pueden cambiar.
 
 ### Partidas
 - Las partidas de la v1.1 siguen cargando: el proyecto guarda los `.rpyc` de la versión publicada en `old-game/`.
+- Una partida cargada tampoco puede volver atrás para cambiar una decisión tomada antes de guardar.
 
 ## v1.1 · 28/11/2026
 

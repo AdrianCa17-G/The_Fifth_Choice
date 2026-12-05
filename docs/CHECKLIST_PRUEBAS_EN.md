@@ -209,6 +209,7 @@ una vez** para ver las opciones de fallo («Try again» · «Skip it» · «Let 
   nombre del capítulo en la ranura («Prologue», «Chapter 1»).
 - [✅ ] **M6 · Confirmaciones:** sobrescribir, borrar, cargar, volver al menú y salir.
 - [ ✅] **M7 · Menú rápido, historial y notificaciones** (guardado rápido, modo salto, auto).
+- [ ] **M7b · Atrás (v1.2, probar en Android):** el icono y el botón atrás del sistema vuelven a leer; un menú ya contestado solo deja la opción elegida y sigue la misma rama; el icono se apaga en los minijuegos y tras los créditos.
 - [ ✅] **M8 · Ayuda:** teclas y ratón (las teclas Re Pág/Av Pág cruzadas son una errata del español anotada en ERRATAS_ES (en el repo The_Fifth_Choice_Cap1)).
 - [ ✅] **M9 · Acerca de:** créditos con enlaces y «Version …».
 - [ ✅] **M10 · Extras → Gallery:** títulos de los CG y «CGs UNLOCKED».
