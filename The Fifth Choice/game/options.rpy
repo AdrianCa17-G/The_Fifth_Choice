@@ -65,9 +65,15 @@ define config.has_voice = True
 # define config.sample_sound = "sample-sound.ogg"
 # define config.sample_voice = "sample-voice.ogg"
 
-## Sin rollback: las decisiones pesan. Para releer está el Historial y para
-## variar, Extras → Repetir. Los minijuegos leen este valor en init 999.
-define config.rollback_enabled = False
+## Rollback para releer, pero las decisiones pesan: cada elección queda fija
+## (renpy.fix_rollback en screen choice y en mapa_hub; ver GUIA_RENPY §3,
+## «Rollback»). Los minijuegos leen este valor en init 999.
+define config.rollback_enabled = True
+
+## Las partidas cargadas (también las de la v1.1) no pueden volver atrás para
+## cambiar una elección hecha antes de guardar.
+init python:
+    config.after_load_callbacks.append(renpy.fix_rollback)
 
 
 ## Descomenta la línea siguiente para ajustar un archivo de audio que sonará en

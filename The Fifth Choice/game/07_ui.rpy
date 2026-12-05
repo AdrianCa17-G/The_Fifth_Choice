@@ -572,8 +572,9 @@ screen choice_peso(items):
                     button:
                         xysize (520, alto)
                         background None
-                        sensitive listo
-                        action i.action
+                        ## renpy.is_sensitive: en un rollback fijo solo la elegida.
+                        sensitive (listo and renpy.is_sensitive(i.action))
+                        action [Function(renpy.fix_rollback), i.action]
                         hover_sound audio.sfx_hover
                         activate_sound audio.sfx_click
                         at tarjeta_hover
@@ -637,6 +638,7 @@ define ICONO_COLOR = {
     "saltar":    C_MIKU,
     "guardar":   C_YOTSUBA,
     "menu":      C_ITSUKI,
+    "atras":     "#D9D2E6",
     "info":      "#FFFFFF",
     "ayuda":     "#FFFFFF",
     "salir":     "#FFFFFF",

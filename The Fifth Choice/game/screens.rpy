@@ -261,7 +261,7 @@ screen choice_ligera(items):
 
                 button:
                     style "opcion_boton"
-                    action i.action
+                    action [Function(renpy.fix_rollback), i.action]
                     hover_sound audio.sfx_hover
                     activate_sound audio.sfx_click
                     at opcion_slide
@@ -279,7 +279,7 @@ screen choice_ligera(items):
 
                 button:
                     style "opcion_boton"
-                    action i.action
+                    action [Function(renpy.fix_rollback), i.action]
                     hover_sound audio.sfx_hover
                     activate_sound audio.sfx_click
                     at opcion_slide
@@ -364,6 +364,16 @@ screen quick_menu():
             yoffset 20
             spacing 10
             at Transform(zoom=gui.quick_zoom)
+
+            ## Atrás: en Android no hay rueda ni teclado. Apagado si no hay a dónde volver.
+            button:
+                xysize (68, 68)
+                background ui_icono("atras", False)
+                hover_background ui_icono("atras", True)
+                insensitive_background Transform(ui_icono("atras", False), alpha=0.35)
+                action Rollback()
+                tooltip _("Atrás")
+                at icono_hover
 
             button:
                 xysize (68, 68)

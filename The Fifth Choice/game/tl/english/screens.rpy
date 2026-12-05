@@ -2,6 +2,10 @@
 
 translate english strings:
 
+    # game/screens.rpy:368
+    old "Atrás"
+    new "Back"
+
     # game/screens.rpy:373
     old "Historial"
     new "History"

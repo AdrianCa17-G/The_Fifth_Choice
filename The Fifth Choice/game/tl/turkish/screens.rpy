@@ -2,6 +2,11 @@
 
 translate turkish strings:
 
+    # game/screens.rpy:368
+    old "Atrás"
+    # english: "Back"
+    new "Back"
+
     # game/screens.rpy:373
     old "Historial"
     # english: "History"

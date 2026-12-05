@@ -264,6 +264,32 @@ juego se cuelga sin error. Ver `GUIA_UI.md` §5.
 **Salir de un call sin volver (un final malo desde un beat):** $ renpy.pop_call() y luego 
 jump. Sin el pop_call, la pila queda con un return pendiente.
 
+### Rollback: se relee, no se cambia
+
+Política (V01): `config.rollback_enabled = True` y **cada elección queda fija** al
+pulsarla. Con «Atrás» (menú rápido, rueda, RePág o el botón atrás de Android) se
+vuelve a leer, pero un menú ya contestado se muestra con solo la opción elegida
+activa, y al avanzar sigue la misma rama.
+
+- El `renpy.fix_rollback()` vive en **un solo sitio por tipo de elección**: los
+  botones de `screen choice` (`choice_ligera` en `screens.rpy`, `choice_peso` en
+  `07_ui.rpy`) y la banda de `mapa_hub` (`hub_mapa.rpy`). Cualquier `menu:` o
+  `renpy.display_menu` nuevo queda cubierto sin escribir nada. Un `call screen` nuevo
+  que sea una elección necesita su `Function(renpy.fix_rollback)` en la acción.
+- **Un `sensitive` propio en un botón pisa el de la acción.** Por eso la tarjeta usa
+  `sensitive (listo and renpy.is_sensitive(i.action))` y el mapa calcula `fija`. Sin
+  eso, en un rollback fijo las otras opciones parecen pulsables (el motor devuelve
+  igualmente la elegida).
+- **Al cargar** (`config.after_load_callbacks`, en `options.rpy`) también se fija lo
+  anterior: una partida guardada, incluida la de la v1.1, no puede volver atrás para
+  cambiar una elección. La elección pendiente en la que se guardó sigue libre.
+- **Bloqueos** (`renpy.block_rollback()`, «Atrás» se apaga): solo los que ya había,
+  minijuegos (al empezar cada intento y al cerrar) y tras los créditos del Cap. 1.
+- Ren'Py revierte solo el store (puntos, ramas, ecos, listas con `default`): al
+  retroceder no se duplica nada. Lo que **no** vuelve atrás es `persistent`; por eso
+  no se debe escribir en `persistent` nada que dependa de una rama si el jugador aún
+  puede retroceder hasta antes de ella sin elección de por medio.
+
 ### Partidas viejas: `old-game/`
 
 Las partidas guardan el nombre interno de la sentencia en la que están, y ese

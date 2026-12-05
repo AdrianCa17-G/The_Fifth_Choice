@@ -503,9 +503,12 @@ screen destino_hub(indice, d, panel, velo, foco):
         $ estado = hub_normal
 
     ## Táctil: el primer toque solo selecciona; el segundo elige.
-    $ accion = Return(d["hermana"])
+    $ accion = [Function(renpy.fix_rollback), Return(d["hermana"])]
     if renpy.variant("touch") and hub_toque != d["hermana"]:
         $ accion = SetVariable("hub_toque", d["hermana"])
+
+    ## Rollback fijo (ya se eligió esta tarde): solo la banda elegida responde.
+    $ fija = renpy.in_fixed_rollback() and renpy.roll_forward_info() != d["hermana"]
 
     ## Con una banda en foco, las demás se apagan un poco.
     if foco is not None and foco != d["hermana"]:
@@ -518,7 +521,7 @@ screen destino_hub(indice, d, panel, velo, foco):
 
         button:
 
-            sensitive not visitada
+            sensitive (not visitada and not fija)
 
             hover_sound audio.sfx_hhover
             activate_sound audio.sfx_hclick
