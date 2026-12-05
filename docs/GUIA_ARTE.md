@@ -339,7 +339,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | Script | Qué hace |
 |---|---|
 | `normalizar_sprite.py` | Recorta el fondo y normaliza un sprite de hermana al estándar del set. Opciones: `--ojos`, `--eje`, `--huecos`, `--sin-huecos`. |
-| `limpiar_halo.py` | Sobre un sprite **ya normalizado**: desmatteado del contorno y borrado de huecos encerrados. `--solo-halo` para Yotsuba. |
+| `limpiar_halo.py` | Sobre un sprite **ya normalizado**: desmatteado del contorno y borrado de huecos encerrados. `--solo-halo` para Yotsuba. `--tenir-borde` quita el filo plateado de los renders con fondo ya quitado por IA (Ichika Cap. 2); `--pelar` lo quita pero deja el borde dentado. |
 | `normalizar_extra.py` | Lo mismo para Isanari y Raiha. Raiha por altura con su fila de ojos; Isanari con `--entero`, `--pelar` y `--alargar` (sección 3). |
 | `escalar_cgs.py` | Pasa un lote de CG y fondos a 1920×1080 con Lanczos y WebP 95. Realce de nitidez **solo a las fuentes JPEG** y con umbral. |
 | `generar_ui.py` | Genera los PNG de la interfaz en `game/ui/` (cajas, cintas, tarjetas, iconos, decoración por hermana). Ver `GUIA_UI.md` |
