@@ -126,15 +126,16 @@ collarbone, not wearing headphones on ears`.
 
 Un solo atuendo por hermana **y por capítulo**: en el Cap. 2 las cinco van de calle en
 todas las escenas, también dentro del departamento (cumpleaños del 5 de mayo). Por eso
-nada de abrigos: lo que abriga es de punto. Los sprites se cortan bajo la rodilla, así
-que el calzado solo aparece en CG, chibis, menú y polaroids.
+nada de abrigos: lo que abriga es de punto. Los sprites se generan de cuerpo entero y
+`normalizar_sprite.py` los corta bajo la rodilla, así que el calzado va en el prompt
+pero solo aparece en CG, chibis, menú y polaroids.
 
 | Hermana | Pelo y rasgo fijo | Vestuario del Cap. 2 | Calzado (CG, chibi, menú) |
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo, mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino. | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto. | Jersey fino de canalé gris perla de cuello alto; rebeca larga celeste #5DADE2 hasta la rodilla, abierta, mangas hasta media mano; falda plisada azul marino; medias oscuras. | Mocasines azul marino |
-| Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto verde fresco #58D68D con tirantes abotonados y bolsillo; camiseta blanca holgada de manga larga, remangada al codo; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
+| Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (plan B: lunares blancos); cinturón ancho rojo oscuro. | Calcetines blancos cortos y mocasines marrones |
 
 **En fila:** torso amarillo / lila / celeste largo / overol verde / falda roja; piernas
@@ -144,14 +145,16 @@ nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
 caído de los dos hombros. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
-fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme. Itsuki →
-cerezas que cambian de forma, falda rosa o magenta, dos ahoges.
+fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
+ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
+magenta, dos ahoges.
 
 **Set de sprites de calle** (`<h>_sprites/cap2/<h>_c2_<expresión>.png`): `c2_neutral`,
 `c2_sonriendo`, `c2_sonrojada`, la propia y `c2_radiante`. Propias: Ichika `c2_guino`,
 Nino `c2_arreglandose`, Miku `c2_escondida`, Yotsuba `c2_saludando`, Itsuki
 `c2_orgullosa`. Solo LoRA de personaje a 0.8, sin LoRA de serie, misma semilla para
-las cinco expresiones de una hermana. Prompts completos: `docs/CAPITULO_2/FICHAS_VESTUARIO_CAP2.md`.
+las cinco expresiones de una hermana, cuerpo entero y sin inclinarse (`leaning` dobla
+las rodillas). Prompts completos: `docs/CAPITULO_2/FICHAS_VESTUARIO_CAP2.md`.
 
 ---
 
