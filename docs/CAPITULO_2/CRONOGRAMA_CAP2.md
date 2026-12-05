@@ -399,9 +399,9 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A00 | Fichas de vestuario de calle | F0 | — | S1 | ✅ | |
 | G02 | Cita de Yotsuba | F2 | G01 | S1–S2 | ✅ | 6 movimientos; ~2.100 palabras sumando ramas; integrada en la sesión de C02 |
 | C02 | Integrar la apertura | F3 | C01, G01 | S1 | ✅ | Verificada con testcases (variantes de `e6_domingo`, ecos 1, 8 y 11, `miku_c2`); `miku_c2` y los cinco `c2_radiante` definidos en `03_cap2_apertura.rpy` (pendiente subirlos a 00_definiciones). "Aquí dentro hace frío" (opción práctica de Miku) se queda: el código es el definitivo |
-| X01 | Aviso de corte a traductores y fandub | F0 | — | S1 | ⬜ | |
+| X01 | Aviso de corte a traductores y fandub | F0 | — | S1 | ✅ | |
 | V01 | Rollback (`fix_rollback` + «Atrás») | F0 | — | S1 | ✅ | Rollback activado; cada elección queda fija (`screen choice` + `mapa_hub`) y también lo anterior al cargar; «Atrás» neutro en el menú rápido. Política en GUIA_RENPY §3 |
-| A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ⬜ | |
+| A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ✅ | Cinco sprites c2 normalizados en `yotsuba_sprites/cap2/` (commit a1d972c) |
 | A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ⬜ | |
 | D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | Texto de las fichas (§4) copiado al final de GUIA_ARTE §2 |
 | G03 | Cita de Ichika | F2 | G01 | S2 | ⬜ | |
@@ -477,4 +477,4 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | P04 | Lanzamiento v1.2 (itch.io, devlog, reel) | F6 | P03 | S8 | ⬜ | |
 | X03 | Guiones del fandub del Cap. 2 | — | G16 | S10 | ⬜ | v1.3 |
 | X04 | Paquetes de ruso y turco del Cap. 2 | — | P04 | S10 | ⬜ | v1.3 |
-| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | ⬜ | |
+| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | 🟨 | R01 (devlog #1 + reel) ✅ |
