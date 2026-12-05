@@ -180,44 +180,57 @@ Cada prompt está completo: se copia tal cual.
 
 LoRA: 中野一花 サンプル(アニメ)Tsubaki.2バージョン · 0.8
 
+**Revisión del 05/12/2026 (A02):** los cinco prompts de abajo ya llevan el refuerzo de
+hombro y el ajuste de pantalón que salieron de la revisión de los renders. Set cerrado:
+`neutral` 2, `sonriendo` 3, `sonrojada` 4, `guino` 1 y `radiante` 3 de sus tandas.
+
 **ichika_c2_neutral**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, calm relaxed expression, closed mouth, soft half lidded eyes, subdued gentle look, arms hanging loosely at her sides, relaxed shoulders, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off her left shoulder, one bare shoulder, thin pink camisole strap on the bare shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, calm relaxed expression, closed mouth, soft half lidded eyes, subdued gentle look, arms hanging loosely at her sides, relaxed shoulders, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off only her left shoulder, left shoulder bare, right shoulder fully covered by the sweater, right sleeve pulled up over the right shoulder, thin pink camisole strap visible on the bare left shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **ichika_c2_sonriendo**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, warm smile, small open mouth smile, relaxed eyes, one hand resting on her hip, elbow pointing outward, other arm relaxed at her side, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off her left shoulder, one bare shoulder, thin pink camisole strap on the bare shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, warm smile, small open mouth smile, relaxed eyes, one hand resting on her hip, elbow pointing outward, other arm relaxed at her side, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off only her left shoulder, left shoulder bare, right shoulder fully covered by the sweater, right sleeve pulled up over the right shoulder, thin pink camisole strap visible on the bare left shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **ichika_c2_sonrojada**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, light blush on her cheeks, shy small smile, eyes looking to the side, both hands held together in front of her chest, fingers hidden in the long sleeves, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off her left shoulder, one bare shoulder, thin pink camisole strap on the bare shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, light blush on her cheeks, shy small smile, eyes looking to the side, both hands held together in front of her chest, fingers hidden in the long sleeves, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off only her left shoulder, left shoulder bare, right shoulder fully covered by the sweater, right sleeve pulled up over the right shoulder, thin pink camisole strap visible on the bare left shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **ichika_c2_guino** (expresión propia)
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, playful wink, one eye closed, teasing smile, one hand raised beside her face making a peace sign near her closed eye, other arm relaxed at her side, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off her left shoulder, one bare shoulder, thin pink camisole strap on the bare shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, playful wink, one eye closed, teasing smile, one hand raised beside her face making a peace sign near her closed eye, other arm relaxed at her side, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off only her left shoulder, left shoulder bare, right shoulder fully covered by the sweater, right sleeve pulled up over the right shoulder, thin pink camisole strap visible on the bare left shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **ichika_c2_radiante**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, standing upright, straight back, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, bright beaming smile, open mouth, eyes closed happily, head tilted slightly to the side, both hands clasped behind her back, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off her left shoulder, one bare shoulder, thin pink camisole strap on the bare shoulder, long sleeves, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, standing upright, straight back, legs straight, feet slightly apart, centered figure, empty space above the head, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, bright beaming smile, open mouth, eyes closed happily, head tilted slightly to the side, both hands clasped behind her back, loose oversized knitted sweater, soft pastel yellow sweater, sweater slipping off only her left shoulder, left shoulder bare, right shoulder fully covered by the sweater, right sleeve pulled up over the right shoulder, thin pink camisole strap visible on the bare left shoulder, long sleeves, sweater hem resting at the waist, thin black belt, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, white canvas sneakers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading
 ```
 
 **Qué vigilar:**
-- **El hombro:** el suéter tiende a caer de los dos hombros o de ninguno, y tiene que
-  ser solo el izquierdo en las cinco. Si se escapa, en el prompt de esa expresión
-  refuerza `right shoulder covered by the sweater`.
+- **El hombro:** resuelto — con `left shoulder bare, right shoulder fully covered by
+  the sweater, right sleeve pulled up over the right shoulder` se sostiene del lado
+  izquierdo en las cinco expresiones. No hace falta repetir el ajuste si se regenera
+  con estos prompts.
 - **El amarillo** se va a mostaza o a naranja. Tiene que ser pastel y no parecerse al
   chaleco amarillo de la Yotsuba del Cap. 1.
-- **El pantalón:** la LoRA tira a vaquero azul o a la falda verde del uniforme. Si
-  aparece cualquiera de los dos, la tanda se descarta.
+- **El pantalón:** la LoRA tira a vaquero azul, a la falda verde del uniforme o a un
+  corte skinny. Si aparece azul o verde, la tanda se descarta; el skinny se corrige con
+  `wide straight cut trouser leg, relaxed loose fit through the leg` (el resultado se
+  lee como pantalón ancho de tela, no como vaquero de pierna recta con textura de
+  denim, pero se acepta porque el sprite se corta bajo la rodilla y no se nota en el
+  juego).
 - **El tirante** sale blanco o desaparece. Es tolerable, porque es el único rosa y es
   pequeño.
-- **`radiante` y `guino` llevan un ojo o los dos cerrados:** en `radiante`, `--ojos` a
-  mano con las coordenadas de la `neutral`. En `guino` el script puede encontrar un solo
-  iris y fallar; mismo remedio.
+- **`radiante` y `guino` llevan un ojo o los dos cerrados:** en los dos, `--ojos` a
+  mano con las coordenadas de la `neutral` (candidato 2). En `guino` el script puede
+  encontrar un solo iris y fallar; mismo remedio.
+- **Piernas cruzadas:** en varias tandas salió algún candidato con los pies cruzados o
+  muy juntos en un paso lateral (pasó en `neutral`, `guino` y `radiante`). Se descarta
+  igual que pide GUIA §2 para piernas abiertas o cruzadas; de cada tanda de 4 suele
+  salir al menos uno recto.
 
 ### Nino
 
@@ -429,7 +442,7 @@ pero solo aparece en CG, chibis, menú y polaroids.
 
 | Hermana | Pelo y rasgo fijo | Vestuario del Cap. 2 | Calzado (CG, chibi, menú) |
 |---|---|---|---|
-| Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo, mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino. | Zapatillas blancas de lona |
+| Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto. | Jersey fino de canalé gris perla de cuello alto; rebeca larga celeste #5DADE2 hasta la rodilla, abierta, mangas hasta media mano; falda plisada azul marino; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
@@ -440,7 +453,9 @@ pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un 
 nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
-caído de los dos hombros. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
+caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder fully
+covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
+skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
 fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
@@ -458,6 +473,11 @@ las rodillas). Prompts completos: `docs/CAPITULO_2/FICHAS_VESTUARIO_CAP2.md`.
 entero de «Capítulo 2 · ropa de calle» por el de arriba. Cambian la frase del calzado del
 primer párrafo, la fila de Yotsuba, la línea de Yotsuba de «Lo que cada LoRA intenta
 cambiar» y la última frase del set.
+
+**Cambio del 05/12 en GUIA_ARTE §2** (sprites de Ichika, A02): en la tabla de arriba ya
+está aplicado el ajuste a la fila de Ichika (hombro reforzado, pantalón de pierna ancha)
+y a su línea de «Lo que cada LoRA intenta cambiar». Si GUIA_ARTE.md todavía tiene la
+versión del 04/12 sin este cambio, sustituir solo esos dos fragmentos por los de arriba.
 
 ---
 

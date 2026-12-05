@@ -132,7 +132,7 @@ pero solo aparece en CG, chibis, menú y polaroids.
 
 | Hermana | Pelo y rasgo fijo | Vestuario del Cap. 2 | Calzado (CG, chibi, menú) |
 |---|---|---|---|
-| Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo, mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino. | Zapatillas blancas de lona |
+| Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto. | Jersey fino de canalé gris perla de cuello alto; rebeca larga celeste #5DADE2 hasta la rodilla, abierta, mangas hasta media mano; falda plisada azul marino; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
@@ -143,7 +143,9 @@ pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un 
 nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
-caído de los dos hombros. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
+caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder fully
+covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
+skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
 fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o

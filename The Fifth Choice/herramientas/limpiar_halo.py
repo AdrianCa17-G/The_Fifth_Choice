@@ -23,6 +23,7 @@ limpiaron a mano y solo falta el contorno.
 Uso:
   python limpiar_halo.py entrada.png salida.png
   python limpiar_halo.py entrada.png salida.png --solo-halo
+  python limpiar_halo.py entrada.png salida.png --solo-halo --tenir-borde
 
 Requiere Pillow, numpy y scipy.
 """
@@ -127,6 +128,27 @@ def pelar_borde(rgba_arr, capas, lum_min):
     return arr
 
 
+def tenir_borde(rgba_arr, corte):
+    """
+    Halo SEMITRANSPARENTE blanco (alpha < corte): los renders con el fondo ya
+    quitado por IA dejan 1-3 px de contorno casi blancos y con poco alpha, que
+    sobre un fondo oscuro se leen como un filo plateado. desmatte() no los ve
+    (por debajo de 0,28 no actua) y --pelar los borra a saltos y deja el borde
+    dentado. Aqui no se borra nada: se les pone el color del pixel solido mas
+    cercano (el lineart) y conservan su alpha, asi que el borde sigue suave.
+    """
+    arr = rgba_arr.copy()
+    alpha = arr[..., 3]
+    solido = alpha >= corte
+    if not solido.any():
+        return arr
+    _, (iy, ix) = ndimage.distance_transform_edt(~solido, return_indices=True)
+    borde = (alpha > 0) & ~solido
+    arr[borde, :3] = arr[iy[borde], ix[borde], :3]
+    print(f"Teñido: {int(borde.sum())} px de borde semitransparente.")
+    return arr
+
+
 def borrar_en_puntos(rgba_arr, puntos, tolerancia):
     """
     Varita mágica: borra la región blanca conectada a cada punto x,y. Para los
@@ -162,6 +184,11 @@ def main():
                         help="Pela N capas de halo OPACO claro del contorno (prueba 3).")
     parser.add_argument("--lum-pelar", type=float, default=170,
                         help="Luminancia mínima para pelar (default 170).")
+    parser.add_argument("--tenir-borde", type=int, nargs="?", const=200, default=0,
+                        metavar="CORTE",
+                        help="Tiñe con el color del lineart los px de borde con alpha < "
+                             "CORTE (default 200) en vez de dejarlos blancos. Para halos "
+                             "plateados que --solo-halo no quita y --pelar deja dentados.")
     parser.add_argument("--borrar", nargs="+", default=[], metavar="X,Y",
                         help="Borra la región blanca conectada a cada punto (varita mágica).")
     parser.add_argument("--tolerancia", type=int, default=12,
@@ -182,6 +209,9 @@ def main():
         arr = pelar_borde(arr, args.pelar, args.lum_pelar)
 
     arr = desmatte(arr)
+
+    if args.tenir_borde:
+        arr = tenir_borde(arr, args.tenir_borde)
 
     if not args.solo_halo:
         before_holes_alpha = int((arr[..., 3] > HOLE_ALPHA_MIN).sum())

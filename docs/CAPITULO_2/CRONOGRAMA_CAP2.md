@@ -402,7 +402,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | X01 | Aviso de corte a traductores y fandub | F0 | — | S1 | ✅ | |
 | V01 | Rollback (`fix_rollback` + «Atrás») | F0 | — | S1 | ✅ | Rollback activado; cada elección queda fija (`screen choice` + `mapa_hub`) y también lo anterior al cargar; «Atrás» neutro en el menú rápido. Política en GUIA_RENPY §3 |
 | A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ✅ | Cinco sprites c2 normalizados en `yotsuba_sprites/cap2/` (commit a1d972c) |
-| A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ⬜ | |
+| A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ✅ | Cinco sprites c2 en `ichika_sprites/cap2/`, 760×930. `--eje` 351 / 334 / 358 / 334 / 331 (neutral, sonriendo, sonrojada, guino, radiante); `--ojos` a mano en sonrojada, guino y radiante, por registro del pelo contra la neutral. Halo: `--solo-halo` + `--tenir-borde` (nuevo en `limpiar_halo.py`); `--pelar` dejaba el borde dentado |
 | D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | Texto de las fichas (§4) copiado al final de GUIA_ARTE §2 |
 | G03 | Cita de Ichika | F2 | G01 | S2 | ⬜ | |
 | G04 | Cita de Miku | F2 | G01 | S2 | ⬜ | |
