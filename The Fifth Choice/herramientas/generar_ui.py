@@ -2,10 +2,14 @@
 # -*- coding: utf-8 -*-
 """
 generar_ui.py — Genera los PNG de la interfaz en game/ui/.
-Uso (desde la carpeta herramientas/):  python generar_ui.py
+Uso (desde la carpeta herramientas/):  python generar_ui.py [cap1|album]
+  cap1   el estilo duro del Cap. 1, en game/ui/
+  album  el «Álbum de primavera» del Cap. 2, en game/ui/album/
+  (sin argumento, los dos)
 Requiere: pip install pillow
 """
 import os
+import sys
 import math
 import random
 from PIL import Image, ImageDraw, ImageChops, ImageOps, ImageFilter
@@ -34,6 +38,7 @@ os.makedirs(SALIDA, exist_ok=True)
 
 def guardar(img, nombre):
     ruta = os.path.join(SALIDA, nombre)
+    os.makedirs(os.path.dirname(ruta), exist_ok=True)
     img.save(ruta)
     print("Guardado:", ruta)
 
@@ -671,7 +676,19 @@ def final_velo():
     return img
 
 
-if __name__ == "__main__":
+# (nombre, motivo, semilla), en el orden de COLORES_HERMANAS
+HERMANAS = [
+    ("ichika", motivo_destello, 1),
+    ("nino", motivo_mariposa, 2),
+    ("miku", motivo_ecualizador, 3),
+    ("yotsuba", motivo_trebol, 4),
+    ("itsuki", motivo_estrella5, 5),
+]
+
+
+def estilo_cap1():
+    """Estilo duro del Cap. 1 (y de todo lo que se rejuega de él). No cambiar:
+    sigue viéndose así al rejugar el Cap. 1 desde Extras."""
     # Caja de diálogo: BLANCA con borde gris. Ren'Py la tiñe por personaje.
     guardar(panel(CAJA_W, CAJA_H, 40, (255, 255, 255, 228), (238, 238, 244, 228),
                   (140, 140, 150, 255), 3), "caja.png")
@@ -697,13 +714,6 @@ if __name__ == "__main__":
                   (255, 183, 197, 255), 3), "opcion_hover.png")
 
     # Decoración por hermana: caja de diálogo y tarjetas (una por altura)
-    HERMANAS = [
-        ("ichika", motivo_destello, 1),
-        ("nino", motivo_mariposa, 2),
-        ("miku", motivo_ecualizador, 3),
-        ("yotsuba", motivo_trebol, 4),
-        ("itsuki", motivo_estrella5, 5),
-    ]
     for nombre, motivo, semilla in HERMANAS:
         guardar(decoracion_final(motivo, semilla), "deco_final_" + nombre + ".png")
         guardar(decoracion_caja(motivo, semilla), "deco_" + nombre + ".png")
@@ -779,3 +789,140 @@ if __name__ == "__main__":
     guardar(gal_bloqueo(), "gal_bloqueo.png")
 
     guardar(final_velo(), "final_velo.png")
+
+
+# --- «Álbum de primavera» (Cap. 2) -------------------------------------------
+# El Cap. 2 es el álbum que se va llenando hasta la foto de Isanari del 5 de mayo:
+# papel claro y cálido, cosas pegadas a mano, nada de cortes secos ni diagonales.
+PAPEL_LADO = 256                  # tesela; en Ren'Py: Tile("ui/album/papel.png")
+PAPEL_COLOR = (247, 240, 228)     # crema cálido, un punto más claro que el boletín
+WASHI_W, WASHI_H = 240, 64        # una sola tira: Ren'Py la gira y la escala
+
+
+def mezclar(rgb, otro, t):
+    resultado = []
+    for k in range(3):
+        resultado.append(int(rgb[k] + (otro[k] - rgb[k]) * t))
+    return tuple(resultado)
+
+
+def teselar(capa, lado):
+    """Desenfoca sobre un mosaico 3x3 y recorta el centro: los bordes empalman."""
+    mosaico = Image.new(capa.mode, (lado * 3, lado * 3))
+    for i in range(3):
+        for j in range(3):
+            mosaico.paste(capa, (i * lado, j * lado))
+    mosaico = mosaico.filter(ImageFilter.GaussianBlur(0.9))
+    return mosaico.crop((lado, lado, 2 * lado, 2 * lado))
+
+
+def album_papel():
+    """Página del álbum: crema cálido, grano fino y unas fibras sueltas muy
+    tenues, como papel de álbum hecho a mano. Teselable, sin ruido pesado."""
+    lado = PAPEL_LADO
+    azar = random.Random(21)
+    valores = []
+    for i in range(lado * lado):
+        valores.append(128 + azar.randint(-6, 6))
+    grano = Image.new("L", (lado, lado))
+    grano.putdata(valores)
+
+    # fibras: trazos cortos y curvos, unos claros y otros oscuros; cada uno se
+    # dibuja también desplazado un lado entero para que crucen el borde sin corte
+    d = ImageDraw.Draw(grano)
+    for k in range(44):
+        x = azar.uniform(0, lado)
+        y = azar.uniform(0, lado)
+        ang = azar.uniform(0, math.pi)
+        largo = azar.uniform(8, 24)
+        curva = azar.uniform(-0.6, 0.6)
+        tono = 128 + 7
+        if k % 3 == 0:
+            tono = 128 - 6
+        pts = []
+        for p in range(6):
+            t = p / 5.0
+            a = ang + curva * t
+            pts.append((x + math.cos(a) * largo * t, y + math.sin(a) * largo * t))
+        for dx in (-lado, 0, lado):
+            for dy in (-lado, 0, lado):
+                d.line(mover(pts, dx, dy), fill=tono, width=1)
+    grano = teselar(grano, lado)
+
+    canales = []
+    for base in PAPEL_COLOR:
+        canales.append(grano.point(lambda v, b=base: max(0, min(255, b + v - 128))))
+    return Image.merge("RGB", canales)
+
+
+def album_washi(motivo, rgb, semilla):
+    """Tira de cinta washi de una hermana: su color, translúcida, con los dos
+    extremos rasgados a mano y su motivo alternado con la sakura de cinco
+    pétalos, en un tono más claro (como cinta impresa)."""
+    azar = random.Random(100 + semilla)
+    ancho = WASHI_W
+    alto = WASHI_H
+
+    # forma: bordes largos rectos (la cinta viene cortada), extremos rasgados
+    izq = []
+    der = []
+    for y in range(0, alto + 1, 4):
+        hondo = 7
+        if azar.random() < 0.25:
+            hondo = 11
+        izq.append(E(azar.randint(0, hondo), y))
+        der.append(E(ancho - azar.randint(0, hondo), y))
+    der.reverse()
+    forma = Image.new("L", (ancho * SS, alto * SS), 0)
+    ImageDraw.Draw(forma).polygon(izq + der, fill=255)
+    forma = forma.resize((ancho, alto), Image.LANCZOS)
+
+    # fibra del washi: la opacidad varía un poco (entre ~80 % y ~90 %)
+    valores = []
+    for i in range(ancho * alto):
+        valores.append(azar.randint(204, 232))
+    fibra = Image.new("L", (ancho, alto))
+    fibra.putdata(valores)
+    fibra = fibra.filter(ImageFilter.GaussianBlur(1.2))
+
+    # patrón: motivo, sakura, motivo... en una fila centrada
+    patron = Image.new("RGBA", (ancho * SS, alto * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(patron)
+    claro = mezclar(rgb, (255, 255, 255), 0.5) + (255,)
+    x = 22
+    k = 0
+    while x < ancho - 14:
+        cy = alto / 2.0 + azar.uniform(-2, 2)
+        if k % 2 == 0:
+            motivo(d, x * SS, cy * SS, 10 * SS, claro)
+        else:
+            motivo_sakura(d, x * SS, cy * SS, 7 * SS, claro)
+        x = x + 28
+        k = k + 1
+    patron = patron.resize((ancho, alto), Image.LANCZOS)
+
+    img = Image.alpha_composite(Image.new("RGBA", (ancho, alto), rgb + (255,)), patron)
+    img.putalpha(ImageChops.multiply(forma, fibra))
+    return img
+
+
+def estilo_album():
+    """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
+    (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
+    guardar(album_papel(), "album/papel.png")
+    for k in range(5):
+        nombre, motivo, semilla = HERMANAS[k]
+        guardar(album_washi(motivo, COLORES_HERMANAS[k], semilla), "album/washi_" + nombre + ".png")
+
+
+ESTILOS = {"cap1": estilo_cap1, "album": estilo_album}
+
+
+if __name__ == "__main__":
+    pedidos = sys.argv[1:]
+    if not pedidos:
+        pedidos = ["cap1", "album"]
+    for pedido in pedidos:
+        if pedido not in ESTILOS:
+            sys.exit("Estilo desconocido: " + pedido + " (cap1 o album)")
+        ESTILOS[pedido]()

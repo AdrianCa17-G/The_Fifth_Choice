@@ -408,7 +408,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G04 | Cita de Miku | F2 | G01 | S2 | ⬜ | |
 | G05 | Cita de Nino | F2 | G01 | S2 | ⬜ | |
 | G06 | Cita de Itsuki | F2 | G01 | S2–S3 | ⬜ | |
-| U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S2 | ⬜ | |
+| U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S2 | ✅ | 05/12: `ui/album/` (papel + washi ×5, ~91 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ⬜ | |
 | C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | ⬜ | La cita de Yotsuba ya está integrada |
 | U03 | «Hora de decidir» + tarjetas polaroid | F1 | U01 | S2 | ⬜ | |

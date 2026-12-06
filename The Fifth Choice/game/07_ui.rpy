@@ -267,6 +267,16 @@ init -5 python:
         extra = sprite_extra_arriba(ruta)
         return Crop((90, 0, 580, 560 + extra), img or ruta), extra
 
+    def ui_png(nombre):
+        """Ruta de un PNG de ui/ según ui_estilo: con "album", ui/album/<nombre> si
+        existe; si no (o en el Cap. 1), ui/<nombre>. Se evalúa al dibujar: usar en
+        pantallas, no en un define (ver GUIA_UI §4 «Estilo por capítulo»)."""
+        if ui_estilo == "album":
+            ruta = "ui/album/" + nombre
+            if renpy.loadable(ruta):
+                return ruta
+        return "ui/" + nombre
+
     def ui_personaje(nombre, color, petalo=None, deco=None):
         """Personaje con caja rellena de su color (y motivo opcional)."""
         placa = ui_mezclar(color, "#FFFFFF", 0.45)
@@ -669,6 +679,9 @@ default ui_hermana = None
 default ui_lugar = ""
 default ui_ultimo_lugar = ""
 default ui_prologo = True
+## Estilo de la interfaz por capítulo: "cap1" (duro) o "album" (Cap. 2). Solo lo
+## cambia cap2_inicio; un Replay y una partida de la v1.1 arrancan en "cap1".
+default ui_estilo = "cap1"
 
 transform hud_cinta_entrada:
     xoffset -800

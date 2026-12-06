@@ -20,4 +20,5 @@ label cap2_desde_menu:
 ## _cumpleanos y _cierre).
 label cap2_inicio:
     $ save_name = _("Capítulo 2")
+    $ ui_estilo = "album"
     jump cap2_apertura
