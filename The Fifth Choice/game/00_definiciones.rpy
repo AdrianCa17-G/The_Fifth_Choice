@@ -228,6 +228,7 @@ default ichika_beat_cap2 = None
 default miku_beat_cap2 = None
 default maruo_respuesta_cap2 = None  # «¿Por qué vino usted?», para el Cap. 3
 default cumple_mj = {}               # resultados de los minijuegos del cumpleaños (como e6_mj)
+default gesto_cap2 = {}             # menú de gesto de cada cita; eco en G12
 
 ## Nombre de la hermana del hub en curso, para [nombre_h!t] en las interconexiones.
 ## Cada interconexión lo asigna; el default evita la pantalla de error si una línea lo lee antes.

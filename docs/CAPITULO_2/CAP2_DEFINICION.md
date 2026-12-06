@@ -179,6 +179,7 @@ Reglas comunes:
   - **Encima, marcas según la rama del Cap. 1:** el «…» de Miku solo desaparece si
     fue cálida; Yotsuba solo lo llama «tutor» en la fría (en la Llegada, la del Cap. 1; después,
     la de su cita del Cap. 2); etc.
+- **El MC no se hace el ciego.** En la cálida nombra en un pensamiento lo que acaba de ver; en la tibia se da cuenta y admite que no tiró del hilo; en la fría también se da cuenta, lo archiva y sigue siendo útil. La fría es el MC del día 1 porque elige no mirar, no porque no vea.
 - **Anatomía: las cinco citas tienen 6 movimientos.**
   1. Llegada (CG 1).
   2. La cita: solo pasarlo bien antes de la Grieta (CG 2).
@@ -233,11 +234,12 @@ corta.
   exactamente uno para cada una.
 
 ### Ichika · «La escena» · salón de actos del colegio
+- **La obra:** "El faro de abril", obra original del club, firmada por un chico de tercero. Ichika hace a la que se va; el papel que cubre el MC es el que se queda cuidando el faro. La escena que ensayan son seis líneas y la última, "Por eso me puedo ir", es la de la obra y la del capítulo a la vez: ella puede irse porque él se queda.
 - **Pretexto:** su compañero de escena faltó y necesita a alguien que le dé la réplica.
 - **Llegada según el Cap. 1:**
   - Cálida: «Me debes una tarde sin libros».
   - Tibia: el dragón.
-  - Fría: «¿Vienes a regañarme?».
+  - Fría: le devuelve contestada la pregunta del Cap. 1 ("te pregunté si venías a verme actuar o a regañarme. Ya sé la respuesta").
   - No visitada: él llega sin avisar, como prometió.
 - **Comedia:** él actúa fatal.
 - **Grieta:** en la línea romántica, que escribió otra persona, se le cae la
@@ -598,13 +600,15 @@ Estimación (palabras de diálogo, todas las ramas):
 | Parte | Estimación |
 |---|---|
 | Apertura | 2.500 |
-| 5 citas | 9.500 |
+| 5 citas | 13.000 |
 | 3 beats | 4.800 |
 | 6 interconexiones | 7.000 |
 | Víspera | 1.400 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
-| **Total** | **~34.000** |
+| **Total** | **~37.500** |
+
+- **Actualizado el 05/12/2026 (G03):** la cita de Ichika cerró en 2.642 palabras sumando ramas. Las citas suben de 9.500 a 13.000 por el menú de gesto, las seis líneas de la obra en tres versiones y las cinco Llegadas. Ichika es el techo: es la única con cinco Llegadas y con texto de una obra dentro.
 
 - **Actualizado el 01/12/2026 (G01):** la apertura tiene ~4.500 palabras sumando
   ramas (~3.000 por partida), no las 2.500 previstas. El tope del capítulo sube a
@@ -707,6 +711,7 @@ apertura.
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |
 | `atuendo_cap2` (dict, `default {}`; `detalle` / `bonito` / `practico`) | Menús de atuendo de la apertura; eco en el cumpleaños (G12) |
+| `gesto_cap2` (dict, `default {}`) | Menú de gesto de cada cita; eco en el cumpleaños (G12) |
 
 ### Avisos para el código
 - `rama_de(h)` y `contar_ramas()` leen solo `_rama_cap1` (`00_definiciones.rpy`,
