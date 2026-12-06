@@ -416,7 +416,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G01 | Apertura | F2 | — | S1 | ✅ | borrador corregido; pulido final tras las revisiones narrativas |
 | A00 | Fichas de vestuario de calle | F0 | — | S1 | ✅ | |
 | G02 | Cita de Yotsuba | F2 | G01 | S1 | ✅ | 6 movimientos; ~2.100 palabras sumando ramas; integrada en C02 |
-| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ✅ | Verificada con testcases; `miku_c2` y los cinco `c2_radiante` definidos en `03_cap2_apertura.rpy` (pendiente subirlos a 00_definiciones) |
+| C02 | Integrar la apertura | F3 | C01, G01 | S1 | ✅ | Verificada con testcases; `miku_c2` y los cinco `c2_radiante` definidos en `00_definiciones.rpy` (subidos el 06/12/2026) |
 | X01 | Aviso de corte a traductores y fandub | F0 | — | S1 | ✅ | |
 | V01 | Rollback (`fix_rollback` + «Atrás») | F0 | — | S1 | ✅ | Política en GUIA_RENPY §3 |
 | A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ✅ | Cinco sprites c2 normalizados (commit a1d972c) |

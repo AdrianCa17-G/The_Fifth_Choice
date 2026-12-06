@@ -730,8 +730,8 @@ apertura.
   `03_cap2_apertura.rpy`. `stop music` al empezar `cap2_apertura` no hace falta: cada
   variante del domingo arranca con `play music hogar`. Sigue pendiente la tarjeta
   `cortinilla_cap2_inicio` (el título del Cap. 2 sigue sin definir).
-- Sprites `c2_` (incluidos los cinco `c2_radiante`) definidos en `03_cap2_apertura.rpy`.
-  Pendiente: subirlos a `00_definiciones.rpy`.
+- **06/12/2026:** `miku_c2`, `raiha emocionada` y los sprites `c2_` (incluidos los
+  cinco `c2_radiante`) viven ya en `00_definiciones.rpy`.
 
 ---
 

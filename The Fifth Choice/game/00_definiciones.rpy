@@ -109,6 +109,18 @@ define isanari = ui_personaje(_("Isanari"), "#A9925C")
 define raiha   = ui_personaje(_("Raiha"),   "#F5B7B1")
 define maruo   = ui_personaje(_("Maruo"),   "#9AA7A8")
 
+## --- Miku en el Cap. 2 -----------------------------------------------------
+## Sus líneas van sin «...» y se lo añade al decirlas si su rama del Cap. 1 no
+## fue cálida (misma regla que los chats).
+init python:
+    class HablanteMikuC2(ADVCharacter):
+        def __call__(self, what, *args, **kwargs):
+            if rama_de("miku") != "calida":
+                what = "..." + what
+            return ADVCharacter.__call__(self, what, *args, **kwargs)
+
+define miku_c2 = HablanteMikuC2(kind=miku)
+
 ## NOTA DE ASSETS:
 ## En escenas grupales el protagonista aparece como silueta oscura.
 ## Cuando tengas el asset, descomenta y ajusta la ruta:

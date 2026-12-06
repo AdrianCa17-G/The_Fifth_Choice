@@ -63,15 +63,7 @@ init python:
             ("yotsuba", _("¡¿Dónde?! ¡¡Decide tú!!")),
         ]
 
-    ## Hablante de Miku en el Cap. 2: sus líneas van sin «...» y se lo añade al
-    ## decirlas si su rama del Cap. 1 no fue cálida (misma regla que los chats).
-    class HablanteMikuC2(ADVCharacter):
-        def __call__(self, what, *args, **kwargs):
-            if rama_de("miku") != "calida":
-                what = "..." + what
-            return ADVCharacter.__call__(self, what, *args, **kwargs)
-
-define miku_c2 = HablanteMikuC2(kind=miku)
+## El hablante miku_c2 vive en 00_definiciones.rpy (§1, Personajes).
 
 ################################################################################
 ##  CG PROPIOS DE LA APERTURA
