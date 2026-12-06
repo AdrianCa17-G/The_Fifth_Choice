@@ -27,6 +27,7 @@ Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, �
 | 4.ª expresión (propia) | Gestos de la apertura: Ichika `c2_guino`, Nino `c2_arreglandose`, Miku `c2_escondida`, Yotsuba `c2_saludando`, Itsuki `c2_orgullosa` |
 | Frase repetida | Se quita «Aquí dentro hace frío» de la opción práctica de Nino (l. 1289). Miku la conserva |
 | Encuadre de generación (04/12) | **Cuerpo entero, de la cabeza a los pies.** Pedir el corte bajo la rodilla hacía que la LoRA doblara las rodillas para encajar |
+| CG del acuario (A18a, 06/12) | **Tsubaki.2 nivel Pro (7.800) · LoRA de serie 0.3 + personaje 0.8** (GUIA §1, fila «CG individual»), 1280×720. Yotsuba en el vestíbulo y Ichika en el anfiteatro con luz de día cálida; Miku con clave ámbar de expositor y el tanque como relleno frío. Protagonista: fuera de cuadro en Yotsuba, mano cortada por el borde inferior en Ichika y Miku. Prompts y lecciones en §2bis |
 
 **Reglas que han dado forma a los atuendos:**
 - **Un atuendo para todo el capítulo, también dentro de casa.** Nada de abrigos ni
@@ -90,12 +91,12 @@ tres gestos de la apertura:
 
 | Prenda | Descripción |
 |---|---|
-| Jersey | Fino, de canalé gris perla y cuello alto |
-| Rebeca | Larga, hasta la rodilla, de punto celeste #5DADE2 y abierta. Las mangas le tapan media mano |
+| Jersey | Fino, de canalé gris perla y cuello alto. **Holgado**: es la capa que no se ciñe, la que define la silueta del torso |
+| Rebeca | Hasta la rodilla y **de silueta estrecha**: cae recta desde el hombro, sin vuelo ni hombro caído. De punto celeste #5DADE2 y abierta. Las mangas le tapan media mano |
 | Falda | Plisada, azul marino, por encima de la rodilla |
 | Piernas | Medias oscuras (como en el Cap. 1) |
 | Calzado *(en el prompt; visible solo en CG, chibi y menú)* | Mocasines azul marino |
-| Rasgo fijo | Audífonos azules **al cuello, siempre**, apoyados sobre el cuello alto. Pelo castaño, media melena, el flequillo le tapa un ojo |
+| Rasgo fijo | Audífonos azules **al cuello, siempre**, apoyados sobre el cuello alto. Pelo castaño, media melena, flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1 |
 
 **Por qué no la sudadera:** en el Cap. 1 era la única que no iba de uniforme (GUIA §2).
 Con las cinco de calle, otra sudadera no dejaría notar el cambio de capítulo.
@@ -141,7 +142,9 @@ dentro del set.
 ## 2. Prompts de PixAI
 
 **Configuración (GUIA §1 y §8):**
-- **Modelo base: Tsubaki.2.** No tiene campo negativo, así que todo va en positivo.
+- **Modelo base: Tsubaki.2, nivel Standard (4.200).** A ese nivel no hay campo
+  negativo: todo va en positivo. El negativo llega con el nivel Pro (7.800), que se
+  reserva para los CG y para un set que se atasque (GUIA §1).
 - **LoRA de personaje a 0.8 y ninguno de serie.**
 - Vertical **768×1280**, fondo blanco liso, **cuerpo entero de la cabeza a los pies**.
 - **Las cinco expresiones de una hermana van en la misma sesión y con la misma semilla.**
@@ -280,6 +283,24 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 
 LoRA: 中野三玖 アニメ(サンプル)Tsubaki.2バージョン · 0.8
 
+**Revisión del 06/12/2026 (bloqueo de vestuario antes del CG).** En los cinco prompts
+de abajo hay que sustituir el bloque de vestuario y el del flequillo por esto, que es
+lo que salió bien:
+
+- Quitar `long bangs covering one eye` y poner `long straight bangs, both eyes clearly visible`.
+- Sustituir desde `light grey ribbed turtleneck sweater` hasta `navy blue loafers` por:
+
+```
+plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers
+```
+
+**Nunca `separate layer`.** Ese token es el que hizo que el modelo inventara una
+segunda prenda encima del jersey, primero como banda horizontal y después como un
+corazón malva. Para separar las dos capas basta con `plain` y `one uniform colour`.
+
+**Si el corazón vuelve**, este set sube a Pro (7.800) y al negativo:
+`heart, heart shape, heart pattern, printed motif, two tone sweater, bandeau, tube top, purple top, mauve knit, second garment over the sweater`.
+
 **miku_c2_neutral**
 ```
 masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano miku, medium length brown hair, chestnut brown hair, long bangs covering one eye, blue eyes, blue headphones around neck, headphones resting on collarbone, headphones resting on the turtleneck collar, calm gentle expression, quiet soft eyes, small closed mouth, peaceful look, arms relaxed at her sides, hands half hidden in the sleeves, light grey ribbed turtleneck sweater, pearl grey high neck knit, long open knitted cardigan in light sky blue, knee length cardigan, long cardigan sleeves covering half of her hands, navy blue pleated skirt, black pantyhose, dark tights, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
@@ -318,7 +339,6 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 - **La `neutral` tiene que verse tranquila, no apagada** (CAP2 §10). Si sale triste,
   añade `faint calm smile`.
 - **El pelo:** castaño. No se corrige.
-- **El flequillo tapa un ojo:** si el script no encuentra los dos iris, `--ojos` a mano.
 
 ### Yotsuba
 
@@ -412,6 +432,172 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 
 ---
 
+## 2bis. Prompts de los CG del acuario (A18a, 06/12/2026)
+
+**Configuración (GUIA §1, tabla «CG individual», y §8):**
+- **Modelo base: Tsubaki.2, nivel Pro (7.800 créditos).** El nivel Pro es el que añade
+  el **campo negativo**; Lite (3.200) y Standard (4.200) no lo tienen. El negativo no
+  depende del modelo base, como decía la versión vieja de §1.
+- **LoRA de serie go-toubun a 0.3 + LoRA de personaje a 0.8.** Al contrario que los
+  sprites, que van sin el de serie.
+- **1280×720 horizontal.** Lanczos a 1920×1080 y WebP 95 (GUIA §8).
+- **Si el campo negativo viene relleno, en un CG hay que borrar `cropped`,
+  `simple background` y `transparent background`.** En un sprite esos tres estorban;
+  en un CG son peor, porque aquí sí queremos fondo descrito y primer plano cortado.
+- **Semilla: apuntarla.** Los cinco CG del acuario no comparten semilla (son sitios
+  distintos), pero sin ella no se puede sacar una variante del mismo plano.
+
+**Lecciones de A18a, valen para A18b y para los CG de las citas:**
+- **Nada de `low angle from slightly below` ni `slight dutch angle`.** El modelo los
+  desboca: pedir «ligero» produce un picado de 30-40° y la figura se lee tumbada. Se
+  fuerza en positivo: `camera at eye level`, `her body upright and vertical in the
+  frame`, `horizon line roughly horizontal`.
+- **Matar el ángulo la centra y la aplana**, que es lo que §7 prohíbe. Hay que
+  compensar con `off center toward the right half of the frame` y un giro leve del
+  cuerpo.
+- **La escala hay que forzarla con tres tokens**: `figure filling the full height of
+  the frame`, `her head near the top edge`, `her shoes near the bottom edge`.
+- **Nada de `entrance hall` ni sustantivos de puerta donde no hay puerta**: el modelo
+  construye unas puertas de ascensor con jambas doradas. Si hace falta una puerta de
+  verdad (Miku), se nombra como `open doorway with a warm lit corridor beyond`.
+- **El negativo ayuda pero no gana solo** contra la LoRA (el peto de Yotsuba bajó de
+  4/4 a 1/4, no a 0/4). El colorete no se gana nunca: no gastes tokens en él.
+- **La banda de rayas crema sobre el fleco no es el artefacto de §1.** Está igual en
+  los sprites generados sin LoRA de serie: es el brillo canónico del LoRA de personaje
+  y la firma visual de §7. No bajar la serie a 0.2 por eso, y no ponerla en el negativo.
+- **La luz dorada saturada gana al azul del acuario sin discusión.** En el CG de
+  Yotsuba hay un tanque azul en cuadro y el lima de su overol manda igual. La regla de
+  «ningún tanque en cuadro» que se propuso al principio era innecesaria.
+- **Comprobar el color contra el sprite cuando el sprite existe.** El keeper de Yotsuba
+  se eligió por eso: su verde medía `#B0D868`/`#A8D868` contra `#B0C868`/`#A8C868` del
+  sprite (mismo R y mismo B), mientras los otros tres candidatos se iban al amarillo.
+
+---
+
+### cg_yotsuba_acuario · vestíbulo
+
+LoRA: `中野四葉 サンプル(アニメ)Tsubaki.2バージョン` · 0.8 + serie 0.3 · Pro
+
+Sostiene 19-20 líneas (l. 757-814). **El protagonista no sale en cuadro**: ella saluda
+de lejos, a la cámara, y un antebrazo en primer plano taparía el overol, que se estrena
+aquí. Luz de día cálida desde el cristal de la entrada, que queda detrás de la cámara.
+
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, camera at eye level, slight high angle looking down at her, camera positioned slightly to her left, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right third of the frame, her body turned very slightly to one side, her bib fully facing the viewer, her face turned to the viewer, figure filling the full height of the frame, her head near the top edge, her shoes near the bottom edge, ribbon tips fully inside the frame with a small margin above, floor occupying only the lower third of the frame, 1girl, solo, only one person in the entire image, only one face in the image, nakano yotsuba, short orange hair, bob cut, large green rabbit ear hair ribbon on top of her head, green hair bow, blue eyes, big open mouth smile, beaming cheerful grin, bright happy eyes, looking straight at the viewer, standing upright, straight back, both arms raised and waving with both hands, hands at head height, elbows bent outward, palms facing the viewer, waving at the viewer, loose fit overall shorts, baggy short dungarees in fresh mint green, green shoulder straps with buttons, completely flat bib panel, wide stiff boxy bib, flat rectangular chest panel, loose fabric hanging straight down from the straps, one rectangular front pocket, loose white long sleeve t-shirt worn under the green bib, sleeves pushed up to mid forearm, cuffed rolled sleeves bunched at the elbow, bare forearms, bare wrists, bare legs, short white socks, green and white high top sneakers, indoors, wide open aquarium lobby, tall wall banner behind her with a large whale shark photograph printed on it, blurred families with children walking in the background, polished pale stone floor, background softly out of focus, bright warm late morning daylight pouring in from the glass wall behind the viewer, saturated golden sunlight on her face and clothes, warm golden key light from the front, warm bounce light from the pale stone floor, strong horizontal highlight bands in her hair, warm saturated colors, vivid fresh green clothing, soft shading, deep focus, entire scene in sharp detail, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+
+```
+elevator, elevator doors, sliding doors, doorway, door frame, brass door panels, metal door jambs, threshold strip on the floor, narrow corridor, symmetrical architecture, vertical panels framing the figure, centered symmetrical composition, small figure in a large empty room, distant full shot, dutch angle, tilted camera, rotated composition, diagonal horizon, lying down, reclining, bird's eye view, top down view, breasts, large breasts, cleavage, bust line, chest curve under the bib, rounded bib, curved fitted bib, fitted bodice, tight clothing, long sleeves covering the wrists, cuffs at the wrists, cropped legs, figure cut off at the thigh, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, 2girls, 3girls, multiple girls, duplicate character, twins, male face, boy's face, second face, handcuffs, chains, jewelry, dark skin, white band across the bangs, white streak on the fringe, school uniform, blazer, sailor collar, yellow vest, neck ribbon, blue denim overalls, dark olive green overalls, bare midriff, high heels, blue color cast over the whole image, monochrome blue tint, desaturated washed out colors, extra fingers, deformed hands, fused fingers
+```
+
+**Qué vigilar:**
+- **El verde tiene que salir lima**, el mismo que el set de sprites. El token es
+  `fresh mint green` a propósito; no corregir hacia #58D68D o el CG y el sprite dejan
+  de ser la misma ropa.
+- **El peto plano.** Con el negativo bajó a 1 de cada 4; sin él salía en los cuatro.
+  Si sale con copas, se repite el render, no se toca el prompt.
+- **Las mangas remangadas** hasta medio antebrazo. Necesitaron tres tokens
+  redundantes; con uno solo salen hasta la muñeca en los cuatro.
+- **El lazo entero**, con margen arriba. Con los brazos levantados el modelo sube la
+  figura.
+- **El cartel del tiburón como banner de pared**, no como tanque: ella vuelve a
+  mirarlo al final de la escena.
+- **Nada de jambas verticales a los lados.** Si aparecen, es el ascensor.
+
+---
+
+### cg_ichika_acuario · anfiteatro de los delfines
+
+LoRA: `中野一花 サンプル(アニメ)Tsubaki.2バージョン` · 0.8 + serie 0.3 · Pro
+
+Sostiene 20-21 líneas (l. 1004-1071). **Cámara a su izquierda**, que es el lado del
+hombro desnudo y del tirante rosa, el único rosa del atuendo. **Protagonista: antebrazo
+y mano cortados por la esquina inferior izquierda**, desenfocados; «Me senté a su lado»
+ocurre dentro del CG. La piscina queda como franja estrecha al borde de abajo: si su
+cian llega a la cara o al suéter, el amarillo pastel se hunde.
+
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, camera at seat level beside her, camera positioned to her left, three quarter view of her from her left side, her body upright, horizon line roughly horizontal, she sits off center toward the right half of the frame, seated figure filling the full height of the frame, her head near the top edge, her sneakers near the bottom edge, both feet inside the frame, 1girl, solo, only one person in the entire image, only one face in the image, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, alert attentive eyes, clear focused gaze, eyes open and awake, calm concentrated expression, neutral focused face, closed mouth, absorbed in what she is watching, her head turned down toward the water but her face clearly visible in three quarter view to the viewer, sitting on the top concrete bleacher step, both feet flat on the step below her, lower legs vertical, knees bent at a right angle, thighs horizontal, wide open sitting posture, upper body leaning forward over her knees, elbows propped on top of her knees, forearms angled down in front of her shins, hands loosely clasped in the air between her knees, back curved forward, shoulders forward, loose oversized knitted sweater, soft pastel yellow sweater, pale pastel lemon knit, sweater slipping off only her left shoulder, left shoulder bare and facing the viewer, right shoulder fully covered by the sweater, right sleeve pulled up over the right shoulder, thin pink spaghetti strap lying on her bare left shoulder, pale pink camisole strap over bare skin, a single thin pink strap crossing the bare shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt at her waist, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, white canvas sneakers, indoors, dolphin show amphitheatre, rows of empty pale concrete bleacher steps descending in front of her, a thin strip of sunlit water far below at the left edge, the distant water sunlit and pale warm white, one small distant dolphin in the water, open roof above the stands, background softly out of focus, only two or three recognizable background elements, a blurred male forearm and hand resting on his knee in the lower left corner, cut off by the frame edge, out of focus foreground object, sharp focus on the girl, soft blurred foreground, warm saturated late morning sunlight coming through the open roof above the stands, strong golden side light from the upper left raking across her face and her sweater, warm golden key light, warm bounce light from the pale concrete steps, warm saturated colors, pastel yellow knit glowing warm, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+
+```
+hugging own legs, hugging knees, knees drawn up to her chest, knees against her chest, curled up, fetal position, arms wrapped around her legs, arms around her shins, knees together and tucked in, compact crouched pose, chin resting on her knees, sad, melancholy, downcast, gloomy, lonely, depressed, frowning, pouting, tearful, sulking, tired, blue water, blue pool, cyan water, swimming pool, public bath, onsen, bathtub, poolside, swimsuit, bikini, wet clothes, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, frontal symmetrical pose, small figure in a large empty space, distant full shot, cropped legs, figure cut off at the thigh, feet outside the frame, standing, elevator, doorway, door frame, corridor, 2girls, 3girls, multiple girls, duplicate character, twins, crowd of people, trainers, spectators in the stands, male face, boy's face, second face, full male figure, smiling, grin, open mouth smile, laughing, teasing expression, winking, one eye closed, sleepy, drowsy, yawning, closed eyes, half asleep, hair ribbons, hair bow, twin ribbons, long hair, reddish pink hair, dark rose pink hair, red hair, orange hair, blue jeans, denim blue trousers, blue pants, green skirt, pleated skirt, school uniform, blazer, sailor collar, yellow vest, skinny tight pants, leggings, mustard yellow, orange sweater, sweater tied around the waist, both shoulders bare, off shoulder dress, bare midriff, high heels, boots, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, chains, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+**Qué vigilar:**
+- **`leaning forward` va a propósito.** La prohibición de A01 es para sprites, donde la
+  LoRA dobla las rodillas y baja la figura respecto al set. Aquí está sentada y no hay
+  eje que romper.
+- **La postura abierta.** Sin los tokens de `feet flat on the step below` + `lower legs
+  vertical` + `thighs horizontal`, el modelo la pone abrazándose las rodillas, que es
+  la pose canónica y además se lee triste.
+- **Que no esté triste.** Importa de guion: el remate de la escena es «Ese guiño sí
+  era de actriz. Lo de antes, no», y necesita que el jugador no le haya visto la
+  tristeza antes.
+- **La cara seria y despierta.** La LoRA tira a la sonrisa cómplice. Si sonríe o sale
+  adormilada, se repite el render.
+- **El hombro izquierdo** con su bloque de tres tokens, y **el tirante rosa**, que en
+  los sprites se toleraba ausente pero aquí va sobre el hombro que mira a cámara.
+- **El amarillo.** Si se va a mostaza, bajar `warm saturated colors` a `warm colors`
+  antes de tocar el token de la prenda: el problema es la clave, no el suéter.
+
+---
+
+### cg_miku_acuario · sala del celacanto
+
+LoRA: `中野三玖 アニメ(サンプル)Tsubaki.2バージョン` · 0.8 + serie 0.3 · Pro
+
+Sostiene 20-21 líneas (l. 1379-1442). **Es el único de los cinco donde la luz puede
+salir fría**, y por eso lleva doble fuente: clave ámbar de foco de expositor desde el
+techo sobre ella y sobre el cartel, derrame naranja del pasillo por la puerta que tiene
+detrás —la puerta en la que él se queda parado, que es la coartada de «No me oyó
+llegar»— y el tanque **solo como relleno frío por la izquierda**. El borde cálido de la
+espalda es lo que despega la rebeca celeste del panel oscuro.
+
+**Protagonista: mano y antebrazo cortados por la esquina inferior derecha**,
+desenfocados, apoyados en el marco de la puerta.
+
+**Nota de orden:** el CG de Miku se hizo **antes** que sus sprites (A03, jue 10), al
+contrario que Yotsuba e Ichika. El CG fija la **silueta** —rebeca estrecha por encima
+de la rodilla, falda corta, medias negras enteras, mocasines, flequillo con los dos
+ojos, jersey liso— pero **no el color**: aquí la rebeca mide `#B0D8E8` por la clave
+ámbar y en los sprites tiene que volver a `#5DADE2` plano.
+
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, camera at eye level, slight high angle looking down at her, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, her body turned toward the tank on the left, her head turned slightly down, her face in three quarter view toward the viewer, her face clearly visible, her eyes turned toward the placard, figure filling the full height of the frame, her head near the top edge, her loafers near the bottom edge, both feet inside the frame, 1girl, solo, only one person in the entire image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, clear attentive eyes, quietly interested expression, absorbed and content, faint calm smile, softly curved mouth, relaxed level eyebrows, calm composed face, reading the exhibit placard in front of her, standing still, feet together, arms folded loosely in front of her, hands half hidden in her long sleeves, blue headphones around her neck, headphones resting on the turtleneck collar, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, indoors, small quiet aquarium exhibit room, large water tank on the left side of the frame, one large ancient coelacanth inside the tank, prehistoric lobe finned fish, dark steel blue grey fish, deep blue grey scales with pale speckles, thick fleshy stalked fins, heavy armoured scales, blunt heavy head, slow moving deep sea fish, dull matte body, the whole fish inside the tank, small illuminated exhibit placard on the wall in front of her, placard text too small to read, open doorway behind her on the right, warm lit corridor beyond the doorway, dark wall panels, background softly out of focus, only two or three recognizable background elements, a blurred male hand resting on the doorframe in the lower right corner, cut off by the frame edge, out of focus foreground object, sharp focus on the girl, soft blurred foreground, warm amber exhibit spotlight from the ceiling falling on her face and on the placard, saturated golden warm key light, warm orange glow spilling from the corridor doorway behind her, warm rim light along her hair and shoulders separating her from the dark background, pale cyan tank glow only as a cool fill on her left side, warm light on her cheek, warm saturated colors, the sky blue cardigan clearly lighter and warmer than the dark background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+
+```
+sad, melancholy, downcast, gloomy, lonely, depressed, frowning, pouting, tearful, sulking, worried, tired, sleepy, drowsy, blank expression, vacant stare, drooping eyebrows, sad eyebrows, furrowed brow, closed eyes, smiling broadly, grin, open mouth smile, laughing, strict side profile view of the face, goldfish, koi, carp, bream, golden fish, yellow fish, orange fish, shiny golden scales, bright metallic fish, glossy fish, small fish, school of fish, fish cut off by the frame edge, pamphlet, leaflet, brochure, paper in her hands, holding a book, large legible text, latin alphabet lettering, heart, heart shape, heart pattern, heart shaped panel on the chest, printed motif, graphic print, logo on the sweater, two tone sweater, colour blocked top, patterned knit, bandeau, tube top, strapless top, corset, purple top, lavender top, mauve knit, violet fabric, second garment over the sweater, brown tights, olive tights, grey tights, knee high socks, over the knee socks, thigh high socks, bare thighs, hoodie, hood, zipper, drawstring, headphones on her ears, headphones on top of her head, single merged blue garment, oversized baggy cardigan, dropped shoulders, long skirt, skirt below the knee, long bangs covering one eye, one eye hidden behind hair, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, blue light on her skin, dark underlit scene, night scene, desaturated washed out colors, water tank filling the background, aquarium tunnel, elevator, elevator doors, sliding doors, swimming pool, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, small figure in a large empty room, distant full shot, feet outside the frame, cropped legs, 2girls, 3girls, multiple girls, duplicate character, twins, crowd of people, male face, boy's face, second face, full male figure, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, chains, jewelry, dark skin, high heels, boots, extra fingers, deformed hands, fused fingers
+```
+
+**Qué vigilar:**
+- **Que la clave sea el foco ámbar y no el tanque.** Es el único de los cinco donde
+  esto puede fallar, y §7 no admite un CG en tonos fríos.
+- **La puerta en cuadro.** Es la coartada de la luz cálida y de «No me oyó llegar».
+- **El pez oscuro, mate y entero.** Sin los nueve tokens de celacanto y los ocho de
+  carpa en negativo sale un pez dorado tipo carpa, que contradice «Igualito a los
+  fósiles» y el «Parece de piedra» de Raiha cuatro líneas después.
+- **El jersey liso, de un solo gris.** Sin el negativo salía con un **corazón malva**
+  en el pecho (17-31 % de la zona). Con él baja al 1-6 %, que ya es solo sombreado.
+  No usar `separate layer`: ese token es el que hizo que el modelo inventara una
+  segunda prenda encima.
+- **Tranquila, no apagada** (CAP2 §10), y tampoco sonriendo abierta: que se ría de
+  verdad pasa **después** del CG, con Raiha delante (l. 1424).
+- **El cartel con texto japonés pequeño.** Es escenografía diegética y no entra en
+  `IMAGENES_CON_TEXTO.md`; un cartel en alfabeto latino sí habría que versionarlo a
+  cuatro idiomas.
+- **El tanque en el lado izquierdo**, no llenando el fondo: si lo llena, la rebeca
+  celeste desaparece dentro de él.
+
+---
+
 ## 3. Notas para la producción que sigue
 
 - **Chibis (A11-A12):** llevan el atuendo entero, zapatos incluidos. La silueta de las
@@ -444,7 +630,7 @@ pero solo aparece en CG, chibis, menú y polaroids.
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
-| Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto. | Jersey fino de canalé gris perla de cuello alto; rebeca larga celeste #5DADE2 hasta la rodilla, abierta, mangas hasta media mano; falda plisada azul marino; medias oscuras. | Mocasines azul marino |
+| Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey fino de canalé gris perla de cuello alto, **holgado** (es la capa que no se ciñe); rebeca celeste #5DADE2 hasta la rodilla, abierta, **de silueta estrecha, sin vuelo ni hombro caído**, mangas hasta media mano; falda plisada azul marino **por encima de la rodilla**, que tiene que dejar ver las medias; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (plan B: lunares blancos); cinturón ancho rojo oscuro. | Calcetines blancos cortos y mocasines marrones |
 
@@ -457,7 +643,9 @@ caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder full
 covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
 skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
-fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
+fundidos, rebeca y falda que se alargan hasta media pantorrilla, jersey que vira a
+malva y se parte en dos a la altura del pecho (y que con `separate layer` en el
+prompt llega a inventarse un corazón). Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
 magenta, dos ahoges.
 

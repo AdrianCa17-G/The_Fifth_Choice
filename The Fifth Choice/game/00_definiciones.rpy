@@ -322,6 +322,52 @@ image yotsuba seria       = "sprites/yotsuba_sprites/yotsuba_seria.png"
 
 
 ################################################################################
+##  5.2. SPRITES CAPITULO 2
+################################################################################
+
+## Sprites de calle de las cinco 
+## Misma etiqueta que en el Cap. 1, prefijo c2_.
+
+image yotsuba c2_neutral   = "sprites/yotsuba_sprites/cap2/yotsuba_c2_neutral.png"
+image yotsuba c2_sonriendo = "sprites/yotsuba_sprites/cap2/yotsuba_c2_sonriendo.png"
+image yotsuba c2_sonrojada = "sprites/yotsuba_sprites/cap2/yotsuba_c2_sonrojada.png"
+image yotsuba c2_saludando    = "sprites/yotsuba_sprites/cap2/yotsuba_c2_saludando.png"
+image yotsuba c2_radiante = "sprites/yotsuba_sprites/cap2/yotsuba_c2_radiante.png"
+
+
+image ichika c2_neutral   = "sprites/ichika_sprites/cap2/ichika_c2_neutral.png"
+image ichika c2_sonriendo = "sprites/ichika_sprites/cap2/ichika_c2_sonriendo.png"
+image ichika c2_sonrojada = "sprites/ichika_sprites/cap2/ichika_c2_sonrojada.png"
+image ichika c2_radiante  = "sprites/ichika_sprites/cap2/ichika_c2_radiante.png"
+image ichika c2_guino         = "sprites/ichika_sprites/cap2/ichika_c2_guino.png"
+
+
+image nino c2_neutral     = "sprites/nino_sprites/cap2/nino_c2_neutral.png"
+image nino c2_sonriendo   = "sprites/nino_sprites/cap2/nino_c2_sonriendo.png"
+image nino c2_sonrojada   = "sprites/nino_sprites/cap2/nino_c2_sonrojada.png"
+image nino c2_arreglandose    = "sprites/nino_sprites/cap2/nino_c2_arreglandose.png"
+image nino c2_radiante    = "sprites/nino_sprites/cap2/nino_c2_radiante.png"
+
+
+image miku c2_neutral     = "sprites/miku_sprites/cap2/miku_c2_neutral.png"
+image miku c2_sonriendo   = "sprites/miku_sprites/cap2/miku_c2_sonriendo.png"
+image miku c2_sonrojada   = "sprites/miku_sprites/cap2/miku_c2_sonrojada.png"
+image miku c2_escondida       = "sprites/miku_sprites/cap2/miku_c2_escondida.png"
+image miku c2_radiante    = "sprites/miku_sprites/cap2/miku_c2_radiante.png"
+
+
+image itsuki c2_neutral   = "sprites/itsuki_sprites/cap2/itsuki_c2_neutral.png"
+image itsuki c2_sonriendo = "sprites/itsuki_sprites/cap2/itsuki_c2_sonriendo.png"
+image itsuki c2_sonrojada = "sprites/itsuki_sprites/cap2/itsuki_c2_sonrojada.png"
+image itsuki c2_orgullosa     = "sprites/itsuki_sprites/cap2/itsuki_c2_orgullosa.png"
+image itsuki c2_radiante  = "sprites/itsuki_sprites/cap2/itsuki_c2_radiante.png"
+
+## Sprite nuevo de Raiha (mismo tamaño y línea de ojos que raiha_hablando).
+## Code puede moverlo a 00_definiciones.rpy junto a los otros tres.
+image raiha emocionada = "sprites/raiha_sprites/raiha_emocionada.png"
+
+
+################################################################################
 ##  6. TRANSFORMS
 ################################################################################
 

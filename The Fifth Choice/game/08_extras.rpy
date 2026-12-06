@@ -37,6 +37,7 @@ define GALERIA = [
         ("cg_ichika_mascara", _("La máscara")),
         ("cg_ichika_fracaso", _("No puedo más")),
         ("cg_ichika_examen", _("Las cuentas sí salieron")),
+        ("cg_ichika_acuario", _("El delfín de la izquierda")),
     ]),
     ("nino", _("Nino"), "nino", [
         ("cg_nino_pasillo", _("Ni una semana")),
@@ -55,6 +56,7 @@ define GALERIA = [
         ("cg_miku_sorpresa", _("Sorpresa")),
         ("cg_miku_fracaso", _("Quiero usar mis audífonos")),
         ("cg_miku_examen", _("Mi propia historia")),
+        ("cg_miku_acuario", _("El celacanto")),
     ]),
     ("yotsuba", _("Yotsuba"), "yotsuba", [
         ("cg_yotsuba_corriendo", _("Bienvenido")),
@@ -63,6 +65,7 @@ define GALERIA = [
         ("cg_yotsuba_cronometro", _("Una vuelta más")),
         ("cg_yotsuba_fracaso", _("Solo me preocupan las demás")),
         ("cg_yotsuba_examen", _("Esta vez no me rendí")),
+        ("cg_yotsuba_acuario", _("Cuarenta y tres minutos")),
     ]),
     ("itsuki", _("Itsuki"), "itsuki", [
         ("cg_itsuki_discusion", _("¿Otra vez tú?")),

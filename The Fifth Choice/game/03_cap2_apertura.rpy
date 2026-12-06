@@ -78,67 +78,25 @@ define miku_c2 = HablanteMikuC2(kind=miku)
 ##  Ilustraciones de momentos concretos de estas escenas.
 ################################################################################
 
-## SON BORRADORES; DESPUÉS LOS REEMPLAZAMOS CUANDO TENGAMOS LOS DEFINITIVOS
-
-##image cg_itsuki_apertura     = "cg/cap1_apertura/itsuki_apertura.webp"
-
-##image cg_cinco_sentadas      = "cg/cap1_apertura/cinco_sentadas.webp"
-
-##image cg_libreta             = "cg/cap1_apertura/libreta.webp"
-
 ## --- [NUEVO] Assets de A2-A6 (rutas propuestas; Code las confirma en C02) ---
 
 ## Fondo del acuario: vestíbulo con tanques. Sirve para toda la apertura;
 ## los tanques concretos de cada hermana van en su CG.
 image bg_acuario = "images/bg/cap2_apertura/acuario.webp"
 
-## CG individual de Yotsuba (sección de Yotsuba en la Galería): bajo el cartel
-## del tiburón ballena, saludando con los dos brazos. Plano POV, sin el MC.
+
 image cg_yotsuba_acuario = "cg/cap2_apertura/yotsuba_acuario.webp"
 
-## Sprites de calle de Yotsuba (A01). Misma etiqueta que en el Cap. 1, prefijo c2_.
-image yotsuba c2_neutral   = "sprites/yotsuba_sprites/cap2/yotsuba_c2_neutral.png"
-image yotsuba c2_sonriendo = "sprites/yotsuba_sprites/cap2/yotsuba_c2_sonriendo.png"
-image yotsuba c2_sonrojada = "sprites/yotsuba_sprites/cap2/yotsuba_c2_sonrojada.png"
-
-## CG individuales de las otras cuatro (cada uno en la sección de su hermana).
-## Planos POV, sin el MC.
-## Ichika: última grada del anfiteatro de los delfines, codos en las rodillas.
 image cg_ichika_acuario = "cg/cap2_apertura/ichika_acuario.webp"
+
 ## Nino: sala oscura de las medusas, luz azul en la cara, mirándose en el cristal.
 image cg_nino_acuario   = "cg/cap2_apertura/nino_acuario.webp"
-## Miku: ante el tanque del celacanto, leyendo el panel, audífonos al cuello.
+
 image cg_miku_acuario   = "cg/cap2_apertura/miku_acuario.webp"
+
 ## Itsuki: cafetería con pared de cristal al tanque de los atunes, bandeja delante.
 image cg_itsuki_acuario = "cg/cap2_apertura/itsuki_acuario.webp"
 
-## Sprites de calle de las otras cuatro (A02-A05).
-image ichika c2_neutral   = "sprites/ichika_sprites/cap2/ichika_c2_neutral.png"
-image ichika c2_sonriendo = "sprites/ichika_sprites/cap2/ichika_c2_sonriendo.png"
-image ichika c2_sonrojada = "sprites/ichika_sprites/cap2/ichika_c2_sonrojada.png"
-image nino c2_neutral     = "sprites/nino_sprites/cap2/nino_c2_neutral.png"
-image nino c2_sonriendo   = "sprites/nino_sprites/cap2/nino_c2_sonriendo.png"
-image nino c2_sonrojada   = "sprites/nino_sprites/cap2/nino_c2_sonrojada.png"
-image miku c2_neutral     = "sprites/miku_sprites/cap2/miku_c2_neutral.png"
-image miku c2_sonriendo   = "sprites/miku_sprites/cap2/miku_c2_sonriendo.png"
-image miku c2_sonrojada   = "sprites/miku_sprites/cap2/miku_c2_sonrojada.png"
-image itsuki c2_neutral   = "sprites/itsuki_sprites/cap2/itsuki_c2_neutral.png"
-image itsuki c2_sonriendo = "sprites/itsuki_sprites/cap2/itsuki_c2_sonriendo.png"
-image itsuki c2_sonrojada = "sprites/itsuki_sprites/cap2/itsuki_c2_sonrojada.png"
-image ichika c2_guino         = "sprites/ichika_sprites/cap2/ichika_c2_guino.png"
-image nino c2_arreglandose    = "sprites/nino_sprites/cap2/nino_c2_arreglandose.png"
-image miku c2_escondida       = "sprites/miku_sprites/cap2/miku_c2_escondida.png"
-image yotsuba c2_saludando    = "sprites/yotsuba_sprites/cap2/yotsuba_c2_saludando.png"
-image itsuki c2_orgullosa     = "sprites/itsuki_sprites/cap2/itsuki_c2_orgullosa.png"
-image ichika c2_radiante  = "sprites/ichika_sprites/cap2/ichika_c2_radiante.png"
-image nino c2_radiante    = "sprites/nino_sprites/cap2/nino_c2_radiante.png"
-image miku c2_radiante    = "sprites/miku_sprites/cap2/miku_c2_radiante.png"
-image yotsuba c2_radiante = "sprites/yotsuba_sprites/cap2/yotsuba_c2_radiante.png"
-image itsuki c2_radiante  = "sprites/itsuki_sprites/cap2/itsuki_c2_radiante.png"
-
-## Sprite nuevo de Raiha (mismo tamaño y línea de ojos que raiha_hablando).
-## Code puede moverlo a 00_definiciones.rpy junto a los otros tres.
-image raiha emocionada = "sprites/raiha_sprites/raiha_emocionada.png"
 
 ## CG de Raiha ante el tanque grande (sección «Capítulo 2» de la Galería).
 ## Solo LoRA de Raiha: de espaldas o de perfil, manos en el cristal, el tiburón

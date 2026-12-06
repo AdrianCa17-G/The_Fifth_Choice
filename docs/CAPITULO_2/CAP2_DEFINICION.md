@@ -536,7 +536,7 @@ Son color, no tramas (§7.5).
   |---|---|---|---|
   | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
   | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
-  | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto, rebeca celeste hasta la rodilla, falda azul marino, medias oscuras | Audífonos al cuello | `c2_escondida` |
+  | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto y holgado, rebeca celeste hasta la rodilla y de silueta estrecha, falda azul marino por encima de la rodilla, medias oscuras | Audífonos al cuello; los dos ojos a la vista | `c2_escondida` |
   | Yotsuba | «Overol verde»: overol corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
   | Itsuki | «Cerezas»: blusa crema de volante, falda larga roja con cerezas | Horquillas de estrella y ahoge | `c2_orgullosa` |
 
@@ -644,6 +644,8 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Apertura: `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` (sección «Capítulo 2») | 3 |
 | Cumpleaños: la mesa (grupo) | 1 |
 | Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo`, `tutor`) | 3 |
+| Víspera (Raiha y los regalos) y reencuentro de Maruo e Isanari (A20) | 2 |
+| **Total del Cap. 2** | **45** |
 
 CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y

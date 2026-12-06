@@ -208,7 +208,7 @@ Los ID son los de la tabla de seguimiento (§10). Los lunes sin marca son de des
 
 ### S1 · mar 1 – dom 6 dic · arranque ✅ (cerrada con un día de adelanto)
 
-Hecho: P00, D01, C01, G01, A00, G02, C02, X01, V01, A01, A02, D02, R01, U01.
+Hecho: P00, D01, C01, G01, A00, G02, C02, X01, V01, A01, A02, D02, R01, U01, A18a.
 El sábado 5 se adelantó el **borrador corregido de G03** (cita de Ichika), que era del lunes, y **U01** (base del álbum), que era del domingo 6.
 
 | Día | Tarea | Herramienta | Modelo · esfuerzo | Sesiones |
@@ -423,8 +423,8 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ✅ | Cinco sprites c2, 760×930; halo con `--solo-halo` + `--tenir-borde` |
 | D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | |
 | G03 | Cita de Ichika | F2 | G01 | S1–S2 | 🟨 | Borrador corregido el sáb 5 (adelanto); pulido el lun 7 |
-| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | ⬜ | **Nuevo en la v1.3.** a: Yotsuba, Ichika, Miku (dom 6) · b: Nino, Itsuki (lun 7). Estrenan la ropa de calle |
-| D04 | **Corregir la tabla de assets de CAP2_DEFINICION §11** | F0 | — | S1 | ⬜ | **Nuevo en la v1.3.** CG 36 → 45 |
+| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | 🟨 | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · b: Nino, Itsuki (lun 7). Estrenan la ropa de calle |
+| D04 | **Corregir la tabla de assets de CAP2_DEFINICION §11** | F0 | — | S1 | ✅ | **Nuevo en la v1.3.** CG 36 → 45 |
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ⬜ | |
 | G04 | Cita de Miku | F2 | G01 | S2 | ⬜ | |

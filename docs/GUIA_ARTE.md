@@ -14,19 +14,38 @@ que no caducan.
 - **Modelo base por defecto: Tsubaki.2.**
 - El LoRA debe coincidir con el modelo base o no hace nada y gasta créditos en
   silencio. Es el fallo más caro de la plataforma.
-- **El campo negativo depende del modelo base, no de la cuenta.** Con Tsubaki.2
-  no aparece, y de ahí venía la idea de que la cuenta gratuita no lo tenía. Con
-  Haruka v2 sí existe, y además **viene relleno con un negativo por defecto** que
-  conviene revisar: trae `simple background` y `transparent background`, que
-  pelean contra el fondo blanco liso que se pide para los sprites, y `cropped`,
-  que pelea contra el encuadre de cuerpo entero. De ahí salían los marcos
-  decorativos y los textos japoneses de la nada.
-- **Cuando hay campo negativo, úsalo para lo que el positivo no puede:**
+- **Tsubaki.2 se cobra por nivel de calidad, y el campo negativo viene con el
+  nivel.** No depende del modelo base, como se creyó hasta el 06/12/2026; la idea
+  de que «la cuenta gratuita no tiene negativo» venía de los niveles bajos.
+
+  | Nivel | Coste | Qué da |
+  |---|---|---|
+  | Lite | 3.200 | Base. **Solo campo de prompt positivo.** Para tandas de prueba |
+  | Standard | +1.000 → 4.200 | Más calidad y velocidad. Sigue sin campo negativo |
+  | **Pro** | **+4.600 → 7.800** | **Añade el campo negativo** y sube detalle y refinado |
+  | Ultra | +4.800 → 8.000 | Máximo detalle |
+
+- **Qué nivel para qué:** tandas de prueba y descartes en **Lite**. **Sprites en
+  Standard**: fondo blanco liso y figura plana, y lo que los rompe se arregla
+  repitiendo el render. **CG en Pro**: ahí el negativo sí trabaja, porque hay
+  fondo, luz y un primer plano que el positivo no puede acotar. Excepción: si en
+  un set de sprites aparece **un elemento inventado** que el positivo no puede
+  quitar (a Miku le salió un corazón malva en el pecho en dos tandas seguidas),
+  sale más barato subir ese set a Pro que tirar tandas de Standard.
+- **Con campo negativo, úsalo para lo que el positivo no puede:** elementos
+  inventados (estampados, una segunda prenda, una segunda figura), la deriva al
+  uniforme del Cap. 1, el pecho marcado bajo una prenda holgada, la cara del
+  protagonista y el viraje de color de la escena. Base siempre útil:
   `handcuffs, chains, jewelry, frame, border, multiple views, 2girls, dark skin`.
-- **Sin campo negativo, todo va en positivo y describiendo el resultado
-  visible**, nunca lo que se quiere evitar.
-- Tsubaki.2 no tiene ajustes avanzados salvo la semilla. No hay pasos ni CFG que
-  tocar, así que el prompt es la única palanca.
+- **Sin campo negativo (Lite y Standard), todo va en positivo y describiendo el
+  resultado visible**, nunca lo que se quiere evitar.
+- **Si el campo viene relleno, borra `simple background`, `transparent background`
+  y `cropped`.** En sprites los dos primeros pelean con el fondo blanco liso y el
+  tercero con el cuerpo entero; de ahí salían los marcos decorativos y los textos
+  japoneses de la nada. En un CG hay que borrarlos igual, y por el motivo
+  contrario: ahí sí queremos fondo descrito y primer plano cortado por el borde.
+- Tsubaki.2 no tiene pasos ni CFG que tocar. Las palancas son **el prompt, la
+  semilla y el nivel**.
 
 ### Compatibilidad de LoRA y modelo base
 
@@ -77,6 +96,12 @@ encuadrarlo de espaldas, desenfocado y cortado por el borde.
   emparejar, y el de personaje ya trae su propio estilo dentro.
 - **0.3 es el techo del LoRA de serie.** Por encima aparece un artefacto
   constante: una banda blanca sobre el fleco. Si reaparece a 0.3, bajar a 0.2.
+  **Cuidado con confundirlo con el brillo canónico.** Las hermanas llevan una
+  hilera de rayas crema cruzando el flequillo que **no** es ese artefacto: es el
+  brillo que trae su LoRA de personaje y la firma visual de §7. Se comprueba en
+  un segundo mirando un sprite, que se genera **sin** LoRA de serie: si la banda
+  también está ahí, es canon y no se toca ni se mete en el negativo. Comprobado
+  con Ichika el 06/12/2026.
 - **Sí se apilan LoRAs** (serie + personaje) para figuras individuales. Lo que
   no se puede es aplicarlos **por región**: en un CG de grupo contaminan a las
   cinco, así que en grupo se va solo con el de serie y se describe a cada
@@ -134,7 +159,7 @@ pero solo aparece en CG, chibis, menú y polaroids.
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
-| Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto. | Jersey fino de canalé gris perla de cuello alto; rebeca larga celeste #5DADE2 hasta la rodilla, abierta, mangas hasta media mano; falda plisada azul marino; medias oscuras. | Mocasines azul marino |
+| Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey fino de canalé gris perla de cuello alto, **holgado** (es la capa que no se ciñe); rebeca celeste #5DADE2 hasta la rodilla, abierta, **de silueta estrecha, sin vuelo ni hombro caído**, mangas hasta media mano; falda plisada azul marino **por encima de la rodilla**, que tiene que dejar ver las medias; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (plan B: lunares blancos); cinturón ancho rojo oscuro. | Calcetines blancos cortos y mocasines marrones |
 
@@ -147,7 +172,9 @@ caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder full
 covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
 skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
-fundidos. Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
+fundidos, rebeca y falda que se alargan hasta media pantorrilla, jersey que vira a
+malva y se parte en dos a la altura del pecho (y que con `separate layer` en el
+prompt llega a inventarse un corazón). Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
 magenta, dos ahoges.
 
@@ -480,6 +507,21 @@ Todos los CG comparten este lenguaje. Cualquier CG nuevo debe cumplirlo:
 
 - **Plano cerrado y cámara con ángulo.** Nada de plano medio centrado y frontal:
   picado, contrapicado o dutch angle, con la figura ocupando casi todo el alto.
+  **Pero el ángulo no se pide, se acota.** `slight dutch angle` y `low angle from
+  slightly below` producen un picado de 30-40° y la figura se lee tumbada (A18a,
+  dos tandas perdidas). Se fuerza lo contrario en positivo —`camera at eye level`,
+  `her body upright and vertical in the frame`, `horizon line roughly
+  horizontal`— y el ángulo se consigue con la **posición** de la cámara, no con su
+  inclinación. Al matarlo, el modelo se va al extremo opuesto y la centra: hay que
+  compensar con `off center toward the right half of the frame` y un giro leve del
+  cuerpo. La escala también hay que forzarla con tres tokens: `figure filling the
+  full height of the frame`, `her head near the top edge`, `her shoes near the
+  bottom edge`.
+  Y cuidado con los sustantivos de arquitectura: `entrance hall` le hace construir
+  unas puertas de ascensor con jambas doradas a los lados. Si hace falta una
+  puerta de verdad, se nombra como `open doorway with a warm lit corridor beyond`.
+  Prompts completos de los CG del acuario, con sus negativos y su «qué vigilar»:
+  `docs/CAPITULO_2/FICHAS_VESTUARIO_CAP2.md` §2bis.
 - **El fondo se sugiere, no se describe entero.** Dos o tres elementos
   reconocibles (ladrillo, escalera, acuario, lámpara) y el resto recortado o
   desenfocado. Describir la sala completa produce una ilustración de catálogo de
