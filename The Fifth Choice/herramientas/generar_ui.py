@@ -886,18 +886,21 @@ def album_washi(motivo, rgb, semilla):
     fibra = fibra.filter(ImageFilter.GaussianBlur(1.2))
 
     # patrón: motivo, sakura, motivo... en una fila centrada
+    # la sakura es la flor del juego (pétalos con muesca), a 22 px: a menos se
+    # empasta en un teléfono pequeño, donde la pantalla se ve a ~0,6
     patron = Image.new("RGBA", (ancho * SS, alto * SS), (0, 0, 0, 0))
     d = ImageDraw.Draw(patron)
-    claro = mezclar(rgb, (255, 255, 255), 0.5) + (255,)
+    claro = mezclar(rgb, (255, 255, 255), 0.5)
+    sakura = colorear(flor(petalo(), 22 * SS), claro, 255)
     x = 22
     k = 0
     while x < ancho - 14:
         cy = alto / 2.0 + azar.uniform(-2, 2)
         if k % 2 == 0:
-            motivo(d, x * SS, cy * SS, 10 * SS, claro)
+            motivo(d, x * SS, cy * SS, 10 * SS, claro + (255,))
         else:
-            motivo_sakura(d, x * SS, cy * SS, 7 * SS, claro)
-        x = x + 28
+            patron.alpha_composite(sakura, (int((x - 11) * SS), int((cy - 11) * SS)))
+        x = x + 30
         k = k + 1
     patron = patron.resize((ancho, alto), Image.LANCZOS)
 
