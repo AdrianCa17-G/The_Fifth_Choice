@@ -680,7 +680,7 @@ versión del 04/12 sin este cambio, sustituir solo esos dos fragmentos por los d
   |---|---|---|---|
   | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
   | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
-  | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto, rebeca celeste hasta la rodilla, falda azul marino, medias oscuras | Audífonos al cuello | `c2_escondida` |
+  | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto y holgado, rebeca celeste hasta la rodilla y de silueta estrecha, falda azul marino por encima de la rodilla, medias oscuras | Audífonos al cuello; los dos ojos a la vista | `c2_escondida` |
   | Yotsuba | «Overol verde»: overol corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
   | Itsuki | «Cerezas»: blusa crema de volante, falda larga roja con cerezas | Horquillas de estrella y ahoge | `c2_orgullosa` |
 
