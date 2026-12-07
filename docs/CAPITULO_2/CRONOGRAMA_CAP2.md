@@ -426,7 +426,8 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | ✅ | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · Estrenan la ropa de calle. b hecho el lun 7 (Nino: B3 + edición en ChatGPT de ojos, manos y borde, más corrección a mano; Itsuki: render 1 sin retoque) |
 | D04 | **Corregir la tabla de assets de CAP2_DEFINICION §11** | F0 | — | S1 | ✅ | **Nuevo en la v1.3.** CG 36 → 45 |
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
-| U02 | Cortinillas | F1 | U01 | S2 | ⬜ | |
+| U02 | Cortinillas | F1 | U01 | S2 | ✅ | Hecho el lun 7: `with obturador` (0,68 s, cambio de lugar dentro de una cita o de la apertura) y `with pagina` (0,72 s, hub, minijuego y secciones) en `13b_cortinillas_album.rpy`; solo con `ui_estilo` «album» (si no, dissolve mudo). Sonidos derivados de `camara` y `hoja` (sin material nuevo ni créditos). Prueba: `jump cortinillas_album_prueba`; GUIA_UI §4. Se integran en C03/C04/C05 |
+| G02b | Menú de gesto de la cita de Yotsuba | F2 | G02 | S2 | ✅ | Pulido el lun 7; se integra en C03a el mar 8 |
 | G04 | Cita de Miku | F2 | G01 | S2 | ⬜ | |
 | G05 | Cita de Nino | F2 | G01 | S2 | ⬜ | |
 | G06 | Cita de Itsuki | F2 | G01 | S2 | ⬜ | |

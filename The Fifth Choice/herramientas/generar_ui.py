@@ -909,6 +909,64 @@ def album_washi(motivo, rgb, semilla):
     return img
 
 
+# Cortinillas del álbum (U02, 13b_cortinillas_album.rpy): solo el obturador lleva
+# PNG (la página es una rotación 3D de la escena). Las dos piezas van a media
+# resolución: Ren'Py las escala a 1920x1080 al usarlas.
+OBT_W, OBT_H = 960, 540
+OBT_LAMINAS = 6                   # hexágono: seis láminas, como un diafragma real
+OBT_GIRO = 0.55                   # radianes que giran las láminas del borde al centro
+OBT_FONDO = (43, 35, 32)          # interior de la cámara: marrón cálido casi negro
+
+
+def obt_radio(x, y):
+    """Radio «hexagonal» de un punto respecto al centro, con las láminas
+    giradas según la distancia (el diafragma se cierra girando)."""
+    dx = x - OBT_W / 2.0
+    dy = y - OBT_H / 2.0
+    r = math.hypot(dx, dy)
+    sector = 2 * math.pi / OBT_LAMINAS
+    giro = OBT_GIRO * r / math.hypot(OBT_W / 2.0, OBT_H / 2.0)
+    a = (math.atan2(dy, dx) - giro) % sector - sector / 2.0
+    return r * math.cos(a)
+
+
+def album_obturador_mascara():
+    """Máscara del ImageDissolve del obturador: blanco en el borde, negro en el
+    centro. Al cerrar se va primero lo blanco (el diafragma se cierra hacia el
+    centro); al abrir, con reverse, lo negro (se abre desde el centro)."""
+    maximo = 0.0
+    for x, y in ((0, 0), (OBT_W, 0), (0, OBT_H), (OBT_W, OBT_H)):
+        maximo = max(maximo, obt_radio(x, y))
+    valores = []
+    for y in range(OBT_H):
+        for x in range(OBT_W):
+            valores.append(int(min(255, 255 * obt_radio(x + 0.5, y + 0.5) / maximo)))
+    img = Image.new("L", (OBT_W, OBT_H))
+    img.putdata(valores)
+    return img
+
+
+def album_obturador_laminas():
+    """El obturador cerrado: fondo oscuro cálido con las seis juntas de las
+    láminas en espiral (siguen el mismo giro que la máscara)."""
+    img = Image.new("RGB", (OBT_W * SS, OBT_H * SS), OBT_FONDO)
+    d = ImageDraw.Draw(img)
+    junta = mezclar(OBT_FONDO, (255, 240, 225), 0.10)
+    cx = OBT_W * SS / 2.0
+    cy = OBT_H * SS / 2.0
+    rmax = math.hypot(cx, cy)
+    sector = 2 * math.pi / OBT_LAMINAS
+    for k in range(OBT_LAMINAS):
+        pts = []
+        for p in range(41):
+            r = rmax * p / 40.0
+            # la junta de dos láminas cae en el vértice del hexágono
+            a = k * sector + OBT_GIRO * r / rmax
+            pts.append((cx + math.cos(a) * r, cy + math.sin(a) * r))
+        d.line(pts, fill=junta, width=3 * SS)
+    return img.resize((OBT_W, OBT_H), Image.LANCZOS)
+
+
 def estilo_album():
     """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
     (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
@@ -916,6 +974,8 @@ def estilo_album():
     for k in range(5):
         nombre, motivo, semilla = HERMANAS[k]
         guardar(album_washi(motivo, COLORES_HERMANAS[k], semilla), "album/washi_" + nombre + ".png")
+    guardar(album_obturador_mascara(), "album/obturador_mascara.png")
+    guardar(album_obturador_laminas(), "album/obturador_laminas.png")
 
 
 ESTILOS = {"cap1": estilo_cap1, "album": estilo_album}

@@ -612,9 +612,9 @@ orgullosa». Muestra el segundo después del reflejo: se gira hacia él, pillada
 mano en el pelo y la otra en la cadera («...No me estaba mirando»).
 
 **Keeper:** B3 (semilla: la apunta Adrian). Retoque: **una edición en ChatGPT** con
-`nino_molesta` de referencia para los ojos (se quitó además la mano de él, que salía
-deforme). El CG final es la imagen que devolvió ChatGPT (1672×941), con la mancha del
-ojo corregida a mano por Adrian.
+`nino_molesta` de referencia solo para los ojos; de ella se pegaron con máscara de borde
+suave los ojos, las dos manos y el tramo derecho de la barandilla sobre el render de
+PixAI. Después, Adrian corrigió a mano la mancha del ojo.
 
 Positivo:
 ```

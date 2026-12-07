@@ -435,8 +435,47 @@ def cinta():
     print("  ", os.path.relpath(ruta, GAME))
 
 
+# ------------------------------------------------- cortinillas del álbum ---
+# No son síntesis: se derivan de efectos que ya están en el juego (como el portazo
+# salió de puerta_cierra). Los tiempos casan con 13b_cortinillas_album.rpy:
+#   obturador.mp3: «clic» a 0,01 s y «clac» a 0,24 s (cuando el diafragma acaba de
+#                  cerrar, OBT_CIERRE). Sale de camara.mp3 (Freesound, CC0).
+#   pagina.mp3:    el golpe de la hoja al caer a ~0,59 s (la página acaba de girar,
+#                  PAGINA_GIRO). Sale de hoja.mp3 (効果音ラボ, ページをめくる1).
+ALBUM_SFX = [
+    # (origen, destino, inicio s, duración s, fundido de salida s, paso alto Hz)
+    ("camara.mp3", "obturador", 0.09, 0.42, 0.12, 250),
+    ("hoja.mp3", "pagina", 0.10, 0.77, 0.14, 120),
+]
+ALBUM_PICO_DB = -1.0   # efectos cortos: se iguala el pico, no los LUFS (GUIA_AUDIO §5)
+
+
+def derivar_album(ffmpeg):
+    carpeta = os.path.join(GAME, "audio", "sfx")
+    for origen, destino, inicio, dur, fundido, paso_alto in ALBUM_SFX:
+        entrada = os.path.join(carpeta, origen)
+        filtro = "highpass=f={},afade=t=out:st={:.3f}:d={:.3f}".format(paso_alto, dur - fundido, fundido)
+        corte = ["-ss", str(inicio), "-t", str(dur), "-i", entrada]
+        medida = subprocess.run([ffmpeg, "-hide_banner"] + corte + ["-af", filtro + ",volumedetect", "-f", "null", "-"],
+                                capture_output=True, text=True, check=True).stderr
+        pico = float(medida.split("max_volume:")[1].split("dB")[0])
+        filtro = filtro + ",volume={:.2f}dB".format(ALBUM_PICO_DB - pico)
+        salida = os.path.join(carpeta, destino + ".mp3")
+        subprocess.run([ffmpeg, "-v", "error", "-y"] + corte + ["-af", filtro, "-c:a", "libmp3lame", "-b:a", "192k", salida],
+                       check=True)
+        print("  ", os.path.relpath(salida, GAME), "(pico {:+.1f} dB)".format(ALBUM_PICO_DB - pico))
+
+
 if __name__ == "__main__":
     ffmpeg = shutil.which("ffmpeg")
+    ## «python generar_cortinillas.py album»: solo el obturador y la página del
+    ## Cap. 2 (no reescribe nada del Cap. 1).
+    if "album" in sys.argv[1:]:
+        if ffmpeg is None:
+            sys.exit("ffmpeg no esta en el PATH.")
+        print("Album:")
+        derivar_album(ffmpeg)
+        sys.exit(0)
     ## «python generar_cortinillas.py mj»: solo los dos efectos de minijuego
     ## (así no se reescriben los .ogg de las cortinillas).
     if "mj" in sys.argv[1:]:
