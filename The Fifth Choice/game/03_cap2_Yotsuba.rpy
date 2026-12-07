@@ -2,7 +2,7 @@
 ##  03_cap2_Yotsuba.rpy — Cita de Yotsuba · «Un día sin cuenta» (G02)
 ##
 ##  MOV. 1 · Llegada
-##  MOV. 2 · La cita
+##  MOV. 2 · La cita (las pilladas y la montaña rusa) + menú de gesto
 ##  MOV. 3 · La Grieta (el mensaje del club)
 ##  MOV. 4 · La Decisión (decision_peso, 3 ramas)
 ##  MOV. 5 · Lo que queda de la tarde
@@ -11,8 +11,9 @@
 ##  Se llama desde cap2_hub (03_cap2_hubs.rpy) y vuelve con return.
 ##  Lee:     rama_de("yotsuba"), yotsuba_visitada_cap1, e6_domingo, e6_domingo_hermana,
 ##           yotsuba_beat_cap2 (si el beat ya pasó, una pillada más en el Mov. 2)
-##  Escribe: yotsuba_rama_cap2, yotsuba_visitada_cap2, desaires_cap2 (Mov. 4) y los
-##           puntos con sumar_punto (cálida 3, tibia 1, fría 0).
+##  Escribe: yotsuba_rama_cap2, yotsuba_visitada_cap2, desaires_cap2 (Mov. 4),
+##           gesto_cap2["yotsuba"] (Mov. 2) y los puntos con sumar_punto
+##           (cálida 3, tibia 1, fría 0). El menú de gesto no suma puntos.
 ##  Guion:   docs/CAPITULO_2/CAP2_DEFINICION.md §5.
 ##
 ##  Términos del texto: «parque de diversiones», «rueda de la fortuna», «overol»,
@@ -218,6 +219,9 @@ label cap2_yotsuba_m2:
     ##  (escalones, fila, subida de la montaña rusa) y lo dice en voz alta.
     ##  Después de la montaña rusa, ella lo cuida a él. La cuarta pillada la corta
     ##  el mensaje del club (Mov. 3).
+    ##  Menú de gesto (sin puntos): mientras ella moja un pañuelo en la fuente, él
+    ##  hace algo pequeño. gesto_cap2["yotsuba"] = "aire" / "boleto" / "reloj".
+    ##  Eco en el cumpleaños (G12). Las tres opciones vuelven a la misma línea.
     ############################################################################
 
     scene bg_parque_diversiones
@@ -382,6 +386,141 @@ label cap2_yotsuba_m2:
         yotsuba "¡Eso es organizar! Esa no te la acepto."
 
         mc_pensamiento "Se la dejé pasar. Igual iba ganando yo."
+
+    ## --- Menú de gesto (sin puntos). Eco en el cumpleaños, G12 -----------------
+    show yotsuba c2_sonriendo at pj_habla(0.5)
+    with disolucion_lenta
+
+    yotsuba "¡Espérame aquí! Voy a mojar un pañuelo en la fuente."
+
+    yotsuba "¡Los pañuelos del sorteo! Ya sabía yo que iban a servir para algo."
+
+    show yotsuba c2_sonriendo at pj_calla(0.5)
+    with disolucion_lenta
+
+    narrador "Dejó el mapa en la banca y se fue corriendo. Hasta para buscar agua corría."
+
+    hide yotsuba
+    with dissolve
+
+    menu:
+
+        mc_pensamiento "Le devolveré el favor."
+
+        "Abanicarla con el mapa en cuanto regrese.":
+
+            $ gesto_cap2["yotsuba"] = "aire"
+
+            narrador "Me dejé caer en el suelo y tomé el mapa." 
+            
+            narrador "Ya estaba hecho un acordeón de tanto usarlo, pero serviría para devolverle el favor."
+
+            narrador "Volvió corriendo, con el pañuelo mojado y casi sin aliento."
+
+            show yotsuba c2_sonriendo at pj_habla(0.5)
+            with dissolve
+
+            yotsuba "¡Ya está! Póntelo en la frente y no te muevas."
+
+            narrador "Me lo puse. Y empecé a echarle aire a ella."
+
+            show yotsuba c2_sonrojada at pj_habla(0.5)
+            with disolucion_lenta
+
+            yotsuba "¡Oye! ¡El mareado eres tú, no yo!"
+
+            mc "Viniste corriendo. Te ves cansada. Ahora te toca a ti."
+
+            yotsuba "¡Yo siempre voy corriendo a todos lados!" 
+            
+            yotsuba "Si me echaras aire cada vez, te pasarías todo el día así."
+
+            narrador "Igual se sentó a mi lado y cerró los ojos."
+
+            yotsuba "...Un poquito más fuerte. Así no me llega ni al flequillo."
+
+            mc "Hace cinco minutos el que estaba acostado era yo."
+
+            show yotsuba c2_sonriendo at pj_habla(0.5)
+            with disolucion_lenta
+
+            yotsuba "¡Y mírate ahora! Eso es lo bueno de hacer turnos: nadie se queda debiendo nada."
+
+        "Apuntar en el boleto las veces que la pillé.":
+
+            $ gesto_cap2["yotsuba"] = "boleto"
+
+            narrador "Saqué un lápiz y, por detrás del boleto, le hice tres rayitas."
+
+            narrador "Volvió corriendo, con el pañuelo mojado en la mano."
+
+            show yotsuba c2_sonriendo at pj_habla(0.5)
+            with dissolve
+
+            yotsuba "¡Ya está! Póntelo en la frente y... ¿qué estás escribiendo?"
+
+            mc "Las veces que te pillé. Para que después no me las discutas."
+
+            show yotsuba c2_sonrojada at pj_habla(0.5)
+            with disolucion_lenta
+
+            yotsuba "¡Eso es trampa! ¡Ahora el que está contando eres tú!"
+
+            mc "Yo cuento lo tuyo. No es lo mismo."
+
+            yotsuba "¡Es exactamente lo mismo!"
+
+            mc_pensamiento "Me había devuelto mi propia frase. Y con la misma cara que puse yo."
+
+            narrador "Me quitó el boleto y miró las rayitas de cerca."
+
+            yotsuba "Escalones, fila, subida... ¡Ay, no! Son tres de verdad."
+
+            narrador "Me lo devolvió."
+
+            show yotsuba c2_sonriendo at pj_habla(0.5)
+            with disolucion_lenta
+
+            yotsuba "Bueno, está bien. Pero la próxima me la avisas antes de dibujarla."
+
+            yotsuba "¡Y guárdalo! Ese boleto me costó tres intentos y dos paquetes de pañuelos."
+
+        "Quitarme el reloj y guardarlo en el bolsillo.":
+
+            $ gesto_cap2["yotsuba"] = "reloj"
+
+            narrador "Me quité el reloj y lo guardé en el bolsillo del pantalón."
+
+            narrador "Volvió corriendo, con el pañuelo mojado en la mano."
+
+            show yotsuba c2_sonriendo at pj_habla(0.5)
+            with dissolve
+
+            yotsuba "¡Ya está! Póntelo en la frente. ¿Cuánto tardé? ¿Menos de un minuto?"
+
+            narrador "Me miró la muñeca para saberlo. No había nada que mirar."
+
+            show yotsuba c2_neutral at pj_habla(0.5)
+            with disolucion_lenta
+
+            yotsuba "¿Y tu reloj? ¿Se te cayó? ¿Se te rompió en la montaña rusa?"
+
+            mc "En el bolsillo. Tú ya llevas la hora por los dos."
+
+            yotsuba "¿Y si se nos hace tarde?"
+
+            mc "Me avisas tú. Siempre sabes qué hora es."
+
+            show yotsuba c2_sonrojada at pj_habla(0.5)
+            with disolucion_lenta
+
+            yotsuba "...Siempre me dicen que deje de contar. Nadie me había dicho «avísame»."
+
+            yotsuba "¡Pues te aviso! ...Pero solo si de verdad se hace tarde."
+
+            narrador "Se quedó mirándome la muñeca vacía un segundo de más."
+
+    narrador "Con el pañuelo frío en la frente, el parque por fin dejó de dar vueltas."
 
     show yotsuba c2_saludando at pj_habla(0.5)
     with disolucion_lenta

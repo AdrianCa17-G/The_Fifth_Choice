@@ -150,7 +150,7 @@ label cap2_cita_ichika:
         show ichika c2_neutral at pj_habla(0.5)
         with disolucion_lenta
 
-        ichika "¿Y tú por qué viniste? Hace semanas que no me das clase."
+        ichika "Te escribí por si acaso. No pensé que fueras a venir."
 
         mc "Tenía la tarde libre."
 
@@ -216,7 +216,7 @@ label cap2_cita_ichika:
 
         narrador "Lo dijo con la sonrisa puesta y los ojos en el guion."
 
-        mc_pensamiento "Me contestó una pregunta que yo no recordaba haber contestado."
+        mc_pensamiento "Se contestó sola una pregunta que yo nunca le contesté."
 
     show ichika c2_sonriendo at pj_habla(0.5)
     with disolucion_lenta
@@ -298,13 +298,13 @@ label cap2_ichika_m2:
     show ichika c2_neutral at pj_habla(0.5)
     with disolucion_lenta
 
-    ichika "Mejor. Pero lo dijiste como quien lee un problema de matemáticas."
+    ichika "Mejor. Pero lo dijiste igual que si leyeras un problema de matemáticas."
 
     mc "Es una pregunta. Las preguntas se preguntan."
 
     ichika "No esa. Esa se dice cuando ya sabes la respuesta y te da miedo oírla."
 
-    mc_pensamiento "Esa materia no es la suya. Y lo explicó mejor que cualquier libro."
+    mc_pensamiento "El tutor era yo. Y lo explicó mejor que cualquier libro."
 
     scene cg_ichika_escena
     with dissolve
@@ -325,7 +325,7 @@ label cap2_ichika_m2:
 
     narrador "Y se rió. No de mí: con la risa que no ensaya."
 
-    mc_pensamiento "Esa se le escapa. Llevo seis semanas aprendiendo a distinguirla."
+    mc_pensamiento "Esa se le escapa. Ya sé distinguirla de la otra."
 
     narrador "Entre toma y toma se sentaba en la orilla del escenario a beber agua."
 
@@ -467,7 +467,7 @@ label cap2_ichika_m3:
     ##  La escena del final de la obra. Llega a la línea romántica —la escribió el
     ##  chico de tercero que firma el texto— y se queda en blanco a mitad. No es
     ##  que se le olvide: es que no sabe si lo que acaba de sentir era del papel o
-    ##  era suyo desde antes. La mitad que falta, «Pero déjame la luz», se oye en el
+    ##  era suyo desde antes. La mitad que falta, «Pero déjame la luz prendida», se oye en el
     ##  Mov. 4, pero en boca de ella quejándose del autor, no dicha en la escena.
     ##  Música: silencio en cuanto empieza la escena (CAP2_DEFINICION §10).
     ##  Fondo: desde aquí, solo el foco. Si el gesto fue «luz», ya estaba así.
@@ -489,7 +489,7 @@ label cap2_ichika_m3:
 
     ichika "Aquí tú llegas tarde y yo estoy haciendo la maleta. Me voy al amanecer."
 
-    ichika "Tú no puedes venir conmigo; eres quien se queda a cuidar el faro."
+    ichika "Tú no puedes venir conmigo. Tú eres el que se queda cuidando el faro."
 
     mc "¿Y qué pasa después?"
 
@@ -534,7 +534,7 @@ label cap2_ichika_m3:
 
     ichika "No sé si es cosa del personaje... o si ya lo sentía desde antes."
 
-    mc_pensamiento "Lleva seis semanas esquivando cada pregunta con una broma."
+    mc_pensamiento "Siempre esquiva las preguntas con una broma."
 
     mc_pensamiento "Y justo hoy la desarma una línea que ni siquiera escribió ella."
 
@@ -544,7 +544,7 @@ label cap2_ichika_m3:
     show ichika c2_neutral at pj_calla(0.5)
     with dissolve
 
-    narrador "Se quedó quieta, esperando. Pero no esperaba el pie de la escena."
+    narrador "Se quedó quieta, esperando. Pero no esperaba la siguiente línea."
 
     mc_pensamiento "Me esperaba a mí. Y yo tenía el guion abierto en la mano."
 
@@ -598,7 +598,7 @@ label cap2_ichika_m4:
 
     ichika "Dime algo. Lo que sea, me da igual qué."
 
-    mc_pensamiento "Me pidió algo. Es lo primero que me pide desde que la conozco."
+    mc_pensamiento "Me lo pidió sin una broma delante. Eso no lo había hecho nunca."
 
     scene bg_salon_actos_una_luz
     with dissolve
@@ -606,21 +606,21 @@ label cap2_ichika_m4:
     show ichika c2_neutral at pj_calla(0.5)
     with dissolve
 
-    narrador "Se quedó quieta bajo el foco, sin terminar de mostrar lo que sentía."
+    narrador "Se quedó quieta bajo el foco. No volvió a abrir el guion."
 
     $ decision_peso("ichika", _("¿Qué le dirás a Ichika?"), _("Se quedó a mitad de una frase de amor que no escribió ella."))
 
     menu:
 
-        mc_pensamiento "Está esperando. Y por una vez no está esperando un chiste."
+        mc_pensamiento "Tengo el guion abierto en la mano. Y ella sigue dentro del foco."
 
-        "Decir mi línea otra vez y quedarme callado.":
+        "Repetirle mi línea y esperar su respuesta.":
             jump cap2_ichika_m4a
 
-        "Bromear con que mi línea tampoco me la creo.":
+        "Bromear con que yo tampoco me creo mi línea.":
             jump cap2_ichika_m4b
 
-        "Decirle que al final es un guion y que lo diga tal cual.":
+        "Recordarle que es un guion y que lo diga tal cual.":
             jump cap2_ichika_m4c
 
 
@@ -645,7 +645,7 @@ label cap2_ichika_m4a:
     show ichika c2_neutral at pj_habla(0.5)
     with disolucion_lenta
 
-    ichika "...No es tu turno. Yo todavía no he dicho nada."
+    ichika "...No es tu turno. Yo todavía no dije nada."
 
     mc "Por eso espero."
 
@@ -657,9 +657,9 @@ label cap2_ichika_m4a:
 
     ichika "No lo digo por eso."
 
-    narrador "Bajó la voz y empezó la frase otra vez, sin levantarla en ningún momento."
+    narrador "Empezó la frase otra vez, en voz baja, y no la subió en ningún momento."
 
-    mc_pensamiento "La dijo mal. Sin exclamación, sin pausa de actriz, sin nada encima."
+    mc_pensamiento "La dijo mal. Sin exclamación y sin pausa de actriz."
 
     mc_pensamiento "Fue lo primero que le oí decir sin ensayarlo antes."
 
@@ -686,7 +686,7 @@ label cap2_ichika_m4b:
 
     ichika "¡Eso ya lo sabía!"
 
-    mc "Lo digo en serio. ¿Quién deja una luz encendida toda la noche por alguien?"
+    mc "Lo digo en serio. ¿Quién deja una luz prendida toda la noche por alguien?"
 
     ichika "¡El del faro! ¡Es literalmente su trabajo!"
 
@@ -787,7 +787,7 @@ label cap2_ichika_m5:
 
         narrador "Levantó la cara. No había mirado el guion ni una vez."
 
-        show ichika c2_neutral at pj(0.5)
+        show ichika c2_neutral at pj_habla(0.5)
         with disolucion_lenta
 
         ichika "«Por eso me puedo ir.»"
@@ -957,6 +957,8 @@ label cap2_ichika_m6:
 
         mc_pensamiento "Y la frase no era del guion. Las dos veces que la dijo bien, no lo era."
 
+        mc_pensamiento "La luz la iba a dejar prendida igual. Como en la obra. Pero no por la obra."
+
         scene bg_salon_actos_una_luz
         with dissolve
 
@@ -1029,7 +1031,7 @@ label cap2_ichika_m6:
 
         mc_pensamiento "Iba a decirme algo y se le pasó. O la dejé pasar yo."
 
-        mc_pensamiento "«Si te acuerdas.» Como si hiciera falta acordarse de ella."
+        mc_pensamiento "«Si te acuerdas.» Lo dijo como si no esperara que me acordara."
 
     else:
 
@@ -1045,7 +1047,7 @@ label cap2_ichika_m6:
 
         mc "Para eso vine."
 
-        narrador "Lo dijo con la sonrisa de siempre. Y me estrechó la mano."
+        narrador "Sonrió como siempre. Y me estrechó la mano."
 
         mc_pensamiento "La mano. A mí."
 
