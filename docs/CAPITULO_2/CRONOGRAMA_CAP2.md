@@ -423,7 +423,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ✅ | Cinco sprites c2, 760×930; halo con `--solo-halo` + `--tenir-borde` |
 | D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | |
 | G03 | Cita de Ichika | F2 | G01 | S1–S2 | 🟨 | Borrador corregido el sáb 5 (adelanto); pulido el lun 7 |
-| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | 🟨 | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · b: Nino, Itsuki (lun 7). Estrenan la ropa de calle |
+| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | ✅ | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · b: Nino, Itsuki (lun 7). Estrenan la ropa de calle. b hecho el lun 7 (Nino: B3 + edición en ChatGPT de ojos, manos y borde, pegada con máscara; Itsuki: render 1 sin retoque) |
 | D04 | **Corregir la tabla de assets de CAP2_DEFINICION §11** | F0 | — | S1 | ✅ | **Nuevo en la v1.3.** CG 36 → 45 |
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ⬜ | |

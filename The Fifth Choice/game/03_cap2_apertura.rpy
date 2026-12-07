@@ -81,12 +81,10 @@ image cg_yotsuba_acuario = "cg/cap2_apertura/yotsuba_acuario.webp"
 
 image cg_ichika_acuario = "cg/cap2_apertura/ichika_acuario.webp"
 
-## Nino: sala oscura de las medusas, luz azul en la cara, mirándose en el cristal.
 image cg_nino_acuario   = "cg/cap2_apertura/nino_acuario.webp"
 
 image cg_miku_acuario   = "cg/cap2_apertura/miku_acuario.webp"
 
-## Itsuki: cafetería con pared de cristal al tanque de los atunes, bandeja delante.
 image cg_itsuki_acuario = "cg/cap2_apertura/itsuki_acuario.webp"
 
 

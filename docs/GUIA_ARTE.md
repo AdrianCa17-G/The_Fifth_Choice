@@ -158,10 +158,10 @@ pero solo aparece en CG, chibis, menú y polaroids.
 | Hermana | Pelo y rasgo fijo | Vestuario del Cap. 2 | Calzado (CG, chibi, menú) |
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
-| Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
+| Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey fino de canalé gris perla de cuello alto, **holgado** (es la capa que no se ciñe); rebeca celeste #5DADE2 hasta la rodilla, abierta, **de silueta estrecha, sin vuelo ni hombro caído**, mangas hasta media mano; falda plisada azul marino **por encima de la rodilla**, que tiene que dejar ver las medias; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
-| Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (plan B: lunares blancos); cinturón ancho rojo oscuro. | Calcetines blancos cortos y mocasines marrones |
+| Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas; fajín ancho rojo oscuro anudado con lazo delante. | Calcetines blancos cortos y mocasines marrones |
 
 **En fila:** torso amarillo / lila / celeste largo / overol verde / falda roja; piernas
 pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un render
@@ -170,13 +170,13 @@ nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
 caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder fully
 covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
-skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
+skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1, torera abotonada o granate.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
 fundidos, rebeca y falda que se alargan hasta media pantorrilla, jersey que vira a
 malva y se parte en dos a la altura del pecho (y que con `separate layer` en el
 prompt llega a inventarse un corazón). Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
-magenta, dos ahoges.
+magenta, dos ahoges, fajín en lugar de cinturón (se acepta), falda midi.
 
 **Set de sprites de calle** (`<h>_sprites/cap2/<h>_c2_<expresión>.png`): `c2_neutral`,
 `c2_sonriendo`, `c2_sonrojada`, la propia y `c2_radiante`. Propias: Ichika `c2_guino`,

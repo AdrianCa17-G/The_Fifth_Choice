@@ -48,6 +48,7 @@ define GALERIA = [
         ("cg_nino_grieta_cocina", _("La crisis de Nino")),
         ("cg_nino_fracaso", _("Se los dije")),
         ("cg_nino_examen", _("No te lo diré dos veces")),
+        ("cg_nino_acuario", _("No me estaba mirando")),
     ]),
     ("miku", _("Miku"), "miku", [
         ("cg_miku_sofa", _("¿Hablando de Sengoku?")),
@@ -76,6 +77,7 @@ define GALERIA = [
         ("cg_itsuki_azotea_manos", _("Manos quietas")),
         ("cg_itsuki_fracaso", _("El mismo error")),
         ("cg_itsuki_examen", _("Una hipótesis comprobada")),
+        ("cg_itsuki_acuario", _("El mejor ángulo de observación")),
     ]),
 ]
 

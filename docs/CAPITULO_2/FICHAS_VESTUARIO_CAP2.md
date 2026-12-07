@@ -9,6 +9,8 @@ entero** y el script los corta bajo la rodilla. El calzado entra en los prompts.
 `leaning` de todos los prompts. El overol de Yotsuba va holgado y con el peto plano, y sus
 cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
+**Revisión del 07/12/2026 (A18b, CG de Nino e Itsuki):** prompts de los CG en §2bis; torera de Nino abierta y ciruela; fajín de Itsuki, falda hasta el tobillo y cerezas confirmadas (sin plan B). Detalle en §0, §1, §2 y §2bis.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -28,6 +30,7 @@ Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, �
 | Frase repetida | Se quita «Aquí dentro hace frío» de la opción práctica de Nino (l. 1289). Miku la conserva |
 | Encuadre de generación (04/12) | **Cuerpo entero, de la cabeza a los pies.** Pedir el corte bajo la rodilla hacía que la LoRA doblara las rodillas para encajar |
 | CG del acuario (A18a, 06/12) | **Tsubaki.2 nivel Pro (7.800) · LoRA de serie 0.3 + personaje 0.8** (GUIA §1, fila «CG individual»), 1280×720. Yotsuba en el vestíbulo y Ichika en el anfiteatro con luz de día cálida; Miku con clave ámbar de expositor y el tanque como relleno frío. Protagonista: fuera de cuadro en Yotsuba, mano cortada por el borde inferior en Ichika y Miku. Prompts y lecciones en §2bis |
+| CG del acuario (A18b, 07/12) | Nino en la sala de las medusas, con medusas iluminadas en ámbar y oro rosado (la luz cálida viene del propio tanque) y focos de techo; Itsuki en un taburete alto de la barra de la cafetería, frente al cristal de los atunes. **Protagonista fuera de cuadro en los dos.** Itsuki: fajín en lugar de cinturón, falda hasta el tobillo y cerezas confirmadas (se descarta el plan B de lunares). Prompts en §2bis |
 
 **Reglas que han dado forma a los atuendos:**
 - **Un atuendo para todo el capítulo, también dentro de casa.** Nada de abrigos ni
@@ -129,13 +132,9 @@ tengan ni una arruga.
 |---|---|
 | Blusa | Crema, de manga larga abullonada y cuello alto de volante |
 | Falda | Larga, roja #EC7063 (rojo coral), de vuelo y talle alto, con estampado de cerezas pequeñas |
-| Cinturón | Ancho, rojo oscuro |
+| Fajín | Ancho, rojo oscuro, anudado con lazo delante |
 | Calzado *(en el prompt; visible solo en CG, chibi y menú)* | Calcetines blancos cortos y mocasines marrones |
 | Rasgo fijo | Pelo rojo muy largo (más abajo de la cintura), horquillas de estrella doradas y un ahoge |
-
-**Plan B del estampado:** si las cerezas cambian entre expresiones, se pasa a **lunares
-blancos pequeños** en las cinco. Lo que no se puede hacer es mezclar las dos versiones
-dentro del set.
 
 ---
 
@@ -241,27 +240,27 @@ LoRA: 中野二乃 アニメ(サンプル)Tsubaki.2バージョン · 0.8
 
 **nino_c2_neutral**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, calm neutral expression, closed mouth, composed look, arms crossed under her chest, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in dark plum purple, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, calm neutral expression, closed mouth, composed look, arms crossed under her chest, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, open cardigan worn unbuttoned, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **nino_c2_sonriendo**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, confident smile, closed mouth smile, chin slightly raised, both hands on her hips, elbows pointing outward, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in dark plum purple, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, confident smile, closed mouth smile, chin slightly raised, both hands on her hips, elbows pointing outward, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, open cardigan worn unbuttoned, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **nino_c2_sonrojada**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, blushing cheeks, pouting, looking away to the side, one hand gripping her other elbow, one arm across her body, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in dark plum purple, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, blushing cheeks, pouting, looking away to the side, one hand gripping her other elbow, one arm across her body, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, open cardigan worn unbuttoned, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **nino_c2_arreglandose** (expresión propia)
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, glancing to the side, focused expression, closed mouth, one hand raised to her head fixing her hair, fingers touching the hair near the ribbon, other hand resting on her hip, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in dark plum purple, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, glancing to the side, focused expression, closed mouth, one hand raised to her head fixing her hair, fingers touching the hair near the ribbon, other hand resting on her hip, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, open cardigan worn unbuttoned, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **nino_c2_radiante**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, bright happy smile, open mouth, sparkling eyes, both hands clasped together under her chin, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in dark plum purple, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, bright happy smile, open mouth, sparkling eyes, both hands clasped together under her chin, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, open cardigan worn unbuttoned, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **Qué vigilar:**
@@ -278,6 +277,7 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
   Si salen iguales, en la `sonrojada` sube la mano al codo contrario (GUIA §9).
 - **Las merceditas** pueden salir con tacón. No se ve en el sprite, pero si pasa, apunta
   `flat` delante de `plum mary jane shoes` para los chibis y los CG.
+- **La torera abotonada** tapa el cuerpo del pichi y se lee como chaqueta y falda: tiene que ir abierta. Sin `deep plum purple, aubergine purple knit` sale granate. El cuerpo ceñido del pichi es decisión de Adrian (07/12): no se afloja.
 
 ### Miku
 
@@ -400,34 +400,31 @@ LoRA: 中野五月 サンプル(アニメ)Tsubaki.2バージョン · 0.8
 
 **itsuki_c2_neutral**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, calm composed expression, closed mouth, serious polite look, hands folded neatly in front of her waist, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, wide dark red belt, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, calm composed expression, closed mouth, serious polite look, hands folded neatly in front of her waist, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, ankle length maxi skirt, skirt hem reaching her ankles, long skirt covering her legs down to her ankles, wide dark red sash belt tied in a bow at the front of her waist, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **itsuki_c2_sonriendo**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, gentle polite smile, soft eyes, one hand raised touching a star hair clip, other hand resting on her skirt, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, wide dark red belt, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, gentle polite smile, soft eyes, one hand raised touching a star hair clip, other hand resting on her skirt, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, ankle length maxi skirt, skirt hem reaching her ankles, long skirt covering her legs down to her ankles, wide dark red sash belt tied in a bow at the front of her waist, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **itsuki_c2_sonrojada**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, blushing, flustered, eyes looking away, one hand covering her mouth, other arm close to her body, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, wide dark red belt, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, blushing, flustered, eyes looking away, one hand covering her mouth, other arm close to her body, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, ankle length maxi skirt, skirt hem reaching her ankles, long skirt covering her legs down to her ankles, wide dark red sash belt tied in a bow at the front of her waist, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **itsuki_c2_orgullosa** (expresión propia)
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, proud dignified expression, eyes closed, chin raised, closed mouth, one hand placed flat on her chest, other arm straight at her side, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, wide dark red belt, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, proud dignified expression, eyes closed, chin raised, closed mouth, one hand placed flat on her chest, other arm straight at her side, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, ankle length maxi skirt, skirt hem reaching her ankles, long skirt covering her legs down to her ankles, wide dark red sash belt tied in a bow at the front of her waist, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **itsuki_c2_radiante**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, bright happy smile, open mouth, sparkling eyes, both fists held up near her chest in excitement, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, wide dark red belt, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, feet slightly apart, centered figure, empty space above the head, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair, golden star hair clips on both sides of her bangs, blue eyes, bright happy smile, open mouth, sparkling eyes, both fists held up near her chest in excitement, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, high waisted skirt, ankle length maxi skirt, skirt hem reaching her ankles, long skirt covering her legs down to her ankles, wide dark red sash belt tied in a bow at the front of her waist, short white socks, brown loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **Qué vigilar:**
-- **El estampado de cerezas** se convierte en otras frutas, en lunares o en manchas, y
-  cambia de una expresión a otra. Si en la primera tanda no aguanta, en los cinco
-  prompts se cambia `with a small cherry print` por `with small white polka dots`. Todo
-  el set lleva lo mismo.
+- **Las cerezas** aguantan (borrador del sprite y CG del 07/12): se quedan, sin plan B. **La falda** sale midi si faltan los tres tokens de largo.
 - **La falda** tira a rosa o a magenta, como en su referencia ③, y entonces choca con
   Nino. Tiene que ser rojo coral.
 - **El ahoge:** no va en el prompt, porque el token genera dos (GUIA §7). La LoRA suele
@@ -440,7 +437,7 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 
 ---
 
-## 2bis. Prompts de los CG del acuario (A18a, 06/12/2026)
+## 2bis. Prompts de los CG del acuario (A18a y A18b, 06-07/12/2026)
 
 **Configuración (GUIA §1, tabla «CG individual», y §8):**
 - **Modelo base: Tsubaki.2, nivel Pro (7.800 créditos).** El nivel Pro es el que añade
@@ -606,6 +603,82 @@ sad, melancholy, downcast, gloomy, lonely, depressed, frowning, pouting, tearful
 
 ---
 
+### cg_nino_acuario · sala de las medusas
+
+LoRA: `中野二乃 アニメ(サンプル)Tsubaki.2バージョン` · 0.8 + serie 0.3 · Pro
+
+Sostiene ~19-20 líneas: de «La luz de las medusas le daba en la cara» a «Lo dijo
+orgullosa». Muestra el segundo después del reflejo: se gira hacia él, pillada, con una
+mano en el pelo y la otra en la cadera («...No me estaba mirando»).
+
+**Keeper:** B3 (semilla: la apunta Adrian). Retoque: **una edición en ChatGPT** con
+`nino_molesta` de referencia solo para los ojos; de esa edición se pegaron con máscara
+de borde suave **los ojos, las dos manos y el tramo derecho de la barandilla** (se
+quitó la mano de él, que salía deforme). Todo lo demás es el render de PixAI.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, camera at eye level, slight high angle looking down at her, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the left half of the frame, her body facing the viewer, her head turned slightly away, her eyes glancing sideways at the viewer, her face clearly visible, figure filling the full height of the frame, her head near the top edge, her shoes near the bottom edge, both feet inside the frame, hair ribbons fully inside the frame with a small margin above, 1girl, solo, only one person in the entire image, only one face in the image, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, caught off guard, slightly flustered, defensive pout, closed mouth, standing upright, feet slightly apart, one hand still raised to the side of her head touching her hair below the ribbon, other hand resting on her hip, elbow pointing outward, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, soft lavender colour, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled ankle socks, flat plum mary jane shoes with a strap, indoors, dim jellyfish exhibit room, large glass jellyfish tank behind her, several translucent moon jellyfish floating in the tank, one larger jellyfish among them, jellyfish glowing in warm amber and soft rose gold light, low metal handrail in front of the tank, dark walls, background softly out of focus, only two or three recognizable background elements, a blurred male hand resting on the metal handrail in the lower right corner, cut off by the frame edge, out of focus foreground object, sharp focus on the girl, soft blurred foreground, warm amber exhibit spotlight from above falling on her face, saturated golden warm key light from the front, warm amber and rose gold backlight from the tank behind her, warm rim light along her hair and shoulders separating her from the tank, warm light on her cheek, warm saturated colors, the lilac dress clearly lighter than the dark background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+broad smile, grin, open mouth smile, laughing, crying, sad, melancholy, gloomy, angry shouting, closed eyes, looking at the glass, back to the viewer, strict side profile view of the face, blue jellyfish, neon blue glow, cyan light on her face, blue light on her skin, blue color cast over the whole image, monochrome blue tint, cool blue lighting, dark underlit scene, night scene, desaturated washed out colors, silhouette against the tank, face in shadow, brown cardigan, maroon cardigan, burgundy cardigan, red cardigan, long cardigan, cardigan below the waist, sky blue cardigan, blazer, navy blazer, school uniform, sailor collar, green skirt, pleated skirt, pink dress, magenta dress, burgundy dress, red dress, dark purple dress, cleavage, long hair, very long hair, twintails, hair past the shoulders, knee high socks, thigh high socks, over the knee socks, black tights, high heels, boots, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, small figure in a large empty room, distant full shot, feet outside the frame, cropped legs, figure cut off at the thigh, ribbons cut off by the top edge, elevator, elevator doors, sliding doors, doorway, aquarium tunnel, swimming pool, reflection of a girl, 2girls, 3girls, multiple girls, duplicate character, twins, crowd of people, children, male face, boy's face, second face, full male figure, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, chains, jewelry, dark skin, extra fingers, deformed hands, fused fingers, extra arms, hand merged with hair
+```
+
+**Qué vigilar:**
+- **Nada de reflejos en el cristal.** La variante A pedía «su reflejo en el cristal» y en
+  4 de 4 salió una segunda Nino opaca, mirando a cámara y sin invertir. En un juego de
+  quintillizas se lee como otra hermana. El reflejo lo cuenta el narrador.
+- **La torera abierta.** En la B2 salió abotonada y tapaba el cuerpo del pichi: se leía
+  como chaqueta y falda. Se eligió la B3, con la torera abierta, aunque la composición
+  de la B2 era mejor.
+- **`dark plum purple` sale granate o marrón** (borrador del sprite). Con `deep plum
+  purple, aubergine purple knit, purple toned dark cardigan` y el granate en el negativo
+  sale ciruela oscura.
+- **El cuerpo del pichi ceñido** es decisión de Adrian (07/12): no se afloja. Solo
+  `cleavage` en el negativo.
+- **La luz de las medusas** en ámbar y oro rosado resuelve §7 sin quitar el tanque: el
+  lila aguanta como lavanda.
+- **Los ojos y las manos** salieron con manchas y dedos fundidos en los dos finalistas:
+  se arreglan con la edición de ChatGPT con un sprite del Cap. 1 como referencia, no
+  regenerando.
+
+### cg_itsuki_acuario · cafetería de los atunes
+
+LoRA: `中野五月 サンプル(アニメ)Tsubaki.2バージョン` · 0.8 + serie 0.3 · Pro
+
+Sostiene ~19-20 líneas: de «Itsuki estaba junto al cristal, con una bandeja delante» a
+«Nosotros, por orgullo». Sentada en un taburete alto **de lado a la barra**, para que la
+barra no tape la falda que estrena. El taburete vacío a su lado es el sitio de él.
+
+**Keeper:** render 1 de la primera tanda (semilla: la apunta Adrian). Sin retoque: los
+ojos están limpios, las manos se leen y la bandeja con los dos platos se ve. Se aceptan
+los mocasines cortados en parte por el borde inferior. El render 3 era más grande y
+tenía los pies enteros, pero las manos salieron fundidas y apoyaba los pies en el
+asiento de otro taburete.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she sits off center toward the right half of the frame, her body turned three quarters toward the viewer, her head turned toward the glass wall on the left, her face in three quarter view, her face clearly visible, her eyes fixed on the fish behind the glass, seated figure filling the full height of the frame, her head near the top edge, her loafers near the bottom edge, both feet inside the frame, 1girl, solo, only one person in the entire image, only one face in the image, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair falling behind her back, golden star hair clips on both sides of her bangs, blue eyes, very serious focused expression, studious concentrated gaze, closed mouth, level eyebrows, formal composed posture, sitting upright on a tall wooden stool at a window counter, straight back, knees together, both feet resting on the footrest of the stool, both hands resting neatly on her lap, cream blouse with long puffed sleeves, high ruffled collar, long red flared skirt, coral red maxi skirt with a small cherry print, small red cherries printed across the skirt, high waisted skirt, wide dark red sash belt tied in a bow at the front of her waist, ankle length maxi skirt, skirt hem reaching her ankles, long skirt covering her legs down to her ankles, her skirt fully visible and unobstructed, short white socks, brown loafers, indoors, aquarium cafe, long wooden counter running along a huge glass wall on the left side of the frame, behind the glass a deep tank with a school of large silver bluefin tuna swimming in a circle, a cafeteria tray on the counter beside her with one empty plate and one half eaten plate, an empty tall stool beside her in the foreground, warm pendant lamps hanging above the counter, background softly out of focus, only two or three recognizable background elements, saturated golden warm key light from the pendant lamps above falling on her face and clothes, warm rim light along her hair and shoulders, pale blue light from the tank only as a cool fill on her left side, warm light on her cheek, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+smiling, grin, open mouth, laughing, eating, food in her mouth, chopsticks in her hand, sad, gloomy, tearful, sleepy, closed eyes, strict side profile view of the face, back to the viewer, pink skirt, magenta skirt, purple skirt, green skirt, pleated skirt, short skirt, miniskirt, skirt above the knees, knee length skirt, midi skirt, bare shins, school uniform, red vest, sweater vest, blazer, sailor collar, short sleeves, strawberry print, apple print, floral print, polka dots, large print, short hair, hair above the shoulders, twintails, ponytail, hair ribbons, silver hair clips, black tights, high heels, boots, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, blue light on her skin, dark underlit scene, night scene, desaturated washed out colors, water tank filling the whole background, aquarium tunnel, sharks, dolphins, koi, goldfish, orange fish, small tropical fish, table hiding her legs, figure cut off at the waist, cropped legs, feet outside the frame, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, frontal symmetrical pose, small figure in a large empty room, distant full shot, elevator, elevator doors, sliding doors, 2girls, 3girls, multiple girls, duplicate character, twins, reflection of a girl in the glass, crowd of people, other customers, waiter, male face, boy's face, second face, full male figure, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, menu text, large legible text, handcuffs, chains, jewelry, dark skin, extra fingers, deformed hands, fused fingers, extra arms
+```
+
+**Qué vigilar:**
+- **Mira a cámara, no a los atunes**, en los cuatro renders. Se acepta: el CG sostiene
+  una conversación, igual que el de Nino.
+- **El tanque es el más azul de los cinco.** Se acepta porque ella y la barra llevan la
+  luz cálida de las lámparas: el azul es el sitio, no la luz de la cara.
+- **La falda hasta el tobillo** necesita los tres tokens de largo y `knee length skirt,
+  midi skirt, bare shins` en el negativo; el borrador del sprite la sacaba midi.
+- **Las cerezas aguantan** en el borrador del sprite y en el CG: plan A confirmado.
+
+---
+
 ## 3. Notas para la producción que sigue
 
 - **Chibis (A11-A12):** llevan el atuendo entero, zapatos incluidos. La silueta de las
@@ -637,10 +710,10 @@ pero solo aparece en CG, chibis, menú y polaroids.
 | Hermana | Pelo y rasgo fijo | Vestuario del Cap. 2 | Calzado (CG, chibi, menú) |
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
-| Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela por encima de la cintura con botones lila. | Calcetines blancos con volante y merceditas ciruela |
+| Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey fino de canalé gris perla de cuello alto, **holgado** (es la capa que no se ciñe); rebeca celeste #5DADE2 hasta la rodilla, abierta, **de silueta estrecha, sin vuelo ni hombro caído**, mangas hasta media mano; falda plisada azul marino **por encima de la rodilla**, que tiene que dejar ver las medias; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
-| Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (plan B: lunares blancos); cinturón ancho rojo oscuro. | Calcetines blancos cortos y mocasines marrones |
+| Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas; fajín ancho rojo oscuro anudado con lazo delante. | Calcetines blancos cortos y mocasines marrones |
 
 **En fila:** torso amarillo / lila / celeste largo / overol verde / falda roja; piernas
 pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un render
@@ -649,13 +722,13 @@ nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
 caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder fully
 covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
-skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1.
+skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1, torera abotonada o granate.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
 fundidos, rebeca y falda que se alargan hasta media pantorrilla, jersey que vira a
 malva y se parte en dos a la altura del pecho (y que con `separate layer` en el
 prompt llega a inventarse un corazón). Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
-magenta, dos ahoges.
+magenta, dos ahoges, fajín en lugar de cinturón (se acepta), falda midi.
 
 **Set de sprites de calle** (`<h>_sprites/cap2/<h>_c2_<expresión>.png`): `c2_neutral`,
 `c2_sonriendo`, `c2_sonrojada`, la propia y `c2_radiante`. Propias: Ichika `c2_guino`,
