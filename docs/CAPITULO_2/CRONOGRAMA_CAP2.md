@@ -236,8 +236,8 @@ Primer lunes de descanso.
 | Mar 15 | G07 · Beat de Yotsuba «La cuenta atrás» (1.600): borrador → corrección · *Code:* M03a · Minijuego de Yotsuba (observación) | Chat + Code | Opus 5.5 · alto | 1 + 1 |
 | Mié 16 | G07 · Pulido. G08 · Beat de Ichika «El horario de las cinco»: borrador → corrección · *Code:* U04a · Mapa del hub en corcho con polaroids (ya hay sprites) | Chat + Code | Opus 5.5 · alto | 1 + 1 |
 | **Jue 17** | **A06 · CG de la cita de Yotsuba (4 + cálido) + fondo del parque.** M01a · Diseño de los minijuegos de Yotsuba, Nino e Itsuki + regla de dificultad base del Cap. 2 (una ficha `MJ_<H>_CAP2.md` por minijuego) · *Code:* M03b · Pulir el de Yotsuba | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
-| **Vie 18** | R03 · Reel + devlog (las cinco con ropa de calle). Dejar programados R04 (25 dic) y R05 (1 ene). G08 · Pulido. AU01 · Elegir las 6 pistas con licencia **y decidir la 7.ª, la del acuario** (GUIA_AUDIO §2) · *Code:* U04b · «Cita completada» (foto pegada con washi) | Chat + Code | Sonnet 5.5 · medio · Opus 5.5 · alto | 2 + 1 |
-| Sáb 19 | A07 · CG de la cita de Ichika (5) + fondo del salón de actos · *Code:* U05 · Calendario de hojas (cuenta atrás) + menú principal del Cap. 2 | Manual + Code | — · Opus 5.5 · alto | 1 |
+| **Vie 18** | R03 · Reel + devlog (las cinco con ropa de calle). Dejar programados R04 (25 dic) y R05 (1 ene). G08 · Pulido. AU01 · Elegir las 6 pistas con licencia **y decidir la 7.ª, la del acuario** (GUIA_AUDIO §2), más el tema del menú del Cap. 2 · *Code:* U04b · «Cita completada» (foto pegada con washi) | Chat + Code | Sonnet 5.5 · medio · Opus 5.5 · alto | 2 + 1 |
+| Sáb 19 | A07 · CG de la cita de Ichika (5) + fondo del salón de actos · *Code:* U05 · Calendario de hojas (cuenta atrás) + menú principal del Cap. 2 con su logo (y la tarjeta del capítulo si hay título) | Manual + Code | — · Opus 5.5 · alto | 1 |
 | Dom 20 | A08 · CG de la cita de Miku (5) + fondo del museo · *Code:* C05 · Integrar los beats de Yotsuba e Ichika + las pistas (AU02) y sus créditos en `16_creditos.rpy` y `CREDITOS.md`. T02 · Inglés, tanda 2 (~7.000) · **Punto de control 1** (§7) | Manual + Code | — · Sonnet 5.5 · alto | 2 |
 
 ### S4 · lun 21 – dom 27 dic · exámenes (21-23) + Navidad (~14 h)
@@ -276,7 +276,7 @@ la semana queda escrito todo menos las interconexiones.
 | **Jue 7** | G15 · Pulido → **guion completo**. A19 · `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` + fondo del acuario · *Code:* C08 · Interconexiones + celos + eco de la fría | Chat + Manual + Code | Opus 5.5 · alto | 1 + 1 |
 | **Vie 8** | R06 · Reel + devlog (lugares nuevos + minijuego). **Corte para colaboradores.** **RV3 · Revisión narrativa de Miku** · *Code:* T04 · Inglés, tanda 4 (~6.700) | Chat + Code | Sonnet 5.5 · medio · Opus 5.5 · alto · Sonnet 5.5 · alto | 2 + 1 |
 | **Sáb 9** | A14b · CG de los beats de Ichika y Miku (4). **RV4 · Revisión narrativa de Nino** · *Code:* T05 · Inglés, tanda 5: interconexiones (~7.000) | Manual + Chat + Code | Opus 5.5 · alto · Sonnet 5.5 · alto | 1 + 1 |
-| **Dom 10** | A11 · Chibis de Yotsuba, Itsuki y Nino (15). **RV5 · Revisión narrativa de Itsuki** · *Code:* U06 · Barra «páginas del álbum» con `radiante` al 60 % y la leyenda; chat y «Continuará» en estilo álbum | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
+| **Dom 10** | A11 · Chibis de Yotsuba, Itsuki y Nino (15). **RV5 · Revisión narrativa de Itsuki** · *Code:* U06 · Barra «páginas del álbum» con `radiante` al 60 % y la leyenda; chat y «Continuará» en estilo álbum. U07 · Tarjetas de Finales por progreso | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
 
 ### S7 · lun 11 – dom 17 ene · semana 6 (~20 h) · congelación, beta y juego completo
 
@@ -443,9 +443,9 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G08 | Beat de Ichika | F2 | G07 | S3 | ⬜ | |
 | M01a | Diseño de los minijuegos de Yotsuba, Nino e Itsuki | F3 | G02, G05, G06 | S3 | ⬜ | |
 | M03 | Minijuego de Yotsuba | F3 | M01a, M02 | S3 | ⬜ | |
-| AU01 | Elegir las pistas con licencia | F3 | G02–G06 | S3 | ⬜ | 6 + decidir la 7.ª (acuario) |
+| AU01 | Elegir las pistas con licencia | F3 | G02–G06 | S3 | ⬜ | 6 + decidir la 7.ª (acuario) + el tema del menú principal del Cap. 2. Créditos en `16_creditos.rpy` y `CREDITOS.md` |
 | U04 | Mapa de corcho + «Cita completada» | F1 | U01, A01–A05 | S3 | ⬜ | Adelantado: los sprites están desde el dom 13 |
-| U05 | Calendario de hojas + menú principal del Cap. 2 | F1 | U01, A01–A05 | S3 | ⬜ | |
+| U05 | Calendario de hojas + menú principal del Cap. 2 | F1 | U01, A01–A05 | S3 | ⬜ | El menú del Cap. 2 sustituye al del Cap. 1 al terminar el Cap. 1 (`persistent.cap1_estado`). Incluye el logo del Cap. 2 con los sprites `c2_` (`generar_logo.py`) y la tarjeta `cortinilla_cap2_inicio` si ya hay título. Tema del menú: el que salga de AU01 |
 | A06 | CG de la cita de Yotsuba + fondo del parque | F3 | G02 | S3 | ⬜ | Jue 17 |
 | A07 | CG de la cita de Ichika + salón de actos | F3 | G03 | S3 | ⬜ | |
 | A08 | CG de la cita de Miku + museo | F3 | G04 | S3 | ⬜ | |
@@ -481,6 +481,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A11 | Chibis de Yotsuba, Itsuki y Nino (15) | F1 | A01, A04, A05 | S6 | ⬜ | 5 expresiones: ya no se recorta a 3 |
 | RV5 | Revisión narrativa · Itsuki | F2 | G15 | S6 | ⬜ | Dom 10, día propio |
 | U06 | Barra «páginas del álbum» + leyenda; chat y «Continuará» | F1 | U01, A01–A05 | S6 | ⬜ | |
+| U07 | Tarjetas de Finales que crecen con el progreso | F1 | U06 | S6 | ⬜ | **Nuevo (07/12).** Mejor % por hermana en `persistent` (sembrado con `cap1_estado`), imágenes de `PROG_IMAGEN` y velo que baja con el %; sin sombra al 100 % (final conseguido). Diseño en CAP2_DEFINICION, «Tarjetas de Finales». Junto a U06, el dom 10 ene. Los sprites de boda aún no existen: hasta entonces el 90 enseña `radiante` |
 | RV6 | Revisión narrativa · MC y secundarios | F2 | G01–G15 | S7 | ⬜ | Mar 12, día propio y sin arte |
 | C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S7 | ⬜ | |
 | G16 | Cierre de las revisiones y congelación del español | F4 | RV1–RV6 | S7 | ⬜ | Mié 13 = PC3 |

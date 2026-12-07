@@ -570,9 +570,12 @@ Son color, no tramas (§7.5).
 
 | Elemento | Cap. 2 |
 |---|---|
-| Menú principal | Nuevo, con los sprites de calle. Añade «Empezar el Capítulo 2» |
+| Menú principal | Nuevo, con los sprites de calle. Añade «Empezar el Capítulo 2». Sustituye al del Cap. 1 en cuanto el jugador ha terminado el Cap. 1 (`persistent.cap1_estado`; `ui_estilo` no sirve aquí porque viaja dentro de cada partida y el menú no tiene partida). U05 |
+| Logo del menú | Nuevo, solo en el menú del Cap. 2: misma composición y la flor de siempre, con los sprites de calle `c2_` y detalles del álbum (`generar_logo.py`). El del Cap. 1 se queda en su menú. U05 |
+| Tema del menú | Pista nueva para el menú del Cap. 2 (se elige en AU01; créditos en `16_creditos.rpy` y `CREDITOS.md`). Ojo: `config.main_menu_music` es fija y poner `Play` dentro de la pantalla reinicia la música al entrar y salir de los submenús (GUIA_RENPY §3) |
+| Tarjeta de capítulo | `cortinilla_cap2_inicio` en estilo álbum, cuando haya título del Cap. 2. U05 |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1 |
-| Cortinillas entre bloques | Obturador de cámara o paso de página |
+| Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
 | «Hora de decidir» | Un visor que enfoca |
 | Tarjetas de decisión | Polaroids |
 | «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana |
@@ -580,6 +583,41 @@ Son color, no tramas (§7.5).
 | Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan |
 | Barra de progreso | Las páginas del álbum |
 | Chat y «Continuará» | Mismo lenguaje de álbum y fotos |
+| Tarjetas de Finales (Extras) | La silueta se va aclarando con el progreso hasta el sprite de boda (U07, ver abajo) |
+
+#### Tarjetas de Finales que crecen con el progreso (U07)
+
+Hoy (`final_sprite` en `08_extras.rpy`) cada tarjeta de final romántico tiene dos
+estados: silueta oscura o sprite `neutral`. La idea: que cuente lo lejos que ha llegado el
+jugador con cada hermana, con la misma escala que la barra de fin de capítulo.
+
+- **Qué número se enseña:** el mejor % alcanzado con esa hermana en cualquier partida
+  (`puntos × 10`, como la barra), o 100 si su final está conseguido
+  (`persistent.ruta_<h>_completa`). Con el techo de 9 puntos, por puntos no se pasa de
+  90: el 100 es solo el final.
+- **Imágenes:** las de la barra, sin copiarlas: `prog_imagen(h, pct)` y `PROG_IMAGEN`
+  (0 `neutral`, 30 el más feliz del Cap. 1 de cada una, 60 `radiante`, 90 `boda`, 100
+  `boda_ramo`). Si falta un archivo usa el umbral anterior: hasta que existan los de boda,
+  el 90 enseña `radiante`.
+- **Sombra:**
+
+| % | Cómo se llega | Imagen | Tratamiento |
+|---|---|---|---|
+| 0 | Fría o no visitada en el Cap. 1 | `neutral` | Silueta negra (como hoy) |
+| 10–20 | Tibias | `neutral` | Silueta con brillo teñido de su color (como la barra en 10–29) |
+| 30–50 | Una cálida (o tibias sueltas) | Umbral 30 | Sprite visible bajo un velo oscuro del ~60 % (30) al ~43 % (50) |
+| 60–80 | Dos cálidas: el máximo del Cap. 2 | `radiante` | Velo del ~34 % (60) al ~17 % (80) |
+| 90 | Tres cálidas (Cap. 3) | `boda` | Velo al ~9 % |
+| 100 | Final conseguido | `boda_ramo` | Sin sombra |
+
+  Velo = 0,85 × (1 − pct / 100), así baja solo con cada punto sin tocar tablas.
+- **Dónde se guarda:** `persistent` con el máximo por hermana, escrito al cerrar cada
+  capítulo junto a `progreso_chicas`, cuando ya no se puede volver atrás (GUIA_RENPY §3).
+  Como es un máximo, rejugar peor no lo baja. Las partidas que ya terminaron el Cap. 1
+  parten de `persistent.cap1_estado`, que guarda los `puntos_*`: nadie empieza en sombra
+  por haber jugado la v1.1.
+- **Sin texto nuevo** (no deja traducciones huérfanas): ni porcentaje escrito ni rótulos.
+  Los finales malo, temprano y secreto no cambian.
 
 - **El estilo depende del capítulo:** si se rejuega el Cap. 1 desde Extras, se sigue
   viendo con el estilo del Cap. 1.
