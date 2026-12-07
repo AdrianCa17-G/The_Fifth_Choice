@@ -15,7 +15,7 @@ el código, manda el código.
 **Qué cambió en la v1.3**
 1. **Horario real:** jueves y viernes son días grandes (4 y 4,5 h). La semana pasa de ~16 h a ~20-24 h.
 2. **Día de descanso: los lunes**, desde el **14 de diciembre** (clases pesadas: base de datos, practicum y ecuaciones; además ahorra tokens). La semana del 7 al 13 se trabaja completa, con el feriado del lunes 7 como día de arte.
-3. **El arte creció de 36 a 45 CG.** Al definir la apertura (01/12) entraron 9 CG que ningún día tenía asignado: los **5 individuales del acuario**, `cg_raiha_tanque`, `cg_yotsuba_raiha`, el CG de la **víspera** y el del **reencuentro de Maruo e Isanari**. La tabla de assets de CAP2_DEFINICION §11 sigue diciendo «Apertura: 1 CG de grupo» y hay que corregirla (D04). El jueves como tercer día de arte es lo que paga esos 9 CG.
+3. **El arte creció de 36 a 45 CG.** Al definir la apertura (01/12) entraron 9 CG que ningún día tenía asignado: los **5 individuales del acuario**, `cg_raiha_tanque`, `cg_yotsuba_raiha`, el CG de la **víspera** y el del **reencuentro de Maruo e Isanari**. La tabla de assets de CAP2_DEFINICION §11 decía «Apertura: 1 CG de grupo» (corregida el 06/12, D04). El jueves como tercer día de arte es lo que paga esos 9 CG.
 4. **Los tres recortes dejan de estar planificados** y pasan a ser palanca de emergencia (§7). Entran las interconexiones completas (7.000), los 2 CG por beat y los chibis con 5 expresiones.
 5. **Las seis revisiones narrativas tienen día propio** (§3): ninguna comparte día con un paso de guion.
 6. **Beta cerrada del 15 al 18 de enero** (P06) y **pase de lectura del inglés** (T07), que antes no existían.
@@ -422,8 +422,8 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A01 | Sprites de calle · Yotsuba | F1 | A00 | S1 | ✅ | Cinco sprites c2 normalizados (commit a1d972c) |
 | A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ✅ | Cinco sprites c2, 760×930; halo con `--solo-halo` + `--tenir-borde` |
 | D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | |
-| G03 | Cita de Ichika | F2 | G01 | S1–S2 | 🟨 | Borrador corregido el sáb 5 (adelanto); pulido el lun 7 |
-| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | ✅ | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · b: Nino, Itsuki (lun 7). Estrenan la ropa de calle. b hecho el lun 7 (Nino: B3 + edición en ChatGPT de ojos, manos y borde, más corrección a mano; Itsuki: render 1 sin retoque) |
+| G03 | Cita de Ichika | F2 | G01 | S1–S2 | ✅ | Borrador corregido el sáb 5 (adelanto); pulido el lun 7 |
+| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | ✅ | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · Estrenan la ropa de calle. b hecho el lun 7 (Nino: B3 + edición en ChatGPT de ojos, manos y borde, más corrección a mano; Itsuki: render 1 sin retoque) |
 | D04 | **Corregir la tabla de assets de CAP2_DEFINICION §11** | F0 | — | S1 | ✅ | **Nuevo en la v1.3.** CG 36 → 45 |
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ⬜ | |

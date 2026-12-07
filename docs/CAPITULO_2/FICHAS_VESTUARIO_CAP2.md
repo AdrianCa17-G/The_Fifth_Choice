@@ -78,7 +78,7 @@ La torera es lo que «abriga». La silueta sale de su ⑦ con el pelo corto de �
 |---|---|
 | Blusa | Blanca, de cuello bebé redondo y manga larga, con un lazo pequeño lila al cuello |
 | Pichi | Vestido sin mangas lila #C39BD3, con vuelo y hasta la rodilla |
-| Torera | Chaqueta de punto corta, por encima de la cintura, color ciruela, con botones pequeños lila |
+| Torera | Chaqueta de punto corta y **abierta**, por encima de la cintura, color ciruela, con botones pequeños lila |
 | Calzado *(en el prompt; visible solo en CG, chibi y menú)* | Calcetines blancos con volante y merceditas color ciruela con tira |
 | Rasgo fijo | Pelo corto, rosa más oscuro y apagado, y los lazos a ambos lados de la cabeza **tal como están en su sprite del Cap. 1** |
 
@@ -760,10 +760,10 @@ versión del 04/12 sin este cambio, sustituir solo esos dos fragmentos por los d
   | Hermana | Atuendo | Rasgo fijo | Expresión propia |
   |---|---|---|---|
   | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
-  | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
+  | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela abierta | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
   | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto y holgado, rebeca celeste hasta la rodilla y de silueta estrecha, falda azul marino por encima de la rodilla, medias oscuras | Audífonos al cuello; los dos ojos a la vista | `c2_escondida` |
   | Yotsuba | «Overol verde»: overol corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
-  | Itsuki | «Cerezas»: blusa crema de volante, falda larga roja con cerezas | Horquillas de estrella y ahoge | `c2_orgullosa` |
+  | Itsuki | «Cerezas»: blusa crema de volante, falda roja hasta el tobillo con cerezas, fajín rojo oscuro | Horquillas de estrella y ahoge | `c2_orgullosa` |
 
   Descripción completa en GUIA_ARTE §2; prompts en `FICHAS_VESTUARIO_CAP2.md`.
 - **Sprites de calle: sin LoRA de serie**, solo el de personaje a 0.8 (GUIA_ARTE §1),

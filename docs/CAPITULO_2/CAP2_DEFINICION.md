@@ -189,6 +189,8 @@ Reglas comunes:
   5. Lo que queda de la tarde, según la rama.
   6. Despedida (CG 5 solo en la cálida, con **el momento romántico**).
   - Cada CG dura al menos 10 líneas.
+- **Menú de gesto:** cada cita lleva además un menú pequeño sin puntos
+  (`gesto_cap2`), con eco en el cumpleaños (G12).
 - **Ramas:** la cálida entiende lo que ella no dijo; la tibia es amable pero se queda
   en la superficie; la fría es el protagonista del día 1, nunca crueldad.
 - **Regla de las opciones: ninguna se delata.**
@@ -535,10 +537,10 @@ Son color, no tramas (§7.5).
   | Hermana | Atuendo | Rasgo fijo | Expresión propia |
   |---|---|---|---|
   | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
-  | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
+  | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela abierta | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
   | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto y holgado, rebeca celeste hasta la rodilla y de silueta estrecha, falda azul marino por encima de la rodilla, medias oscuras | Audífonos al cuello; los dos ojos a la vista | `c2_escondida` |
   | Yotsuba | «Overol verde»: overol corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
-  | Itsuki | «Cerezas»: blusa crema de volante, falda larga roja con cerezas | Horquillas de estrella y ahoge | `c2_orgullosa` |
+  | Itsuki | «Cerezas»: blusa crema de volante, falda roja hasta el tobillo con cerezas, fajín rojo oscuro | Horquillas de estrella y ahoge | `c2_orgullosa` |
 
   Descripción completa en GUIA_ARTE §2; prompts en `FICHAS_VESTUARIO_CAP2.md`.
 - **Sprites de calle: sin LoRA de serie**, solo el de personaje a 0.8 (GUIA_ARTE §1),

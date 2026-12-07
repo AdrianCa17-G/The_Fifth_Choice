@@ -7,7 +7,7 @@ aplica a los capítulos que quedan. Leer antes de generar cualquier imagen nueva
 
 ## 1. Plataformas y configuración
 
-**PixAI** para generar y **Gemini** para composiciones y correcciones locales
+**PixAI** para generar y **Gemini** o **ChatGPT** para composiciones y correcciones locales
 sobre imágenes ya generadas. PixAI en cuenta gratuita: 10.000 créditos diarios
 que no caducan.
 
