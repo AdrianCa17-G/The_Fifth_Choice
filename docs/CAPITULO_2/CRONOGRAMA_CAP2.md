@@ -217,6 +217,8 @@ El sábado 5 se adelantó el **borrador corregido de G03** (cita de Ichika), que
 
 ### S2 · lun 7 – dom 13 dic · semana completa, sin descanso (~24 h)
 
+Hecho hasta el mar 8: A18b, G03 (pulido), U02, G02b, G04 (borrador corregido) y C03a.
+
 | Día | Tarea | Herramienta | Modelo · esfuerzo | Sesiones |
 |---|---|---|---|---|
 | **Lun 7** (feriado) | **A18b · CG del acuario de Nino e Itsuki (2).** G03 · Pulido · *Code:* U02 · Cortinillas (obturador / paso de página) y sus sonidos | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
@@ -428,7 +430,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ✅ | Hecho el lun 7: `with obturador` (0,68 s, cambio de lugar dentro de una cita o de la apertura) y `with pagina` (0,72 s, hub, minijuego y secciones) en `13b_cortinillas_album.rpy`; solo con `ui_estilo` «album» (si no, dissolve mudo). Sonidos derivados de `camara` y `hoja` (sin material nuevo ni créditos). Prueba: `jump cortinillas_album_prueba`; GUIA_UI §4. Se integran en C03/C04/C05 |
 | G02b | Menú de gesto de la cita de Yotsuba | F2 | G02 | S2 | ✅ | Pulido el lun 7; se integra en C03a el mar 8 |
-| G04 | Cita de Miku | F2 | G01 | S2 | ⬜ | |
+| G04 | Cita de Miku | F2 | G01 | S2 | 🟨 | Borrador corregido el mar 8 (`03_cap2_Miku.rpy` ya en `game/`, sin integrar); pulido el mié 9 |
 | G05 | Cita de Nino | F2 | G01 | S2 | ⬜ | |
 | G06 | Cita de Itsuki | F2 | G01 | S2 | ⬜ | |
 | C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | 🟨 | C03a hecho el mar 8 (hubs con mapa provisional + citas de Yotsuba e Ichika); C03b (cita de Miku) el mié 9 |

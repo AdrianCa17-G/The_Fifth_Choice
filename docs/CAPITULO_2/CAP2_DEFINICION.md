@@ -6,6 +6,11 @@ contiene código. Si algo de aquí choca con el código ya escrito, manda el có
 
 Fuentes: instrucciones del proyecto, el análisis de la encuesta (citado como §; vive en el Proyecto de claude.ai como `claude/ANALISIS_ENCUESTA_CAP1.md`, no en el repo), el borrador de Adrian, `docs/CAPITULO_1/CAP1.md`, la sección 6 de las cinco revisiones de personaje (archivadas en el repo `The_Fifth_Choice_Cap1`) y el código.
 
+**Índice** (citar siempre con este número; el código ya lo usa): §1 Premisa y tiempo ·
+§2 Puntos · **§3 Estructura (hubs, citas, interconexiones)** · **§4 Los tres beats** ·
+§5 Las cinco citas · §6 Ecos del Cap. 1 · §7 Celos · §8 Secundarios · §9 Cumpleaños ·
+§10 Producción · §11 Assets [NUEVO] · §12 Variables · §13 Pendientes.
+
 ---
 
 ## 1. Premisa y tiempo
@@ -108,7 +113,7 @@ APERTURA → interc. 1 → HUB 1 → cita → interc. 2 → BEAT Yotsuba
 
 | Pieza | Qué es |
 |---|---|
-| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto |
+| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04 |
 | **Cita** | La escena con la hermana elegida. Lo único que da puntos |
 | **Interconexión** | El tejido entre bloques: pasa el tiempo, la hermana visitada reacciona, las no visitadas se quejan, hay celos (§7) y se prepara lo siguiente |
 
@@ -167,6 +172,9 @@ Reglas comunes:
   estado del Cap. 1.
   - En el mapa aparecen los cinco planes; aceptar uno es decirles que no a las otras
     cuatro.
+  - **Pendiente:** el texto de cada plan en el mapa (una línea por hermana) aún no está
+    escrito. El mapa provisional (C03a) solo muestra los nombres; hay que escribirlo
+    antes de U04.
   - Nadie lo llama «cita» en voz alta, salvo Isanari o Raiha en broma.
 - **Las no visitadas en el Cap. 1:** la cita abre cumpliendo la promesa del E6
   (`e6_promesas`) y sigue como cualquier otra. Si el jugador ya cumplió esa promesa
@@ -236,6 +244,7 @@ corta.
   exactamente uno para cada una.
 
 ### Ichika · «La escena» · salón de actos del colegio
+- Escrita (G03, pulida el 07/12/2026) e integrada en el hub (C03a, 08/12): ver `03_cap2_Ichika.rpy`.
 - **La obra:** "El faro de abril", obra original del club, firmada por un chico de tercero. Ichika hace a la que se va; el papel que cubre el MC es el que se queda cuidando el faro. La escena que ensayan son seis líneas y la última, "Por eso me puedo ir", es la de la obra y la del capítulo a la vez: ella puede irse porque él se queda.
 - **Pretexto:** su compañero de escena faltó y necesita a alguien que le dé la réplica.
 - **Llegada según el Cap. 1:**
@@ -295,7 +304,7 @@ corta.
 - **Regla:** en su cita no hay cocina. La cita va de lo que ama, no de lo que hace.
 
 ### Yotsuba · «Un día sin cuenta» · parque de diversiones
-- Escrita (G02, 03/12/2026): ver `03_cap2_Yotsuba.rpy`.
+- Escrita (G02, 03/12/2026; menú de gesto G02b el 07/12) e integrada en el hub (C03a, 08/12): ver `03_cap2_Yotsuba.rpy`.
 - **Pretexto:** tiene dos entradas.
 - **Llegada:**
   - Promesa cumplida el domingo: «¡Volviste!»; las dos vueltas ya están pagadas.
@@ -772,6 +781,12 @@ apertura.
   `cortinilla_cap2_inicio` (el título del Cap. 2 sigue sin definir).
 - **06/12/2026:** `miku_c2`, `raiha emocionada` y los sprites `c2_` (incluidos los
   cinco `c2_radiante`) viven ya en `00_definiciones.rpy`.
+- **C03a (08/12/2026):** `cap2_hub(n)` (`03_cap2_hubs.rpy`) muestra `mapa_hub(n, cap=2)`,
+  llama a la cita con `call` y apunta el orden en `hub_visitadas_cap2`; cada cita marca su
+  `<h>_visitada_cap2`. Solo las de `CAP2_CITAS_LISTAS` (hoy Yotsuba e Ichika) se llaman de
+  verdad; el resto va a `cap2_cita_pendiente`, que avisa y vuelve. Al integrar una cita,
+  basta con añadirla a esa lista. Cortinillas: `pagina` al entrar al hub y al salir hacia
+  la cita, `obturador` en los cambios de lugar de las citas y de la apertura (GUIA_UI §4).
 
 ---
 
@@ -784,6 +799,9 @@ apertura.
 - **`00_definiciones.rpy`, §8 (comentario):** dice que «el jugador no ve ningún
   número». La barra ya muestra los puntos. Solo es documentación.
 - **Calendario:** comprobar la primavera del Cap. 2 contra el viaje escolar del Cap. 3.
+- **Mapa del hub (08/12, C03a):** falta escribir el texto de los cinco planes (§5,
+  «Cómo llegan») y la animación de «Cita completada» tras cada cita. Las dos cosas son
+  de U04; mientras tanto, el mapa provisional solo muestra los nombres.
 - **Probar las partidas de la v1.1** con el código del Cap. 2 (§6).
 - **Seguridad:** `android.keystore` y `bundle.keystore` están versionados en el repo
   público del Cap. 1. Guardar una copia segura fuera del repo, hacer privado el repo
