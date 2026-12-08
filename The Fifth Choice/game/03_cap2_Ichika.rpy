@@ -84,7 +84,7 @@ label cap2_cita_ichika:
     ############################################################################
 
     scene bg_salon_actos
-    with fade_dia
+    with pagina
 
     play music cita_ichika fadein 2.0
 
@@ -474,7 +474,7 @@ label cap2_ichika_m3:
     ############################################################################
 
     scene bg_salon_actos_una_luz
-    with fade
+    with obturador
 
     if gesto_cap2.get("ichika") == "luz":
 

@@ -259,16 +259,31 @@ init python:
         return velos
 
 
-    def hub_flor_tarde(k, n):
+    def hub_lista(cap=1):
+        """Hermanas ya elegidas en los hubs del capítulo `cap`, en orden de tarde."""
+        if cap == 2:
+            return store.hub_visitadas_cap2
+        return store.hub_visitadas
+
+
+    def hub_rama(hermana, cap=1):
+        """Rama que tiñe sello y flor: la del Cap. 1 o la de la cita del Cap. 2."""
+        if cap == 2:
+            return rama_cap(hermana, 2)
+        return rama_de(hermana)
+
+
+    def hub_flor_tarde(k, n, cap=1):
         """Flor k (1 a 3) del indicador, estando en la tarde n.
         Devuelve (color, alfa, zoom). Las tardes jugadas llevan el color de la
-        hermana elegida esa tarde (hub_visitadas va en orden de tarde)."""
+        hermana elegida esa tarde (hub_lista(cap) va en orden de tarde)."""
         if k < n:
             color = "#D9D2E6"   # neutro: entrar al hub sin historial (showcase, pruebas)
-            if len(hub_visitadas) >= k:
-                h = hub_visitadas[k - 1]
+            visitadas = hub_lista(cap)
+            if len(visitadas) >= k:
+                h = visitadas[k - 1]
                 if h in PETALO_COLOR:
-                    color = hub_tono(h, rama_de(h))
+                    color = hub_tono(h, hub_rama(h, cap))
             return (color, 0.95, 0.62)
         elif k == n:
             return ("#FFFFFF", 1.0, 0.80)
@@ -382,13 +397,22 @@ init 2 python:
              color=C_ITSUKI, escala=1.00, xoff=0, yoff=0, coronilla=90),
     ]
 
+    ## shortcut: mapa provisional del Cap. 2 (C03a) = el del Cap. 1 sin la línea del lugar,
+    ## porque el texto de los planes aún no está escrito; U04 lo cambia por el corcho.
+    HUB_DESTINOS_CAP2 = [dict(d, lugar="") for d in HUB_DESTINOS]
+
 
 # ------------------------------------------------------------
 # Screen principal
 # ------------------------------------------------------------
-screen mapa_hub(hub_actual=1):
+##   cap = capítulo (1 o 2): de qué lista salen las visitadas y qué rama tiñe el sello.
+screen mapa_hub(hub_actual=1, cap=1):
     tag menu
     modal True
+
+    $ destinos = HUB_DESTINOS
+    if cap == 2:
+        $ destinos = HUB_DESTINOS_CAP2
 
     ## Se montan UNA vez por apertura, no en cada hover.
     default paneles = hub_paneles()
@@ -409,11 +433,11 @@ screen mapa_hub(hub_actual=1):
     fixed:
         xysize (HUB_W, HUB_H)
 
-        for i, d in enumerate(HUB_DESTINOS):
+        for i, d in enumerate(destinos):
             fixed:
                 xysize (HUB_W, HUB_H)
                 at hub_entrada(i)
-                use destino_hub(i, d, paneles[i], velos[i], foco)
+                use destino_hub(i, d, paneles[i], velos[i], foco, cap)
 
     # sombra bajo el titulo
     add sombra
@@ -434,7 +458,7 @@ screen mapa_hub(hub_actual=1):
             size 23 color "#e2e2e2" xalign 0.5
             outlines [(2, "#000000cc", 0, 0), (0, "#00000080", 0, 2)]
 
-        use hub_indicador_tarde(hub_actual)
+        use hub_indicador_tarde(hub_actual, cap=cap)
 
         if renpy.variant("touch") and hub_toque is not None:
             text _("Vuelve a tocar para confirmar"):
@@ -467,7 +491,7 @@ screen mapa_hub(hub_actual=1):
 # ------------------------------------------------------------
 ##   marca = segundo en que la flor de la tarde n se tiñe de marca_color
 ##   (hub_completado). None = el indicador quieto del mapa.
-screen hub_indicador_tarde(n, marca=None, marca_color="#FFFFFF", marca_pico=1.3):
+screen hub_indicador_tarde(n, marca=None, marca_color="#FFFFFF", marca_pico=1.3, cap=1):
     hbox:
         xalign 0.5
         spacing 14
@@ -476,7 +500,7 @@ screen hub_indicador_tarde(n, marca=None, marca_color="#FFFFFF", marca_pico=1.3)
             yalign 0.5
             spacing 4
             for k in range(1, 4):
-                $ color, alfa, zoom = hub_flor_tarde(k, n)
+                $ color, alfa, zoom = hub_flor_tarde(k, n, cap)
                 fixed:
                     xysize (46, 46)
                     if k == n and marca is not None:
@@ -493,8 +517,8 @@ screen hub_indicador_tarde(n, marca=None, marca_color="#FFFFFF", marca_pico=1.3)
 # ------------------------------------------------------------
 # Una banda
 # ------------------------------------------------------------
-screen destino_hub(indice, d, panel, velo, foco):
-    $ visitada = d["hermana"] in hub_visitadas
+screen destino_hub(indice, d, panel, velo, foco, cap=1):
+    $ visitada = d["hermana"] in hub_lista(cap)
     $ card_x = int(hub_slot_cx(indice) - HUB_CARD_W / 2.0)
 
     if visitada:
@@ -541,7 +565,7 @@ screen destino_hub(indice, d, panel, velo, foco):
         ## Fuera del botón: así no le llega el gris de hub_visitado.
         ## El tono sigue la rama de esa tarde (color, pálido o gris).
         if visitada:
-            use hub_sello(d["hermana"], hub_tono(d["hermana"], rama_de(d["hermana"])),
+            use hub_sello(d["hermana"], hub_tono(d["hermana"], hub_rama(d["hermana"], cap)),
                           int(hub_slot_cx(indice)) + hub_offset(HUB_SELLO_Y), HUB_SELLO_Y)
 
         ## Velo de foco: encima de todo lo de la banda, sin foco propio (los clics pasan).

@@ -76,7 +76,7 @@ label cap2_cita_yotsuba:
     ############################################################################
 
     scene bg_parque_diversiones
-    with fade_dia
+    with pagina
 
     play music cita_yotsuba fadein 2.0
 
@@ -329,7 +329,7 @@ label cap2_yotsuba_m2:
     yotsuba "¡¡Otra vez!! ¡¡Quiero otra vez!!"
 
     scene bg_parque_diversiones
-    with fade
+    with obturador
 
     narrador "Cuando reaccioné, estaba acostado en una banca."
 
@@ -882,7 +882,7 @@ label cap2_yotsuba_m5:
         stop music fadeout 2.0
 
         scene bg_parque_diversiones
-        with fade
+        with obturador
 
         play ambiente amb_silencio_exterior fadein 2.0 volume 1.0
 
@@ -895,7 +895,7 @@ label cap2_yotsuba_m5:
         narrador "Las familias empezaron a irse. Se encendieron las luces de las atracciones."
 
         scene bg_parque_diversiones_atardecer
-        with fade
+        with obturador
 
         stop ambiente fadeout 1.5
         play music yotsuba fadein 2.0
@@ -997,7 +997,7 @@ label cap2_yotsuba_m6:
     if yotsuba_rama_cap2 == "calida":
 
         scene bg_parque_diversiones_atardecer
-        with fade
+        with obturador
 
         narrador "La cabina subía despacio. Yotsuba iba con la frente casi pegada a la ventana."
 
@@ -1120,7 +1120,7 @@ label cap2_yotsuba_m6:
     else:
 
         scene bg_cuarto_mc
-        with fade
+        with obturador
 
         play music hogar fadein 2.0 volume 0.8
 

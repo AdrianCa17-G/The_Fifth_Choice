@@ -442,12 +442,12 @@ label cap2_ap_domingo_promesa:
     if e6_domingo_hermana == "nino":
 
         scene bg_centro_comercial
-        with fade
+        with obturador
 
     else:
 
         scene bg_escuela
-        with fade
+        with obturador
 
     show raiha regano at pj_habla(0.5)
     with dissolve
@@ -484,7 +484,7 @@ label cap2_ap_domingo_promesa:
 label cap2_ap_promesa_yotsuba:
 
     scene bg_pista_atletismo
-    with fade
+    with obturador
 
     play music yotsuba fadein 2.0
 
@@ -521,7 +521,7 @@ label cap2_ap_promesa_yotsuba:
 label cap2_ap_promesa_ichika:
 
     scene bg_sala_ensayo
-    with fade
+    with obturador
 
     play music ichika fadein 2.0
 
@@ -560,7 +560,7 @@ label cap2_ap_promesa_ichika:
 label cap2_ap_promesa_miku:
 
     scene bg_biblioteca
-    with fade
+    with obturador
 
     play music miku fadein 2.0
 
@@ -599,7 +599,7 @@ label cap2_ap_promesa_miku:
 label cap2_ap_promesa_itsuki:
 
     scene bg_azotea
-    with fade
+    with obturador
 
     play music itsuki fadein 2.0
 
@@ -636,7 +636,7 @@ label cap2_ap_promesa_itsuki:
 label cap2_ap_promesa_nino:
 
     scene bg_centro_comercial
-    with fade
+    with obturador
 
     play music nino fadein 2.0
 
@@ -685,7 +685,7 @@ label cap2_ap_yotsuba:
     stop music fadeout 1.5
 
     scene bg_negro
-    with fade
+    with obturador
 
     narrador "El acuario quedaba a dos estaciones de casa. Raiha las contó en voz alta."
 
@@ -939,7 +939,7 @@ label cap2_ap_yotsuba:
 label cap2_ap_ichika:
 
     scene bg_acuario
-    with fade
+    with obturador
 
     narrador "El show de los delfines todavía no empezaba. Las gradas estaban casi vacías."
 
@@ -1123,7 +1123,7 @@ label cap2_ap_ichika:
 label cap2_ap_nino:
 
     scene bg_acuario
-    with fade
+    with obturador
 
     narrador "La sala de las medusas estaba casi a oscuras. Solo brillaban los tanques."
 
@@ -1314,7 +1314,7 @@ label cap2_ap_nino:
 label cap2_ap_miku:
 
     scene bg_acuario
-    with fade
+    with obturador
 
     narrador "Al fondo del pasillo había una sala pequeña, sin gente y sin ruido."
 
@@ -1498,7 +1498,7 @@ label cap2_ap_miku:
 label cap2_ap_itsuki:
 
     scene bg_acuario
-    with fade
+    with obturador
 
     narrador "La cafetería del acuario tenía una pared de cristal que daba al tanque de los atunes."
 
@@ -1693,7 +1693,7 @@ label cap2_ap_itsuki:
 label cap2_ap_gran_tanque:
 
     scene bg_acuario
-    with fade
+    with obturador
 
     narrador "El tanque grande ocupaba una pared entera, del suelo al techo."
 
@@ -1988,7 +1988,7 @@ label cap2_ap_gran_tanque:
 label cap2_ap_yotsuba_raiha:
 
     scene bg_acuario
-    with fade
+    with obturador
 
     narrador "Las demás se adelantaron hacia los pingüinos. Raiha no se movió del cristal."
 
@@ -2093,7 +2093,7 @@ label cap2_ap_yotsuba_raiha:
 label cap2_ap_foto:
 
     scene bg_acuario
-    with fade
+    with obturador
 
     play music main_theme fadein 2.0 volume 1.0
 
@@ -2261,7 +2261,7 @@ label cap2_ap_foto:
     narrador "Yotsuba nos dijo adiós con el llavero en la mano hasta que doblamos la esquina."
 
     scene bg_negro
-    with fade
+    with obturador
 
     narrador "En el tren de vuelta, Raiha se durmió sobre mi brazo a la segunda estación."
 
@@ -2292,7 +2292,7 @@ label cap2_ap_foto:
     stop music fadeout 2.0
 
     scene bg_cuarto_mc
-    with fade
+    with obturador
 
     play music hogar fadein 2.0 volume 1.0
 
@@ -2313,7 +2313,7 @@ label cap2_ap_foto:
     stop music fadeout 2.0
 
     scene bg_negro
-    with fade
+    with pagina
 
     narrador "Primer día de vacaciones."
 
