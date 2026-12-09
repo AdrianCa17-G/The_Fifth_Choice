@@ -7,8 +7,8 @@
 ################################################################################
 
 ## Citas ya integradas. Las demás llevan a cap2_cita_pendiente hasta que entren
-## (Miku en C03b; Nino e Itsuki en C04).
-define CAP2_CITAS_LISTAS = ["yotsuba", "ichika"]
+## (Nino e Itsuki en C04).
+define CAP2_CITAS_LISTAS = ["yotsuba", "ichika", "miku"]
 
 
 ## Una cita por hermana y partida: el mapa bloquea con «VISITADA» las de

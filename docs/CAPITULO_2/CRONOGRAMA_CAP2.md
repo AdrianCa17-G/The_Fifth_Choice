@@ -217,7 +217,7 @@ El sábado 5 se adelantó el **borrador corregido de G03** (cita de Ichika), que
 
 ### S2 · lun 7 – dom 13 dic · semana completa, sin descanso (~24 h)
 
-Hecho hasta el mar 8: A18b, G03 (pulido), U02, G02b, G04 (borrador corregido) y C03a.
+Hecho hasta el mié 9: A18b, G03 (pulido), U02, G02b, G04 (pulido), C03a, C03b y G05 (borrador corregido).
 
 | Día | Tarea | Herramienta | Modelo · esfuerzo | Sesiones |
 |---|---|---|---|---|
@@ -430,10 +430,10 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ✅ | Hecho el lun 7: `with obturador` (0,68 s, cambio de lugar dentro de una cita o de la apertura) y `with pagina` (0,72 s, hub, minijuego y secciones) en `13b_cortinillas_album.rpy`; solo con `ui_estilo` «album» (si no, dissolve mudo). Sonidos derivados de `camara` y `hoja` (sin material nuevo ni créditos). Prueba: `jump cortinillas_album_prueba`; GUIA_UI §4. Se integran en C03/C04/C05 |
 | G02b | Menú de gesto de la cita de Yotsuba | F2 | G02 | S2 | ✅ | Pulido el lun 7; se integra en C03a el mar 8 |
-| G04 | Cita de Miku | F2 | G01 | S2 | 🟨 | Borrador corregido el mar 8 (`03_cap2_Miku.rpy` ya en `game/`, sin integrar); pulido el mié 9 |
-| G05 | Cita de Nino | F2 | G01 | S2 | ⬜ | |
+| G04 | Cita de Miku | F2 | G01 | S2 | ✅ | Borrador y corrección el mar 8, pulido el mié 9; integrada en C03b |
+| G05 | Cita de Nino | F2 | G01 | S2 | 🟨 | Borrador corregido el mié 9, `03_cap2_Nino.rpy` ya en `game/`, sin integrar; pulido el vie 11; integración en C04 el dom 13 |
 | G06 | Cita de Itsuki | F2 | G01 | S2 | ⬜ | |
-| C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | 🟨 | C03a hecho el mar 8 (hubs con mapa provisional + citas de Yotsuba e Ichika); C03b (cita de Miku) el mié 9 |
+| C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | ✅ | C03a el mar 8 (hubs con mapa provisional + citas de Yotsuba e Ichika); C03b el mié 9 (cita de Miku) |
 | U03 | «Hora de decidir» + tarjetas polaroid | F1 | U01 | S2 | ⬜ | |
 | T01 | Inglés, tanda 1 | F4 | C02, C03 | S2 | ⬜ | |
 | A03 | Sprites de calle · Miku | F1 | A00 | S2 | ⬜ | Jue 10 |
@@ -450,7 +450,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | U05 | Calendario de hojas + menú principal del Cap. 2 | F1 | U01, A01–A05 | S3 | ⬜ | El menú del Cap. 2 sustituye al del Cap. 1 al terminar el Cap. 1 (`persistent.cap1_estado`). Incluye el logo del Cap. 2 con los sprites `c2_` (`generar_logo.py`) y la tarjeta `cortinilla_cap2_inicio` si ya hay título. Tema del menú: el que salga de AU01 |
 | A06 | CG de la cita de Yotsuba + fondo del parque | F3 | G02 | S3 | ⬜ | Jue 17 |
 | A07 | CG de la cita de Ichika + salón de actos | F3 | G03 | S3 | ⬜ | |
-| A08 | CG de la cita de Miku + museo | F3 | G04 | S3 | ⬜ | |
+| A08 | CG de la cita de Miku + museo | F3 | G04 | S3 | ⬜ | Dom 20. 5 CG: `cg_miku_vestibulo`, `cg_miku_armadura`, `cg_miku_estandarte`, `cg_miku_mirada` y `cg_miku_banco` (`images/cg/cap2_citas/`). Fondo: `bg_museo_sengoku` (`images/bg/cap2_citas/museo_sengoku.webp`; `bg_museo_sengoku_cierre` sale de él por Transform) |
 | C05 | Integrar beats de Yotsuba e Ichika + música + créditos | F3 | C04, G07, G08, AU01 | S3 | ⬜ | |
 | T02 | Inglés, tanda 2 | F4 | C04, C05 | S3 | ⬜ | |
 | G09 | Beat de Miku | F2 | G08 | S4 | ⬜ | Si los exámenes lo permiten; si no, sábado 26 |

@@ -91,7 +91,7 @@ label cap2_cita_miku:
     ############################################################################
 
     scene cg_miku_vestibulo
-    with fade_dia
+    with pagina
 
     play music cita_miku fadein 2.0
 
@@ -778,7 +778,7 @@ label cap2_miku_m5:
         stop music fadeout 2.0
 
         scene bg_museo_sengoku_cierre
-        with fade
+        with obturador
 
         narrador "La sala de al lado era de cerámica. Miku no miró ni un plato."
 
@@ -820,7 +820,7 @@ label cap2_miku_m5:
         stop music fadeout 2.0
 
         scene bg_museo_sengoku_cierre
-        with fade
+        with obturador
 
         narrador "Seguimos el recorrido. Ella delante, sin hablar."
 

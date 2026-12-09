@@ -283,6 +283,7 @@ corta.
   junto al pastel de Miku.
 
 ### Miku · «La guía» · museo de historia, sala del Sengoku
+- Escrita (G04, 08-09/12/2026): ver `03_cap2_Miku.rpy`.
 - **Pretexto:** una exposición sobre Takeda, y le sobra una entrada.
 - **Llegada:**
   - Cálida: la soda de matcha.
@@ -292,15 +293,15 @@ corta.
 - **Grieta:** Miku le explica una pieza y se acerca un grupo de desconocidos a
   escuchar. Al ver sus caras, se congela.
 - **Pensamiento previo:** «Se le cerró la voz. Y todos la están mirando».
-- **Cálida:** «Levantar la mano y preguntarle algo, como uno más del grupo». Le
+- **Cálida:** «Bajarle la mano de los audífonos y hacerle una pregunta.» Le
   devuelve la palabra: ella le responde a él, ve que las caras son de curiosidad y
   sigue hablando al grupo.
-- **Tibia:** «Decir que se nos hace tarde y llevármela a otra sala». La protege, pero
+- **Tibia:** «Inventar que se nos hace tarde y llevármela a otra sala.» La protege, pero
   ella se queda sin terminar.
-- **Fría:** «Terminar yo la explicación. Me sé la fecha». Resuelve el momento, pero
+- **Fría:** «Terminar yo la explicación. Me sé la fecha.» Resuelve el momento, pero
   le quita la voz.
 - **Momento cálido (CG 5):** en un banco a la salida del museo, le pasa un auricular
-  de sus audífonos.
+  de sus audífonos: suena la música de una serie de samuráis.
 - **Regla:** en su cita no hay cocina. La cita va de lo que ama, no de lo que hace.
 
 ### Yotsuba · «Un día sin cuenta» · parque de diversiones
@@ -435,6 +436,12 @@ ningún texto, así que no afecta a la traducción.** Cada variable tiene
     calla.
 - Cada hueco lleva unas 200 palabras, con una línea propia según la hermana de la
   cita.
+- **Nota para G14/G15 (C03b, 09/12/2026):** si la cita que acaba de terminar es la de
+  Miku y fue cálida, la interconexión abre en `bg_cuarto_mc`: esa noche Miku sube al
+  chat del grupo la foto que él le sacó («Hoy fui guía. Once personas.») y las
+  hermanas reaccionan. Esta foto activa los celos solo si la cita fue en el hub 1 o
+  el 2 (Yotsuba o Ichika); en el hub 3 no, porque los celos de la interc. 6 son de la
+  propia Miku.
 
 ---
 
@@ -701,6 +708,9 @@ CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_mon
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y
 `cg_yotsuba_rueda` (cálida).
 
+CG de la cita de Miku (G04): `cg_miku_vestibulo` (Llegada), `cg_miku_armadura` (la cita),
+`cg_miku_estandarte` (Grieta), `cg_miku_mirada` (Decisión) y `cg_miku_banco` (cálida).
+
 Todos los CG respetan la regla del protagonista: nunca se le ve la cara (de espaldas,
 desenfocado o cortado).
 
@@ -783,8 +793,8 @@ apertura.
   cinco `c2_radiante`) viven ya en `00_definiciones.rpy`.
 - **C03a (08/12/2026):** `cap2_hub(n)` (`03_cap2_hubs.rpy`) muestra `mapa_hub(n, cap=2)`,
   llama a la cita con `call` y apunta el orden en `hub_visitadas_cap2`; cada cita marca su
-  `<h>_visitada_cap2`. Solo las de `CAP2_CITAS_LISTAS` (hoy Yotsuba e Ichika) se llaman de
-  verdad; el resto va a `cap2_cita_pendiente`, que avisa y vuelve. Al integrar una cita,
+  `<h>_visitada_cap2`. Solo las de `CAP2_CITAS_LISTAS` (hoy Yotsuba, Ichika y, desde C03b el 09/12, Miku)
+  se llaman de verdad; el resto va a `cap2_cita_pendiente`, que avisa y vuelve. Al integrar una cita,
   basta con añadirla a esa lista. Cortinillas: `pagina` al entrar al hub y al salir hacia
   la cita, `obturador` en los cambios de lugar de las citas y de la apertura (GUIA_UI §4).
 

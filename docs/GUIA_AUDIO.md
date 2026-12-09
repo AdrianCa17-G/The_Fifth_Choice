@@ -199,7 +199,7 @@ que entiende su buscador.
 | `sfx_lapiz_mesa` | 	Freesound |	Madera contra madera, pequeño y seco |
 | `sfx_celular` | Freesound |	Vibración corta. En el chat del grupo lo lanza `chat_reproducir`: una vez por ráfaga, la primera a 1.5 y las demás a 0.75 |
 | `sfx_estomago` | Freesound | Beat de Itsuki, 3,6 s; `play audio`, volumen 1.5. CC0 (sin atribución) |
-| `sfx_camara` | Freesound | Evento 6, foto del grupo, 0,6 s; `play audio`, volumen 1.5. CC0 (sin atribución) |
+| `sfx_camara` | Freesound | Evento 6, foto del grupo, 0,6 s; `play audio`, volumen 1.5. También en la cita de Miku (C03b), dos veces a volumen 1.0: gesto «foto» (Mov. 2) y la foto de la cálida (Mov. 5). CC0 (sin atribución) |
 | `sfx_acierto` | Síntesis (`generar_cortinillas.py mj`) | Acierto dentro de los minijuegos. Lo lanza `mj_sfx("acierto")` por el canal `audio`; dos iguales en 0,08 s suenan una vez |
 | `sfx_fallo` | Síntesis (`generar_cortinillas.py mj`) | Fallo dentro de los minijuegos, con `mj_sfx("fallo")`. Mismas reglas que el acierto |
 | `obturador.mp3` (sin variable) | Derivado de `camara` (`generar_cortinillas.py album`) | Cortinilla `obturador` del Cap. 2. Sin el silencio inicial (0,09 s), paso alto a 250 Hz, 0,42 s con fundido final y pico a −1 dB (+3,5 dB): «clic» a 0,01 s y «clac» a 0,24 s, cuando se cierra el diafragma. Lo toca `album_con_sonido` por `audio` a 1.0 (≈ `camara` a 1.5) |
