@@ -621,8 +621,8 @@ screen choice_peso(items):
             xalign 0.5
             xysize (1340, 240)
 
-            ## Las piezas de la caja de diálogo, por ui_png(): seguirán al estilo
-            ## álbum cuando exista (U08); hoy son las del Cap. 1 en los dos capítulos.
+            ## Por ui_png(): la caja «DECISIÓN» tomará la versión álbum cuando exista
+            ## (U08); las cajas de diálogo no, que piden ui/caja.png directo.
             add Transform(ui_png("caja.png"), matrixcolor=TintMatrix(color))
             add ui_png("deco_" + decision_hermana + ".png")
 
