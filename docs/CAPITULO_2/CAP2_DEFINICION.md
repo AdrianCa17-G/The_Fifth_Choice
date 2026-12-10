@@ -606,7 +606,7 @@ Son color, no tramas (§7.5).
 | Tarjeta de capítulo | `cortinilla_cap2_inicio` en estilo álbum, cuando haya título del Cap. 2. U05 |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1 |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
-| Caja «DECISIÓN» de las decisiones con peso | Estilo álbum, **pendiente (U08, jue 17)**. Las cajas de diálogo se quedan como en el Cap. 1 |
+| Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel, washi de su color), como las polaroids: **pendiente (U08, jue 17)**. Las cajas de diálogo se quedan como en el Cap. 1 |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
 | «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana |
