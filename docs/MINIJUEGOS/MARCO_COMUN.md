@@ -161,6 +161,15 @@ Reglas:
 
 Probar: consola → `jump mj_transicion_prueba`.
 
+## 8 ter. Estilo del Cap. 2 («Álbum de primavera»)
+
+El marco de los minijuegos del Cap. 2 (M02: «página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha», `CAP2_DEFINICION` §10) se construye con las piezas del álbum que ya existen, pedidas por `ui_estilo` (GUIA_UI §4, «Estilo por capítulo»):
+
+- **Polaroid** (U03): `Frame("ui/album/polaroid.png", POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE + POLAROID_PIE)` a cualquier tamaño, con `ui/album/polaroid_foto.png` teñida debajo (hueco = el tamaño menos 20 por arriba y los lados y 76 por abajo). Inclinación de ±1–2°, girando el contenido y no el botón, con `rotate_pad False`; nada de zoom ni giro en algo que esté dentro de un `hbox`/`vbox`: cambia su tamaño y mueve a los vecinos.
+- **Cinta washi** `ui/album/washi_<h>.png` (una tira; girarla y escalarla), **papel** `Tile("ui/album/papel.png")`.
+- **Movimiento:** las reacciones siguen entre 0,15 y 0,4 s (§8) y lo que entra, entra con alfa y `yoffset` (como `polaroid_entrada`). `blur` solo en piezas pequeñas y breves (el visor de «Hora de decidir» lo usa 0,45 s sobre 1000×320), nunca a pantalla completa ni en bucle: Android primero.
+- **Sonido:** golpes reales derivados de efectos que ya están (`obturador`, `pagina`, `visor` salen de `camara` y `hoja`), por el canal `audio`; los jingles de campanitas siguen siendo del Cap. 1.
+
 ## 9. Cómo probar
 
 - **`jump mj_probar_marco`** (consola Shift+O): menú con cada hermana o las cinco seguidas. Sobre el fondo de cada una, abre el marco completo:

@@ -967,9 +967,88 @@ def album_obturador_laminas():
     return img.resize((OBT_W, OBT_H), Image.LANCZOS)
 
 
+# Decisiones del álbum (U03, choice_peso en 07_ui.rpy). La polaroid es un Frame
+# de nueve cortes: un solo PNG vale para todos los altos de TARJETA_ALTOS.
+# POLAROID_BORDE y POLAROID_PIE tienen que coincidir con 07_ui.rpy.
+POLAROID_BORDE = 20               # marco blanco arriba y a los lados
+POLAROID_PIE = 56                 # lo que la polaroid crece por abajo (pie = 20 + 56)
+POLAROID_BLANCO = (250, 247, 240)  # blanco roto, un punto más claro que el papel
+VISOR_W, VISOR_H = 1000, 320       # el mismo tamaño que el rótulo «Hora de decidir»
+
+
+def album_polaroid():
+    """Marco de la polaroid (sin tinte): blanco roto, esquinas apenas redondas y la
+    ventana de la foto transparente, con una línea fina un poco más oscura en su
+    borde (el canto de la emulsión). Frame(l=t=r=POLAROID_BORDE, b=BORDE+PIE)."""
+    b = POLAROID_BORDE
+    ancho = 2 * b + 40
+    alto = b + 40 + b + POLAROID_PIE
+    img = Image.new("RGBA", (ancho * SS, alto * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((0, 0, ancho * SS - 1, alto * SS - 1), radius=4 * SS, fill=POLAROID_BLANCO + (255,))
+    ventana = (b * SS, b * SS, (ancho - b) * SS - 1, (b + 40) * SS - 1)
+    d.rectangle(ventana, fill=(0, 0, 0, 0))
+    d.rectangle(ventana, outline=mezclar(POLAROID_BLANCO, (120, 104, 90), 0.35) + (255,), width=SS)
+    return img.resize((ancho, alto), Image.LANCZOS)
+
+
+def album_polaroid_foto():
+    """La foto de la polaroid: gris claro con luz arriba a la izquierda y viñeta
+    suave. Ren'Py la tiñe con el tono oscuro de la hermana (TARJETA_TONO) y la
+    escala al hueco; el texto claro de tarjeta_texto va encima."""
+    ancho, alto = 240, 160
+    img = Image.new("L", (ancho, alto))
+    valores = []
+    for y in range(alto):
+        for x in range(ancho):
+            luz = 1.0 - 0.5 * (x / float(ancho) + y / float(alto))
+            dx = (x - ancho / 2.0) / (ancho / 2.0)
+            dy = (y - alto / 2.0) / (alto / 2.0)
+            vineta = max(0.0, (dx * dx + dy * dy) / 2.0 - 0.15)
+            valores.append(int(max(0, min(255, 170 + 85 * luz - 60 * vineta))))
+    img.putdata(valores)
+    return Image.merge("RGBA", (img, img, img, Image.new("L", (ancho, alto), 255)))
+
+
+def album_visor():
+    """Visor de cámara para «Hora de decidir»: cuatro esquinas en L y cuatro
+    marcas cortas en el centro de cada lado, blancas con las puntas redondas
+    (Ren'Py lo tiñe del color de la hermana y lo cierra con zoom)."""
+    img = Image.new("RGBA", (VISOR_W * SS, VISOR_H * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    g = 6 * SS
+    m = 8 * SS
+    brazo = 70 * SS
+    w = VISOR_W * SS
+    h = VISOR_H * SS
+
+    def trazo(x0, y0, x1, y1):
+        d.line([(x0, y0), (x1, y1)], fill=BLANCO, width=g)
+        for x, y in ((x0, y0), (x1, y1)):
+            d.ellipse((x - g / 2, y - g / 2, x + g / 2, y + g / 2), fill=BLANCO)
+
+    for sx in (0, 1):
+        for sy in (0, 1):
+            x = m + sx * (w - 2 * m)
+            y = m + sy * (h - 2 * m)
+            dx = brazo * (1 - 2 * sx)
+            dy = brazo * (1 - 2 * sy)
+            trazo(x, y, x + dx, y)
+            trazo(x, y, x, y + dy)
+    marca = 22 * SS
+    trazo(w / 2, m, w / 2, m + marca)
+    trazo(w / 2, h - m, w / 2, h - m - marca)
+    trazo(m, h / 2, m + marca, h / 2)
+    trazo(w - m, h / 2, w - m - marca, h / 2)
+    return img.resize((VISOR_W, VISOR_H), Image.LANCZOS)
+
+
 def estilo_album():
     """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
     (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
+    guardar(album_polaroid(), "album/polaroid.png")
+    guardar(album_polaroid_foto(), "album/polaroid_foto.png")
+    guardar(album_visor(), "album/visor.png")
     guardar(album_papel(), "album/papel.png")
     for k in range(5):
         nombre, motivo, semilla = HERMANAS[k]

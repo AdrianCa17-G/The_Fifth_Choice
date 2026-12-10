@@ -22,7 +22,7 @@ game/audio/sfx/    papel_mesa, timbre, silla, toque_puerta,
                    mochila_suelo, lapiz_mesa, celular,
                    hover, click, hub_hover, hub_click,
                    estomago, camara, acierto, fallo,
-                   obturador, pagina                       (.mp3)
+                   obturador, pagina, visor                (.mp3)
                    pisadas_pista                           (.ogg, cicla)
 
                    cortinillas, sintetizadas               (.ogg):
@@ -204,6 +204,7 @@ que entiende su buscador.
 | `sfx_fallo` | Síntesis (`generar_cortinillas.py mj`) | Fallo dentro de los minijuegos, con `mj_sfx("fallo")`. Mismas reglas que el acierto |
 | `obturador.mp3` (sin variable) | Derivado de `camara` (`generar_cortinillas.py album`) | Cortinilla `obturador` del Cap. 2. Sin el silencio inicial (0,09 s), paso alto a 250 Hz, 0,42 s con fundido final y pico a −1 dB (+3,5 dB): «clic» a 0,01 s y «clac» a 0,24 s, cuando se cierra el diafragma. Lo toca `album_con_sonido` por `audio` a 1.0 (≈ `camara` a 1.5) |
 | `pagina.mp3` (sin variable) | Derivado de `hoja` (`generar_cortinillas.py album`) | Cortinilla `pagina` del Cap. 2. Sin los primeros 0,10 s, paso alto a 120 Hz, 0,77 s con fundido final y pico a −1 dB (+3,9 dB): el golpe del papel cae a ~0,59 s, cuando la hoja acaba de girar. Por `audio` a 1.0 (≈ `hoja` a 1.5) |
+| `visor.mp3` (sin variable) | Derivado de `camara` (`generar_cortinillas.py album`) | «Clic» del visor de «Hora de decidir» en el Cap. 2 (U03, `choice_peso` en `07_ui.rpy`). Solo el primer «clic» de `camara` (desde 0,09 s, 0,13 s, sin el «clac»), paso alto a 250 Hz, fundido de 0,04 s y pico a −1 dB (+5,0 dB). Suena en `DEC_RITMOS_ALBUM["clic"]` (0,50 s), cuando el visor acaba de cerrarse, por `audio` a 0,8. Sale mudo en rollback, carga, modo saltar y con «Transiciones» apagado. Sin material nuevo |
 
 ### Cortinillas
 
@@ -228,7 +229,9 @@ Suenan por el canal `cortinilla` (ver §7). `cort_sonar(jingle)` reproduce
 **Las cortinillas del Cap. 2 no son jingles.** `obturador` y `pagina`
 (`13b_cortinillas_album.rpy`) suenan con un efecto real, no con campanitas: el clic de
 una cámara y una hoja de papel, derivados de `camara` y `hoja` (tabla de arriba). Van
-por `audio`, no por `cortinilla`, porque son golpes y no un motivo musical. Sin
+por `audio`, no por `cortinilla`, porque son golpes y no un motivo musical. Lo mismo el
+«clic» del visor de «Hora de decidir» del Cap. 2 (`visor.mp3`), aunque el rótulo del
+Cap. 1 suene por `cortinilla` (es un jingle). Sin
 material nuevo: los créditos no cambian.
 
 **`portazo` y `puerta_cierra` son la misma puerta a propósito.** El portazo se

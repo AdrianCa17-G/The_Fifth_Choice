@@ -163,6 +163,21 @@ init -5 python:
             r = alto(textos)
             assert type(r) is int, "ui_altura_items no devuelve int: " + repr(r)
             assert r == esperado, "alto " + str(r) + " en vez de " + str(esperado)
+        ## Variante álbum (U03): ritmos, piezas y medidas copiadas en generar_ui.py.
+        ra = store.DEC_RITMOS_ALBUM
+        assert ra["listo"] <= 1.5, "el álbum tarda más de 1,5 s"
+        assert sum(ra["enfoque"]) <= ra["clic"] < ra["sale"][0], "el clic tiene que caer con el visor ya cerrado"
+        for g in store.POLAROID_GIRO:
+            assert 1.0 <= abs(g) <= 2.0, "inclinación de polaroid fuera de 1-2°: " + str(g)
+        piezas = ["ui/album/polaroid.png", "ui/album/polaroid_foto.png", "ui/album/visor.png", "audio/sfx/visor.mp3"]
+        for h in PETALO_ORDEN:
+            piezas.append("ui/album/washi_" + h + ".png")
+        for p in piezas:
+            assert renpy.loadable(p), "falta " + p
+        b = store.POLAROID_BORDE
+        medida = renpy.image_size("ui/album/polaroid.png")
+        assert tuple(medida) == (2 * b + 40, 2 * b + 40 + store.POLAROID_PIE), \
+            "polaroid.png no casa con POLAROID_BORDE/PIE: regenerar con generar_ui.py album"
         ## decision_animar: llamar fuera de un rollback (tras una interacción).
         trans = preferences.transitions
         saltando = store.decision_saltando
@@ -426,6 +441,24 @@ define DEC_RITMOS = dict(
     velo=0.3, flor=0.30, linea=(0.25, 0.35), texto=(0.35, 0.30), sale=(0.95, 0.25),
     pregunta=0.95, tarjeta=0.95, paso=0.08, tarjeta_dur=0.30, listo=1.45)
 
+## «Hora de decidir» del Cap. 2 (ui_estilo "album", U03): un visor que enfoca.
+## enfoque = (inicio, duración) del visor cerrándose y del desenfoque a nitidez;
+## clic = el «clic» de obturador (visor.mp3, derivado de camara) y el respingo
+## del visor. Lo demás, como en el Cap. 1: todo listo a 1,45 s.
+define DEC_RITMOS_ALBUM = dict(
+    velo=0.3, enfoque=(0.05, 0.45), clic=0.50, sale=(0.95, 0.25),
+    pregunta=0.95, tarjeta=0.95, paso=0.08, tarjeta_dur=0.30, listo=1.45)
+
+## Polaroid: Frame de ui/album/polaroid.png. POLAROID_BORDE y POLAROID_PIE están
+## copiados en generar_ui.py. La polaroid mide (520, alto + POLAROID_PIE): el
+## hueco de la foto queda centrado en el mismo alto que la tarjeta del Cap. 1,
+## así que ui_altura_items y TARJETA_ALTOS no cambian.
+define POLAROID_BORDE = 20
+define POLAROID_PIE = 56
+## Inclinación de cada polaroid y de su cinta, por posición en pantalla (grados).
+define POLAROID_GIRO = [-1.6, 1.2, -1.1, 1.8]
+define POLAROID_CINTA = [4, -5, 3, -4]
+
 transform decision_velo(dur):
     alpha 0.0
     linear dur alpha 0.5
@@ -471,6 +504,50 @@ transform dec_rotulo_sale(espera, dur):
     parallel:
         linear dur alpha 0.0
 
+## --- Variante álbum (U03) ---
+
+## El visor se cierra sobre el centro y da un respingo al «clic».
+transform visor_cierra(espera, dur, clic):
+    zoom 1.35 alpha 0.0
+    pause espera
+    parallel:
+        ease dur zoom 1.0
+    parallel:
+        linear (dur * 0.5) alpha 1.0
+    pause (clic - espera - dur)
+    ease 0.07 zoom 0.96
+    ease 0.12 zoom 1.0
+
+## Desenfoque → nitidez de todo el rótulo (una sola pasada de blur).
+transform visor_enfoque(espera, dur):
+    blur 14.0 alpha 0.0
+    pause espera
+    parallel:
+        ease dur blur 0.0
+    parallel:
+        linear (dur * 0.6) alpha 1.0
+
+## La polaroid se posa desde arriba (sin zoom ni giro: cambiarían su tamaño en el hbox).
+transform polaroid_entrada(n, espera):
+    alpha 0.0
+    yoffset -40
+    pause (espera + DEC_RITMOS_ALBUM["paso"] * n)
+    easeout DEC_RITMOS_ALBUM["tarjeta_dur"] alpha 1.0 yoffset 0
+
+## Inclinación fija del contenido, girando sobre el centro (el botón no gira).
+transform polaroid_giro(grados):
+    align (0.5, 0.5)
+    rotate grados
+    rotate_pad False
+
+transform polaroid_cinta(grados):
+    zoom 0.62
+    rotate grados
+    rotate_pad False
+
+transform polaroid_flor:
+    zoom 0.35
+
 transform tarjeta_hover:
     on idle:
         linear 0.15 yoffset 0
@@ -502,6 +579,16 @@ screen choice_peso(items):
     $ tono_fondo = TARJETA_TONO[decision_hermana]
     $ alto = ui_altura_items(items)
 
+    ## Cap. 2 («Álbum de primavera»): visor que enfoca y polaroids. Si no, el Cap. 1.
+    $ es_album = (ui_estilo == "album")
+    python:
+        if es_album:
+            ritmos = DEC_RITMOS_ALBUM
+            alto_tarjeta = alto + POLAROID_PIE
+        else:
+            ritmos = DEC_RITMOS
+            alto_tarjeta = alto
+
     ## Una vez por apertura: rollback, carga, modo saltar o Transiciones
     ## apagado = todo en su estado final y pulsable desde el principio.
     default intro = decision_animar()
@@ -509,14 +596,17 @@ screen choice_peso(items):
 
     python:
         if intro:
-            anim_pregunta = pregunta_entrada(DEC_RITMOS["pregunta"])
+            anim_pregunta = pregunta_entrada(ritmos["pregunta"])
         else:
             anim_pregunta = dec_quieto
 
     if intro:
-        add Solid("#000000") at decision_velo(DEC_RITMOS["velo"])
-        timer 0.01 action Function(cort_sonar, "mj_" + decision_hermana + "_saltado")
-        timer DEC_RITMOS["listo"] action SetLocalVariable("listo", True)
+        add Solid("#000000") at decision_velo(ritmos["velo"])
+        if es_album:
+            timer ritmos["clic"] action Function(renpy.music.play, "audio/sfx/visor.mp3", channel="audio", relative_volume=0.8)
+        else:
+            timer 0.01 action Function(cort_sonar, "mj_" + decision_hermana + "_saltado")
+        timer ritmos["listo"] action SetLocalVariable("listo", True)
     else:
         add Solid("#000000") alpha 0.5
 
@@ -570,17 +660,19 @@ screen choice_peso(items):
                     $ fuerza = PISTA_FUERZA
 
                 python:
-                    if intro:
-                        anim_tarjeta = tarjeta_entrada(k, DEC_RITMOS["tarjeta"])
-                    else:
+                    if not intro:
                         anim_tarjeta = dec_quieto
+                    elif es_album:
+                        anim_tarjeta = polaroid_entrada(k, ritmos["tarjeta"])
+                    else:
+                        anim_tarjeta = tarjeta_entrada(k, DEC_RITMOS["tarjeta"])
 
                 fixed:
-                    xysize (520, alto)
+                    xysize (520, alto_tarjeta)
                     at anim_tarjeta
 
                     button:
-                        xysize (520, alto)
+                        xysize (520, alto_tarjeta)
                         background None
                         ## renpy.is_sensitive: en un rollback fijo solo la elegida.
                         sensitive (listo and renpy.is_sensitive(i.action))
@@ -589,20 +681,91 @@ screen choice_peso(items):
                         activate_sound audio.sfx_click
                         at tarjeta_hover
 
-                        add ("ui/tarjeta_" + str(alto) + ".png") matrixcolor TintMatrix(tono_fondo)
-                        add ("ui/halo_" + str(alto) + ".png") matrixcolor TintMatrix(tono) alpha fuerza
-                        add ("ui/deco_tarjeta_" + decision_hermana + "_" + str(alto) + ".png") matrixcolor TintMatrix(claro)
-                        add ("ui/tarjeta_marco_" + str(alto) + ".png") matrixcolor TintMatrix(color)
-                        fixed:
-                            at tarjeta_flor
-                            xpos 402
-                            ypos (alto - 118)
-                            xysize (160, 160)
-                            use flor_sakura(decision_hermana, "hablante", 0, 0, color)
-                        text i.caption style "tarjeta_texto"
+                        if es_album:
+                            ## Polaroid: foto en el tono oscuro de la hermana, marco
+                            ## blanco con pie ancho, cinta washi y la flor pequeña en
+                            ## el pie. Sin la pista de temperatura (PISTA_FUERZA).
+                            fixed:
+                                at polaroid_giro(POLAROID_GIRO[k % len(POLAROID_GIRO)])
+                                xysize (520, alto_tarjeta)
+                                add "ui/album/polaroid_foto.png":
+                                    pos (POLAROID_BORDE, POLAROID_BORDE)
+                                    xysize (520 - 2 * POLAROID_BORDE, alto - 2 * POLAROID_BORDE)
+                                    matrixcolor TintMatrix(tono_fondo)
+                                add Frame("ui/album/polaroid.png", POLAROID_BORDE, POLAROID_BORDE,
+                                          POLAROID_BORDE, POLAROID_BORDE + POLAROID_PIE)
+                                add ("ui/album/washi_" + decision_hermana + ".png"):
+                                    at polaroid_cinta(POLAROID_CINTA[k % len(POLAROID_CINTA)])
+                                    xpos 260
+                                    xanchor 0.5
+                                    ypos 2
+                                    yanchor 0.5
+                                fixed:
+                                    at polaroid_flor
+                                    xpos (520 - POLAROID_BORDE - 56)
+                                    ypos (alto - 10)
+                                    xysize (160, 160)
+                                    use flor_sakura(decision_hermana, "hablante", 0, 0, color)
+                                ## El texto, centrado en el hueco de la foto (alto de la tarjeta).
+                                fixed:
+                                    xysize (520, alto)
+                                    text i.caption style "tarjeta_texto"
+                        else:
+                            add ("ui/tarjeta_" + str(alto) + ".png") matrixcolor TintMatrix(tono_fondo)
+                            add ("ui/halo_" + str(alto) + ".png") matrixcolor TintMatrix(tono) alpha fuerza
+                            add ("ui/deco_tarjeta_" + decision_hermana + "_" + str(alto) + ".png") matrixcolor TintMatrix(claro)
+                            add ("ui/tarjeta_marco_" + str(alto) + ".png") matrixcolor TintMatrix(color)
+                            fixed:
+                                at tarjeta_flor
+                                xpos 402
+                                ypos (alto - 118)
+                                xysize (160, 160)
+                                use flor_sakura(decision_hermana, "hablante", 0, 0, color)
+                            text i.caption style "tarjeta_texto"
+
+    ## --- «HORA DE DECIDIR», Cap. 2: el visor se cierra y enfoca, «clic», sale ---
+    if intro and es_album:
+        fixed:
+            at dec_rotulo_sale(ritmos["sale"][0], ritmos["sale"][1])
+            xalign 0.5
+            yalign 0.5
+            xysize (1000, 320)
+
+            fixed:
+                at visor_enfoque(ritmos["enfoque"][0], ritmos["enfoque"][1])
+                xysize (1000, 320)
+
+                add Transform("ui/album/visor.png", matrixcolor=TintMatrix(color)):
+                    at visor_cierra(ritmos["enfoque"][0], ritmos["enfoque"][1], ritmos["clic"])
+                    align (0.5, 0.5)
+
+                ## La flor de cinco pétalos en el punto de enfoque, sobre el rótulo.
+                fixed:
+                    xpos 500
+                    ypos 110
+                    xanchor 0.5
+                    yanchor 0.5
+                    xysize (160, 160)
+                    at polaroid_flor
+                    for k in range(5):
+                        if PETALO_ORDEN[k] == decision_hermana:
+                            add "ui/petalo.png" at petalo_giro(k, color, 0.95)
+                        else:
+                            add "ui/petalo.png" at petalo_giro(k, "#FFFFFF", 0.25)
+
+                text _("HORA DE DECIDIR"):
+                    xpos 500
+                    xanchor 0.5
+                    ypos 196
+                    yanchor 0.5
+                    font HUD_FUENTE
+                    size 46
+                    kerning 10
+                    color "#FFFFFF"
+                    outlines [(4, tinta, 0, 0)]
 
     ## --- «HORA DE DECIDIR»: la flor se abre, la línea crece, el rótulo sube ---
-    if intro:
+    elif intro:
         fixed:
             at dec_rotulo_sale(DEC_RITMOS["sale"][0], DEC_RITMOS["sale"][1])
             xalign 0.5
@@ -638,6 +801,45 @@ screen choice_peso(items):
                 kerning 10
                 color "#FFFFFF"
                 outlines [(4, tinta, 0, 0)]
+
+
+## --- Prueba de las decisiones (U03) -----------------------------------------
+## Consola (Shift+O) → jump decision_album_prueba
+## Álbum: una decisión por hermana (EXTRA_DECIDIR) y cuatro de alturas (1, 2, 3 y
+## 5+ líneas). Después, la de Itsuki con el estilo del Cap. 1: debe salir idéntica.
+## Textos de prueba sin _(): no van a traducción.
+define DEC_PRUEBA_ALTURAS = [
+    ["Sí.", "No.", "Quizá."],
+    ["Decirle que se le da bien. Es la verdad.", "No.", "Quizá."],
+    ["Preguntarle por qué apunta en la libreta hasta lo que no le cuesta nada.", "Sí.", "No."],
+    ["Una opción muy larga que no termina nunca y sigue y sigue, para ver qué pasa cuando el texto pasa de cinco líneas en la polaroid más alta.", "Sí.", "No."],
+]
+
+label decision_album_prueba:
+    $ dec_prueba_estilo = ui_estilo
+    $ dec_autocomprobar()
+    scene bg_escuela
+    with dissolve
+
+    $ ui_estilo = "album"
+    $ dec_prueba_k = 0
+    while dec_prueba_k < 5:
+        $ dec_prueba_h = PETALO_ORDEN[dec_prueba_k]
+        $ decision_peso(dec_prueba_h, EXTRA_DECIDIR[dec_prueba_h][0], EXTRA_DECIDIR[dec_prueba_h][1])
+        $ renpy.display_menu(extra_decidir_items(dec_prueba_h))
+        $ dec_prueba_k += 1
+    $ dec_prueba_k = 0
+    while dec_prueba_k < len(DEC_PRUEBA_ALTURAS):
+        $ decision_peso(PETALO_ORDEN[dec_prueba_k], "Alturas", "Prueba " + str(dec_prueba_k + 1) + " de " + str(len(DEC_PRUEBA_ALTURAS)))
+        $ renpy.display_menu([(t, t) for t in DEC_PRUEBA_ALTURAS[dec_prueba_k]])
+        $ dec_prueba_k += 1
+
+    $ ui_estilo = "cap1"
+    $ decision_peso("itsuki", EXTRA_DECIDIR["itsuki"][0], EXTRA_DECIDIR["itsuki"][1])
+    $ renpy.display_menu(extra_decidir_items("itsuki"))
+
+    $ ui_estilo = dec_prueba_estilo
+    return
 
 
 ## --- Iconos del menú rápido -------------------------------------------------

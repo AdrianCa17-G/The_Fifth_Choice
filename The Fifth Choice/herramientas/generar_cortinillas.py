@@ -442,10 +442,14 @@ def cinta():
 #                  cerrar, OBT_CIERRE). Sale de camara.mp3 (Freesound, CC0).
 #   pagina.mp3:    el golpe de la hoja al caer a ~0,59 s (la página acaba de girar,
 #                  PAGINA_GIRO). Sale de hoja.mp3 (効果音ラボ, ページをめくる1).
+#   visor.mp3:     solo el primer «clic» de camara.mp3 (0,13 s, sin el «clac»), para
+#                  el visor que enfoca de «Hora de decidir» (U03, 07_ui.rpy): suena
+#                  en DEC_RITMOS_ALBUM["clic"], cuando el visor acaba de cerrarse.
 ALBUM_SFX = [
     # (origen, destino, inicio s, duración s, fundido de salida s, paso alto Hz)
     ("camara.mp3", "obturador", 0.09, 0.42, 0.12, 250),
     ("hoja.mp3", "pagina", 0.10, 0.77, 0.14, 120),
+    ("camara.mp3", "visor", 0.09, 0.13, 0.04, 250),
 ]
 ALBUM_PICO_DB = -1.0   # efectos cortos: se iguala el pico, no los LUFS (GUIA_AUDIO §5)
 
