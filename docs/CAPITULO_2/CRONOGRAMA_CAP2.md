@@ -217,14 +217,14 @@ El sábado 5 se adelantó el **borrador corregido de G03** (cita de Ichika), que
 
 ### S2 · lun 7 – dom 13 dic · semana completa, sin descanso (~24 h)
 
-Hecho hasta el jue 10: A18b, G03 (pulido), U02, G02b, G04 (pulido), C03a, C03b, G05 (borrador corregido), A03, U03, G06 (borrador corregido) y U08 (adelantado del jue 17).
+Hecho hasta el jue 10: A18b, G03 (pulido), U02, G02b, G04 (pulido), C03a, C03b, G05 (borrador corregido), A03, U03 y G06 (borrador corregido).
 
 | Día | Tarea | Herramienta | Modelo · esfuerzo | Sesiones |
 |---|---|---|---|---|
 | **Lun 7** (feriado) | **A18b · CG del acuario de Nino e Itsuki (2).** G03 · Pulido · *Code:* U02 · Cortinillas (obturador / paso de página) y sus sonidos | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
 | Mar 8 | G04 · Cita de Miku «La guía»: borrador → corrección · *Code:* C03a · Hubs del Cap. 2 (mapa provisional hasta U04) + citas de Yotsuba e Ichika | Chat + Code | Opus 5.5 · alto | 1 + 1 |
 | Mié 9 | G04 · Pulido. G05 · Cita de Nino «La receta»: borrador → corrección · *Code:* C03b · Integrar la cita de Miku | Chat + Code | Opus 5.5 · alto | 1 + 1 |
-| **Jue 10** | **A03 · Sprites de calle de Miku (5).** G06 · Cita de Itsuki «La deuda»: borrador → corrección · *Code:* U03 · «Hora de decidir» (visor que enfoca) + tarjetas polaroid | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
+| **Jue 10** | **A03 · Sprites de calle de Miku (5).** G06 · Cita de Itsuki «La deuda»: borrador → corrección · *Code:* U03 · «Hora de decidir» (visor que enfoca) + tarjetas polaroid + caja «DECISIÓN» | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
 | **Vie 11** | R02 · Reel + devlog (ropa de calle). G05 · Pulido · *Code:* T01 · Inglés, tanda 1: apertura + citas de Yotsuba, Ichika y Miku (~8.000) | Chat + Code | Sonnet 5.5 · medio · Opus 5.5 · alto · Sonnet 5.5 · alto | 2 + 1 |
 | Sáb 12 | A04 · Sprites de calle de Nino (5). G06 · Pulido · *Code:* M02 · Marco de minijuegos «Álbum» + entrada y salida (página del álbum) | Manual + Chat + Code | Opus 5.5 · alto | 1 + 1 |
 | Dom 13 | **A05 · Sprites de calle de Itsuki (5) → los 25 sprites cerrados** · *Code:* C04 · Integrar las citas de Nino e Itsuki | Manual + Code | — · Sonnet 5.5 · alto | 1 |
@@ -342,7 +342,7 @@ replantean después del lanzamiento.
 
 | Punto de control | Qué debe estar hecho | Si no se cumple |
 |---|---|---|
-| **PC1 · Dom 20 dic** | G01–G08; **A01–A05 (25 sprites)**; **A18 (5 CG del acuario)**; A06–A08 (15 CG de citas); U01–U05, U08; M02, M03; V01 | Palanca 1 |
+| **PC1 · Dom 20 dic** | G01–G08; **A01–A05 (25 sprites)**; **A18 (5 CG del acuario)**; A06–A08 (15 CG de citas); U01–U05; M02, M03; V01 | Palanca 1 |
 | **PC2 · Dom 3 ene** | G09–G13; RV1, RV2; C06, C07; M04–M06; A09, A10, A14a; AU01 | Palancas 1 y 2; si faltan más de 2 tareas, plan B. **Aquí se decide la §7 bis** |
 | **PC3 · Mié 13 ene** | Español congelado (G16) y RV1–RV6 aplicadas | Plan B |
 
@@ -434,8 +434,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G05 | Cita de Nino | F2 | G01 | S2 | 🟨 | Borrador corregido el mié 9, `03_cap2_Nino.rpy` ya en `game/`, sin integrar; pulido el vie 11; integración en C04 el dom 13 |
 | G06 | Cita de Itsuki | F2 | G01 | S2 | 🟨 | Borrador corregido el jue 10 (2.499 palabras sumando ramas), `03_cap2_Itsuki.rpy` ya en `game/`, sin integrar; pulido el sáb 12; integración en C04 el dom 13 con Nino. Cambios frente al plan en CAP2_DEFINICION §5 (libreta de deudas, la disculpa como «último hilo», CG 5 de los dos bajo los farolillos); variable `itsuki_disculpa_cap2` y hablante `puestera` en §12 |
 | C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | ✅ | C03a el mar 8 (hubs con mapa provisional + citas de Yotsuba e Ichika); C03b el mié 9 (cita de Miku) |
-| U08 | Estilo del Cap. 2 para la caja «DECISIÓN» | F1 | U01, U03 | S2 | ✅ | **Nuevo (10/12).** Era del jue 17; adelantado al jue 10 a petición. La caja de arriba de cada decisión con peso no se rehace: mismo tamaño (1340×240), sitio, placa, flor y textos. Con `ui_estilo` «album» es papel del álbum (`Tile("ui/album/papel.png")` recortado con `ui/album/caja_mascara.png`, opaca: `caja.png` es translúcida y el papel dejaba ver el fondo) teñido suave de su color (`ui_mezclar` al 60 % hacia blanco), con sombra leve y dos tiras de washi de su color en esquinas opuestas. Las cajas de diálogo no cambian. Comprobado con testcases: las 5 hermanas y las alturas, y el Cap. 1 idéntico píxel a píxel. Sin comprobar en Android |
-| U03 | «Hora de decidir» + tarjetas polaroid | F1 | U01 | S2 | ✅ | Hecho el jue 10 en `choice_peso` (`07_ui.rpy`), elegido por `ui_estilo` como U02: visor que se cierra y enfoca (`blur`), «clic» (`visor.mp3`, derivado de `camara`, sin material nuevo ni créditos) y polaroids (`Frame` de un PNG, mismos altos que el Cap. 1). `DEC_RITMOS_ALBUM`, listo a 1,45 s. PNG nuevos en `ui/album/` (`polaroid`, `polaroid_foto`, `visor`). Comprobado en el PC con testcases: las 5 hermanas, alturas de 1/2/3/6 líneas, salida directa en rollback, carga, saltar y Transiciones apagado, `dec_autocomprobar()` y el Cap. 1 idéntico píxel a píxel. **Sin comprobar:** Android real (coste del `blur` y del giro del texto en un teléfono pequeño) y el ritmo fino de la animación, que las capturas no siguen. Prueba: `jump decision_album_prueba`; GUIA_UI §4 |
+| U03 | «Hora de decidir» + tarjetas polaroid + caja «DECISIÓN» | F1 | U01 | S2 | ✅ | Hecho el jue 10 en `choice_peso` (`07_ui.rpy`), elegido por `ui_estilo` como U02: visor que se cierra y enfoca (`blur`), «clic» (`visor.mp3`, derivado de `camara`, sin material nuevo ni créditos) y polaroids (`Frame` de un PNG, mismos altos que el Cap. 1). `DEC_RITMOS_ALBUM`, listo a 1,45 s. La caja «DECISIÓN» de arriba no se rehace (mismo tamaño, placa, flor y textos): papel del álbum teñido de su color, recortado con una máscara opaca, sombra leve y dos tiras de washi; las cajas de diálogo no cambian. PNG nuevos en `ui/album/` (`polaroid`, `polaroid_foto`, `visor`, `caja_mascara`). Comprobado en el PC con testcases: las 5 hermanas, alturas de 1/2/3/6 líneas, salida directa en rollback, carga, saltar y Transiciones apagado, `dec_autocomprobar()` y el Cap. 1 idéntico píxel a píxel. **Sin comprobar:** Android real (coste del `blur` y del giro del texto en un teléfono pequeño) y el ritmo fino de la animación, que las capturas no siguen. Prueba: `jump decision_album_prueba`; GUIA_UI §4 |
 | T01 | Inglés, tanda 1 | F4 | C02, C03 | S2 | ⬜ | |
 | A03 | Sprites de calle · Miku | F1 | A00 | S2 | ✅ | Jue 10: cinco sprites c2, 760×930; `--ojos`/`--eje` a mano, `--tenir-borde`, rebeca igualada en `escondida` y `radiante`, cuerpo estirado en vertical para alinear el bajo de la falda (FICHAS §2). Rebeca corta a la cintura y jersey metido en la falda (FICHAS §1). **Pendiente:** retocar `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) |
 | A04 | Sprites de calle · Nino | F1 | A00 | S2 | ⬜ | |

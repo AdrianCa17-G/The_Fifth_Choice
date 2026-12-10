@@ -1044,7 +1044,7 @@ def album_visor():
 
 
 def album_caja_mascara():
-    """Forma de la caja «DECISIÓN» del álbum (U08): la de caja.png (CAJA_W x CAJA_H,
+    """Forma de la caja «DECISIÓN» del álbum (U03): la de caja.png (CAJA_W x CAJA_H,
     radio 40) pero opaca, para recortar el papel sin que se transparente."""
     img = Image.new("RGBA", (CAJA_W, CAJA_H), BLANCO)
     img.putalpha(mascara_redondeada(CAJA_W, CAJA_H, 40))

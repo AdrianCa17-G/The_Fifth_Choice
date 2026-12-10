@@ -624,7 +624,7 @@ screen choice_peso(items):
             xysize (1340, 240)
 
             if es_album:
-                ## Cap. 2 (U08): la misma caja, de papel del álbum teñido suave de
+                ## Cap. 2 (U03): la misma caja, de papel del álbum teñido suave de
                 ## su color y pegada con dos tiras de washi en esquinas opuestas.
                 ## Las cajas de diálogo no cambian.
                 add Transform(ui_png("caja.png"), matrixcolor=TintMatrix("#000000"), alpha=0.25):
