@@ -621,12 +621,14 @@ screen choice_peso(items):
             xalign 0.5
             xysize (1340, 240)
 
-            add Transform("ui/caja.png", matrixcolor=TintMatrix(color))
-            add ("ui/deco_" + decision_hermana + ".png")
+            ## Las piezas de la caja de diálogo, por ui_png(): seguirán al estilo
+            ## álbum cuando exista (U08); hoy son las del Cap. 1 en los dos capítulos.
+            add Transform(ui_png("caja.png"), matrixcolor=TintMatrix(color))
+            add ui_png("deco_" + decision_hermana + ".png")
 
             window:
                 style "placa_centro"
-                background Transform(Frame("ui/placa.png", 40, 0, 40, 0),
+                background Transform(Frame(ui_png("placa.png"), 40, 0, 40, 0),
                                      matrixcolor=TintMatrix(placa_color))
                 text _("DECISIÓN") style "say_label" color tinta
 

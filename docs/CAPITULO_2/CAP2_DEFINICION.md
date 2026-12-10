@@ -327,7 +327,7 @@ corta.
   un corazón recto con el rotulador. Es lo único que pide para ella.
 
 ### Itsuki · «La deuda» · calle de puestos de comida
-- Escrita (G06, 10/12/2026): ver `03_cap2_Itsuki.rpy`. Sin integrar: entra en C04 (dom 13).
+- Borrador corregido (G06, 10/12/2026): ver `03_cap2_Itsuki.rpy`. Pulido el sáb 12; sin integrar: entra en C04 (dom 13).
 - **La libreta de deudas (nuevo en G06):** desde el E6 («Esta vez sí lo anoto») Itsuki
   lleva una libreta de bolsillo con lo que debe y lo que le deben; lo que se paga, se
   tacha. Abre la cita (CG 1) y la recorre entera: al llegar a la Grieta todo está
@@ -606,6 +606,7 @@ Son color, no tramas (§7.5).
 | Tarjeta de capítulo | `cortinilla_cap2_inicio` en estilo álbum, cuando haya título del Cap. 2. U05 |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1 |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
+| Caja de diálogo y caja de la pregunta («DECISIÓN») | Estilo álbum, **pendiente (U08)**. Hoy son las del Cap. 1 también en el Cap. 2; las dos son la misma pieza y cambian juntas |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
 | «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana |
@@ -756,7 +757,7 @@ apertura.
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
-| Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
+| Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja de diálogo y de la pregunta (U08), «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
 | Texturas de papel y cinta washi en los cinco colores | Set de UI |
 
 ---
