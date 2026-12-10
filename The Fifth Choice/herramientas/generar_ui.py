@@ -1043,12 +1043,21 @@ def album_visor():
     return img.resize((VISOR_W, VISOR_H), Image.LANCZOS)
 
 
+def album_caja_mascara():
+    """Forma de la caja «DECISIÓN» del álbum (U08): la de caja.png (CAJA_W x CAJA_H,
+    radio 40) pero opaca, para recortar el papel sin que se transparente."""
+    img = Image.new("RGBA", (CAJA_W, CAJA_H), BLANCO)
+    img.putalpha(mascara_redondeada(CAJA_W, CAJA_H, 40))
+    return img
+
+
 def estilo_album():
     """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
     (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
     guardar(album_polaroid(), "album/polaroid.png")
     guardar(album_polaroid_foto(), "album/polaroid_foto.png")
     guardar(album_visor(), "album/visor.png")
+    guardar(album_caja_mascara(), "album/caja_mascara.png")
     guardar(album_papel(), "album/papel.png")
     for k in range(5):
         nombre, motivo, semilla = HERMANAS[k]

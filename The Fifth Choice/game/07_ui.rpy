@@ -169,7 +169,8 @@ init -5 python:
         assert sum(ra["enfoque"]) <= ra["clic"] < ra["sale"][0], "el clic tiene que caer con el visor ya cerrado"
         for g in store.POLAROID_GIRO:
             assert 1.0 <= abs(g) <= 2.0, "inclinación de polaroid fuera de 1-2°: " + str(g)
-        piezas = ["ui/album/polaroid.png", "ui/album/polaroid_foto.png", "ui/album/visor.png", "audio/sfx/visor.mp3"]
+        piezas = ["ui/album/polaroid.png", "ui/album/polaroid_foto.png", "ui/album/visor.png",
+                  "ui/album/caja_mascara.png", "audio/sfx/visor.mp3"]
         for h in PETALO_ORDEN:
             piezas.append("ui/album/washi_" + h + ".png")
         for p in piezas:
@@ -576,6 +577,7 @@ screen choice_peso(items):
     $ tinta = ui_mezclar(color, "#000000", 0.72)
     $ placa_color = ui_mezclar(color, "#FFFFFF", 0.45)
     $ claro = ui_mezclar(color, "#FFFFFF", 0.25)
+    $ papel_tinte = ui_mezclar(color, "#FFFFFF", 0.6)
     $ tono_fondo = TARJETA_TONO[decision_hermana]
     $ alto = ui_altura_items(items)
 
@@ -621,10 +623,26 @@ screen choice_peso(items):
             xalign 0.5
             xysize (1340, 240)
 
-            ## Por ui_png(): la caja «DECISIÓN» tomará la versión álbum cuando exista
-            ## (U08); las cajas de diálogo no, que piden ui/caja.png directo.
-            add Transform(ui_png("caja.png"), matrixcolor=TintMatrix(color))
-            add ui_png("deco_" + decision_hermana + ".png")
+            if es_album:
+                ## Cap. 2 (U08): la misma caja, de papel del álbum teñido suave de
+                ## su color y pegada con dos tiras de washi en esquinas opuestas.
+                ## Las cajas de diálogo no cambian.
+                add Transform(ui_png("caja.png"), matrixcolor=TintMatrix("#000000"), alpha=0.25):
+                    xoffset 4
+                    yoffset 8
+                add AlphaMask(Tile("ui/album/papel.png", size=(1340, 240)), "ui/album/caja_mascara.png"):
+                    matrixcolor TintMatrix(papel_tinte)
+                add ("ui/album/washi_" + decision_hermana + ".png"):
+                    at polaroid_cinta(-30)
+                    pos (44, 16)
+                    anchor (0.5, 0.5)
+                add ("ui/album/washi_" + decision_hermana + ".png"):
+                    at polaroid_cinta(-30)
+                    pos (1296, 224)
+                    anchor (0.5, 0.5)
+            else:
+                add Transform(ui_png("caja.png"), matrixcolor=TintMatrix(color))
+                add ui_png("deco_" + decision_hermana + ".png")
 
             window:
                 style "placa_centro"
