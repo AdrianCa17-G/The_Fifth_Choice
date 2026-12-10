@@ -327,22 +327,36 @@ corta.
   un corazón recto con el rotulador. Es lo único que pide para ella.
 
 ### Itsuki · «La deuda» · calle de puestos de comida
+- Escrita (G06, 10/12/2026): ver `03_cap2_Itsuki.rpy`. Sin integrar: entra en C04 (dom 13).
+- **La libreta de deudas (nuevo en G06):** desde el E6 («Esta vez sí lo anoto») Itsuki
+  lleva una libreta de bolsillo con lo que debe y lo que le deben; lo que se paga, se
+  tacha. Abre la cita (CG 1) y la recorre entera: al llegar a la Grieta todo está
+  tachado menos la disculpa.
 - **Pretexto:** los cuatro bocados que le debe del almuerzo de Raiha. Esa deuda
   existe en todas las rutas.
 - **Llegada:** según su rama del Cap. 1. Si no la visitó, él cumple la promesa de la
   comida para dos.
 - **Comedia:** «Solo cuatro bocados» acaba siendo una ruta por todos los puestos. Aquí
   sale su lado glotón, con su registro formal intacto.
-- **Grieta:** la deuda queda saldada, pero la disculpa sigue en el aire. Si
-  `e6_disculpa_pendiente` está activa: «Lo anoté».
+- **Grieta:** la deuda de comida queda saldada y se tacha; en la página solo queda
+  la disculpa (CG 3). Si `e6_disculpa_pendiente` está activa: «Lo anoté». **Cambió en
+  G06: la disculpa es «el último hilo».** Si ella la tacha, ya no le debe nada y no
+  queda ninguna razón para verlo; por eso la deja pendiente a propósito. Ella lo
+  empieza a decir y se corta; él lo entiende en un pensamiento.
 - **Cálida:** «Decir lo de aquel día, sin adornos». Él se disculpa primero y ella
   responde con la suya, formal.
 - **Tibia:** «Romper el hielo con una broma y el último pincho». Quedan «a mano» con
   la comida y la disculpa sigue pendiente.
 - **Fría:** «Pagar la cuenta entera. Así quedamos a mano». Es un gesto generoso, pero
   de transacción: gana el orgullo de los dos.
-- **Momento cálido (CG 5):** después de las dos disculpas, le ofrece el último
-  bocado, con las orejas rojas: «Esto no lo apuntes».
+- **Momento cálido (CG 5):** **cambió en G06.** De noche, bajo los farolillos, los
+  dos sentados juntos en dos taburetes de la mesa alta, hombro con hombro; ella,
+  sonrojada, le da el último pincho sin apuntarlo: «Esto no lo apuntes» (antes:
+  el último bocado «con las orejas rojas»). Es lo primero que le da gratis.
+- **Lo que queda de la disculpa** (`itsuki_disculpa_cap2`, para el Cap. 3): cálida
+  `saldada` (se dicen las dos y él tacha la línea), tibia `pendiente` (la línea sigue
+  abierta), fría `tachada` (escribe «saldado» sobre la página entera, disculpa
+  incluida, sin decirla).
 - Ecos: 9, 10 y 12 (§6).
 
 ---
@@ -711,6 +725,9 @@ CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_mon
 CG de la cita de Miku (G04): `cg_miku_vestibulo` (Llegada), `cg_miku_armadura` (la cita),
 `cg_miku_estandarte` (Grieta), `cg_miku_mirada` (Decisión) y `cg_miku_banco` (cálida).
 
+CG de la cita de Itsuki (G06): `cg_itsuki_libreta` (Llegada), `cg_itsuki_puestos` (la cita),
+`cg_itsuki_tachado` (Grieta), `cg_itsuki_taburete` (Decisión) y `cg_itsuki_pincho` (cálida).
+
 Todos los CG respetan la regla del protagonista: nunca se le ve la cara (de espaldas,
 desenfocado o cortado).
 
@@ -723,7 +740,7 @@ desenfocado o cortado).
 | Calle comercial de barrio | Cita de Nino |
 | Museo de historia, sala del Sengoku | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
-| Calle de puestos de comida | Cita de Itsuki |
+| Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`, por Transform) | Cita de Itsuki |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
 
@@ -774,6 +791,7 @@ apertura.
 | `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |
 | `atuendo_cap2` (dict, `default {}`; `detalle` / `bonito` / `practico`) | Menús de atuendo de la apertura; eco en el cumpleaños (G12) |
 | `gesto_cap2` (dict, `default {}`) | Menú de gesto de cada cita; eco en el cumpleaños (G12) |
+| `itsuki_disculpa_cap2` (`saldada` / `pendiente` / `tachada`; `None` sin cita) | Cómo quedó la disculpa del día 1 en «La deuda», para el Cap. 3 (G06) |
 
 ### Avisos para el código
 - `rama_de(h)` y `contar_ramas()` leen solo `_rama_cap1` (`00_definiciones.rpy`,
@@ -797,6 +815,10 @@ apertura.
   se llaman de verdad; el resto va a `cap2_cita_pendiente`, que avisa y vuelve. Al integrar una cita,
   basta con añadirla a esa lista. Cortinillas: `pagina` al entrar al hub y al salir hacia
   la cita, `obturador` en los cambios de lugar de las citas y de la apertura (GUIA_UI §4).
+- **G06 (10/12/2026):** `03_cap2_Itsuki.rpy` define hoy en el propio archivo el hablante
+  `puestera` (`ui_personaje`, sin sprite, Mov. 2), el `default itsuki_disculpa_cap2` y la
+  pista `audio.cita_itsuki`. En C04 (dom 13) se decide si pasan a `00_definiciones.rpy`;
+  «itsuki» todavía no está en `CAP2_CITAS_LISTAS`.
 
 ---
 

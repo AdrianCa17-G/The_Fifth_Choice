@@ -432,7 +432,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G02b | Menú de gesto de la cita de Yotsuba | F2 | G02 | S2 | ✅ | Pulido el lun 7; se integra en C03a el mar 8 |
 | G04 | Cita de Miku | F2 | G01 | S2 | ✅ | Borrador y corrección el mar 8, pulido el mié 9; integrada en C03b |
 | G05 | Cita de Nino | F2 | G01 | S2 | 🟨 | Borrador corregido el mié 9, `03_cap2_Nino.rpy` ya en `game/`, sin integrar; pulido el vie 11; integración en C04 el dom 13 |
-| G06 | Cita de Itsuki | F2 | G01 | S2 | ⬜ | |
+| G06 | Cita de Itsuki | F2 | G01 | S2 | ✅ | Borrador, corrección y pulido el jue 10; 2.499 palabras sumando ramas. `03_cap2_Itsuki.rpy` ya en `game/`, sin integrar: entra en C04 (dom 13) con Nino. Cambios frente al plan en CAP2_DEFINICION §5 (libreta de deudas, la disculpa como «último hilo», CG 5 de los dos bajo los farolillos); variable `itsuki_disculpa_cap2` y hablante `puestera` en §12 |
 | C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | ✅ | C03a el mar 8 (hubs con mapa provisional + citas de Yotsuba e Ichika); C03b el mié 9 (cita de Miku) |
 | U03 | «Hora de decidir» + tarjetas polaroid | F1 | U01 | S2 | ✅ | Hecho el jue 10 en `choice_peso` (`07_ui.rpy`), elegido por `ui_estilo` como U02: visor que se cierra y enfoca (`blur`), «clic» (`visor.mp3`, derivado de `camara`, sin material nuevo ni créditos) y polaroids (`Frame` de un PNG, mismos altos que el Cap. 1). `DEC_RITMOS_ALBUM`, listo a 1,45 s. PNG nuevos en `ui/album/` (`polaroid`, `polaroid_foto`, `visor`). Comprobado en el PC con testcases: las 5 hermanas, alturas de 1/2/3/6 líneas, salida directa en rollback, carga, saltar y Transiciones apagado, `dec_autocomprobar()` y el Cap. 1 idéntico píxel a píxel. **Sin comprobar:** Android real (coste del `blur` y del giro del texto en un teléfono pequeño) y el ritmo fino de la animación, que las capturas no siguen. Prueba: `jump decision_album_prueba`; GUIA_UI §4 |
 | T01 | Inglés, tanda 1 | F4 | C02, C03 | S2 | ⬜ | |
@@ -457,7 +457,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | M01b | Diseño de los minijuegos de Ichika y Miku | F3 | G08, G09 | S4 | ⬜ | |
 | M04 | Minijuego de Itsuki | F3 | M01a, M02 | S4 | ⬜ | |
 | A09 | CG de la cita de Nino + calle comercial | F3 | G05 | S4 | ⬜ | |
-| A10 | CG de la cita de Itsuki + calle de puestos | F3 | G06 | S4 | ⬜ | Cierra los 25 CG de citas |
+| A10 | CG de la cita de Itsuki + calle de puestos | F3 | G06 | S4 | ⬜ | Cierra los 25 CG de citas. CG (G06): `cg_itsuki_libreta`, `cg_itsuki_puestos`, `cg_itsuki_tachado`, `cg_itsuki_taburete`, `cg_itsuki_pincho`. Fondo: `bg_calle_puestos` (`images/bg/cap2_citas/calle_puestos.webp`; la versión de noche sale por Transform, no es otro archivo) |
 | M05 | Minijuego de Nino | F3 | M01a, M02 | S4–S5 | ⬜ | |
 | G10 | Víspera | F2 | G09 | S5 | ⬜ | |
 | G11 | Cumpleaños 1 (llegada, mesa, regalos) | F2 | G10 | S5 | ⬜ | |
