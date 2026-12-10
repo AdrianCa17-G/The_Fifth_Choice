@@ -11,6 +11,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 07/12/2026 (A18b, CG de Nino e Itsuki):** prompts de los CG en §2bis; torera de Nino abierta y ciruela; fajín de Itsuki, falda hasta el tobillo y cerezas confirmadas (sin plan B). Detalle en §0, §1, §2 y §2bis.
 
+**Revisión del 10/12/2026 (A03, sprites de Miku):** por decisión de Adrian la rebeca de Miku pasa a ser corta, a la cintura, y el jersey va metido en la falda. Prompts nuevos y desviaciones aceptadas en §1 y §2. `cg_miku_acuario` sigue con la rebeca larga: pendiente de retoque.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -22,7 +24,7 @@ Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, �
 |---|---|
 | Ichika | A · «El suéter, ahora puesto» |
 | Nino | B · «Pichi y torera» |
-| Miku | A · «Cuello alto y rebeca larga» |
+| Miku | A · «Cuello alto y rebeca» (rebeca corta, a la cintura, desde el 10/12) |
 | Yotsuba | A · «Overol verde» |
 | Itsuki | A · «Cerezas» |
 | LoRA de los sprites | Lo que dice GUIA_ARTE §1: **sin LoRA de serie**, solo el de personaje a **0.8**, en Tsubaki.2 |
@@ -34,10 +36,10 @@ Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, �
 
 **Reglas que han dado forma a los atuendos:**
 - **Un atuendo para todo el capítulo, también dentro de casa.** Nada de abrigos ni
-  plumíferos. Lo que abriga es siempre de punto: la torera de Nino y la rebeca larga de
+  plumíferos. Lo que abriga es siempre de punto: la torera de Nino y la rebeca corta de
   Miku.
 - **En fila tienen que distinguirse sin verles la cara:**
-  - Torso: amarillo, lila, celeste largo, overol verde y falda roja.
+  - Torso: amarillo, lila, celeste corto sobre gris, overol verde y falda roja.
   - Piernas: pantalón blanco, rodillas al aire, medias oscuras, muslos al aire y falda
     hasta el tobillo.
 - **El sprite final se corta por debajo de la rodilla** (GUIA §8), pero **se genera de
@@ -82,7 +84,7 @@ La torera es lo que «abriga». La silueta sale de su ⑦ con el pelo corto de �
 | Calzado *(en el prompt; visible solo en CG, chibi y menú)* | Calcetines blancos con volante y merceditas color ciruela con tira |
 | Rasgo fijo | Pelo corto, rosa más oscuro y apagado, y los lazos a ambos lados de la cabeza **tal como están en su sprite del Cap. 1** |
 
-### Miku · «Cuello alto y rebeca larga»
+### Miku · «Cuello alto y rebeca»
 
 **Idea:** la ropa va con los audífonos. Los azules están elegidos para ellos, y los
 audífonos descansan sobre el cuello alto, que los enmarca: es la línea «Como si la
@@ -94,8 +96,8 @@ tres gestos de la apertura:
 
 | Prenda | Descripción |
 |---|---|
-| Jersey | Fino, de canalé gris perla y cuello alto. **Holgado**: es la capa que no se ciñe, la que define la silueta del torso |
-| Rebeca | Hasta la rodilla y **de silueta estrecha**: cae recta desde el hombro, sin vuelo ni hombro caído. De punto celeste #5DADE2 y abierta. Las mangas le tapan media mano |
+| Jersey | Fino, de canalé gris perla y cuello alto, de corte normal y **metido en la falda** |
+| Rebeca | Corta, **a la cintura**, y estrecha, sin vuelo ni hombro caído. De punto celeste #5DADE2 y abierta. Mangas hasta la muñeca, con las manos a la vista |
 | Falda | Plisada, azul marino, por encima de la rodilla |
 | Piernas | Medias oscuras (como en el Cap. 1) |
 | Calzado *(en el prompt; visible solo en CG, chibi y menú)* | Mocasines azul marino |
@@ -103,6 +105,17 @@ tres gestos de la apertura:
 
 **Por qué no la sudadera:** en el Cap. 1 era la única que no iba de uniforme (GUIA §2).
 Con las cinco de calle, otra sudadera no dejaría notar el cambio de capítulo.
+
+**Lo que salió en los sprites (10/12):** por decisión de Adrian la rebeca pasa de
+llegar a la rodilla a terminar en la cintura, estrecha, con las mangas hasta la muñeca y
+las manos a la vista; el jersey va metido en la falda y es de corte
+normal, no holgado. El celeste mide entre #5CAAD0 y #79BFD9 en las
+capturas (objetivo #5DADE2). Las medias salen oscuras con tono café y algo translúcidas,
+como en el Cap. 1. `sonrojada` cambia a las manos detrás de la espalda, para no
+ensancharla ni confundirla con `escondida`; `escondida` va con la cabeza ladeada y una
+sola mano subiendo el cuello. No se exigió la misma postura de piernas en las cinco: en la
+prueba de normalizado el sprite se corta por encima de la rodilla. `cg_miku_acuario`
+sigue con la rebeca larga y el jersey por fuera: queda pendiente retocarlo.
 
 ### Yotsuba · «Overol verde»
 
@@ -281,18 +294,38 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 
 ### Miku
 
-LoRA: 中野三玖 アニメ(サンプル)Tsubaki.2バージョン · 0.8
+LoRA: 中野三玖 アニメ(サンプル)Tsubaki.2バージョン · 0.8 · Tsubaki.2 Standard · 768×1280
 
-**Revisión del 06/12/2026 (después del CG del acuario, §2bis).** Los cinco prompts de
-abajo ya llevan el flequillo (`long straight bangs, both eyes clearly visible`) y el
-bloque de vestuario que salió bien en `cg_miku_acuario`, palabra por palabra. Se copian
-tal cual.
+**Set cerrado el 10/12/2026 (A03).** Rebeca corta a la cintura y jersey metido en la
+falda (decisión de Adrian; ya no se sigue el CG en la silueta). Se quitan
+`headphones resting on collarbone` (probable causa de un collar de perlas), los tokens
+de rebeca hasta la rodilla y `hands half hidden in the sleeves`. Renders elegidos:
+`neutral` 3 (3.ª tanda, rebeca corta), `sonriendo` 1 y `radiante` 2 con la semilla de
+la neutral; `sonrojada` 1 (4.ª tanda, manos a la espalda) y `escondida` 4 (3.ª tanda,
+cabeza ladeada) con semilla propia.
+
+**Normalizado:** `--ojos` y `--eje` a mano sobre cada original (la detección automática
+toma los audífonos por iris); el eje es el punto medio de los muslos bajo la falda.
+`limpiar_halo.py --tenir-borde` (sin `--solo-halo`): el fondo quitado por IA dejaba filo
+plateado. La rebeca de `escondida` (más pálida) y `radiante` (más oscura) se igualó a la
+de la `neutral` tocando solo sus píxeles. Para que las cinco tengan el cuerpo a la misma
+altura, todo lo que queda por debajo de y = 345 se estiró **solo en vertical** hasta que el bajo de la
+falda cae en y = 864, como en la `neutral`: `sonriendo` ×1,072, `sonrojada` ×1,161,
+`escondida` ×1,064, `radiante` ×1,086.
+
+| Sprite | `--ojos` | `--eje` |
+|---|---|---|
+| `miku_c2_neutral` | 324,138,393,138 | 370 |
+| `miku_c2_sonriendo` | 326,141,395,139 | 364 |
+| `miku_c2_sonrojada` | 305,173,378,161 | 368 |
+| `miku_c2_escondida` | 306,158,377,147 | 327 |
+| `miku_c2_radiante` | 327,137,398,131 | 333 |
 
 **Nunca `separate layer`.** Ese token es el que hizo que el modelo inventara una
 segunda prenda encima del jersey, primero como banda horizontal y después como un
 corazón malva. Para separar las dos capas basta con `plain` y `one uniform colour`.
 
-**Si el corazón vuelve**, el set sube a Pro (7.800) y lleva este negativo, que es la
+**Si el corazón vuelve** (en A03 no hizo falta; `skirt below the knee` y `oversized baggy cardigan` siguen valiendo), el set sube a Pro (7.800) y lleva este negativo, que es la
 parte del negativo del CG que vale para un sprite (en el CG el corazón bajó del 17-31 %
 del pecho al 1-6 %; el negativo ayuda pero no gana solo, así que con él también se
 repite el render antes de tocar el prompt):
@@ -300,27 +333,27 @@ repite el render antes de tocar el prompt):
 
 **miku_c2_neutral**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on collarbone, headphones resting on the turtleneck collar, calm gentle expression, quiet soft eyes, small closed mouth, peaceful look, arms relaxed at her sides, hands half hidden in the sleeves, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, symmetrical upright stance, both legs parallel, weight evenly on both feet, centered figure, zoomed out, wide white margin above her hair, white space below her shoes, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on the turtleneck collar, calm neutral expression, quiet soft eyes, small closed mouth, peaceful look, arms relaxed at her sides, both hands fully visible, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, ribbed sweater hem resting at her waist, short open knitted cardigan in medium sky blue, azure blue knit, waist length cardigan, cardigan hem ending at her waist, slim fitted cardigan, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, sleeves ending at her wrists, navy blue pleated skirt, short pleated skirt, skirt fully visible below the cardigan, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **miku_c2_sonriendo**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on collarbone, headphones resting on the turtleneck collar, soft gentle smile, eyes slightly narrowed, hands lightly clasped in front of her waist, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, symmetrical upright stance, both legs parallel, weight evenly on both feet, centered figure, zoomed out, wide white margin above her hair, white space below her shoes, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on the turtleneck collar, soft gentle smile, eyes slightly narrowed, hands lightly clasped in front of her waist, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, ribbed sweater tucked into the skirt waistband, short open knitted cardigan in medium sky blue, azure blue knit, waist length cardigan, cardigan hem ending at her waist, slim fitted cardigan, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, sleeves ending at her wrists, navy blue pleated skirt, short pleated skirt, skirt fully visible below the cardigan, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **miku_c2_sonrojada**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on collarbone, headphones resting on the turtleneck collar, light blush on her cheeks, looking down shyly, closed mouth, one hand holding her other arm, shoulders slightly raised, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, both hands clasped behind her back, arms tucked behind her body, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, zoomed out, wide white margin above her hair, white space below her shoes, nakano miku, slender build, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on the turtleneck collar, deep blush on her cheeks, looking down shyly, eyes lowered to one side, small closed mouth, narrow relaxed shoulders, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, ribbed sweater tucked into the skirt waistband, short open knitted cardigan in medium sky blue, azure blue knit, waist length cardigan, cardigan hem ending at her waist, slim fitted cardigan, cardigan lying close against her sides, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, navy blue pleated skirt, short pleated skirt, skirt fully visible below the cardigan, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading
 ```
 
 **miku_c2_escondida** (expresión propia)
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting below the raised collar, pulling the turtleneck collar up over her mouth and nose with both hands, only her eyes visible above the collar, blushing, eyes looking to the side, both hands at her face, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, body facing the viewer, head turned to one side, face in three quarter view, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, zoomed out, wide white margin above her hair, white space below her shoes, nakano miku, slender build, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, shyly turning her face away, eyes glancing sideways at the viewer, blushing, one hand holding the turtleneck collar up over her mouth and nose, fingers gripping the collar fabric in front of her mouth, mouth and nose hidden behind the collar, other arm hanging straight down at her side, blue headphones around neck, headphones sitting low on her shoulders, headphones far below her chin, narrow relaxed shoulders, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, ribbed sweater tucked into the skirt waistband, short open knitted cardigan in medium sky blue, azure blue knit, waist length cardigan, cardigan hem ending at her waist, slim fitted cardigan, cardigan lying close against her sides, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, sleeves ending at her wrists, navy blue pleated skirt, short pleated skirt, skirt fully visible below the cardigan, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **miku_c2_radiante**
 ```
-masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on collarbone, bright open smile, happy shining eyes, head tilted slightly, both hands holding the headphones around her neck, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, symmetrical upright stance, both legs parallel, weight evenly on both feet, centered figure, zoomed out, wide white margin above her hair, white space below her shoes, nakano miku, slender build, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, blue headphones around neck, headphones resting on the turtleneck collar, bright open smile, happy shining eyes, head tilted slightly, both hands holding the headphones around her neck, elbows close to her body, narrow relaxed shoulders, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, ribbed sweater tucked into the skirt waistband, short open knitted cardigan in medium sky blue, azure blue knit, waist length cardigan, cardigan hem ending at her waist, slim fitted cardigan, cardigan lying close against her sides, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, sleeves ending at her wrists, navy blue pleated skirt, short pleated skirt, skirt fully visible below the cardigan, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
 ```
 
 **Qué vigilar:**
@@ -336,11 +369,10 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 - **La `neutral` tiene que verse tranquila, no apagada** (CAP2 §10). Si sale triste,
   añade lo que la sostuvo en el CG: `faint calm smile, softly curved mouth, relaxed
   level eyebrows`.
-- **La silueta, contra el CG:** aquí el CG se hizo antes que los sprites, así que manda
-  él. Rebeca estrecha que cae recta y termina justo encima de la rodilla, falda corta
-  plisada por encima de la rodilla, medias negras opacas enteras, los dos ojos a la
-  vista. Si la rebeca sale con vuelo u hombro caído, o la falda pasa la rodilla, se
-  repite el render.
+- **La silueta ya no la manda el CG** (10/12): rebeca corta que termina en la cintura,
+  estrecha y con las mangas hasta la muñeca; jersey metido en la falda; falda corta
+  plisada por encima de la rodilla; medias oscuras; los dos ojos a la vista. Si la
+  rebeca se alarga o las mangas tapan las manos, se repite el render.
 - **El color, no contra el CG:** en el CG la rebeca mide `#B0D8E8` porque la aclara la
   clave ámbar. En el sprite, con luz plana de estudio, tiene que medir cerca de
   `#5DADE2`. No se elige un candidato por parecerse al CG en color.
@@ -572,6 +604,12 @@ de la rodilla, falda corta, medias negras enteras, mocasines, flequillo con los 
 ojos, jersey liso— pero **no el color**: aquí la rebeca mide `#B0D8E8` por la clave
 ámbar y en los sprites tiene que volver a `#5DADE2` plano.
 
+**Lección del 10/12 (A03):** en los sprites la rebeca pasó a la cintura y el jersey
+quedó metido en la falda, así que el CG se desfasó. **Desde el 10/12 la silueta la
+fijan los sprites**, no el CG: si cambian, se retoca el CG (`cg_miku_acuario` está
+pendiente). Vale igual para Nino e Itsuki: sus CG (A18b) también se hicieron antes que
+sus sprites (A04 y A05).
+
 ```
 single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, camera at eye level, slight high angle looking down at her, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, her body turned toward the tank on the left, her head turned slightly down, her face in three quarter view toward the viewer, her face clearly visible, her eyes turned toward the placard, figure filling the full height of the frame, her head near the top edge, her loafers near the bottom edge, both feet inside the frame, 1girl, solo, only one person in the entire image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, clear attentive eyes, quietly interested expression, absorbed and content, faint calm smile, softly curved mouth, relaxed level eyebrows, calm composed face, reading the exhibit placard in front of her, standing still, feet together, arms folded loosely in front of her, hands half hidden in her long sleeves, blue headphones around her neck, headphones resting on the turtleneck collar, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, indoors, small quiet aquarium exhibit room, large water tank on the left side of the frame, one large ancient coelacanth inside the tank, prehistoric lobe finned fish, dark steel blue grey fish, deep blue grey scales with pale speckles, thick fleshy stalked fins, heavy armoured scales, blunt heavy head, slow moving deep sea fish, dull matte body, the whole fish inside the tank, small illuminated exhibit placard on the wall in front of her, placard text too small to read, open doorway behind her on the right, warm lit corridor beyond the doorway, dark wall panels, background softly out of focus, only two or three recognizable background elements, a blurred male hand resting on the doorframe in the lower right corner, cut off by the frame edge, out of focus foreground object, sharp focus on the girl, soft blurred foreground, warm amber exhibit spotlight from the ceiling falling on her face and on the placard, saturated golden warm key light, warm orange glow spilling from the corridor doorway behind her, warm rim light along her hair and shoulders separating her from the dark background, pale cyan tank glow only as a cool fill on her left side, warm light on her cheek, warm saturated colors, the sky blue cardigan clearly lighter and warmer than the dark background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
 ```
@@ -689,6 +727,9 @@ smiling, grin, open mouth, laughing, eating, food in her mouth, chopsticks in he
   LoRA de serie, y cada hermana se describe por sus rasgos (GUIA §7). La contaminación
   más probable es la torera ciruela de Nino pasando a la rebeca de Miku. Hay que
   encerrarla en su dueña con `plum cropped cardigan only on this girl`.
+- **Miku en chibis y CG de grupo:** rebeca corta a la cintura y jersey metido en la
+  falda, como en sus sprites; no se toma de referencia `cg_miku_acuario` (sigue con la
+  rebeca larga hasta que se retoque).
 - **El rosa de Ichika** solo está en el pelo y en el tirante. Su color en pantalla lo
   pone la interfaz: la cinta washi, la polaroid y la caja de texto.
 - **`radiante`** es también el sprite del 60 % de la barra, que se recorta en busto
@@ -711,11 +752,11 @@ pero solo aparece en CG, chibis, menú y polaroids.
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
 | Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela |
-| Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey fino de canalé gris perla de cuello alto, **holgado** (es la capa que no se ciñe); rebeca celeste #5DADE2 hasta la rodilla, abierta, **de silueta estrecha, sin vuelo ni hombro caído**, mangas hasta media mano; falda plisada azul marino **por encima de la rodilla**, que tiene que dejar ver las medias; medias oscuras. | Mocasines azul marino |
+| Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey de canalé gris perla de cuello alto, metido en la falda; rebeca celeste #5DADE2 corta, a la cintura, abierta y estrecha, mangas hasta la muñeca; falda plisada azul marino por encima de la rodilla; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas; fajín ancho rojo oscuro anudado con lazo delante. | Calcetines blancos cortos y mocasines marrones |
 
-**En fila:** torso amarillo / lila / celeste largo / overol verde / falda roja; piernas
+**En fila:** torso amarillo / lila / celeste corto sobre gris / overol verde / falda roja; piernas
 pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un render
 nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 
@@ -723,10 +764,8 @@ nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder fully
 covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
 skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1, torera abotonada o granate.
-Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas, rebeca y jersey
-fundidos, rebeca y falda que se alargan hasta media pantorrilla, jersey que vira a
-malva y se parte en dos a la altura del pecho (y que con `separate layer` en el
-prompt llega a inventarse un corazón). Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
+Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas o subidos a la cara por las manos, rebeca que se alarga y mangas que tapan las manos, collar de perlas (con `collarbone` en el prompt).
+Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
 magenta, dos ahoges, fajín en lugar de cinturón (se acepta), falda midi.
 
@@ -742,6 +781,10 @@ las rodillas). Prompts completos: `docs/CAPITULO_2/FICHAS_VESTUARIO_CAP2.md`.
 entero de «Capítulo 2 · ropa de calle» por el de arriba. Cambian la frase del calzado del
 primer párrafo, la fila de Yotsuba, la línea de Yotsuba de «Lo que cada LoRA intenta
 cambiar» y la última frase del set.
+
+**Cambio del 10/12 en GUIA_ARTE §2** (sprites de Miku, A03): fila de Miku, «En fila» y
+la línea de Miku de «Lo que cada LoRA intenta cambiar», ya aplicados arriba y en
+GUIA_ARTE.
 
 **Cambio del 05/12 en GUIA_ARTE §2** (sprites de Ichika, A02): en la tabla de arriba ya
 está aplicado el ajuste a la fila de Ichika (hombro reforzado, pantalón de pierna ancha)
@@ -761,7 +804,7 @@ versión del 04/12 sin este cambio, sustituir solo esos dos fragmentos por los d
   |---|---|---|---|
   | Ichika | «El suéter, ahora puesto»: suéter amarillo pastel caído de un hombro, tirante rosa, vaquero blanco | Pelo corto sin lazos | `c2_guino` |
   | Nino | «Pichi y torera»: blusa con lazo lila, pichi lila, torera ciruela abierta | Pelo corto y lazos del Cap. 1 | `c2_arreglandose` |
-  | Miku | «Cuello alto y rebeca larga»: jersey gris perla de cuello alto y holgado, rebeca celeste hasta la rodilla y de silueta estrecha, falda azul marino por encima de la rodilla, medias oscuras | Audífonos al cuello; los dos ojos a la vista | `c2_escondida` |
+  | Miku | «Cuello alto y rebeca»: jersey gris perla de cuello alto, rebeca celeste corta a la cintura, falda azul marino por encima de la rodilla, medias oscuras | Audífonos al cuello; los dos ojos a la vista | `c2_escondida` |
   | Yotsuba | «Overol verde»: overol corto verde, camiseta blanca remangada | Lazo verde | `c2_saludando` |
   | Itsuki | «Cerezas»: blusa crema de volante, falda roja hasta el tobillo con cerezas, fajín rojo oscuro | Horquillas de estrella y ahoge | `c2_orgullosa` |
 

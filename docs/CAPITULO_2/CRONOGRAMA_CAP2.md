@@ -217,7 +217,7 @@ El sábado 5 se adelantó el **borrador corregido de G03** (cita de Ichika), que
 
 ### S2 · lun 7 – dom 13 dic · semana completa, sin descanso (~24 h)
 
-Hecho hasta el mié 9: A18b, G03 (pulido), U02, G02b, G04 (pulido), C03a, C03b y G05 (borrador corregido).
+Hecho hasta el jue 10: A18b, G03 (pulido), U02, G02b, G04 (pulido), C03a, C03b, G05 (borrador corregido) y A03.
 
 | Día | Tarea | Herramienta | Modelo · esfuerzo | Sesiones |
 |---|---|---|---|---|
@@ -425,7 +425,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A02 | Sprites de calle · Ichika | F1 | A00 | S1 | ✅ | Cinco sprites c2, 760×930; halo con `--solo-halo` + `--tenir-borde` |
 | D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | |
 | G03 | Cita de Ichika | F2 | G01 | S1–S2 | ✅ | Borrador corregido el sáb 5 (adelanto); pulido el lun 7 |
-| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | ✅ | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · Estrenan la ropa de calle. b hecho el lun 7 (Nino: B3 + edición en ChatGPT de ojos, manos y borde, más corrección a mano; Itsuki: render 1 sin retoque) |
+| A18 | **CG del acuario, 5 individuales** | F3 | A00, G01 | S1–S2 | ✅ | **Nuevo en la v1.3.** **a hecho el dom 6** (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · Estrenan la ropa de calle. b hecho el lun 7 (Nino: B3 + edición en ChatGPT de ojos, manos y borde, más corrección a mano; Itsuki: render 1 sin retoque) · **Pendiente (10/12):** retocar `cg_miku_acuario` para la rebeca a la cintura y el jersey metido en la falda (cambio de A03) |
 | D04 | **Corregir la tabla de assets de CAP2_DEFINICION §11** | F0 | — | S1 | ✅ | **Nuevo en la v1.3.** CG 36 → 45 |
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ✅ | Hecho el lun 7: `with obturador` (0,68 s, cambio de lugar dentro de una cita o de la apertura) y `with pagina` (0,72 s, hub, minijuego y secciones) en `13b_cortinillas_album.rpy`; solo con `ui_estilo` «album» (si no, dissolve mudo). Sonidos derivados de `camara` y `hoja` (sin material nuevo ni créditos). Prueba: `jump cortinillas_album_prueba`; GUIA_UI §4. Se integran en C03/C04/C05 |
@@ -436,7 +436,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | C03 | Hubs del Cap. 2 + citas de Yotsuba, Ichika y Miku | F3 | C02, G02–G04 | S2 | ✅ | C03a el mar 8 (hubs con mapa provisional + citas de Yotsuba e Ichika); C03b el mié 9 (cita de Miku) |
 | U03 | «Hora de decidir» + tarjetas polaroid | F1 | U01 | S2 | ⬜ | |
 | T01 | Inglés, tanda 1 | F4 | C02, C03 | S2 | ⬜ | |
-| A03 | Sprites de calle · Miku | F1 | A00 | S2 | ⬜ | Jue 10 |
+| A03 | Sprites de calle · Miku | F1 | A00 | S2 | ✅ | Jue 10: cinco sprites c2, 760×930; `--ojos`/`--eje` a mano, `--tenir-borde`, rebeca igualada en `escondida` y `radiante`, cuerpo estirado en vertical para alinear el bajo de la falda (FICHAS §2). Rebeca corta a la cintura y jersey metido en la falda (FICHAS §1). **Pendiente:** retocar `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) |
 | A04 | Sprites de calle · Nino | F1 | A00 | S2 | ⬜ | |
 | A05 | Sprites de calle · Itsuki | F1 | A00 | S2 | ⬜ | Cierra los 25 sprites el dom 13 |
 | M02 | Marco de minijuegos «Álbum» | F1 | U01 | S2 | ⬜ | |
