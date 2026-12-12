@@ -28,8 +28,12 @@
 ##  miel, pero a ojo, la que recuerda ella. Ese plato ya es suyo.
 ##  No sale ninguna cocina: el plato llega a la mesa del cumpleaños (G11).
 ##
-##  Doblaje: el MC no tiene voz. La única vez que Nino dice [mc] (Mov. 6, cálida)
-##  la frase se sostiene igual sin el nombre.
+##  Doblaje: el MC no tiene voz y nadie dice [mc] en esta cita. En el CG 5 lo que
+##  se le escapa a Nino es un elogio («Así te ves guapo»), no el nombre: la línea
+##  funciona igual en cualquier idioma y con cualquier nombre.
+##  Ropa (FICHAS_VESTUARIO_CAP2): blusa con lazo lila, pichi lila y torera
+##  ciruela abierta. En el texto, «pichi» y «torera»; nunca «vestido» ni «chaqueta».
+##  La posición de la cálida en el menú la baraja decision_peso (07_ui.rpy).
 ################################################################################
 
 ## --- [NUEVO] Assets de la cita (rutas propuestas; Code las confirma) ----------
@@ -48,7 +52,7 @@ image bg_calle_comercial_tarde = Transform(
 
 ## CG 1 · Llegada (sección de Nino en la Galería). Plano POV, sin el MC. Nino en la
 ## puerta de la tiendita de importados, tendiendo hacia la cámara dos bolsas de tela
-## dobladas; en la otra mano, la lista de compras. Del bolsillo de la torera asoma
+## dobladas; en la otra mano, la lista de compras. Del bolsillo del pichi asoma
 ## una tarjeta vieja. Cara de «llegas tarde» aunque no sea verdad.
 image cg_nino_bolsas = "images/cg/cap2_citas/nino_bolsas.webp"
 
@@ -70,7 +74,8 @@ image cg_nino_toldo = "images/cg/cap2_citas/nino_toldo.webp"
 ## CG 5 · Momento cálido (sección de Nino). Solo en la rama cálida. Tono romántico.
 ## En la puerta de su edificio, al atardecer, con las bolsas en el suelo. Nino, muy
 ## cerca, le arregla con las dos manos el cuello de la camisa al MC, con la cara
-## girada a un lado y roja. Del MC solo entran el cuello y el hombro por el borde.
+## girada a un lado y roja. Del MC solo entran el cuello y el hombro por el borde,
+## desenfocados; nunca la cara.
 image cg_nino_cuello = "images/cg/cap2_citas/nino_cuello.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
@@ -123,7 +128,7 @@ label cap2_cita_nino:
 
         nino "El domingo cargaste una sin verme la cara."
 
-        nino "Hoy vas a poder verla. No te acostumbres."
+        nino "Hoy la ves desde el principio. No te acostumbres."
 
     elif not nino_visitada_cap1:
 
@@ -142,7 +147,7 @@ label cap2_cita_nino:
 
         nino "Sigues viniendo."
 
-        mc "El tiempo, ¿no? Dijiste que lo iba a demostrar."
+        mc "Dije que solo el tiempo lo iba a demostrar."
 
         nino "No te emociones. Todavía no has demostrado nada."
 
@@ -182,7 +187,7 @@ label cap2_cita_nino:
 
     mc_pensamiento "La tarjeta de la cocina. Letra redonda, tinta gastada."
 
-    narrador "La volvió a meter antes de que pudiera leer nada."
+    narrador "La metió de vuelta en el bolsillo, rápido."
 
     mc "¿Y qué vas a cocinar?"
 
@@ -217,11 +222,11 @@ label cap2_cita_nino:
         show nino c2_neutral at pj_habla(0.5)
         with disolucion_lenta
 
-        nino "Siempre igual. Cargas con tu hermana, cargas con nosotras. Hoy, con mis bolsas."
+        nino "Siempre igual. Juntas los pedazos de todos. Hoy, hasta mis bolsas."
 
         nino "¿Y quién junta los tuyos?"
 
-        mc_pensamiento "Esa fue mi pregunta. Me la devolvía entera, un mes después."
+        mc_pensamiento "Esa fue mi pregunta. Me la devolvía entera, semanas después."
 
         mc_pensamiento "No tenía respuesta. Ella tampoco la tuvo aquel día."
 
@@ -435,7 +440,7 @@ label cap2_nino_m2:
 
             $ gesto_cap2["nino"] = "lista"
 
-            narrador "Me había dejado la lista. Saqué un lápiz y fui tachando."
+            narrador "Me había dejado la lista. Fui tachando con un bolígrafo."
 
             narrador "Nino volvió con la carne y cara de haber ganado otra vez."
 
@@ -450,7 +455,7 @@ label cap2_nino_m2:
 
             mc "Pero tacho."
 
-            narrador "Me quitó el lápiz y escribió algo al final."
+            narrador "Me quitó el bolígrafo y escribió algo al final."
 
             show nino c2_sonriendo at pj_habla(0.5)
             with disolucion_lenta
@@ -564,7 +569,7 @@ label cap2_nino_m3:
 
     nino "A las de mi madre."
 
-    narrador "Pasó el pulgar por el borde de la mancha, sin llegar a tocarla."
+    narrador "Acercó el pulgar a la mancha y se detuvo antes de tocarla."
 
     nino "La letra es suya. Las hacía para nuestro cumpleaños."
 
@@ -580,7 +585,7 @@ label cap2_nino_m3:
 
     mc_pensamiento "No quería cocinar para un cumpleaños."
 
-    mc_pensamiento "Quería revivir esos recuerdos del cumpleaños con sus hermanas."
+    mc_pensamiento "Quería un cumpleaños que supiera a los de antes."
 
     mc_pensamiento "Y le faltaba justo la línea que nadie podía leer."
 
@@ -637,13 +642,13 @@ label cap2_nino_m4:
 
         mc_pensamiento "Tiene la tarjeta contra el pecho. Y espera que yo diga algo."
 
-        "Averiguarlo por el sabor: preguntarle a qué sabía cuando lo hacía su madre.":
+        "Buscarlo en el sabor: preguntarle a qué sabían cuando las hacía su madre.":
             jump cap2_nino_m4a
 
-        "Averiguarlo en el mercado: preguntar puesto por puesto hasta dar con él.":
+        "Buscarlo en el mercado: preguntar puesto por puesto hasta dar con él.":
             jump cap2_nino_m4b
 
-        "Seguir con la tarjeta. Lo que no se lee, comprarlo ya hecho.":
+        "Buscarlo en el súper: seguir la tarjeta y comprar hecho lo que no se lee.":
             jump cap2_nino_m4c
 
 
@@ -768,7 +773,7 @@ label cap2_nino_m4c:
 
     mc_pensamiento "Era la respuesta correcta. Lo supe por cómo guardó la tarjeta: rápido, sin mirarla."
 
-    mc_pensamiento "Lo anoté y seguí cargando las bolsas."
+    mc_pensamiento "Me cambié las bolsas de mano y seguí."
 
     jump cap2_nino_m5
 
@@ -848,7 +853,7 @@ label cap2_nino_m5:
         show nino c2_neutral at pj_habla(0.5)
         with dissolve
 
-        narrador "Cuando salimos de la calle comercial ya estaba anocheciendo."
+        narrador "Ya anochecía detrás de los toldos."
 
         nino "Lleva todo hasta mi casa. No te lo estoy pidiendo: vas en la misma dirección."
 
@@ -882,7 +887,7 @@ label cap2_nino_m5:
 
         vendedor "A ver esa tarjeta, niña."
 
-        narrador "La miró de cerca. Pasó la uña por el borde de la mancha."
+        narrador "Rascó la mancha con la uña, sin ningún cuidado."
 
         vendedor "Esto es miel. Nunca se seca del todo; por eso sigue pegando."
 
@@ -913,7 +918,7 @@ label cap2_nino_m5:
 
         narrador "Se calló a la mitad y guardó la tarjeta."
 
-        nino "Nada. Gracias por cargar."
+        nino "Nada. Olvídalo."
 
         show nino c2_neutral at pj_calla(0.5)
         with disolucion_lenta
@@ -951,7 +956,7 @@ label cap2_nino_m5:
 
         mc_pensamiento "Miel. A lo mejor era eso lo que faltaba. O a lo mejor no."
 
-        mc_pensamiento "Lo anoté y no dije nada más. El sobre iba a funcionar igual."
+        mc_pensamiento "No le di más vueltas. El sobre iba a funcionar igual."
 
     jump cap2_nino_m6
 
@@ -964,9 +969,11 @@ label cap2_nino_m6:
     ##          sube: arriba están las cuatro. CG 5, tono romántico: antes de
     ##          llevarse las bolsas, ella le arregla el cuello de la camisa («No
     ##          vas a venir así al cumpleaños»), siembra la moda para el Cap. 3 y
-    ##          dice su nombre sin querer. La línea del nombre funciona igual sin
-    ##          él (doblaje). Él lo sabe en un pensamiento; nadie lo dice en voz
-    ##          alta. Aquí entran c2_arreglandose y la repetición de c2_radiante,
+    ##          se le escapa un elogio («Así te ves guapo»). Antes decía su nombre;
+    ##          se cambió por el doblaje (el MC no tiene voz y [mc] no se graba).
+    ##          Si su rama del Cap. 1 fue cálida, cobra el E6: allí dijo su nombre
+    ##          «como una orden»; esto no lo es. Él sabe lo que ella siente, en un
+    ##          pensamiento; nadie lo dice en voz alta. Aquí entran c2_arreglandose y la repetición de c2_radiante,
     ##          la única de la cita (CAP2_DEFINICION §10).
     ##  Tibia:  el arco de la calle comercial. Ella se lleva las bolsas sola.
     ##  Fría:   la misma calle, a la salida del supermercado. La tarjeta pasa del
@@ -1007,25 +1014,27 @@ label cap2_nino_m6:
 
         nino "Un día de estos te arreglo entero. De la cabeza a los pies."
 
-        nino "Ya está. Así sí, [mc]."
+        nino "Ya está. Así te ves guapo."
+
+        narrador "Lo dijo bajito. Y se oyó a sí misma."
 
         if rama_de("nino") == "calida":
 
-            ## Cobra el E6 (e6_nino_puerta_calida): allí dijo su nombre por primera
-            ## vez, «como una orden».
-            narrador "La otra vez, en la puerta del aula, fue una orden. Esta no."
+            ## Cobra el E6 (e6_nino_puerta_calida): en la puerta del aula dijo su
+            ## nombre por primera vez, «como una orden». Esto no es una orden.
+            narrador "En la puerta del aula me dio una orden. Esto no lo era."
 
         else:
 
-            narrador "Era la primera vez que me llamaba por mi nombre."
+            narrador "Nunca me había dicho nada bonito. Ni por equivocación."
 
         narrador "Apartó la cara, totalmente roja."
 
-        nino "...No dije nada."
+        nino "...Para el cumpleaños. Digo. No dije nada."
 
-        mc_pensamiento "Lo dijo. Y supe que no volvería por las bolsas."
+        mc_pensamiento "A Nino no se le escapa nada. Esto sí, y era verdad."
 
-        mc_pensamiento "Volvería porque me las daba ella. Y ella lo sabía: por eso no me miraba."
+        mc_pensamiento "Sabía lo que ella sentía. Y no me miraba para no ver que yo lo había entendido."
 
         scene bg_entrada_edificio
         with dissolve
@@ -1033,7 +1042,7 @@ label cap2_nino_m6:
         show nino c2_arreglandose at pj_habla(0.5)
         with dissolve
 
-        narrador "Se apartó y se acomodó su ropa, aunque no le hacía falta."
+        narrador "Se apartó y se tocó el lazo, aunque no le hacía falta."
 
         show nino c2_radiante at pj_habla(0.5)
         with disolucion_lenta
@@ -1064,14 +1073,14 @@ label cap2_nino_m6:
         show nino c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
 
-        nino "El 5 ven con hambre. Van a quedar exactamente igual."
+        nino "El 5 no comas nada antes. Van a quedar exactamente igual."
 
         hide nino
         with dissolve
 
         stop music fadeout 2.0
 
-        mc_pensamiento "Iban a saber igual que las de su madre. Era lo que quería."
+        mc_pensamiento "Iban a saber igual que las de su madre. Lo había conseguido."
 
         mc_pensamiento "Entonces, ¿por qué se calló a la mitad?"
 
@@ -1089,12 +1098,12 @@ label cap2_nino_m6:
 
         narrador "Al acomodarlas, pasó la tarjeta del bolsillo a una bolsa, entre la leche y los huevos."
 
-        mc_pensamiento "Ya no iba en el bolsillo. Lo vi, y lo dejé ahí."
+        mc_pensamiento "Ya no iba en el bolsillo. Lo vi y no pregunté."
 
         hide nino
         with dissolve
 
-        narrador "Se fue sin mirar atrás."
+        narrador "Se fue. Esta vez no se dio la vuelta para ver si la seguía."
 
         mc_pensamiento "Me quedé con las manos vacías. Hice todo lo que me pidió."
 
