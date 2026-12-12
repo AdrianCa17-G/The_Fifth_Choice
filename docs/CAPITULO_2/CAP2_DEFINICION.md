@@ -262,25 +262,32 @@ corta.
   línea, sin exclamación y mirándolo a él. «¿Esa era del guion?» «Adivina.»
 
 ### Nino · «La receta» · calle comercial de barrio
+- Pulida (G05, 11/12/2026): ver `03_cap2_Nino.rpy`. Sin integrar: entra en C04 (dom 13).
 - **Pretexto:** quiere cocinar para el cumpleaños el plato de la tarjeta de receta y
   necesita a alguien que cargue la compra y lo pruebe.
-- **Lo que se revela:** la tarjeta es de su madre. En el Cap. 1 solo se insinuaba;
-  aquí se confirma, y solo en esta cita.
-- **Llegada:** según `nino_rama_cap1` y `nino_rama_beat` (el táper). Si en el beat
-  eligió «¿Y quién junta los tuyos?», ella se lo devuelve. Si no la visitó, la
-  encuentra en el pasillo de importados.
-- **Grieta:** la tarjeta tiene un ingrediente borroso que nadie recuerda. Está
-  intentando cocinar el cumpleaños como lo haría su madre.
-- **Cálida:** «Preguntarle a qué sabía cuando lo hacía su madre». Termina en «Ponle lo
-  que recuerdes tú», y el plato pasa a ser suyo.
-- **Tibia:** «Recorrer el mercado hasta dar con el ingrediente». El plato queda
-  perfecto y ella sigue cerrada.
-- **Fría:** «Seguir la tarjeta; lo que no se lee, comprarlo hecho».
-- **Momento cálido (CG 5):** volviendo de la compra, le arregla el cuello de la
-  camisa («no vas a venir así al cumpleaños»), dice su nombre sin querer y aparta la
-  cara. De paso siembra su lado de la moda para el Cap. 3.
-- No sale ninguna cocina en pantalla: el plato aparece en la mesa del cumpleaños,
-  junto al pastel de Miku.
+- **El plato:** hamburguesas caseras. La tarjeta es de su madre; se confirma solo en
+  esta cita. La última línea («una cucharada de...») la tapa una mancha vieja con la
+  huella de un dedo de niña. Lo que falta es miel.
+- **Llegada:** según `nino_rama_cap1` y `nino_rama_beat`. Promesa del domingo:
+  «Volviste». No visitada: la tiendita de importados («Esto no es un pasillo. Es un
+  estante»). Beat cálido: le devuelve el táper y ella le devuelve «¿Y quién junta los
+  tuyos?». Beat tibio: la taza.
+- **Comedia:** la prueba del tomate, el regateo con el verdulero (estreno de
+  `c2_radiante`) y él como mula de carga.
+- **Menú de gesto:** `gesto_cap2["nino"]` = `bolsas` / `lista` / `dulce`.
+- **Grieta:** nadie recuerda el ingrediente; quiere que el cumpleaños sepa igual que
+  cuando lo cocinaba su madre.
+- **Cálida:** «Buscarlo en el sabor». Lo encuentra por lo que recuerda, «la que me
+  salga», y reescribe la receta con su letra: el plato pasa a ser suyo.
+- **Tibia:** «Buscarlo en el mercado». Un vendedor da con la miel y la medida exacta;
+  ella empieza a contar algo de su madre y lo corta con «Olvídalo».
+- **Fría:** «Buscarlo en el súper». Un sobre de condimento; la tarjeta acaba en una
+  bolsa de la compra.
+- **Momento cálido (CG 5):** en la puerta de su edificio le arregla el cuello de la
+  camisa («No vas a venir así al cumpleaños»), siembra su lado de la moda («Un día de
+  estos te arreglo entero») y se le escapa un «Así te ves guapo». Antes decía su
+  nombre; se cambió por el doblaje.
+- No sale ninguna cocina en pantalla: el plato aparece en la mesa del cumpleaños.
 
 ### Miku · «La guía» · museo de historia, sala del Sengoku
 - Escrita (G04, 08-09/12/2026): ver `03_cap2_Miku.rpy`.
@@ -327,7 +334,7 @@ corta.
   un corazón recto con el rotulador. Es lo único que pide para ella.
 
 ### Itsuki · «La deuda» · calle de puestos de comida
-- Borrador corregido (G06, 10/12/2026): ver `03_cap2_Itsuki.rpy`. Pulido el sáb 12; sin integrar: entra en C04 (dom 13).
+- Borrador corregido (G06, 10/12/2026): ver `03_cap2_Itsuki.rpy`. Pulida el sáb 12 (2.498 palabras); sin integrar: entra en C04 (dom 13).
 - **La libreta de deudas (nuevo en G06):** desde el E6 («Esta vez sí lo anoto») Itsuki
   lleva una libreta de bolsillo con lo que debe y lo que le deben; lo que se paga, se
   tacha. Abre la cita (CG 1) y la recorre entera: al llegar a la Grieta todo está
@@ -347,12 +354,19 @@ corta.
   responde con la suya, formal.
 - **Tibia:** «Romper el hielo con una broma y el último pincho». Quedan «a mano» con
   la comida y la disculpa sigue pendiente.
-- **Fría:** «Pagar la cuenta entera. Así quedamos a mano». Es un gesto generoso, pero
+- **Fría:** «Pagar la cuenta entera. Así quedamos a mano».
+  Él le devuelve lo de los seis puestos; ella le devuelve el precio exacto de sus cuatro
+  pinchos y escribe «saldado» sobre la página entera. Es un gesto generoso, pero
   de transacción: gana el orgullo de los dos.
 - **Momento cálido (CG 5):** **cambió en G06.** De noche, bajo los farolillos, los
   dos sentados juntos en dos taburetes de la mesa alta, hombro con hombro; ella,
-  sonrojada, le da el último pincho sin apuntarlo: «Esto no lo apuntes» (antes:
+  sonrojada, le da el último pincho sin apuntarlo
+  y con la otra mano cierra la libreta, encima de la mano de él: «Esto no lo apuntes» (antes:
   el último bocado «con las orejas rojas»). Es lo primero que le da gratis.
+- **Semillas del Mov. 2 (pulido G06):** en la libreta hay una línea vieja tachada,
+  «Compañera de laboratorio: un libro de química» (se lo devolvió el último día del colegio
+  anterior y no han vuelto a hablar), que sostiene la Grieta; e «Ichika no presta. Regala.
+  Eso no se puede apuntar», que sostiene el «Esto no lo apuntes» del CG 5.
 - **Lo que queda de la disculpa** (`itsuki_disculpa_cap2`, para el Cap. 3): cálida
   `saldada` (se dicen las dos y él tacha la línea), tibia `pendiente` (la línea sigue
   abierta), fría `tachada` (escribe «saldado» sobre la página entera, disculpa
@@ -729,6 +743,9 @@ CG de la cita de Miku (G04): `cg_miku_vestibulo` (Llegada), `cg_miku_armadura` (
 CG de la cita de Itsuki (G06): `cg_itsuki_libreta` (Llegada), `cg_itsuki_puestos` (la cita),
 `cg_itsuki_tachado` (Grieta), `cg_itsuki_taburete` (Decisión) y `cg_itsuki_pincho` (cálida).
 
+CG de la cita de Nino (G05): `cg_nino_bolsas` (Llegada), `cg_nino_regateo` (la cita),
+`cg_nino_mancha` (Grieta), `cg_nino_toldo` (Decisión) y `cg_nino_cuello` (cálida).
+
 Todos los CG respetan la regla del protagonista: nunca se le ve la cara (de espaldas,
 desenfocado o cortado).
 
@@ -738,7 +755,7 @@ desenfocado o cortado).
 |---|---|
 | Acuario | Apertura |
 | Salón de actos | Cita de Ichika |
-| Calle comercial de barrio | Cita de Nino |
+| Calle comercial de barrio (`bg_calle_comercial` + versión de tarde, `bg_calle_comercial_tarde`, por Transform) | Cita de Nino |
 | Museo de historia, sala del Sengoku | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`, por Transform) | Cita de Itsuki |
@@ -747,7 +764,7 @@ desenfocado o cortado).
 
 Se reutilizan el departamento, la cocina (`bg/cap1_beats`), la casa de los Uesugi
 (`comedor`, `cuarto_mc`) y los fondos del Cap. 1 para la variante `promesa` de la
-apertura.
+apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nino.
 
 ### Audio, minijuegos e interfaz
 
@@ -820,6 +837,10 @@ apertura.
   `puestera` (`ui_personaje`, sin sprite, Mov. 2), el `default itsuki_disculpa_cap2` y la
   pista `audio.cita_itsuki`. En C04 (dom 13) se decide si pasan a `00_definiciones.rpy`;
   «itsuki» todavía no está en `CAP2_CITAS_LISTAS`.
+- **G05 (11/12/2026):** `03_cap2_Nino.rpy` define hoy en el propio archivo los hablantes
+  `verdulero` y `vendedor` (`ui_personaje`, sin sprite) y la pista `audio.cita_nino`.
+  En C04 (dom 13) se decide si pasan a `00_definiciones.rpy` y se añade «nino» a
+  `CAP2_CITAS_LISTAS`.
 
 ---
 
