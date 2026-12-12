@@ -13,6 +13,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 10/12/2026 (A03, sprites de Miku):** por decisión de Adrian la rebeca de Miku pasa a ser corta, a la cintura, y el jersey va metido en la falda. Prompts nuevos y desviaciones aceptadas en §1 y §2. `cg_miku_acuario` sigue con la rebeca larga: pendiente de retoque.
 
+**Revisión del 12/12/2026 (A04, sprites de Nino):** set cerrado con los cinco prompts sin cambios. Desviaciones aceptadas (pichi más pálido, torera ciruela abierta, pelo coral) en §1; normalizado, halo con antenas protegidas y lo que vigilar en §2. GUIA_ARTE §2 y §4 actualizadas.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -83,6 +85,15 @@ La torera es lo que «abriga». La silueta sale de su ⑦ con el pelo corto de �
 | Torera | Chaqueta de punto corta y **abierta**, por encima de la cintura, color ciruela, con botones pequeños lila |
 | Calzado *(en el prompt; visible solo en CG, chibi y menú)* | Calcetines blancos con volante y merceditas color ciruela con tira |
 | Rasgo fijo | Pelo corto, rosa más oscuro y apagado, y los lazos a ambos lados de la cabeza **tal como están en su sprite del Cap. 1** |
+
+**Lo que salió en los sprites (12/12):** el pichi sale lila más pálido que #C39BD3 (mide
+#C9B7D3-#CBB9D5 en las capturas) y el lazo del cuello, lila pálido; se acepta porque es el
+mismo en las cinco. La torera sale ciruela entre #733450 y #814661 (mediana por sprite) y
+abierta en las cinco; en `sonriendo`, `arreglandose` y `radiante` el bajo queda por encima
+de la cinturilla, en `sonrojada` justo en ella y en la `neutral` algo por debajo (la tapa,
+con los brazos cruzados). El cuerpo del pichi va ceñido (decisión del 07/12). Las
+merceditas salen planas: no hace falta `flat`. El pelo sale coral salmón, como lo da la
+LoRA. No se exigió la misma postura de piernas: el normalizado corta a media falda.
 
 ### Miku · «Cuello alto y rebeca»
 
@@ -158,7 +169,7 @@ tengan ni una arruga.
   negativo: todo va en positivo. El negativo llega con el nivel Pro (7.800), que se
   reserva para los CG y para un set que se atasque (GUIA §1).
 - **LoRA de personaje a 0.8 y ninguno de serie.**
-- Vertical **768×1280**, fondo blanco liso, **cuerpo entero de la cabeza a los pies**.
+- Vertical **720×1280**, fondo blanco liso, **cuerpo entero de la cabeza a los pies**.
 - **Las cinco expresiones de una hermana van en la misma sesión y con la misma semilla.**
   Apúntala.
 
@@ -187,6 +198,18 @@ tengan ni una arruga.
   Cap. 1 (busca verde en la mitad de abajo). En el Cap. 2 solo Yotsuba lleva verde abajo.
   Ichika, Nino, Miku e Itsuki necesitan `--eje X` a mano, con el centro de la cadera en
   el render original. Si no, el script se para con «no se pudo detectar la falda verde».
+- **El tamaño de cabeza se comprueba contra la `neutral`** (ancho de cara, lazos, coronilla–barbilla):
+  la IPD engaña con la cabeza girada o ladeada. Si una difiere más de un 3 %, se repite con
+  `--ipd` ajustado (A04: `sonrojada` 79,7 y `arreglandose` 79,5).
+- **El cuerpo a la misma altura en las cinco** (decisión de Adrian, A03): se estira o encoge
+  **solo en vertical** lo que queda por debajo de la barbilla o de los hombros, nunca la
+  cabeza, hasta que la referencia coincide con la `neutral` (Miku: bajo de la falda; Nino:
+  cinturilla del pichi). Mejor en un único remuestreo desde el original que estirando el
+  PNG ya normalizado: si se encoge, el contenido sigue llegando al borde de abajo. Si en la
+  `neutral` la referencia queda tapada (brazos cruzados de Nino), se estima con la
+  distancia cuello–referencia de las otras.
+- **Renders con el fondo ya quitado por IA** (Miku, Nino): el filo blanco del contorno puede
+  medir alfa 140-210 y `--tenir-borde` no lo quita. Método de A04 en GUIA_ARTE §4.
 - Se guardan en `game/images/sprites/<h>_sprites/cap2/<h>_c2_<expresión>.png`.
 
 Cada prompt está completo: se copia tal cual.
@@ -251,6 +274,36 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 
 LoRA: 中野二乃 アニメ(サンプル)Tsubaki.2バージョン · 0.8
 
+**Set cerrado el 12/12/2026 (A04).** Los cinco prompts de abajo, sin cambios, con la misma
+semilla (la apunta Adrian). Renders elegidos, todos de la primera tanda: `neutral` 2,
+`sonriendo` 1, `sonrojada` 1, `arreglandose` 2 y `radiante` 4. Los dedos mal formados se
+arreglan con la herramienta de manos de PixAI, no regenerando.
+
+**Normalizado:** `--eje` a mano (no lleva verde abajo): es el centro del pichi a la altura
+de la cadera, porque el lienzo corta a media falda y no se ven los muslos. `--ojos` a mano
+también. Las antenas quedan protegidas con máscara durante la limpieza del halo. Los
+originales miden **720×1280** y llegan con el fondo ya quitado (RGBA), así que
+`normalizar_sprite.py` conserva su alfa y no borra huecos. No hizo falta `--extra-arriba`:
+las antenas caben en 760×930. La cabeza se comparó con la de la `neutral` (registro de pelo
+y cara): `sonrojada` y `arreglandose` salían un 3 % pequeñas y llevan `--ipd` mayor;
+`sonriendo` ya coincidía pese a su IPD cruda baja. Para que la cinturilla caiga en y = 552 en
+las cinco, lo que queda por debajo de y = 285 (justo bajo la barbilla) se estiró o encogió
+**solo en vertical**, en un único remuestreo desde el original. En la `neutral` la
+cinturilla no se ve (brazos cruzados): se estimó por la distancia cuello–cinturilla de las
+otras (≈ 200 px). En `sonrojada` (×0,875) el bajo de la falda entra en el lienzo (y ≈ 900).
+Halo: `limpiar_halo.py` sin opciones (no borró ningún hueco: el cuello queda entero y los
+huecos entre brazo y cuerpo ya venían transparentes) y después un pelado propio (ver «Qué
+vigilar»). La torera de `arreglandose` (#70314D) se igualó a la de la `neutral` (#733D57)
+tocando solo sus píxeles; la de `sonriendo` (#7F425E, algo más clara) no se tocó.
+
+| Sprite | `--ojos` | `--eje` | `--ipd` | Estirado vertical |
+|---|---|---|---|---|
+| `nino_c2_neutral` | 324,163,391,156 | 369 | 77,2 | — |
+| `nino_c2_sonriendo` | 328,166,391,160 | 353 | 77,2 | — |
+| `nino_c2_sonrojada` | 322,168,387,159 | 361 | 79,7 | ×0,875 |
+| `nino_c2_arreglandose` | 328,159,396,149 | 346 | 79,5 | ×0,978 |
+| `nino_c2_radiante` | 331,159,400,149 | 360 | 77,2 | ×1,023 |
+
 **nino_c2_neutral**
 ```
 masterpiece, best quality, official anime screencap, go-toubun no hanayome style, visual novel character sprite, 1girl, solo, only one person in the entire image, standing, front view, facing the viewer, full body, full body shot from head to feet, feet fully inside the frame, standing straight, legs straight, feet slightly apart, centered figure, empty space above the head, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, calm neutral expression, closed mouth, composed look, arms crossed under her chest, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, open cardigan worn unbuttoned, cropped cardigan ending above the waist, small lilac buttons, bare knees, white frilled socks, plum mary jane shoes with a strap, plain white background, pure white background, evenly lit figure, flat studio lighting, clean lineart, soft anime shading, natural hands with five fingers
@@ -291,6 +344,27 @@ masterpiece, best quality, official anime screencap, go-toubun no hanayome style
 - **Las merceditas** pueden salir con tacón. No se ve en el sprite, pero si pasa, apunta
   `flat` delante de `plum mary jane shoes` para los chibis y los CG.
 - **La torera abotonada** tapa el cuerpo del pichi y se lee como chaqueta y falda: tiene que ir abierta. Sin `deep plum purple, aubergine purple knit` sale granate. El cuerpo ceñido del pichi es decisión de Adrian (07/12): no se afloja.
+- **La falda que vuela.** En cada tanda salió un candidato con la falda abierta hacia un
+  lado (casi siempre a la derecha): se descarta, porque desplaza el eje y no casa con la
+  falda quieta del resto.
+- **Las antenas** quedan pegadas al borde de arriba (y = 0-7 en varios candidatos): se
+  elige el que deja margen y se descarta el que toca la fila 0. Al limpiar el halo se
+  protegen con máscara: miden 1-3 px y el pelado las borra.
+- **La torera malva o granate** sale en uno de cada cuatro (#805576, #814256): se descarta.
+- **Efectos de cómic:** las rayitas «> <» en los ojos y los destellos amarillos de fondo
+  en `radiante` se descartan.
+- **El cuello blanco** queda encerrado entre el pelo y la torera, que miden cálido: si
+  `limpiar_halo.py` le abre un agujero, ese sprite va con `--sin-huecos` y `--solo-halo`.
+- **El halo del pelo** es más fuerte que en las otras hermanas: `--tenir-borde` no basta,
+  porque el filo blanco mide alfa 140-210 y lo toma por sólido. Lo resolvió un pelado
+  propio sobre la salida de `limpiar_halo.py`: se borra el filo blanquecino (alfa < 240)
+  conectado al fondo y el anillo semitransparente que queda se tiñe con el color del
+  lineart más cercano. Las antenas, las puntas de las cintas y las puntas finas del pelo
+  (todo lo que mide menos de 7 px y tiene núcleo oscuro, más 2 px alrededor) van con
+  máscara: ahí no se borra nada, solo se desmattea el filo contra blanco con el color del
+  núcleo, así que sobre blanco se ven igual y sobre oscuro pierden el filo. Las puntas
+  quedaron en la misma fila (±1 px). También se quitó la neblina de fondo que el recorte
+  por IA dejaba entre las antenas (`radiante`, `arreglandose`).
 
 ### Miku
 
@@ -751,7 +825,7 @@ pero solo aparece en CG, chibis, menú y polaroids.
 | Hermana | Pelo y rasgo fijo | Vestuario del Cap. 2 | Calzado (CG, chibi, menú) |
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
-| Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela |
+| Nino | Corto, por encima del hombro, coral (lo da la LoRA); los mismos lazos negros con verde que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 (en los sprites sale más pálido, #C9B7D3) con cuerpo ceñido y vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate o malva si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela (salen planas) |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey de canalé gris perla de cuello alto, metido en la falda; rebeca celeste #5DADE2 corta, a la cintura, abierta y estrecha, mangas hasta la muñeca; falda plisada azul marino por encima de la rodilla; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas; fajín ancho rojo oscuro anudado con lazo delante. | Calcetines blancos cortos y mocasines marrones |
@@ -763,7 +837,7 @@ nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
 caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder fully
 covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
-skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1, torera abotonada o granate.
+skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1, torera abotonada, granate o malva, falda que vuela hacia un lado.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas o subidos a la cara por las manos, rebeca que se alarga y mangas que tapan las manos, collar de perlas (con `collarbone` en el prompt).
 Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
@@ -785,6 +859,9 @@ cambiar» y la última frase del set.
 **Cambio del 10/12 en GUIA_ARTE §2** (sprites de Miku, A03): fila de Miku, «En fila» y
 la línea de Miku de «Lo que cada LoRA intenta cambiar», ya aplicados arriba y en
 GUIA_ARTE.
+
+**Cambio del 12/12 en GUIA_ARTE §2** (sprites de Nino, A04): fila de Nino y su línea de
+«Lo que cada LoRA intenta cambiar», ya aplicados arriba y en GUIA_ARTE.
 
 **Cambio del 05/12 en GUIA_ARTE §2** (sprites de Ichika, A02): en la tabla de arriba ya
 está aplicado el ajuste a la fila de Ichika (hombro reforzado, pantalón de pierna ancha)

@@ -158,7 +158,7 @@ pero solo aparece en CG, chibis, menú y polaroids.
 | Hermana | Pelo y rasgo fijo | Vestuario del Cap. 2 | Calzado (CG, chibi, menú) |
 |---|---|---|---|
 | Ichika | Igual que en el Cap. 1. Sin lazos. | Suéter de punto amarillo pastel muy holgado, caído del hombro izquierdo (el prompt necesita reforzar el lado para que no se escape al derecho), mangas hasta media mano; tirante fino rosa #FFB7C5 a la vista; vaquero blanco recto con cinturón negro fino (en los sprites sale de pierna ancha/holgada, no ceñida). | Zapatillas blancas de lona |
-| Nino | Corto, por encima del hombro; los mismos lazos que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 con vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela |
+| Nino | Corto, por encima del hombro, coral (lo da la LoRA); los mismos lazos negros con verde que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 (en los sprites sale más pálido, #C9B7D3) con cuerpo ceñido y vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate o malva si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela (salen planas) |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey de canalé gris perla de cuello alto, metido en la falda; rebeca celeste #5DADE2 corta, a la cintura, abierta y estrecha, mangas hasta la muñeca; falda plisada azul marino por encima de la rodilla; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
 | Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas; fajín ancho rojo oscuro anudado con lazo delante. | Calcetines blancos cortos y mocasines marrones |
@@ -170,7 +170,7 @@ nuevo rompe una de estas dos lecturas, se descarta aunque la cara esté bien.
 **Lo que cada LoRA intenta cambiar:** Ichika → vaquero azul o falda verde, el suéter
 caído de los dos hombros o de ninguno (hace falta reforzar "right shoulder fully
 covered by the sweater" para que se sostenga del izquierdo), pantalón que cierra en
-skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1, torera abotonada o granate.
+skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer del Cap. 1, torera abotonada, granate o malva, falda que vuela hacia un lado.
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas o subidos a la cara por las manos, rebeca que se alarga y mangas que tapan las manos, collar de perlas (con `collarbone` en el prompt).
 Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
@@ -353,6 +353,28 @@ siendo el blanco del fondo— dentro del borde.
 halo, es el dibujo**. Escaneando el render crudo aparece un píxel en
 (207, 168, 169) entre dos valores de rojo oscuro. Es la separación de mechones que
 dibuja el modelo. Si se intenta quitar, se rompe el pelo.
+
+**Filo blanco casi opaco en renders con el fondo quitado por IA (Nino, A04, 12/12/2026).**
+El recorte por IA dejó 2-3 px de blanco con alfa 140-210 alrededor de todo el contorno,
+muy visible en el pelo coral. Ni el desmatteado ni `--tenir-borde` lo quitan: con alfa ≥ 200
+el píxel cuenta como sólido y el teñido lo vuelve a pintar de blanco. Lo que funcionó, sobre
+la salida de `limpiar_halo.py`:
+
+1. Se borran los píxeles blanquecinos (luminancia > 200, saturación < 15, alfa < 240)
+   **conectados al fondo** transparente. El blanco interior (cuello, dientes, brillos) es
+   opaco y no se toca.
+2. El anillo semitransparente que queda (alfa < 230) se tiñe con el color del píxel bueno
+   más cercano (opaco y no blanquecino), conservando su alfa: el borde sigue suave.
+3. **Estructuras finas protegidas con máscara**: lo que no sobrevive a una apertura de 7 px y
+   tiene núcleo oscuro (las antenas de Nino, puntas de cintas y de mechones), más 2 px
+   alrededor. Ahí no se borra nada: el filo se desmattea contra blanco con el color del
+   núcleo (`alfa' = alfa·(255−lum)/(255−lum_núcleo)`), así que sobre blanco la línea queda
+   idéntica y sobre oscuro pierde el filo. Se comprueba que la punta de cada antena sigue en
+   la misma fila.
+4. La neblina blanca que el recorte deja suelta junto a las antenas (alfa bajo, fuera de la
+   máscara) se borra.
+
+El interior de estos recortes mide alfa 254, no 255: al terminar se sube a 255.
 
 ---
 
