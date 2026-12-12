@@ -32,6 +32,12 @@ ALFA_RELLENO = 34                      # patrón tenue de fondo (0 lo apaga)
 X_ARRIBA_INI = 380                     # la fila de arriba empieza después de la placa
 TARJETA_ALTOS = [208, 256, 304, 352]   # tiene que coincidir con 07_ui.rpy
 MJ_COLUMNA = (400, 380, 360)           # columna de los minijuegos: ancho, borde arriba, borde abajo (MJ_AREA_X = 440 en 10_minijuegos.rpy)
+# Columna del álbum (M02): mismo ancho que MJ_COLUMNA. La polaroid enmarca a la chibi
+# general (MJ_CHIBI_X/Y = 180, 1090 en 10_mj_chibi.rpy: ocupa x 49–311, y 588–1074).
+MJ_ALBUM_CANTO = 382                   # x del canto de la página; con la sombra llega a ~395
+MJ_ALBUM_POLAROID = (34, 600, 312, 464)  # x, y, ancho, alto de la polaroid antes de girarla
+MJ_ALBUM_GIRO = 2.0                    # grados de la polaroid (PIL: + = antihorario)
+MJ_ALBUM_PEGA = (190, 606)             # centro de la washi que se pega al ganar: MJTR_PEGA_XY en 10_mj_transicion.rpy
 
 os.makedirs(SALIDA, exist_ok=True)
 
@@ -862,28 +868,7 @@ def album_washi(motivo, rgb, semilla):
     azar = random.Random(100 + semilla)
     ancho = WASHI_W
     alto = WASHI_H
-
-    # forma: bordes largos rectos (la cinta viene cortada), extremos rasgados
-    izq = []
-    der = []
-    for y in range(0, alto + 1, 4):
-        hondo = 7
-        if azar.random() < 0.25:
-            hondo = 11
-        izq.append(E(azar.randint(0, hondo), y))
-        der.append(E(ancho - azar.randint(0, hondo), y))
-    der.reverse()
-    forma = Image.new("L", (ancho * SS, alto * SS), 0)
-    ImageDraw.Draw(forma).polygon(izq + der, fill=255)
-    forma = forma.resize((ancho, alto), Image.LANCZOS)
-
-    # fibra del washi: la opacidad varía un poco (entre ~80 % y ~90 %)
-    valores = []
-    for i in range(ancho * alto):
-        valores.append(azar.randint(204, 232))
-    fibra = Image.new("L", (ancho, alto))
-    fibra.putdata(valores)
-    fibra = fibra.filter(ImageFilter.GaussianBlur(1.2))
+    alfa = washi_alfa(ancho, alto, azar)
 
     # patrón: motivo, sakura, motivo... en una fila centrada
     # la sakura es la flor del juego (pétalos con muesca), a 22 px: a menos se
@@ -905,8 +890,36 @@ def album_washi(motivo, rgb, semilla):
     patron = patron.resize((ancho, alto), Image.LANCZOS)
 
     img = Image.alpha_composite(Image.new("RGBA", (ancho, alto), rgb + (255,)), patron)
-    img.putalpha(ImageChops.multiply(forma, fibra))
+    img.putalpha(alfa)
     return img
+
+
+def washi_alfa(ancho, alto, azar):
+    """Alfa de una tira de washi: bordes largos rectos, extremos rasgados y la
+    fibra (opacidad entre ~80 % y ~90 %). La comparten la washi y la cinta del
+    título de los minijuegos."""
+    # forma: bordes largos rectos (la cinta viene cortada), extremos rasgados
+    izq = []
+    der = []
+    for y in range(0, alto + 1, 4):
+        hondo = 7
+        if azar.random() < 0.25:
+            hondo = 11
+        izq.append(E(azar.randint(0, hondo), y))
+        der.append(E(ancho - azar.randint(0, hondo), y))
+    der.reverse()
+    forma = Image.new("L", (ancho * SS, alto * SS), 0)
+    ImageDraw.Draw(forma).polygon(izq + der, fill=255)
+    forma = forma.resize((ancho, alto), Image.LANCZOS)
+
+    # fibra del washi: la opacidad varía un poco (entre ~80 % y ~90 %)
+    valores = []
+    for i in range(ancho * alto):
+        valores.append(azar.randint(204, 232))
+    fibra = Image.new("L", (ancho, alto))
+    fibra.putdata(valores)
+    fibra = fibra.filter(ImageFilter.GaussianBlur(1.2))
+    return ImageChops.multiply(forma, fibra)
 
 
 # Cortinillas del álbum (U02, 13b_cortinillas_album.rpy): solo el obturador lleva
@@ -1051,6 +1064,145 @@ def album_caja_mascara():
     return img
 
 
+# Marco de los minijuegos del álbum (M02, mj_marco y mj_transicion_album). La columna
+# mide lo mismo que la del Cap. 1 (MJ_COLUMNA): lo que un minijuego dibuja a la
+# derecha de x 440 no se mueve. Medidas arriba del script (MJ_ALBUM_*).
+def album_mj_columna():
+    """Página del álbum de la columna (neutra): papel en x 0–MJ_ALBUM_CANTO, el
+    canto con una onda lenta de ±1,5 px (papel cortado a mano, nada de diagonales)
+    y una sombra suave sobre el área de juego. Lo de cada hermana va aparte."""
+    ancho = MJ_COLUMNA[0]
+    alto = 1080
+    papel = album_papel()
+    capa = Image.new("RGB", (ancho, alto))
+    for x in range(0, ancho, PAPEL_LADO):
+        for y in range(0, alto, PAPEL_LADO):
+            capa.paste(papel, (x, y))
+    capa = capa.convert("RGBA")
+
+    azar = random.Random(31)
+    fase1 = azar.uniform(0, 2 * math.pi)
+    fase2 = azar.uniform(0, 2 * math.pi)
+    pts = [E(0, 0)]
+    for y in range(0, alto + 1, 6):
+        dx = 1.0 * math.sin(y / 97.0 + fase1) + 0.5 * math.sin(y / 23.0 + fase2)
+        pts.append(E(MJ_ALBUM_CANTO + dx, y))
+    pts.append(E(0, alto))
+    forma = Image.new("L", (ancho * SS, alto * SS), 0)
+    ImageDraw.Draw(forma).polygon(pts, fill=255)
+    forma = forma.resize((ancho, alto), Image.LANCZOS)
+    capa.putalpha(forma)
+
+    sombra = Image.new("RGBA", (ancho, alto), (20, 12, 8, 255))
+    hueco = ImageChops.offset(forma, 5, 0).filter(ImageFilter.GaussianBlur(5))
+    sombra.putalpha(hueco.point(lambda v: v * 110 // 255))
+    return Image.alpha_composite(sombra, capa)
+
+
+def mj_colocar(pieza):
+    """Gira una pieza del tamaño de la polaroid (MJ_ALBUM_GIRO) y la deja en su
+    sitio de la columna. Así la polaroid y su destello casan al píxel."""
+    x0, y0, pw, ph = MJ_ALBUM_POLAROID
+    girada = pieza.rotate(MJ_ALBUM_GIRO, resample=Image.BICUBIC, expand=True)
+    capa = Image.new("RGBA", (MJ_COLUMNA[0], 1080), (0, 0, 0, 0))
+    capa.alpha_composite(girada, (int(x0 + pw / 2.0 - girada.width / 2.0), int(y0 + ph / 2.0 - girada.height / 2.0)))
+    return capa
+
+
+def mj_ventana():
+    """Hueco de la foto en la polaroid de la columna: (x, y, ancho, alto)."""
+    b = POLAROID_BORDE
+    return (b, b, MJ_ALBUM_POLAROID[2] - 2 * b, MJ_ALBUM_POLAROID[3] - 2 * b - POLAROID_PIE)
+
+
+def forma_motivo(motivo, r):
+    """Alfa de un motivo de radio r, con margen para el troquel."""
+    lado = int(r * 2.8)
+    g = Image.new("RGBA", (lado * SS, lado * SS), (0, 0, 0, 0))
+    motivo(ImageDraw.Draw(g), lado * SS / 2.0, lado * SS / 2.0, r * SS, BLANCO)
+    return g.resize((lado, lado), Image.LANCZOS).getchannel("A")
+
+
+def forma_sakura(r):
+    """Alfa de la sakura del juego de radio r, con margen para el troquel."""
+    lado = int(r * 2.8)
+    g = Image.new("L", (lado, lado), 0)
+    g.paste(flor(petalo(), 2 * r).getchannel("A"), (lado // 2 - r, lado // 2 - r))
+    return g
+
+
+def pegatina(forma, rgb, giro):
+    """Pegatina troquelada: la forma (alfa) de su color con un borde blanco de
+    5 px y una sombra leve, girada."""
+    lado = forma.width
+    troquel = forma.filter(ImageFilter.MaxFilter(11)).filter(ImageFilter.GaussianBlur(0.7))
+    img = Image.new("RGBA", (lado, lado), (40, 26, 18, 0))
+    img.putalpha(ImageChops.offset(troquel, 1, 2).filter(ImageFilter.GaussianBlur(2)).point(lambda v: v * 70 // 255))
+    blanco = Image.new("RGBA", (lado, lado), POLAROID_BLANCO + (255,))
+    blanco.putalpha(troquel)
+    img = Image.alpha_composite(img, blanco)
+    color = Image.new("RGBA", (lado, lado), rgb + (255,))
+    color.putalpha(forma)
+    img = Image.alpha_composite(img, color)
+    return img.rotate(giro, resample=Image.BICUBIC, expand=True)
+
+
+def album_mj_polaroid(motivo, rgb, semilla):
+    """Lo de cada hermana en la columna del álbum: su polaroid (marco blanco roto,
+    foto clara de su color para que la chibi destaque), dos tiras de su washi en
+    las esquinas de arriba y dos pegatinas troqueladas en el pie (su motivo y la
+    sakura). La chibi va encima en Ren'Py, con los pies sobre el pie."""
+    x0, y0, pw, ph = MJ_ALBUM_POLAROID
+    vx, vy, vw, vh = mj_ventana()
+
+    pol = Image.new("RGBA", (pw * SS, ph * SS), (0, 0, 0, 0))
+    ImageDraw.Draw(pol).rounded_rectangle((0, 0, pw * SS - 1, ph * SS - 1), radius=4 * SS,
+                                          fill=POLAROID_BLANCO + (255,))
+    pol = pol.resize((pw, ph), Image.LANCZOS)
+    gris = album_polaroid_foto().convert("RGB").resize((vw, vh), Image.LANCZOS)
+    foto = ImageChops.multiply(gris, Image.new("RGB", (vw, vh), mezclar(rgb, (255, 255, 255), 0.45)))
+    pol.paste(foto, (vx, vy))
+    ImageDraw.Draw(pol).rectangle((vx, vy, vx + vw - 1, vy + vh - 1),
+                                  outline=mezclar(POLAROID_BLANCO, (120, 104, 90), 0.35) + (255,))
+
+    sombra = Image.new("RGBA", (pw + 24, ph + 24), (30, 20, 12, 0))
+    caida = Image.new("L", (pw + 24, ph + 24), 0)
+    caida.paste(pol.getchannel("A"), (12 + 3, 12 + 6))
+    sombra.putalpha(caida.filter(ImageFilter.GaussianBlur(6)).point(lambda v: v * 80 // 255))
+    sombra.alpha_composite(pol, (12, 12))
+    img = mj_colocar(sombra)
+
+    tira = album_washi(motivo, rgb, semilla)
+    tira = tira.resize((int(WASHI_W * 0.62), int(WASHI_H * 0.62)), Image.LANCZOS)
+    for cx, cy, giro in ((x0 + 22, y0 + 10, 36), (x0 + pw - 28, y0 + 8, -34)):
+        t = tira.rotate(giro, resample=Image.BICUBIC, expand=True)
+        img.alpha_composite(t, (int(cx - t.width / 2), int(cy - t.height / 2)))
+
+    for forma, cx, cy, giro in ((forma_motivo(motivo, 24), x0 + pw - 40, y0 + ph - 44, -12),
+                                (forma_sakura(17), x0 + 34, y0 + ph - 40, 10)):
+        p = pegatina(forma, rgb, giro)
+        img.alpha_composite(p, (int(cx - p.width / 2), int(cy - p.height / 2)))
+    return img
+
+
+def album_mj_destello():
+    """El flash de la foto al ganar: el hueco de la polaroid en blanco, girado y
+    colocado igual que la polaroid (mj_colocar)."""
+    x0, y0, pw, ph = MJ_ALBUM_POLAROID
+    vx, vy, vw, vh = mj_ventana()
+    pieza = Image.new("RGBA", (pw + 24, ph + 24), (0, 0, 0, 0))
+    ImageDraw.Draw(pieza).rectangle((12 + vx, 12 + vy, 12 + vx + vw - 1, 12 + vy + vh - 1), fill=BLANCO)
+    return mj_colocar(pieza)
+
+
+def album_mj_cinta():
+    """Cinta del título de los minijuegos en el álbum: una tira de washi lisa y
+    blanca (Ren'Py la tiñe y la estira con Frame(40, 0, 40, 0))."""
+    img = Image.new("RGBA", (HUD_W, HUD_H), BLANCO)
+    img.putalpha(washi_alfa(HUD_W, HUD_H, random.Random(140)))
+    return img
+
+
 def estilo_album():
     """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
     (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
@@ -1064,6 +1216,12 @@ def estilo_album():
         guardar(album_washi(motivo, COLORES_HERMANAS[k], semilla), "album/washi_" + nombre + ".png")
     guardar(album_obturador_mascara(), "album/obturador_mascara.png")
     guardar(album_obturador_laminas(), "album/obturador_laminas.png")
+    guardar(album_mj_columna(), "album/mj_columna.png")
+    guardar(album_mj_destello(), "album/mj_destello.png")
+    guardar(album_mj_cinta(), "album/mj_cinta.png")
+    for k in range(5):
+        nombre, motivo, semilla = HERMANAS[k]
+        guardar(album_mj_polaroid(motivo, COLORES_HERMANAS[k], semilla), "album/mj_polaroid_" + nombre + ".png")
 
 
 ESTILOS = {"cap1": estilo_cap1, "album": estilo_album}

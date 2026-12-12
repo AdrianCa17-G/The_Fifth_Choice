@@ -619,6 +619,10 @@ define MJ_HUD_X = 40           ## bloque del HUD dentro de la columna
 define MJ_HUD_Y = 116
 define MJ_HUD_ANCHO = 320
 define MJ_VELO = "#0B0712A6"   ## velo sobre el fondo del minijuego
+## Álbum (Cap. 2, M02): velo cálido con la misma opacidad (el área se lee igual)
+## y la tinta del HUD, que va sobre el papel de la columna.
+define MJ_VELO_ALBUM = "#140C08A6"
+define MJ_TINTA_PAPEL = "#3E2E24"
 
 ## Botones: (ancho, alto, tamaño de letra) para cinta_boton.
 define MJ_BOTON = {
@@ -658,6 +662,15 @@ style mj_etiqueta is default:
     kerning 3
     color "#E8E0F2"
     outlines [(3, "#1B102699", 0, 0)]
+
+## Álbum: el HUD va sobre papel claro, en tinta y sin contorno.
+style mj_etiqueta_papel is mj_etiqueta:
+    color "#6B5646"
+    outlines []
+
+style mj_cifra_papel is mj_cifra:
+    color "#3E2E24"   ## MJ_TINTA_PAPEL
+    outlines []
 
 style mj_aviso_texto is default:
     size 34
@@ -718,13 +731,32 @@ screen mj_aviso(texto, tipo, hermana):
 
 
 ## Una fila del HUD: etiqueta a la izquierda, cifra a la derecha.
-screen mj_hud_fila(etiqueta, cifra, color_etiqueta="#E8E0F2"):
+## color_etiqueta None = el del estilo (claro en el Cap. 1, tinta en el álbum).
+screen mj_hud_fila(etiqueta, cifra, color_etiqueta=None):
+
+    $ estilo_e = "mj_etiqueta"
+    $ estilo_c = "mj_cifra"
+    if ui_estilo == "album":
+        $ estilo_e = "mj_etiqueta_papel"
+        $ estilo_c = "mj_cifra_papel"
 
     fixed:
         xysize (MJ_HUD_ANCHO, 34)
-        text __(etiqueta) style "mj_etiqueta" color color_etiqueta xpos 0 yalign 0.5 substitute False
+        if color_etiqueta is None:
+            text __(etiqueta) style estilo_e xpos 0 yalign 0.5 substitute False
+        else:
+            text __(etiqueta) style estilo_e color color_etiqueta xpos 0 yalign 0.5 substitute False
         if cifra != "":
-            text cifra style "mj_cifra" xalign 1.0 yalign 0.5 substitute False
+            text cifra style estilo_c xalign 1.0 yalign 0.5 substitute False
+
+
+## Columna del álbum (Cap. 2, M02): la página de papel y, encima, la polaroid
+## de la hermana con su washi y sus pegatinas (generar_ui.py album). La comparten
+## mj_marco y mj_transicion_album: así el empalme sale solo.
+screen mj_columna_album(hermana):
+
+    add ui_png("mj_columna.png") xpos 0 ypos 0
+    add ("ui/album/mj_polaroid_" + hermana + ".png") xpos 0 ypos 0
 
 
 ## MARCO COMÚN. Uso:  use mj_marco(...):  <contenido del área de juego>
@@ -748,22 +780,49 @@ screen mj_marco(hermana, titulo, intento=1, fallos=0, nivel="dificil", progreso=
     $ cinta = ui_mezclar(color, "#FFFFFF", 0.35)
     $ tinta = ui_mezclar(color, "#000000", 0.75)
 
+    ## Lo que cambia con el estilo («vestido»); medidas y posiciones, iguales.
+    ## Álbum (Cap. 2, M02): página de papel, HUD en tinta, cinta de washi.
+    $ es_album = (ui_estilo == "album")
+    $ velo = MJ_VELO
+    $ acento = color
+    $ apagada = "#FFFFFF"
+    $ pista = "#FFFFFF2A"
+    $ recurso_ok = "#FFE3A0"
+    $ recurso_bajo = "#FF8A8A"
+    $ estilo_etiqueta = "mj_etiqueta"
+    $ cinta_png = "ui/hud_cinta.png"
+    $ cinta_deco = True
+    if es_album:
+        $ velo = MJ_VELO_ALBUM
+        ## más oscuro que su color: el rosa de Ichika apenas se ve sobre papel
+        $ acento = ui_mezclar(color, "#000000", 0.35)
+        $ apagada = MJ_TINTA_PAPEL
+        $ pista = MJ_TINTA_PAPEL + "26"
+        $ recurso_ok = "#C98A1C"
+        $ recurso_bajo = "#C8443C"
+        $ estilo_etiqueta = "mj_etiqueta_papel"
+        $ cinta_png = "ui/album/mj_cinta.png"
+        $ cinta_deco = False
+
     key "rollback" action NullAction()
     key "rollforward" action NullAction()
     key "skip" action NullAction()
     key "toggle_skip" action NullAction()
     key "fast_skip" action NullAction()
 
-    add Solid(MJ_VELO)
+    add Solid(velo)
 
     ## --- La columna de la hermana ---
-    add "ui/mj_columna.png" xpos 0 ypos 0
-    add "ui/mj_columna_banda.png" xpos 0 ypos 0 matrixcolor TintMatrix(color)
+    if es_album:
+        use mj_columna_album(hermana)
+    else:
+        add "ui/mj_columna.png" xpos 0 ypos 0
+        add "ui/mj_columna_banda.png" xpos 0 ypos 0 matrixcolor TintMatrix(color)
 
     $ etiqueta = _("MINIJUEGO")
     if nivel == "asistida":
         $ etiqueta = _("MINIJUEGO · ASISTENCIA")
-    use hud_cinta_vista(titulo, etiqueta, hermana, cinta, tinta, mj_cinta_entrada)
+    use hud_cinta_vista(titulo, etiqueta, hermana, cinta, tinta, mj_cinta_entrada, cinta_deco, cinta_png)
 
     ## --- HUD: intento → vidas → recurso → progreso ---
     vbox:
@@ -778,29 +837,29 @@ screen mj_marco(hermana, titulo, intento=1, fallos=0, nivel="dificil", progreso=
             vbox:
                 spacing 6
                 if vidas_txt != "":
-                    text __(vidas_txt) style "mj_etiqueta" substitute False
+                    text __(vidas_txt) style estilo_etiqueta substitute False
                 hbox:
                     spacing 4
                     for k in range(vidas_max):
                         if k < vidas:
-                            add Transform("ui/hud_icono_" + hermana + ".png", zoom=0.8, matrixcolor=TintMatrix(color))
+                            add Transform("ui/hud_icono_" + hermana + ".png", zoom=0.8, matrixcolor=TintMatrix(acento))
                         else:
-                            add Transform("ui/hud_icono_" + hermana + ".png", zoom=0.8, matrixcolor=TintMatrix("#FFFFFF"), alpha=0.2)
+                            add Transform("ui/hud_icono_" + hermana + ".png", zoom=0.8, matrixcolor=TintMatrix(apagada), alpha=0.2)
 
         if tiempo is not None and tiempo_total is not None:
-            $ col_recurso = "#FFE3A0"
+            $ col_recurso = recurso_ok
             if tiempo < 0.25 * tiempo_total:
-                $ col_recurso = "#FF8A8A"
+                $ col_recurso = recurso_bajo
             $ cifra_recurso = str(int(tiempo + 0.999)) + recurso_unidad
             vbox:
                 spacing 6
                 use mj_hud_fila(recurso_txt, cifra_recurso)
-                use barra_progreso(tiempo, tiempo_total, col_recurso, MJ_HUD_ANCHO)
+                use barra_progreso(tiempo, tiempo_total, col_recurso, MJ_HUD_ANCHO, pista)
 
         vbox:
             spacing 6
             use mj_hud_fila(unidad, str(progreso) + " / " + str(total))
-            use barra_progreso(progreso, total, color, MJ_HUD_ANCHO)
+            use barra_progreso(progreso, total, acento, MJ_HUD_ANCHO, pista)
 
     ## --- Área de juego ---
     transclude

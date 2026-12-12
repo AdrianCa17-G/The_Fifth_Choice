@@ -923,8 +923,9 @@ style hud_cinta_win is default:
     xmaximum 1100
     padding (54, 0, 76, 0)
 
-## La cinta en sí. Se ajusta sola al ancho del texto.
-screen hud_cinta_vista(lugar, etiqueta, clave, cinta, tinta, anim, deco=True):
+## La cinta en sí. Se ajusta sola al ancho del texto. fondo: la forma (el marco
+## de minijuegos del álbum pasa ui/album/mj_cinta.png, una tira de washi).
+screen hud_cinta_vista(lugar, etiqueta, clave, cinta, tinta, anim, deco=True, fondo="ui/hud_cinta.png"):
 
     $ lugar_mayus = ui_mayus(renpy.substitute(lugar))
     $ tinta_suave = tinta + "BB"
@@ -936,7 +937,7 @@ screen hud_cinta_vista(lugar, etiqueta, clave, cinta, tinta, anim, deco=True):
         style "hud_cinta_win"
         at anim
         background Fixed(
-            Transform(Frame("ui/hud_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix(cinta)),
+            Transform(Frame(fondo, 40, 0, 40, 0), matrixcolor=TintMatrix(cinta)),
             Transform("ui/hud_cinta_deco_" + clave + ".png", xalign=1.0, alpha=deco_alfa))
 
         hbox:

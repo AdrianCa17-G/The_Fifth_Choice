@@ -60,7 +60,9 @@ define MJTR_BARRAS_Y = 560
 init python:
 
     def mjtr_total(hermana, tipo):
-        """Segundos que espera la etiqueta. Miku gana y corta en seco."""
+        """Segundos que espera la etiqueta. Miku gana y corta en seco (Cap. 1)."""
+        if ui_estilo == "album":
+            return MJTR_RITMOS_ALBUM[tipo]["total"]
         if tipo == "ganado" and hermana == "miku":
             return MJTR_CUES["ganado"]["miku"]["corte"] + 0.05
         return MJTR_RITMOS[tipo]["total"]
@@ -169,28 +171,7 @@ screen mj_transicion(hermana, tipo, titulo):
 
         add Solid(color, xsize=MJTR_REGLA_W, ysize=4) at regla_t xpos (MJ_AREA_CX - MJTR_REGLA_W // 2) ypos MJTR_REGLA_Y yanchor 0.5
 
-        vbox:
-            at mjtr_recoge(recoge)
-            xpos MJ_AREA_CX
-            ypos MJTR_TITULO_Y
-            xanchor 0.5
-            yanchor 0.5
-            spacing 6
-
-            text (__("MINIJUEGO") + " · " + ui_mayus(__(E6_MATERIA[hermana]))):
-                style "mjtr_ante"
-                color claro
-                xalign 0.5
-                substitute False
-                at ante_t
-
-            ## fit_first: la copia invisible fija el tamaño; así el barrido
-            ## (crop) no cambia el ancho del bloque ni lo desplaza.
-            fixed:
-                fit_first True
-                xalign 0.5
-                text __(titulo) style "mjtr_titulo" substitute False at mjtr_oculto
-                text __(titulo) style "mjtr_titulo" substitute False at titulo_t
+        use mjtr_titulo_bloque(hermana, titulo, claro, recoge, ante_t, titulo_t)
 
         ## --- Encima de todo ----------------------------------------------------
         if hermana == "ichika":
@@ -283,6 +264,104 @@ screen mj_transicion(hermana, tipo, titulo):
                     add "ui/hub_motivo_itsuki.png" matrixcolor TintMatrix(brillo) at hubc_brillo(cx, 520, c["brilla"])
                 else:
                     add Transform("ui/hub_motivo_itsuki.png", zoom=0.4, matrixcolor=TintMatrix(claro)) at cort_aparece(0.15, 0.3, 0.45) xpos cx ypos 540 xanchor 0.5 yanchor 0.5
+
+
+## Antetítulo («MINIJUEGO · MATERIA») y título en el área; lo comparten los dos
+## estilos. ante_t / titulo_t: cómo se descubre cada uno; se recoge en `recoge`.
+screen mjtr_titulo_bloque(hermana, titulo, claro, recoge, ante_t, titulo_t):
+
+    vbox:
+        at mjtr_recoge(recoge)
+        xpos MJ_AREA_CX
+        ypos MJTR_TITULO_Y
+        xanchor 0.5
+        yanchor 0.5
+        spacing 6
+
+        text (__("MINIJUEGO") + " · " + ui_mayus(__(E6_MATERIA[hermana]))):
+            style "mjtr_ante"
+            color claro
+            xalign 0.5
+            substitute False
+            at ante_t
+
+        ## fit_first: la copia invisible fija el tamaño; así el barrido
+        ## (crop) no cambia el ancho del bloque ni lo desplaza.
+        fixed:
+            fit_first True
+            xalign 0.5
+            text __(titulo) style "mjtr_titulo" substitute False at mjtr_oculto
+            text __(titulo) style "mjtr_titulo" substitute False at titulo_t
+
+
+################################################################################
+##  ÁLBUM (Cap. 2, M02) · «paso de página»
+##  Misma etiqueta que el Cap. 1 (bloqueos, clic que corta, mismos totales);
+##  sin gestos por hermana: la página es la misma para las cinco, en su color.
+##  entrada: el label pasa la página con `with pagina` (PAGINA_TOTAL, suena
+##     pagina.mp3); la polaroid y la chibi se posan en `pega`; el título entra en
+##     `titulo` y se recoge en `recoge`. Acaba como el primer fotograma de mj_marco.
+##  ganado: flash de la foto en `foto` (visor.mp3), una washi más la deja pegada
+##     en `pega` y la página se vuelve en `sale` (PAGINA_GIRO, pagina.mp3).
+##  saltado: asiente y la página se vuelve en `sale`.
+################################################################################
+
+define MJTR_RITMOS_ALBUM = {
+    "entrada": dict(pega=0.55, titulo=0.85, recoge=1.6, total=2.0),
+    "ganado":  dict(foto=0.10, pega=0.30, sale=0.62, total=1.25),
+    "saltado": dict(sale=0.42, total=1.05),
+}
+## Centro de la washi que se pega al ganar: copiado de MJ_ALBUM_PEGA (generar_ui.py).
+define MJTR_PEGA_XY = (190, 606)
+
+screen mj_transicion_album(hermana, tipo, titulo):
+    tag mj_transicion
+    zorder 95
+
+    $ color = PETALO_COLOR[hermana]
+    $ claro = ui_mezclar(color, "#FFFFFF", 0.5)
+    $ r = MJTR_RITMOS_ALBUM[tipo]
+
+    add Solid(MJ_VELO_ALBUM)
+
+    if tipo == "entrada":
+
+        $ t0 = r["titulo"]
+        add ui_png("mj_columna.png") xpos 0 ypos 0
+        fixed:
+            at mjtr_posa(r["pega"])
+            add ("ui/album/mj_polaroid_" + hermana + ".png") xpos 0 ypos 0
+            add mj_chibi(hermana, "neutral", 1.0) xpos MJ_CHIBI_X ypos MJ_CHIBI_Y xanchor 0.5 yanchor 1.0
+
+        ## La regla es una tira de washi que se extiende desde la columna; al
+        ## replegarse se apaga del todo (a xzoom 0,001 quedaría 1 px y no empalmaría).
+        add Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), xysize=(MJTR_REGLA_W, 34), matrixcolor=TintMatrix(color)) at mjtr_regla(t0, 0.3, "easeout", r["recoge"]), mjtr_corte_seco(r["recoge"] + 0.3) xpos (MJ_AREA_CX - MJTR_REGLA_W // 2) ypos MJTR_REGLA_Y yanchor 0.5
+
+        use mjtr_titulo_bloque(hermana, titulo, claro, r["recoge"], cort_aparece(t0 + 0.1, 0.2), mjtr_barrido(t0 + 0.1, 0.45, "linear"))
+
+    else:
+
+        $ ganado = (tipo == "ganado")
+        $ expr = "animo"
+        $ anim = mjtr_asiente(MJTR_CUES["saltado"]["asiente"])
+        if ganado:
+            $ expr = "feliz"
+            $ anim = mjtr_salto(r["foto"] + 0.05)
+
+        ## La página entera (papel, polaroid y chibi) se vuelve sobre el lomo.
+        fixed:
+            at mjtr_pagina_vuelve(r["sale"])
+            use mj_columna_album(hermana)
+            if ganado:
+                add "ui/album/mj_destello.png" at mjtr_destello(r["foto"])
+            add mj_chibi(hermana, expr, 1.0) at anim xpos MJ_CHIBI_X ypos MJ_CHIBI_Y xanchor 0.5 yanchor 1.0
+            if ganado:
+                add ("ui/album/washi_" + hermana + ".png") at mjtr_pega(r["pega"])
+
+        ## Sonidos derivados de camara y hoja (GUIA_AUDIO), por `audio`.
+        if ganado:
+            timer r["foto"] action Play("audio", "audio/sfx/visor.mp3", relative_volume=0.8)
+        timer r["sale"] action Play("audio", "audio/sfx/pagina.mp3")
 
 
 ################################################################################
@@ -568,25 +647,90 @@ transform mjtr_cae(x, y0, y1, espera):
         linear 0.35 rotate 30
 
 
+## --- Álbum -------------------------------------------------------------------
+## La polaroid (con la chibi) se posa en la página, como polaroid_entrada.
+transform mjtr_posa(espera):
+    alpha 0.0 yoffset -40
+    pause espera
+    easeout 0.3 alpha 1.0 yoffset 0
+
+## Flash de la foto: solo el hueco de la polaroid, una pasada.
+transform mjtr_destello(espera):
+    alpha 0.0
+    pause espera
+    linear 0.04 alpha 0.85
+    linear 0.3 alpha 0.0
+
+## Una tira más de washi se pega encima de la polaroid: llega un poco grande y se aprieta.
+transform mjtr_pega(espera):
+    xpos MJTR_PEGA_XY[0] ypos MJTR_PEGA_XY[1] xanchor 0.5 yanchor 0.5
+    rotate -3 rotate_pad False
+    zoom 0.78 alpha 0.0
+    pause espera
+    parallel:
+        linear 0.06 alpha 1.0
+    parallel:
+        easeout 0.15 zoom 0.62
+
+## La página se vuelve sobre el lomo (borde izquierdo): la misma cámara, ángulo y
+## giro que la transición `pagina` (13b_cortinillas_album.rpy).
+transform mjtr_pagina_vuelve(espera):
+    perspective (100.0, PAGINA_CAMARA, 100000.0)
+    matrixanchor (0.0, 0.5)
+    matrixtransform RotateMatrix(0.0, 0.0, 0.0)
+    matrixcolor TintMatrix("#ffffff")
+    pause espera
+    easeout PAGINA_GIRO matrixtransform RotateMatrix(0.0, PAGINA_ANGULO, 0.0) matrixcolor TintMatrix("#6c645f")
+
+
 ################################################################################
 ##  ETIQUETAS
 ################################################################################
 
+default mjtr_album = False
+default mjtr_dismiss_previo = True
+
 label mj_transicion(tipo="entrada", h="ichika", titulo=""):
 
-    $ anim_marcar("mj_" + h + "_" + tipo)
+    $ mjtr_album = (ui_estilo == "album")
+
+    ## Álbum con «Transiciones» apagado: directo (el Cap. 1 no cambia).
+    if mjtr_album and preferences.transitions == 0:
+        return
+
+    ## Extras → Animaciones repite la del Cap. 1: el álbum no la desbloquea.
+    if not mjtr_album:
+        $ anim_marcar("mj_" + h + "_" + tipo)
     window hide
 
-    ## Las salidas parten del marco (o del menú de «Que lo haga ella»): fundido corto.
-    if tipo != "entrada":
-        $ renpy.transition(Dissolve(0.2))
+    if mjtr_album and tipo == "entrada":
 
-    $ cort_sonar("mj_" + h + "_" + tipo)
-    show screen mj_transicion(h, tipo, titulo)
+        ## El paso de página es un `with pagina` de verdad (suena pagina.mp3 por
+        ## album_con_sonido). Blindado entero (0,72 s): un `with` no se puede
+        ## partir en dos pausas, y sin _dismiss_pause solo lo corta
+        ## dismiss_hard_pause, que no tiene teclas. Después, un clic corta.
+        show screen mj_transicion_album(h, tipo, titulo)
+        $ mjtr_dismiss_previo = _dismiss_pause
+        $ _dismiss_pause = False
+        with pagina
+        $ _dismiss_pause = mjtr_dismiss_previo
+        $ renpy.pause(mjtr_total(h, tipo) - PAGINA_TOTAL)
 
-    ## Blindado: el clic que cerró la última línea no se la lleva.
-    $ renpy.pause(0.3, hard=True)
-    $ renpy.pause(mjtr_total(h, tipo) - 0.3)
+    else:
+
+        ## Las salidas parten del marco (o del menú de «Que lo haga ella»): fundido corto.
+        if tipo != "entrada":
+            $ renpy.transition(Dissolve(0.2))
+
+        if mjtr_album:
+            show screen mj_transicion_album(h, tipo, titulo)
+        else:
+            $ cort_sonar("mj_" + h + "_" + tipo)
+            show screen mj_transicion(h, tipo, titulo)
+
+        ## Blindado: el clic que cerró la última línea no se la lleva.
+        $ renpy.pause(0.3, hard=True)
+        $ renpy.pause(mjtr_total(h, tipo) - 0.3)
 
     stop cortinilla fadeout 0.5
     hide screen mj_transicion
@@ -610,21 +754,35 @@ screen mj_transicion_prueba_marco(hermana, expresion):
         null
 
 default mjtr_qm_previo = True
+default mjtr_estilo_previo = "cap1"
 
+## Primero las cinco con el álbum (Cap. 2) y luego las cinco con el estilo del
+## Cap. 1, que no debe cambiar. Un clic corta cada animación.
 label mj_transicion_prueba:
 
     $ mjtr_qm_previo = quick_menu
+    $ mjtr_estilo_previo = ui_estilo
     $ quick_menu = False
     stop ambiente
+
+    $ ui_estilo = "album"
+    call mj_transicion_prueba_cinco from _call_mj_transicion_prueba_cinco
+    $ ui_estilo = "cap1"
+    call mj_transicion_prueba_cinco from _call_mj_transicion_prueba_cinco_1
+
+    stop music fadeout 1.0
+    $ ui_estilo = mjtr_estilo_previo
+    $ quick_menu = mjtr_qm_previo
+
+    return
+
+label mj_transicion_prueba_cinco:
 
     call mj_transicion_prueba_una("ichika") from _call_mj_transicion_prueba_una
     call mj_transicion_prueba_una("nino") from _call_mj_transicion_prueba_una_1
     call mj_transicion_prueba_una("miku") from _call_mj_transicion_prueba_una_2
     call mj_transicion_prueba_una("yotsuba") from _call_mj_transicion_prueba_una_3
     call mj_transicion_prueba_una("itsuki") from _call_mj_transicion_prueba_una_4
-
-    stop music fadeout 1.0
-    $ quick_menu = mjtr_qm_previo
 
     return
 

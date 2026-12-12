@@ -466,7 +466,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | T01–T05 | Tandas de inglés antiguas | F4 | — | S2–S6 | ❌ | **Anuladas el 12/12.** Sustituidas por T-UI y los bloques TA/TB (§3 bis). T01 (vie 11) no se llegó a hacer |
 | A04 | Sprites de calle · Nino | F1 | A00 | S2 | ✅ | Sáb 12: cinco sprites c2, 760×930; `--ojos`/`--eje` a mano, `--ipd` ajustado en `sonrojada` y `arreglandose`, cinturilla alineada en vertical, halo con pelado propio y antenas protegidas con máscara, torera igualada en `arreglandose` (FICHAS §2) |
 | A05 | Sprites de calle · Itsuki | F1 | A00 | S2 | ⬜ | Cierra los 25 sprites el dom 13 |
-| M02 | Marco de minijuegos «Álbum» | F1 | U01 | S2 | ⬜ | Sáb 12 |
+| M02 | Marco de minijuegos «Álbum» | F1 | U01 | S2 | ✅ | Hecho el sáb 12, elegido por `ui_estilo` sin tocar la API de `mj_marco`/`mj_ejecutar`: la columna es una página de papel con la polaroid de la hermana (chibi delante), dos washi y dos pegatinas; HUD en tinta, cinta de washi, velo cálido. Entrada con `with pagina` real (2,0 s, empalme píxel a píxel); salidas «ganado» (flash + washi que pega la foto + la página se vuelve) y «saltado». Sin audio nuevo (`pagina`, `visor`). PNG en `ui/album/` (`mj_columna`, `mj_polaroid_<h>`, `mj_destello`, `mj_cinta`). Cap. 1 idéntico píxel a píxel. **Sin comprobar:** Android real y partida guardada a mitad de la animación. Los botones (`cinta_boton`) siguen con el estilo del Cap. 1. MARCO_COMUN §8 ter |
 | C04 | Integrar citas de Nino e Itsuki | F3 | C03, G05, G06 | S2 | ⬜ | Dom 13 |
 | G07 | Beat de Yotsuba | F2 | G02–G06 | S3 | ⬜ | |
 | G08 | Beat de Ichika | F2 | G07 | S3 | ⬜ | |

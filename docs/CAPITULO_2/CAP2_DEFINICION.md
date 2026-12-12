@@ -624,7 +624,7 @@ Son color, no tramas (§7.5).
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
 | «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana |
-| Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha |
+| Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha: **hecho (M02)**, con entrada y salida de paso de página (MARCO_COMUN §8 ter) |
 | Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan |
 | Barra de progreso | Las páginas del álbum |
 | Chat y «Continuará» | Mismo lenguaje de álbum y fotos |
@@ -668,8 +668,8 @@ jugador con cada hermana, con la misma escala que la barra de fin de capítulo.
   viendo con el estilo del Cap. 1.
 - **Pensado para Android** (81 % del público): sin partículas a pantalla completa ni
   capas pesadas. Las reacciones siguen durando entre 0,15 y 0,4 s (MARCO_COMUN).
-- GUIA_UI y MINIJUEGOS/MARCO_COMUN tendrán que recoger el estilo del Cap. 2 cuando se
-  construya.
+- GUIA_UI (§4) y MINIJUEGOS/MARCO_COMUN (§8 ter) recogen lo ya construido (U01–U03,
+  M02); GUIA_UI recogerá el resto del estilo del Cap. 2 cuando se construya.
 
 ### Arte de Maruo (para sus sprites y CG)
 - Base en PixAI y **una sola** edición en ChatGPT, siempre desde el original.

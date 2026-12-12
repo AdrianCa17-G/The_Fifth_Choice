@@ -1,7 +1,7 @@
 # Marco común de los minijuegos (Evento 6)
 
 Referencia para las cinco sesiones de minijuego (Yotsuba, Nino, Miku, Ichika, Itsuki).
-Refleja el código del 14/11/2026. **Si este documento y el código no coinciden, manda el código.**
+Refleja el código del 14/11/2026 (estilo álbum del Cap. 2: 12/12/2026). **Si este documento y el código no coinciden, manda el código.**
 
 Archivos del marco:
 - `game/10_mj_transicion.rpy`: entrada y salida animadas (las llama `mj_ejecutar`).
@@ -9,6 +9,7 @@ Archivos del marco:
 - `game/10_mj_chibi.rpy`: `mj_retrato`, `mj_globo` y las reacciones de la chibi.
 - `game/09_menus_sistema.rpy`: `cinta_boton`.
 - `game/ui/mj_columna.png` y `game/ui/mj_columna_banda.png`: los genera `herramientas/generar_ui.py` (`MJ_COLUMNA`).
+- Cap. 2 («Álbum de primavera», M02): `game/ui/album/mj_columna.png`, `mj_polaroid_<h>.png`, `mj_destello.png` y `mj_cinta.png` (`python generar_ui.py album`, `MJ_ALBUM_*`). Ver § 8 ter.
 
 ---
 
@@ -161,14 +162,41 @@ Reglas:
 
 Probar: consola → `jump mj_transicion_prueba`.
 
-## 8 ter. Estilo del Cap. 2 («Álbum de primavera»)
+## 8 ter. Estilo del Cap. 2 («Álbum de primavera», M02, hecho)
 
-El marco de los minijuegos del Cap. 2 (M02: «página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha», `CAP2_DEFINICION` §10) se construye con las piezas del álbum que ya existen, pedidas por `ui_estilo` (GUIA_UI §4, «Estilo por capítulo»):
+Con `ui_estilo == "album"` el marco es una **página del álbum** (`CAP2_DEFINICION` §10). Lo elige `mj_marco` con un `if es_album` y la etiqueta `mj_transicion` con `mjtr_album`; **la API no cambia** y ningún minijuego tiene que hacer nada. Con el estilo del Cap. 1 todo queda igual (comprobado píxel a píxel: los cinco marcos y la entrada), también al rejugar el Cap. 1 desde Extras.
 
-- **Polaroid** (U03): `Frame("ui/album/polaroid.png", POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE + POLAROID_PIE)` a cualquier tamaño, con `ui/album/polaroid_foto.png` teñida debajo (hueco = el tamaño menos 20 por arriba y los lados y 76 por abajo). Inclinación de ±1–2°, girando el contenido y no el botón, con `rotate_pad False`; nada de zoom ni giro en algo que esté dentro de un `hbox`/`vbox`: cambia su tamaño y mueve a los vecinos.
-- **Cinta washi** `ui/album/washi_<h>.png` (una tira; girarla y escalarla), **papel** `Tile("ui/album/papel.png")`.
-- **Movimiento:** las reacciones siguen entre 0,15 y 0,4 s (§8) y lo que entra, entra con alfa y `yoffset` (como `polaroid_entrada`). `blur` solo en piezas pequeñas y breves (el visor de «Hora de decidir» lo usa 0,45 s sobre 1000×320), nunca a pantalla completa ni en bucle: Android primero.
-- **Sonido:** golpes reales derivados de efectos que ya están (`obturador`, `pagina`, `visor` salen de `camara` y `hoja`), por el canal `audio`; los jingles de campanitas siguen siendo del Cap. 1.
+**Marco.** Mismas zonas, medidas y constantes (§2): solo cambia el «vestido».
+
+| Pieza | Cap. 1 | Álbum |
+|---|---|---|
+| Velo | `MJ_VELO` | `MJ_VELO_ALBUM` = `#140C08A6` (cálido, misma opacidad: el área se lee igual) |
+| Columna | `mj_columna.png` + banda teñida | `mj_columna_album(h)`: `ui_png("mj_columna.png")` (papel hasta x 382 con el canto ondulado a mano y sombra suave; nada pasa de x 400) + `ui/album/mj_polaroid_<h>.png` (su polaroid girada 2°, foto clara de su color, dos tiras de su washi arriba y dos pegatinas troqueladas en el pie: su motivo y la sakura) |
+| Chibi | en `MJ_CHIBI_X/Y`, zoom 1.0 | igual: la cabeza dentro de la foto y los pies sobre el pie de la polaroid |
+| Cinta del título | `hud_cinta.png` + `hud_cinta_deco_<h>` | `ui/album/mj_cinta.png` (tira de washi lisa, extremos rasgados), sin deco (`hud_cinta_vista(..., deco, fondo)`) |
+| HUD: etiquetas y cifras | `mj_etiqueta` / `mj_cifra` | `mj_etiqueta_papel` / `mj_cifra_papel`: tinta (`MJ_TINTA_PAPEL` = `#3E2E24`), sin contorno |
+| Vidas, barra de progreso | su color; perdidas en blanco al 20 % | su color oscurecido un 35 % (el rosa de Ichika no se leía sobre papel); perdidas en tinta al 20 % |
+| Recurso | `#FFE3A0` / rojo `#FF8A8A` | `#C98A1C` / `#C8443C` |
+| Pista de las barras | `#FFFFFF2A` | tinta al 15 % (`barra_progreso(..., fondo)`) |
+| Avisos, globo, botones | — | sin cambios (van sobre el velo o son píldoras propias). `cinta_boton` sigue siendo el del Cap. 1 (ver § 10) |
+
+**Entrada y salida.** Misma etiqueta y mismos totales que el Cap. 1; sin gestos por hermana (la página es la misma para las cinco, en su color). Tiempos en `MJTR_RITMOS_ALBUM` (`10_mj_transicion.rpy`), pantalla `mj_transicion_album` (con `tag mj_transicion`).
+
+| Momento | Qué pasa | Duración |
+|---|---|---|
+| Entrada | `with pagina` de verdad (la escena es la hoja que gira; suena `pagina.mp3` por `album_con_sonido`), a 0,55 s la polaroid y la chibi `neutral` se posan (alfa + `yoffset`), a 0,85 s una tira de washi se extiende desde la columna bajo «MINIJUEGO · MATERIA» y el título (el título se escribe, como en el Cap. 1), y a 1,6 s todo se recoge. **Empalme:** acaba en velo + columna + polaroid + chibi `neutral` en `MJ_CHIBI_X/Y` a 1.0 (comprobado píxel a píxel en las cinco); el marco entra con `Dissolve(0.25)` | 2,0 s |
+| Salida «ganado» | Chibi `feliz`; a 0,10 s flash en el hueco de la foto (`mj_destello.png`) con el «clic» de `visor.mp3` y salto; a 0,30 s una tira más de washi se pega encima de la polaroid (`MJTR_PEGA_XY`): la foto queda pegada; a 0,62 s la página (papel, polaroid y chibi) se vuelve sobre el lomo, con la misma cámara, ángulo y giro que `pagina` (`mjtr_pagina_vuelve`), y suena `pagina.mp3` | 1,25 s + fundido 0,4 |
+| Salida «saltado» | Chibi `animo`, asiente (0,25 s) y a 0,42 s la página se vuelve (`pagina.mp3`) | 1,05 s + fundido 0,4 |
+| Modo «saltar» / «Saltarlo» | sin animación, como en el Cap. 1 | — |
+| «Transiciones» apagado | directo, sin pantalla ni sonido (solo en el álbum: el Cap. 1 no cambia) | — |
+
+- **Clic:** las salidas, como en el Cap. 1 (0,3 s blindados, luego un clic corta). La entrada queda blindada mientras gira la página (0,72 s: un `with` no se puede partir en dos pausas; se pone `_dismiss_pause = False` durante el `with` y se restaura); después, un clic corta.
+- **Bloqueos:** los de siempre (`mj_bloquear` hasta `mj_cerrar`): comprobado con `mj_ejecutar` en «ganado» y «saltado» (rollback, skip y menú rápido apagados durante la salida y restaurados después).
+- **Extras → Animaciones** sigue repitiendo las del Cap. 1: la versión álbum no llama a `anim_marcar`.
+- **Sonido:** sin material nuevo: `pagina.mp3` (de `hoja`) y `visor.mp3` (de `camara`), por el canal `audio`, con `timer` dentro de la pantalla (si se corta con un clic, el que falta no suena).
+- **Coste:** cuatro PNG estáticos (la columna, 153 KB, y la polaroid de cada hermana, ~105 KB, casi transparente), una matriz por fotograma en la salida y alfas/`yoffset`; nada a pantalla completa salvo el `Solid` del velo y el `with pagina`, que ya usa el Cap. 2.
+
+Para añadir piezas al álbum: **polaroid** (U03) `Frame("ui/album/polaroid.png", ...)`, **washi** `ui/album/washi_<h>.png` (una tira; girarla y escalarla), **papel** `Tile("ui/album/papel.png")`. Las reacciones siguen entre 0,15 y 0,4 s (§8); `blur` solo en piezas pequeñas y breves, nunca a pantalla completa ni en bucle: Android primero.
 
 ## 9. Cómo probar
 
@@ -185,8 +213,14 @@ El marco de los minijuegos del Cap. 2 (M02: «página del álbum: su polaroid y 
   - el aviso de dos líneas cabe;
   - `cinta_boton` muestra bien los estados seleccionado, normal y deshabilitado (también en Opciones).
 - **Sin comprobar automáticamente:** el destello de «pulsado» (necesita un clic real; pruébalo en `mj_probar_marco`).
+- **Álbum (M02):** consola → `$ ui_estilo = "album"` y `jump mj_probar_marco` (mismo contenido). `jump mj_transicion_prueba` pasa primero las cinco con el álbum y luego las cinco con el Cap. 1 (entrada, marco, ganado, saltado) y deja `ui_estilo` como estaba. Comprobado el 12/12 en el PC: las cinco hermanas con el globo largo (no pisa el HUD), 9 vidas, «CADENA DE CONVERSIONES», el aviso de dos líneas, el empalme de la entrada, los cronómetros (2,0 / 1,25 + 0,4 / 1,05 + 0,4), el clic, «Transiciones» apagado, el modo «saltar» y los bloqueos. **Sin comprobar:** Android real y una partida guardada a mitad de la animación.
 
 ## 10. Lo que tiene que adaptar cada minijuego
+
+**Los del Cap. 2 (M03 en adelante):** nacen con el marco nuevo (§3–§7), así que con el álbum solo tienen que:
+- Pasar `chibi=` siempre (al menos `"neutral"`): la polaroid está pensada con la chibi delante y la entrada empalma con ella. El minijuego de prueba (`mj_prueba`) no la pasa: tras la entrada la chibi desaparece (también en el Cap. 1).
+- Si pintan texto propio a la izquierda de x 440, ir en tinta (`mj_etiqueta_papel`, `mj_cifra_papel`), no en blanco: debajo hay papel. Si una fila del HUD lleva color propio (`mj_hud_fila(..., color_etiqueta)`), que se lea sobre papel.
+- Panel de inicio y botones: cada minijuego dibuja el suyo en el área (sobre el velo). Los botones son `cinta_boton` (paralelogramo del Cap. 1) hasta que se decida su versión álbum.
 
 Mientras no se adapten, los cinco minijuegos funcionan, pero lo que dibujan a la izquierda de x 440 queda encima o debajo de la columna, y su chibi sigue en la posición antigua.
 

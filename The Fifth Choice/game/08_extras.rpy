@@ -255,7 +255,8 @@ init python:
 
 ## --- Piezas comunes ---------------------------------------------------------
 
-screen barra_progreso(vistos, total, color, ancho):
+## fondo: la pista vacía (sobre papel, el marco del álbum la pasa en tinta).
+screen barra_progreso(vistos, total, color, ancho, fondo="#FFFFFF2A"):
 
     $ lleno = 0
     if total > 0:
@@ -263,7 +264,7 @@ screen barra_progreso(vistos, total, color, ancho):
 
     fixed:
         xysize (ancho, 12)
-        add Solid("#FFFFFF2A")
+        add Solid(fondo)
         if lleno > 0:
             add Solid(color, xsize=lleno, ysize=12)
 
