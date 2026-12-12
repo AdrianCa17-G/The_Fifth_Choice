@@ -255,7 +255,7 @@ G06 (pulido). **T01 queda anulado** (§3 bis).
 | Mié 9 ✅ | G04 · Pulido. G05 · Cita de Nino «La receta»: borrador → corrección · *Code:* C03b · Integrar la cita de Miku | Chat + Code |
 | Jue 10 ✅ | A03 · Sprites de calle de Miku (5). G06 · Cita de Itsuki «La deuda»: borrador → corrección · *Code:* U03 · «Hora de decidir» + tarjetas polaroid + caja «DECISIÓN» | Manual + Chat + Code |
 | Vie 11 ✅ | R02 · Devlog en reel (semanas 1 y 2) + presentación del Discord. G05 · Pulido · *Code:* **T01 anulado** → sin sesión de traducción | Chat |
-| **Sáb 12** | A04 · Sprites de calle de Nino (5). G06 · Pulido · *Code:* M02 · Marco de minijuegos «Álbum» + entrada y salida | Manual + Chat + Code |
+| Sáb 12 ✅ | A04 · Sprites de calle de Nino (5). G06 · Pulido · *Code:* M02 · Marco de minijuegos «Álbum» + entrada y salida | Manual + Chat + Code |
 | **Dom 13** | A05 · Sprites de calle de Itsuki (5) → **los 25 sprites cerrados**. A18c · Retoque de `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) · *Code:* C04 · Integrar las citas de Nino e Itsuki | Manual + Code |
 
 ### S3 · lun 14 – dom 20 dic (~20 h) · punto de control 1
