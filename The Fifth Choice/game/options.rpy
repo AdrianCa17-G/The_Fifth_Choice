@@ -211,7 +211,7 @@ init python:
     ## y pantallas de prueba. Van antes de "game/**.rpy": gana el primer patrón que encaja.
     build.classify("game/tl/turkish/**", None)
     build.classify("game/tl/russian/**", None)
-    build.classify("game/showcase_v11.rpy*", None)
+    build.classify("game/showcase_devlog1.rpy*", None)
 
     build.classify("game/**.rpy", "scripts")
     build.classify("game/**.rpyc", "scripts")
