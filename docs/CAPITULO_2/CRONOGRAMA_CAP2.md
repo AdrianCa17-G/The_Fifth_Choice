@@ -245,8 +245,9 @@ El sábado 5 se adelantó el borrador corregido de G03 y U01 (base del álbum), 
 
 ### S2 · lun 7 – dom 13 dic · semana completa, sin descanso (~24 h)
 
-Hecho hasta el sábado 12: A18b, G03, U02, G02b, G04, C03a, C03b, G05, A03, U03, A04 y
-G06 (pulido). Del domingo 13, A05: **los 25 sprites de calle están cerrados**. **T01 queda anulado** (§3 bis).
+Hecho hasta el domingo 13: A18b, G03, U02, G02b, G04, C03a, C03b, G05, A03, U03, A04,
+G06, M02, A05, A18c y C04: **los 25 sprites de calle están cerrados y las cinco citas, en
+los hubs**. **T01 queda anulado** (§3 bis).
 
 | Día | Tarea | Herramienta |
 |---|---|---|
@@ -256,7 +257,7 @@ G06 (pulido). Del domingo 13, A05: **los 25 sprites de calle están cerrados**. 
 | Jue 10 ✅ | A03 · Sprites de calle de Miku (5). G06 · Cita de Itsuki «La deuda»: borrador → corrección · *Code:* U03 · «Hora de decidir» + tarjetas polaroid + caja «DECISIÓN» | Manual + Chat + Code |
 | Vie 11 ✅ | R02 · Devlog en reel (semanas 1 y 2) + presentación del Discord. G05 · Pulido · *Code:* **T01 anulado** → sin sesión de traducción | Chat |
 | Sáb 12 ✅ | A04 · Sprites de calle de Nino (5). G06 · Pulido · *Code:* M02 · Marco de minijuegos «Álbum» + entrada y salida | Manual + Chat + Code |
-| **Dom 13** | A05 ✅ · Sprites de calle de Itsuki (5) → **los 25 sprites cerrados**. A18c ✅ · Retoque de `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) · *Code:* C04 · Integrar las citas de Nino e Itsuki | Manual + Code |
+| Dom 13 ✅ | A05 ✅ · Sprites de calle de Itsuki (5) → **los 25 sprites cerrados**. A18c ✅ · Retoque de `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) · *Code:* C04 ✅ · Integrar las citas de Nino e Itsuki | Manual + Code |
 
 ### S3 · lun 14 – dom 20 dic (~20 h) · punto de control 1
 
@@ -312,7 +313,7 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 |---|---|---|
 | **Mar 12** | **RV5 · Revisión narrativa de Itsuki** (última) · *Code:* **TB-1 · Inglés: citas de Miku y Nino + beat de Miku** | Chat + Code |
 | **Mié 13** | **G16 · Cierre: aplicar los cambios de las seis revisiones, palabras ≤ 50.000 y líneas ≤ 100 caracteres → ESPAÑOL CONGELADO (PC3)** · *Code:* **TB-2 · Inglés: cita de Itsuki + víspera + cumpleaños 1** | Chat + Code |
-| **Jue 14** | A12 · Chibis de Ichika y Miku (10). A13 · Maruo, 2 sprites (PixAI + una edición de cara en ChatGPT) · *Code:* **TB-3 · Inglés: cumpleaños 2 y 3 + chat** | Manual + Code |
+| **Jue 14** | A12 · Chibis de Ichika y Miku (10). A13 · Maruo, 2 sprites (PixAI + una edición de cara en ChatGPT) y Raiha `emocionada` (1) · *Code:* **TB-3 · Inglés: cumpleaños 2 y 3 + chat** | Manual + Code |
 | **Vie 15** | R07 · **Anuncio de la fecha + tráiler corto** · *Code:* **TB-4 · Inglés: interconexiones + huérfanas + interfaz y minijuegos nuevos + revisor → INGLÉS COMPLETO** | Chat + Code |
 | **Sáb 16** | A16 · CG del cumpleaños: la mesa + la foto ×3 (misma semilla). A15b · Departamento decorado. **T07 · Pase de lectura del inglés** (no solo el revisor: es la fuente del ruso y del turco) · *Code:* P01 · Checklist de rutas en ES y EN + pruebas automáticas (lint, revisor, saltos de depuración por clima) | Manual + Chat + Code |
 | **Dom 17** | A20 · CG de la víspera + CG del reencuentro de Maruo e Isanari. A17 · `cg_maruo_reunion` rehecho → **juego completo, 45 CG** · *Code:* **P06 · Build privado de beta + guía de prueba → empieza la beta (17 al 19)** | Manual + Code |
@@ -516,7 +517,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G16 | Cierre de las revisiones y congelación del español | F4 | RV1–RV6 | S7 | ⬜ | Mié 13 = PC3 |
 | TB-2 | **Inglés: cita de Itsuki + víspera + cumpleaños 1** (~8.500) | F4 | RV5, G16 | S7 | ⬜ | **Nuevo (12/12).** Mié 13 |
 | A12 | Chibis de Ichika y Miku (10) | F1 | A02, A03 | S7 | ⬜ | Jue 14 |
-| A13 | Maruo, 2 sprites | F5 | — | S7 | ⬜ | Jue 14 |
+| A13 | Maruo, 2 sprites + Raiha `emocionada` | F5 | — | S7 | ⬜ | Jue 14. Raiha: `images/sprites/raiha_sprites/raiha_emocionada.png`; la apertura del Cap. 2 ya la usa (adelantar si se enseña antes) |
 | TB-3 | **Inglés: cumpleaños 2 y 3 + chat** (~7.000) | F4 | G16 | S7 | ⬜ | **Nuevo (12/12).** Jue 14 |
 | TB-4 | **Inglés: interconexiones + huérfanas + interfaz y minijuegos nuevos + revisor** | F4 | G16, T-UI, M07, U06, U07 | S7 | ⬜ | **Nuevo (12/12).** Vie 15 → **inglés completo (PC4)**. Absorbe lo que era T06 |
 | A16 | CG del cumpleaños (mesa + foto ×3) | F3 | G11, G13 | S7 | ⬜ | Sáb 16 |

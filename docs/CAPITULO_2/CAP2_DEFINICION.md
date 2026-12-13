@@ -719,6 +719,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 |---|---|
 | Set de calle por hermana (`c2_neutral`, `c2_sonriendo`, `c2_sonrojada`, propia, `c2_radiante`). Propias: `c2_guino`, `c2_arreglandose`, `c2_escondida`, `c2_saludando`, `c2_orgullosa` | 25 |
 | Maruo, 2 sprites (con la v1.2, junto al nuevo `cg_maruo_reunion`) | 2 |
+| Raiha `emocionada`, la usa la apertura (A13, jue 14 de enero; falta el PNG) | 1 |
 
 ### CG
 
