@@ -7,6 +7,7 @@
 - Cinco menús del prólogo y del Capítulo 1 recuerdan qué se eligió (la azotea, «¿Por qué no me rindo?», la cena, el almuerzo de Raiha y las cinco fechas). No cambia ningún texto.
 - Botón «Empezar el Capítulo 2» en el menú principal, oculto hasta que el Capítulo 2 exista.
 - Botón «Atrás» en el menú rápido (también el botón atrás de Android, la rueda y Re Pág): se puede volver a leer, pero las decisiones ya tomadas no se pueden cambiar.
+- Al volver atrás a una decisión con tarjetas, las que no se eligieron salen apagadas.
 
 ### Partidas
 - Las partidas de la v1.1 siguen cargando: el proyecto guarda los `.rpyc` de la versión publicada en `old-game/`.

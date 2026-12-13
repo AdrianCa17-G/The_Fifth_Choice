@@ -555,6 +555,9 @@ transform tarjeta_hover:
     on hover:
         linear 0.15 yoffset -14
 
+transform tarjeta_apagada:
+    matrixcolor SaturationMatrix(0.15) * BrightnessMatrix(-0.3)
+
 ## La flor de la tarjeta, más pequeña: a tamaño completo pisaba el texto.
 transform tarjeta_flor:
     zoom 0.7
@@ -687,6 +690,11 @@ screen choice_peso(items):
                     else:
                         anim_tarjeta = tarjeta_entrada(k, DEC_RITMOS["tarjeta"])
 
+                    ## En un rollback fijo, las no elegidas no responden: se ven apagadas.
+                    efectos_tarjeta = [tarjeta_hover]
+                    if not renpy.is_sensitive(i.action):
+                        efectos_tarjeta.append(tarjeta_apagada)
+
                 fixed:
                     xysize (520, alto_tarjeta)
                     at anim_tarjeta
@@ -699,7 +707,7 @@ screen choice_peso(items):
                         action [Function(renpy.fix_rollback), i.action]
                         hover_sound audio.sfx_hover
                         activate_sound audio.sfx_click
-                        at tarjeta_hover
+                        at efectos_tarjeta
 
                         if es_album:
                             ## Polaroid: foto en el tono oscuro de la hermana, marco
