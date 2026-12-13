@@ -262,7 +262,7 @@ corta.
   línea, sin exclamación y mirándolo a él. «¿Esa era del guion?» «Adivina.»
 
 ### Nino · «La receta» · calle comercial de barrio
-- Pulida (G05, 11/12/2026): ver `03_cap2_Nino.rpy`. Sin integrar: entra en C04 (dom 13).
+- Pulida (G05, 11/12/2026): ver `03_cap2_Nino.rpy`. Integrada en C04 (13/12).
 - **Pretexto:** quiere cocinar para el cumpleaños el plato de la tarjeta de receta y
   necesita a alguien que cargue la compra y lo pruebe.
 - **El plato:** hamburguesas caseras. La tarjeta es de su madre; se confirma solo en
@@ -334,7 +334,7 @@ corta.
   un corazón recto con el rotulador. Es lo único que pide para ella.
 
 ### Itsuki · «La deuda» · calle de puestos de comida
-- Borrador corregido (G06, 10/12/2026): ver `03_cap2_Itsuki.rpy`. Pulida el sáb 12 (2.498 palabras); sin integrar: entra en C04 (dom 13).
+- Borrador corregido (G06, 10/12/2026): ver `03_cap2_Itsuki.rpy`. Pulida el sáb 12 (2.498 palabras); integrada en C04 (13/12).
 - **La libreta de deudas (nuevo en G06):** desde el E6 («Esta vez sí lo anoto») Itsuki
   lleva una libreta de bolsillo con lo que debe y lo que le deben; lo que se paga, se
   tacha. Abre la cita (CG 1) y la recorre entera: al llegar a la Grieta todo está
@@ -830,9 +830,9 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   cinco `c2_radiante`) viven ya en `00_definiciones.rpy`.
 - **C03a (08/12/2026):** `cap2_hub(n)` (`03_cap2_hubs.rpy`) muestra `mapa_hub(n, cap=2)`,
   llama a la cita con `call` y apunta el orden en `hub_visitadas_cap2`; cada cita marca su
-  `<h>_visitada_cap2`. Solo las de `CAP2_CITAS_LISTAS` (hoy Yotsuba, Ichika y, desde C03b el 09/12, Miku)
-  se llaman de verdad; el resto va a `cap2_cita_pendiente`, que avisa y vuelve. Al integrar una cita,
-  basta con añadirla a esa lista. Cortinillas: `pagina` al entrar al hub y al salir hacia
+  `<h>_visitada_cap2`. `CAP2_CITAS_LISTAS` tiene ya las cinco (Yotsuba e Ichika desde C03a,
+  Miku desde C03b, Nino e Itsuki desde C04); lo que no esté en la lista va a `cap2_cita_pendiente`,
+  que avisa y vuelve. Cortinillas: `pagina` al entrar al hub y al salir hacia
   la cita, `obturador` en los cambios de lugar de las citas y de la apertura (GUIA_UI §4).
 - **G06 (10/12/2026):** `03_cap2_Itsuki.rpy` define hoy en el propio archivo el hablante
   `puestera` (`ui_personaje`, sin sprite, Mov. 2), el `default itsuki_disculpa_cap2` y la
@@ -842,6 +842,17 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   `verdulero` y `vendedor` (`ui_personaje`, sin sprite) y la pista `audio.cita_nino`.
   En C04 (dom 13) se decide si pasan a `00_definiciones.rpy` y se añade «nino» a
   `CAP2_CITAS_LISTAS`.
+- **C04 (13/12/2026):** integradas «La receta» y «La deuda» (`03_cap2_hubs.rpy`);
+  `cap2_cita_pendiente` queda solo para partidas guardadas dentro de él.
+  - `verdulero`, `vendedor`, `puestera` y `default itsuki_disculpa_cap2` viven en
+    `00_definiciones.rpy`. Las variables de la cita de Nino ya estaban allí.
+  - `audio.cita_nino` y `audio.cita_itsuki` siguen en el archivo de cada cita, como `cita_miku`.
+  - **Provisional:** los CG `cg_nino_bolsas`, `_regateo`, `_mancha`, `_toldo`, `_cuello` y
+    `cg_itsuki_libreta`, `_puestos`, `_tachado`, `_taburete`, `_pincho`, y los fondos
+    `calle_comercial.webp` y `calle_puestos.webp` (A09, A10) no existen todavía: se ve el tablero
+    de Ren'Py («Couldn't find file»). `cita_nino.ogg` y `cita_itsuki.ogg` tampoco (AU01): sin
+    música. Basta con soltar los archivos en las rutas ya definidas.
+  - Prueba: `jump cap2_citas_prueba` (GUIA_UI §4).
 
 ---
 

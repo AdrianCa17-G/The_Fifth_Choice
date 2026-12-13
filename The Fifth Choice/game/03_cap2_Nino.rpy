@@ -82,13 +82,6 @@ image cg_nino_cuello = "images/cg/cap2_citas/nino_cuello.webp"
 ## Code puede moverla a 00_definiciones.rpy con las demás pistas.
 define audio.cita_nino = "audio/bgm/cap2/cita_nino.ogg"
 
-## Hablantes nuevos de una sola escena. Sin sprite: solo voz y placa.
-## Code puede moverlos a 00_definiciones.rpy con los secundarios.
-## verdulero: Mov. 2 (todas las ramas). vendedor: el señor del puesto de especias,
-## Mov. 5, solo en la tibia.
-define verdulero = ui_personaje(_("Verdulero"), "#A39482")
-define vendedor = ui_personaje(_("Vendedor"), "#8E8A7A")
-
 
 label cap2_cita_nino:
 

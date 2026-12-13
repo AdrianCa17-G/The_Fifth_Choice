@@ -92,20 +92,6 @@ image cg_itsuki_pincho = "images/cg/cap2_citas/itsuki_pincho.webp"
 ## Code puede moverla a 00_definiciones.rpy con las demás pistas.
 define audio.cita_itsuki = "audio/bgm/cap2/cita_itsuki.ogg"
 
-## Hablante nuevo de una sola escena. Sin sprite: solo voz y placa.
-## La señora del puesto de bolitas de pulpo (Mov. 2, todas las ramas): conoce a
-## Itsuki de sobra. Code puede moverla a 00_definiciones.rpy con los secundarios.
-define puestera = ui_personaje(_("Puestera"), "#A08C7A")
-
-## Variable nueva para el Cap. 3: cómo quedó la disculpa del día 1.
-## "saldada"  (cálida: se dicen las dos disculpas y él tacha la línea)
-## "pendiente" (tibia: la línea sigue abierta; ella la guarda «hasta que sepa con
-##             qué se paga»)
-## "tachada"  (fría: ella escribe «saldado» sobre la página entera, disculpa
-##             incluida, sin que nadie la diga)
-## None si no hubo cita. Code puede moverla a 00_definiciones.rpy con las del Cap. 2.
-default itsuki_disculpa_cap2 = None
-
 
 label cap2_cita_itsuki:
 

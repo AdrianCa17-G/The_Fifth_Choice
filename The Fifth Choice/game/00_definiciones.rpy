@@ -109,6 +109,12 @@ define isanari = ui_personaje(_("Isanari"), "#A9925C")
 define raiha   = ui_personaje(_("Raiha"),   "#F5B7B1")
 define maruo   = ui_personaje(_("Maruo"),   "#9AA7A8")
 
+## Secundarios de una sola cita del Cap. 2, sin sprite: verdulero y vendedor en
+## «La receta» (Nino), puestera en «La deuda» (Itsuki).
+define verdulero = ui_personaje(_("Verdulero"), "#A39482")
+define vendedor  = ui_personaje(_("Vendedor"),  "#8E8A7A")
+define puestera  = ui_personaje(_("Puestera"),  "#A08C7A")
+
 ## --- Miku en el Cap. 2 -----------------------------------------------------
 ## Sus líneas van sin «...» y se lo añade al decirlas si su rama del Cap. 1 no
 ## fue cálida (misma regla que los chats).
@@ -241,6 +247,9 @@ default miku_beat_cap2 = None
 default maruo_respuesta_cap2 = None  # «¿Por qué vino usted?», para el Cap. 3
 default cumple_mj = {}               # resultados de los minijuegos del cumpleaños (como e6_mj)
 default gesto_cap2 = {}             # menú de gesto de cada cita; eco en G12
+## Cómo quedó la disculpa del día 1 en «La deuda», para el Cap. 3: "saldada" (cálida),
+## "pendiente" (tibia) o "tachada" (fría). None si no hubo cita.
+default itsuki_disculpa_cap2 = None
 
 ## Nombre de la hermana del hub en curso, para [nombre_h!t] en las interconexiones.
 ## Cada interconexión lo asigna; el default evita la pantalla de error si una línea lo lee antes.
