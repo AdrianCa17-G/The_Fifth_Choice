@@ -1,29 +1,30 @@
 # Reparto del fandub · Prólogo + Cap. 1
 
-**Propuesta, no decisión.** Adrián escucha y confirma. Nada del juego (`.rpy`) se ha tocado.
-Revisión del 13 de diciembre de 2026 sobre la carpeta del Drive «Quintillizas Proyecto» (33 archivos) y la
-ficha de casting del 26 de noviembre.
+**Reparto confirmado por Adrián el 13 de diciembre de 2026.** No se piden tomas nuevas del casting: lo que
+salió en la revisión va en §5 como notas para tener en cuenta al empezar a doblar. Nada del juego (`.rpy`) se
+ha tocado. Revisión sobre la carpeta del Drive «Quintillizas Proyecto» (33 archivos) y la ficha de casting del
+26 de noviembre.
 
 **Corte que manda:** las voces del Cap. 1 entran en la v1.2 si llegan antes del **viernes 8 de enero**
-(CRONOGRAMA_CAP2, X01). Las tomas que se piden abajo tienen que salir con tiempo para eso.
+(CRONOGRAMA_CAP2, X01).
 
-## En una tabla
+## Reparto
 
-| Personaje | Elegida | Alternativa | Escuchar para decidir |
-|---|---|---|---|
-| Ichika | **Kikkun** | Hikari | Ichika Kikkun 16–25 s ↔ Ichika Hikari 17–27 s |
-| Nino | **Hikari** | Kikkun | Nino Hikari 12,9–22,6 s ↔ Nino Kikkun 12,8–20,4 s |
-| Miku | **Maruu** | Dudevant | `Demo_Miku_Maruu.m4a` ↔ `Demos Miku Nakano_Dudevant.m4a` (enteros) |
-| Yotsuba | **Nyomi** | Kikkun | Yotsuba Nyomi 18,8–28,9 s ↔ Yotsuba Kikkun 22,1–30,5 s |
-| Itsuki | **Valchica** | Nyomi | Itsuki Valchica 27,7–40,9 s ↔ Itsuki Nyomi 13,6–21,0 s |
-| Raiha | **Mitsuki** | Kikkun | Raiha Mitsuki 14–20 s ↔ Raiha Kikkun 15,9–22,1 s |
-| Isanari | **uutavy** (decidido) | — | — |
-| Maruo | **ThunderFD** (decidido) | — | — |
-| Profesor | **ThunderFD** | uutavy | ver §4.7 |
-| Reserva Cap. 2 y 3 | **Dudevant** | | |
+| Personaje | Voz | Líneas (Prólogo + Cap. 1) |
+|---|---|---|
+| Nino | **Hikari** | 354 |
+| Itsuki | **Nyomi** | 288 |
+| Ichika | **Valchica** | 242 |
+| Yotsuba | **Dudevant** | 240 |
+| Miku | **Maruu** | 227 |
+| Raiha | **Kikkun** | 129 |
+| Maruo | **ThunderFD** | 105 |
+| Isanari | **uutavy** (Yuto) | 82 |
+| Profesor | **ThunderFD** | 16 |
+| Reserva Cap. 2 y 3 | **Mitsuki** | — |
 
-Cumple las reglas: cada actriz tiene un solo papel, ninguna hace dos hermanas ni hermana + Raiha, y todas
-salen de tus favoritas. Con tus favoritas hay **41 repartos válidos**; ningún personaje se queda sin salida.
+Cumple las reglas: una voz por personaje, ninguna actriz hace dos hermanas ni hermana + Raiha, y todas salen de
+las favoritas. Cómo se llegó a este reparto, en §4.
 
 ---
 
@@ -98,15 +99,15 @@ toma corrida por personaje. Para el casting da igual, pero en producción sí im
 ### 3.1 Por fanduber
 
 La cadena de grabación (micro, sala, exportación) es de cada persona y se repetirá en sus ~250 líneas de
-producción. Por eso lo técnico se resume por persona. Nada de esto descarta a nadie, pero dice qué pedirle.
+producción. Por eso lo técnico se resume por persona. Nada de esto descarta a nadie, pero dice qué tiene que cuidar cada quien.
 
-| Fanduber | Formato | Problema principal | Qué pedir |
+| Fanduber | Formato | Problema principal | Qué cuidar |
 |---|---|---|---|
 | **Kikkun** | AAC 48 kHz | **Ruido de fondo**: suelo de −60 a −70 dBFS en las pausas, el más alto de las chicas. Roza 0 dBTP con 2–4 muestras recortadas (Itsuki, Nino, Yotsuba). Indicio débil de eco | Buscar la fuente del ruido (ventilador, PC), bajar un poco la ganancia (picos hacia −6 dBFS), WAV |
 | **Valchica** | WAV 24 bit 48 kHz | Limpia, seca y sin recorte. En Ichika y Miku pasó una **puerta de ruido** (19 % y 36 % de silencio digital), que puede comerse finales de palabra | Exportar sin puerta |
 | **Hikari** | MP3 128 kbps | **Puerta de ruido muy agresiva** (31–70 % del archivo es silencio digital). Por lo demás limpia y seca | WAV sin puerta |
-| **Nyomi** | WAV 24 bit 44,1 kHz | **Eco de sala** (Earshot: fuerte en Itsuki z 3,2 y Nino z 3,0, plausible en Miku 2,9 y Yotsuba 2,8) y **nivel muy bajo** (−21 a −33 LUFS; Miku con pico de −18 dBFS). El eco no se quita después | Grabar más cerca del micro, en un sitio amortiguado (armario con ropa, mantas) y con más ganancia. Pedir una línea de prueba antes del lote |
-| **Maruu** | AAC 64 kbps | Nivel bajo en Miku (−25 LUFS). Miku sale casi susurrada (Earshot: «someone whispering», z 3,8) | WAV. Ver §4.3 |
+| **Nyomi** | WAV 24 bit 44,1 kHz | **Eco de sala** (Earshot: fuerte en Itsuki z 3,2 y Nino z 3,0, plausible en Miku 2,9 y Yotsuba 2,8) y **nivel muy bajo** (−21 a −33 LUFS; Miku con pico de −18 dBFS). El eco no se quita después | Grabar más cerca del micro, en un sitio amortiguado (armario con ropa, mantas) y con más ganancia. |
+| **Maruu** | AAC 64 kbps | Nivel bajo en Miku (−25 LUFS). Miku sale casi susurrada (Earshot: «someone whispering», z 3,8) | WAV. Ver §5 |
 | **Mitsuki** | WAV 24 bit 48 kHz | Limpia y seca, suelo de −72 dBFS. Sin pegas | Nada técnico |
 | **Dudevant** | AAC **16 kHz** | **Banda estrecha**: nada por encima de 6,5–8 kHz, suena apagada, como grabada con el móvil. Muy limitada (−9 a −13 LUFS) | Si entra en el Cap. 2: WAV a 48 kHz desde un micro, sin limitador |
 | **uutavy** | MP3 128 kbps | Limpio y seco. El MP3 corta a 12,9 kHz | WAV |
@@ -121,20 +122,25 @@ Cotejé cada línea contra la transcripción. Ignoré lo que es claramente un er
 «baja a cenar», «ser lo genial» por «hacerlo genial», «Miko» por «Miku», y la alucinación «Gracias por ver el
 video» sobre el silencio. El resto conviene **confirmarlo de oído**:
 
-| Toma | Lo que se oye | Ficha | Importa porque |
+| Toma | Lo que se oye | Ficha | Nota |
 |---|---|---|---|
-| Profesor · ThunderFD (elegido) | «Nakano, desp**ierta**» | «Desp**ierte**» | El profe trata a las alumnas de usted. **Pedir otra toma** |
-| Miku · Maruu (elegida) | «no **podría** guardar… no **existirían**», «Perd**ona**» | «no se **podía**… no **existían**», «Perdón» | Cambia el tiempo verbal. Si se confirma, **pedir otra toma** de la 3 y la 4 |
-| Raiha · Mitsuki (elegida) | «Ya me sal**í**» | «Ya me sal**ía**» | Puede ser Whisper. Escuchar 14–16 s |
-| Ichika · Kikkun (elegida) | «**La** inventé» | «**Lo** inventé» | Menor |
-| Itsuki · Valchica (elegida) | «Te agradecería», «**Itzuki**» | «Te **lo** agradecería», «Itsuki» | Menor; revisa la pronunciación de «Itsuki» |
-| Yotsuba · Nyomi (elegida) | «así que hago lo mejor» | «así que **lo** hago lo mejor» | Menor |
+| Profesor · ThunderFD ★ | «Nakano, desp**ierta**» | «Desp**ierte**» | El profe trata a las alumnas de usted (§5) |
+| Miku · Maruu ★ | «no **podría** guardar… no **existirían**», «Perd**ona**» | «no se **podía**… no **existían**», «Perdón» | Cambia el tiempo verbal (§5) |
+| Ichika · Valchica ★ | «**Creo** que existe», «cuánto puedo», «nosotras, **¿no?**» | «**Claro** que existe», «cuánto **más** puedo», «nosotras no.» | La primera puede ser Whisper; la última convierte la broma en pregunta |
+| Itsuki · Nyomi ★ | No grabó la línea 4 | «¡Me llamo Itsuki, para tu información!» | Se graba ya en producción |
+| Yotsuba · Dudevant ★ | «Bienvenido**s**», «Podría hacer **hasta** cien» | «Bienvenido», «Podría hacer cien» | Menor |
+| Raiha · Mitsuki | «Ya me sal**í**» | «Ya me sal**ía**» | Puede ser Whisper (reserva) |
+| Ichika · Kikkun | «**La** inventé» | «**Lo** inventé» | Menor (no se usa) |
+| Itsuki · Valchica | «Te agradecería», «**Itzuki**» | «Te **lo** agradecería», «Itsuki» | Menor (no se usa) |
+| Yotsuba · Nyomi | «así que hago lo mejor» | «así que **lo** hago lo mejor» | Menor (no se usa) |
 | Maruo · uutavy | «Es la primera **vez que lo** acepto» | «Es la primera que le acepto» | Cambia el sentido (no se usa) |
-| Profesor · uutavy | «**Voltee**», todo exclamado | «Volteen», neutro | Plural; tono más severo de lo que pide la ficha |
-| Nino · Dudevant | «¿Lo que **sobró**?» | «Lo que sobre» | Cambia el sentido (reserva) |
-| Ichika · Dudevant | «Desperté **hace** tres estaciones. Después…» | «Desperté tres estaciones después» | Lectura partida (reserva) |
-| Miku · Dudevant | «cuando habl**as** de esto» | «cuando habl**o**» | Persona cambiada (reserva) |
+| Profesor · uutavy | «**Voltee**», todo exclamado | «Volteen», neutro | Plural; más severo de lo que pide la ficha (no se usa) |
+| Nino · Dudevant | «¿Lo que **sobró**?» | «Lo que sobre» | Cambia el sentido (no se usa) |
+| Ichika · Dudevant | «Desperté **hace** tres estaciones. Después…» | «Desperté tres estaciones después» | Lectura partida (no se usa) |
+| Miku · Dudevant | «cuando habl**as** de esto» | «cuando habl**o**» | Persona cambiada (no se usa) |
 | Itsuki · Maruu | «antes **de** recibir», «no tengo excusa» | «antes **que**», «no tengo **esa** excusa» | Menor (no se usa) |
+
+★ = voz confirmada para ese personaje.
 
 **«Saltar el nombre»** (Ichika 6, Miku 6, Yotsuba 8, Itsuki 1, Isanari 1, Maruo 1): **nadie dijo un nombre.**
 Whisper no transcribe nada en el hueco de `[mc]` en ninguna toma, y medí si había voz en ese hueco. Donde la había,
@@ -152,9 +158,9 @@ sale aplanada en nivel por el limitador, así que en ella solo cuenta el tono.
 
 | Toma | Línea → cambio |
 |---|---|
-| Ichika · Kikkun ★ | L4 −3,6 st −5,8 dB · L5 −3,3 st −3,4 dB (las dos bajan) |
+| Ichika · Kikkun | L4 −3,6 st −5,8 dB · L5 −3,3 st −3,4 dB (las dos bajan) |
 | Ichika · Hikari | L4 −2,6 st **−7,6 dB** (la caída más clara) · L5 +1,8 st −2,1 dB |
-| Ichika · Valchica | L4 −2,2 st −4,5 dB · L5 +0,7 st −2,2 dB |
+| Ichika · Valchica ★ | L4 −2,2 st −4,5 dB · L5 +0,7 st −2,2 dB |
 | Nino · Hikari ★ | L3 **+7,7 st** +3,3 dB · L4 +6,3 st · L5 +6,6 st (sube en lugar de bajar: ¿voz quebrada o grito?) |
 | Nino · Kikkun | L3 +6,3 st +2,4 dB · L4 y L5 **sin cambio** (0 st, 0 dB) |
 | Nino · Nyomi | L3 **falta** · L4 −5,6 dB · L5 +8,1 st +9,3 dB |
@@ -162,14 +168,14 @@ sale aplanada en nivel por el limitador, así que en ella solo cuenta el tono.
 | Miku · Maruu ★ | L4 +2,0 st −3,3 dB · L5 +0,9 st −3,8 dB |
 | Miku · Nyomi | L4 +5,6 st +2,9 dB · L5 +0,6 st −3,1 dB |
 | Miku · Dudevant | L4 +2,8 st · L5 −0,2 st |
-| Yotsuba · Nyomi ★ | L6 **−10,7 st −10,8 dB** · L7 −9,0 st −7,8 dB · «…¿Verdad?» −18 dB |
+| Yotsuba · Nyomi | L6 **−10,7 st −10,8 dB** · L7 −9,0 st −7,8 dB · «…¿Verdad?» −18 dB |
 | Yotsuba · Kikkun | L6 −9,6 st −5,7 dB · L7 −2,4 st −1,3 dB · «…¿Verdad?» −16 dB |
-| Yotsuba · Dudevant | L6 −5,2 st · L7 0 st |
-| Itsuki · Valchica ★ | L5 +5,5 st +1,8 dB · L6 **+0,3 st −0,5 dB** (la 6 no cambia) |
-| Itsuki · Nyomi | L5 +4,7 st +9,2 dB · L6 −3,8 st −6,0 dB |
+| Yotsuba · Dudevant ★ | L6 −5,2 st · L7 0 st |
+| Itsuki · Valchica | L5 +5,5 st +1,8 dB · L6 **+0,3 st −0,5 dB** (la 6 no cambia) |
+| Itsuki · Nyomi ★ | L5 +4,7 st +9,2 dB · L6 −3,8 st −6,0 dB |
 | Itsuki · Hikari | L5 +9,3 st +4,3 dB · L6 +3,5 st +0,2 dB |
-| Raiha · Mitsuki ★ | L4 −6,0 st −1,4 dB · L5 −5,8 st −5,5 dB |
-| Raiha · Kikkun | L4 **−9,8 st −7,7 dB** · L5 −8,0 st −5,5 dB |
+| Raiha · Mitsuki | L4 −6,0 st −1,4 dB · L5 −5,8 st −5,5 dB |
+| Raiha · Kikkun ★ | L4 **−9,8 st −7,7 dB** · L5 −8,0 st −5,5 dB |
 
 ### 3.4 Tabla por muestra
 
@@ -215,121 +221,89 @@ digital. «—» = por debajo del puesto 24 del ranking (z < 1,1).
 
 ---
 
-## 4. Propuesta de reparto
+## 4. Cómo se llegó al reparto
 
-### Cómo se distinguen las cinco
+### 4.1 Decisiones de Adrián
+- **Raiha · Kikkun.** Raiha es una niña pequeña, y Kikkun hizo una voz infantil y tierna. Las otras tres (Mitsuki,
+  Dudevant y Valchica) suenan más a chica adolescente. Los datos coinciden: es la Raiha que más baja en la parte
+  tierna (L4 −9,8 st −7,7 dB).
+- **Nino · Hikari.** Es la explosión más fuerte en la línea 3 (+7,7 st).
 
-Tono medio de cada elegida en sus líneas no emotivas:
+### 4.2 Lo que queda determinado
+Con Kikkun en Raiha, Mitsuki (que solo audicionó para Raiha) pasa a reserva y quedan cinco actrices para cinco
+hermanas. Con esas reglas había cinco combinaciones posibles, y con Nino en Hikari solo sobrevive una:
 
-| Miku · Maruu | Nino · Hikari | Ichika · Kikkun | Itsuki · Valchica | Yotsuba · Nyomi | (Raiha · Mitsuki) |
+| Personaje | Voz | Por qué queda así |
+|---|---|---|
+| Ichika | Valchica | Hikari está en Nino y Kikkun en Raiha |
+| Itsuki | Nyomi | Valchica y Hikari ya tienen papel |
+| Yotsuba | Dudevant | Nyomi está en Itsuki |
+| Miku | Maruu | Era Maruu en las cinco combinaciones |
+
+La propuesta original del informe (Ichika · Kikkun, Yotsuba · Nyomi, Itsuki · Valchica, Raiha · Mitsuki, Dudevant
+de reserva) se descartó al fijar Raiha.
+
+### 4.3 Cada voz
+- **Ichika · Valchica:** la toma más limpia del casting (WAV de 24 bit, seca, sin recorte), aunque con puerta de
+  ruido. Se le cae la máscara en la 4 (−2,2 st −4,5 dB).
+- **Nino · Hikari:** limpia y seca, pero con una puerta de ruido muy agresiva. En L4–L5 el tono sube (+6 st) en vez
+  de bajar (§5).
+- **Miku · Maruu:** bajita, lenta y plana, con el tono más grave del grupo (225 Hz). Earshot la oye casi como
+  susurro (§5).
+- **Yotsuba · Dudevant:** el apagón de la 6 baja 5,2 st; en nivel sale aplanado por su limitador, no
+  necesariamente por cómo actúa. Graba a 16 kHz (§5).
+- **Itsuki · Nyomi:** el mejor contraste de las Itsuki (la 5 sube +4,7 st +9,2 dB y la 6 baja −3,8 st −6,0 dB),
+  pero tiene eco de sala, nivel muy bajo y le falta la línea 4 en el casting (§5).
+- **Raiha · Kikkun:** ver §4.1. Su punto técnico es el ruido de fondo (§5).
+
+### 4.4 Cómo se distinguen
+Tono medio de cada voz en sus líneas no emotivas:
+
+| Miku · Maruu | Nino · Hikari | Itsuki · Nyomi | Ichika · Valchica | Yotsuba · Dudevant | Raiha · Kikkun |
 |---|---|---|---|---|---|
-| 225 Hz | 244 Hz | 272 Hz | 322 Hz | 496 Hz | 547 Hz |
+| 225 Hz | 244 Hz | 280 Hz | 292 Hz | 471 Hz | 493 Hz |
 
-Quedan escalonadas: +1,4, +1,9, +2,9 y +7,5 semitonos entre una y la siguiente. La combinación inversa, con
-Ichika · Hikari (234 Hz) y Nino · Kikkun (250 Hz), juntaría a Miku, Ichika y Nino en menos de 2 semitonos
-(225–250 Hz). Por eso Ichika va a Kikkun y Nino a Hikari, aunque Hikari tenga la caída más clara en Ichika 4. El
-tono es solo una dimensión: el ritmo (Miku lenta, Nino cortante) también separa, y eso hay que oírlo.
+Hay dos parejas cercanas, que se tienen que distinguir por timbre y forma de hablar, no por altura:
+- **Ichika e Itsuki** (0,7 semitonos). Hablan mucho juntas.
+- **Yotsuba y Raiha** (0,8 semitonos). Coinciden en el prólogo, la apertura y el final malo. Aquí ayuda la voz
+  infantil de Kikkun.
 
-### 4.1 Ichika · **Kikkun** (alternativa: Hikari)
-- **Técnico:** ruido de fondo de −60 dBFS (el peor punto de Kikkun), sin recorte en esta toma. Arreglable.
-- **Ficha:** es la única Ichika en la que **las dos** líneas de la Grieta bajan (L4 −3,6 st −5,8 dB, L5 −3,3 st
-  −3,4 dB): se le cae la máscara y sigue abajo en la confesión. Texto completo.
-- **Encaje:** 272 Hz, justo entre Nino y Itsuki. Libera a Hikari para Nino.
-- **Escuchar:** `Demo_Ichika_Kikkun.m4a` 16–25 s ↔ `Ichika - Hikari.mp3` 17–27 s. Si prefieres a Hikari, Nino
-  pasa a Kikkun (ver 4.2).
+Si en las primeras escenas dobladas se confunden, se corrige con dirección (Ichika más suelta y juguetona, Itsuki
+más formal y digna; ver la ficha), no cambiando el reparto.
 
-### 4.2 Nino · **Hikari** (alternativa: Kikkun)
-- **Técnico:** limpia y seca; la puerta de ruido hay que quitarla (62 % de silencio digital).
-- **Ficha:** la explosión más grande de las cuatro (L3 +7,7 st). En L4–L5 el tono **sube** (+6 st) en vez de
-  bajar. Puede ser la voz quebrándose (lo que pide la ficha) o seguir gritando (lo que no). **Eso lo decide tu oído.**
-  Kikkun, la alternativa, deja L4–L5 completamente planas (0 st, 0 dB): ni seca ni dolida.
-- **Encaje:** 244 Hz, separada de Miku y de Ichika.
-- **Escuchar:** `Nino - Hikari.mp3` 12,9–22,6 s ↔ `Demo_Nino_Kikkun.m4a` 12,8–20,4 s.
-- Nyomi queda fuera por la línea que falta (la 3, la de la Grieta), y además está en Yotsuba. Dudevant queda como
-  reserva por la banda estrecha.
-
-### 4.3 Miku · **Maruu** (alternativa: Dudevant)
-- **Técnico:** nivel bajo (−25 LUFS) y AAC de 64 kbps; suelo aceptable (−77 dBFS).
-- **Ficha:** «bajito, lento, plano» es justo lo que tiene, con el tono más grave de las Miku favoritas (225 Hz) y la
-  5 baja de nivel (−3,8 dB). **Riesgo:** Earshot la oye como susurro. En 227 líneas, un susurro puede cansar o
-  perderse bajo la música. Además, la 3 parece leída en condicional («no podría… no existirían»).
-- **Encaje:** es la voz más grave del grupo, lo que la separa bien de Yotsuba e Itsuki.
-- **Alternativa:** Dudevant está a 345 Hz, aguda para Miku, y suena apagada por la banda estrecha. Nyomi, la tercera
-  favorita, va en Yotsuba.
-- **Escuchar:** `Demo_Miku_Maruu.m4a` ↔ `Demos Miku Nakano_Dudevant.m4a`, enteros (los dos ~34 s).
-
-### 4.4 Yotsuba · **Nyomi** (alternativa: Kikkun)
-- **Técnico:** es la peor parte de la propuesta. Eco de sala (z 2,8) y nivel bajo (−24 LUFS). Hay que pedirle que
-  cambie de sitio o de distancia al micro **antes** de grabar 240 líneas.
-- **Ficha:** la ficha dice que el apagón «es lo más importante de su voz», y Nyomi es la que más se apaga de las
-  tres: L6 −10,7 st −10,8 dB, «…¿Verdad?» −18 dB. Kikkun está cerca en L6 (−9,6 st). En L7 («intenta sonreír») Kikkun apenas baja y Nyomi sigue abajo; las dos lecturas valen.
-- **Encaje:** 496 Hz, muy por encima de las otras cuatro.
-- **Escuchar:** `Demo Yotsuba Nyomi.wav` 18,8–28,9 s ↔ `Demo_Yotsuba_Kikkun.m4a` 22,1–30,5 s. Si gana Kikkun,
-  Ichika pasa a Hikari y Nino a Kikkun o Dudevant, y se pierde la separación de tonos de arriba.
-
-### 4.5 Itsuki · **Valchica** (alternativa: Nyomi)
-- **Técnico:** la toma más limpia de las Itsuki: WAV de 24 bit, seca, sin puerta y sin recorte.
-- **Ficha:** la 5 sube bien (+5,5 st, orgullo herido), pero **la 6 no cambia** (+0,3 st, −0,5 dB), y la ficha la
-  pide «seca, con presión por dentro». Se arregla pidiendo otra toma (§5).
-- **Encaje:** 322 Hz, el hueco entre Ichika (272) e Yotsuba (496). Con Nyomi (280 Hz) quedaría pegada a Ichika.
-- **Alternativa:** Nyomi tiene el mejor contraste en la 5 y la 6, pero eco fuerte (z 3,2), le falta la línea 4 y ya
-  está en Yotsuba.
-- **Escuchar:** `Demo_Itsuki_Valchica.wav` 27,7–40,9 s ↔ `Demo Itsuki Nyomi.wav` 13,6–21,0 s.
-
-### 4.6 Raiha · **Mitsuki** (alternativa: Kikkun)
-- **Técnico:** limpia, seca, WAV de 24 bit. Sin pegas.
-- **Ficha:** la más aguda e infantil de las dos (547 Hz), con bajada clara en la parte tierna (−6 st). Kikkun baja
-  más (−9,8 st −7,7 dB), pero está en Ichika.
-- **Encaje:** Raiha e Yotsuba son las dos voces agudas y hablan en las mismas labels del prólogo, la apertura y el
-  final malo. **Escuchar juntas** `Demo Yotsuba Nyomi.wav` 0–5 s y `Demo_Raiha_Mitsuki.wav` 1–9 s para confirmar
-  que no se confunden.
-- **Escuchar (alternativa):** `Demo_Raiha_Mitsuki.wav` 14–20 s ↔ `Demo_Raiha_Kikkun.m4a` 15,9–22,1 s.
-
-### 4.7 Profesor · **ThunderFD**
+### 4.5 Profesor · ThunderFD
 El profesor no comparte escena con ninguno de los dos padres, pero **sí comparte tramo con Isanari**. En el
 prólogo, la escena de Isanari en el comedor (`01_prologo.rpy:178–296`) va seguida del examen donde habla el profesor
 (`:327–331`), sin Maruo entre medias. En el final malo pasa lo mismo: el profe en el examen
 (`02_cap1_final_malo.rpy:635–782`) e Isanari antes que Maruo después. Así que el profesor se lleva la voz de Maruo.
 Además, la toma de ThunderFD es neutra, como pide la ficha («firme pero no severo»), y ya suena 3 semitonos por
-encima de su Maruo (98 Hz frente a 81 Hz). La de uutavy sale exclamada y dice «Voltee». **Falta pedir** «Despierte»
-(dijo «despierta»).
+encima de su Maruo (98 Hz frente a 81 Hz). La de uutavy sale exclamada y dice «Voltee».
 
-### 4.8 Isanari · uutavy y Maruo · ThunderFD (decididos)
-- **uutavy:** limpio; solo hay que pedirle WAV.
-- **ThunderFD:** el problema técnico más serio del reparto: nivel muy bajo, solo 34 dB de margen sobre el ruido y
-  eco de sala. Con 105 + 16 líneas tiene que arreglar su forma de grabar antes de empezar.
-
-### 4.9 Reserva: Dudevant
-Es la que más rango mostró (Itsuki a 191 Hz, Miku a 345 Hz, Raiha a 439 Hz), útil para personajes nuevos del
-Cap. 2 y 3. Antes de grabar nada tiene que cambiar la exportación: hoy entrega a 16 kHz, con banda estrecha y
-limitada.
-
-### 4.10 Casos especiales
-- **Ningún personaje se queda sin opción clara.** El más ajustado es Miku: la elegida depende de si el susurro de
-  Maruu te convence, y la alternativa tiene pegas técnicas y de tono.
-- **Voz para un papel que no audicionó:** con estos datos no hay un caso claro que proponer. Lo más cercano es
-  Valchica en Raiha: la más infantil de todas (604 Hz) y limpia, pero no está entre tus favoritas, así que solo lo
-  dejo apuntado como dato.
-- **Tomas que pedir de nuevo:** en la §5.
+### 4.6 Reserva: Mitsuki
+Limpia, seca y sin pegas técnicas (WAV de 24 bit, suelo de −72 dBFS). Solo audicionó para Raiha, con una voz de
+chica joven (547 Hz). Queda para personajes nuevos del Cap. 2 y 3.
 
 ---
 
-## 5. Tomas a pedir (si confirmas el reparto)
+## 5. Notas para la grabación
 
-**A todos, para producción:** un archivo por línea con el nombre de la ficha (`ichika_01.wav`), WAV de 44,1 o
-48 kHz, sin puerta de ruido, sin limitador ni efectos, picos por debajo de −1 dBFS y sin recortar. La normalización
-la hacemos aquí. Pedirles **una línea de prueba** antes del lote.
+No se rehace nada del casting. Esto es lo que cada quien tiene que tener en cuenta desde el primer archivo de
+producción.
 
-| Quién | Qué pedir | Indicación |
-|---|---|---|
-| Nyomi (Yotsuba) | Prueba técnica | Más cerca del micro (15–20 cm), más ganancia y un sitio sin eco (armario con ropa o mantas) |
-| ThunderFD (Maruo, Profe) | Prueba técnica + Profe L4 | Igual que Nyomi. En el Profe: «Nakano. Despierte.» de usted, seco y sin enojo |
-| Kikkun (Ichika) | Prueba técnica | Buscar la fuente del ruido de fondo y bajar un poco la ganancia |
-| Hikari (Nino) | WAV sin puerta. Si tu oído lo pide, L4–L5 | «Siempre soy yo» seca y dolida; en la 5, que la voz se quiebre **sin subir el volumen ni gritar** |
-| Valchica (Itsuki) | L6, y sin puerta en adelante | «Yo no tengo esa excusa»: más grave, cortante, con la presión contenida, no neutra |
-| Maruu (Miku) | L3–L4 si se confirma la lectura | «no se **podía** guardar… no **existían**», «**Perdón**». Voz baja pero con cuerpo, sin susurrar del todo |
-| Mitsuki (Raiha) | Solo si al oírla dice «salí» | «Ya me sal**ía**, hermanito» |
-| uutavy (Isanari) | Formato | WAV en lugar de MP3 |
+**Para todos:** un archivo por línea con el nombre de la ficha (`ichika_01.wav`), WAV de 44,1 o 48 kHz, sin puerta
+de ruido, sin limitador ni efectos, picos por debajo de −1 dBFS y sin recortar. La normalización la hacemos aquí.
+En las líneas con el nombre del protagonista todos lo saltaron bien en el casting; seguir igual.
+
+| Quién | Tener en cuenta |
+|---|---|
+| **Nyomi** (Itsuki) | Es lo más urgente. Eco de sala y nivel muy bajo (−21 a −33 LUFS): grabar más cerca del micro (15–20 cm), en un sitio amortiguado (armario con ropa, mantas) y con más ganancia. En el casting no grabó la línea 4 («¡Me llamo Itsuki, para tu información!»); entra ya en producción |
+| **ThunderFD** (Maruo, Profesor) | El mismo problema que Nyomi: nivel muy bajo (−26 a −32 LUFS), solo 34 dB de margen sobre el ruido y eco. Más cerca, más ganancia, sitio amortiguado. El profesor habla **de usted**: «Nakano. **Despierte**.» |
+| **Dudevant** (Yotsuba) | Exporta a **16 kHz** con limitador y suena apagada: grabar y exportar en WAV a 48 kHz, sin limitador. En los apagones de Yotsuba («Mis hermanas son mejores que yo…», «…¿Verdad?») caer de golpe: bajito y sin energía. «¡Veintidós!» es exclamación, no pregunta |
+| **Hikari** (Nino) | Quitar la **puerta de ruido** (le corta finales de palabra; hasta un 70 % del archivo en silencio digital) y mandar WAV. En las líneas dolidas («Siempre soy yo», «Y estoy cansada…»), que la voz se quiebre **sin subir el volumen ni gritar** |
+| **Valchica** (Ichika) | Quitar la puerta de ruido. «Bueno, al menos la mayoría de nosotras no» es afirmación, no pregunta. En la máscara caída (las líneas cansadas), cortar las frases y bajar la voz, como pide la ficha |
+| **Maruu** (Miku) | Voz baja pero con cuerpo, sin llegar al susurro: en 227 líneas un susurro se pierde bajo la música. Leer los tiempos verbales como en el guion («no se **podía**», «no **existían**», «**Perdón**»). WAV en lugar de AAC |
+| **Kikkun** (Raiha) | Ruido de fondo de −60 a −70 dBFS: buscar la fuente (ventilador, PC) y bajar un poco la ganancia, que en otras tomas llegó a recortar |
+| **uutavy** (Isanari) | Limpio. WAV en lugar de MP3 |
 
 ---
 
