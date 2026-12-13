@@ -28,7 +28,7 @@ y los finales.
 | Capítulo 1 | `02_cap1_*.rpy` | ✅ Lanzado — apertura, 3 hubs, 5 eventos de hermana, 3 beats, Evento 6 y final malo (variantes A y B) |
 | Minijuegos | `10_*.rpy` | ✅ Lanzado — uno por hermana, en el Evento 6 |
 | Interfaz | `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy`, `09_menus_sistema.rpy`, `hub_mapa.rpy`, `12`–`16` | ✅ Lanzado |
-| Capítulo 2 | `03_capitulo2.rpy` | ⬜ Pendiente |
+| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar: apertura, hubs, las cinco citas y los 25 sprites de calle; faltan beats, interconexiones, víspera, cumpleaños y cierre |
 | Capítulo 3 | `04_capitulo3.rpy` | ⬜ Pendiente |
 | Finales | `05_finales.rpy` | 🟨 Solo el final malo del Capítulo 1; faltan el cálculo final, los cinco románticos, el final malo del Capítulo 3 y el secreto |
 
@@ -111,7 +111,8 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `02_cap1_conexiones.rpy` | Interconexiones entre bloques, reacciones de la hermana visitada y clima del capítulo |
 | `02_cap1_evento6.rpy` | Evento 6: semana de exámenes y cierre del capítulo |
 | `02_cap1_final_malo.rpy` | Despido temprano, variantes A y B |
-| `03_cap2_inicio.rpy` | Entrada del Capítulo 2 (`cap2_inicio`, `cap2_desde_menu`); aún sin guion |
+| `03_cap2_inicio.rpy` | Entrada del Capítulo 2 (`cap2_inicio`, `cap2_desde_menu`) |
+| `03_cap2_*.rpy` | Guion del Capítulo 2: apertura, hubs y las cinco citas; beats, conexiones, víspera, cumpleaños y cierre, aún sin escribir |
 | `05_finales.rpy` | Entrada al final malo del Capítulo 1; aquí irá el resto de finales |
 | `06_main_menu.rpy` | Menú principal |
 | `07_ui.rpy`, `07b_collage.rpy` | HUD, cinta del lugar, decisiones con peso; collage del beat casa |

@@ -246,7 +246,7 @@ El sábado 5 se adelantó el borrador corregido de G03 y U01 (base del álbum), 
 ### S2 · lun 7 – dom 13 dic · semana completa, sin descanso (~24 h)
 
 Hecho hasta el sábado 12: A18b, G03, U02, G02b, G04, C03a, C03b, G05, A03, U03, A04 y
-G06 (pulido). **T01 queda anulado** (§3 bis).
+G06 (pulido). Del domingo 13, A05: **los 25 sprites de calle están cerrados**. **T01 queda anulado** (§3 bis).
 
 | Día | Tarea | Herramienta |
 |---|---|---|
@@ -256,7 +256,7 @@ G06 (pulido). **T01 queda anulado** (§3 bis).
 | Jue 10 ✅ | A03 · Sprites de calle de Miku (5). G06 · Cita de Itsuki «La deuda»: borrador → corrección · *Code:* U03 · «Hora de decidir» + tarjetas polaroid + caja «DECISIÓN» | Manual + Chat + Code |
 | Vie 11 ✅ | R02 · Devlog en reel (semanas 1 y 2) + presentación del Discord. G05 · Pulido · *Code:* **T01 anulado** → sin sesión de traducción | Chat |
 | Sáb 12 ✅ | A04 · Sprites de calle de Nino (5). G06 · Pulido · *Code:* M02 · Marco de minijuegos «Álbum» + entrada y salida | Manual + Chat + Code |
-| **Dom 13** | A05 · Sprites de calle de Itsuki (5) → **los 25 sprites cerrados**. A18c · Retoque de `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) · *Code:* C04 · Integrar las citas de Nino e Itsuki | Manual + Code |
+| **Dom 13** | A05 ✅ · Sprites de calle de Itsuki (5) → **los 25 sprites cerrados**. A18c · Retoque de `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) · *Code:* C04 · Integrar las citas de Nino e Itsuki | Manual + Code |
 
 ### S3 · lun 14 – dom 20 dic (~20 h) · punto de control 1
 
