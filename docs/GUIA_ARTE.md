@@ -161,7 +161,7 @@ pero solo aparece en CG, chibis, menú y polaroids.
 | Nino | Corto, por encima del hombro, coral (lo da la LoRA); los mismos lazos negros con verde que en el Cap. 1. | Blusa blanca de cuello bebé y manga larga con lazo lila; pichi lila #C39BD3 (en los sprites sale más pálido, #C9B7D3) con cuerpo ceñido y vuelo a la rodilla; torera de punto ciruela, **abierta**, por encima de la cintura con botones lila (sale granate o malva si no se fuerza el ciruela). | Calcetines blancos con volante y merceditas ciruela (salen planas) |
 | Miku | Castaño, media melena; audífonos azules **siempre al cuello**, sobre el cuello alto; flequillo largo y recto con **los dos ojos a la vista**, como en su sprite del Cap. 1. | Jersey de canalé gris perla de cuello alto, metido en la falda; rebeca celeste #5DADE2 corta, a la cintura, abierta y estrecha, mangas hasta la muñeca; falda plisada azul marino por encima de la rodilla; medias oscuras. | Mocasines azul marino |
 | Yotsuba | Corto naranja; lazo verde de orejas de conejo. | Overol corto holgado verde fresco #58D68D (en los sprites sale lima) con tirantes abotonados y peto plano con bolsillo; camiseta blanca holgada de manga larga, remangada; piernas al aire. | Calcetines blancos cortos y zapatillas altas verdes y blancas |
-| Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas; fajín ancho rojo oscuro anudado con lazo delante. | Calcetines blancos cortos y mocasines marrones |
+| Itsuki | Rojo, por debajo de la cintura; horquillas de estrella doradas; un ahoge. | Blusa crema de manga larga abullonada y cuello alto de volante; falda larga roja coral #EC7063 de vuelo y talle alto con cerezas pequeñas (en los sprites sale coral algo más claro, y el bajo, a veces a media pantorrilla; no se ve en el juego); fajín ancho rojo oscuro anudado con lazo delante. | Calcetines blancos cortos y mocasines marrones |
 
 **En fila:** torso amarillo / lila / celeste corto sobre gris / overol verde / falda roja; piernas
 pantalón blanco / rodillas / medias oscuras / muslos / falda al tobillo. Si un render
@@ -174,7 +174,7 @@ skinny en vez de pierna ancha. Nino → pelo largo, pichi burdeos o el blazer de
 Miku → capucha de la sudadera del Cap. 1, audífonos en las orejas o subidos a la cara por las manos, rebeca que se alarga y mangas que tapan las manos, collar de perlas (con `collarbone` en el prompt).
 Yotsuba → overol vaquero azul o el chaleco amarillo del uniforme; con ropa
 ceñida, el peto marca el pecho. Itsuki → cerezas que cambian de forma, falda rosa o
-magenta, dos ahoges, fajín en lugar de cinturón (se acepta), falda midi.
+magenta, dos ahoges, fajín en lugar de cinturón (se acepta), falda midi, ahoge que toca el borde de arriba, falda que vuela hacia un lado, proporción cabeza/cuerpo distinta entre renders.
 
 **Set de sprites de calle** (`<h>_sprites/cap2/<h>_c2_<expresión>.png`): `c2_neutral`,
 `c2_sonriendo`, `c2_sonrojada`, la propia y `c2_radiante`. Propias: Ichika `c2_guino`,
@@ -386,6 +386,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | Script | Qué hace |
 |---|---|
 | `normalizar_sprite.py` | Recorta el fondo y normaliza un sprite de hermana al estándar del set. Opciones: `--ojos`, `--eje`, `--huecos`, `--sin-huecos`. |
+| `normalizar_estirado.py` | `normalizar_sprite.py` + encogido o estirado solo vertical del cuerpo desde una fila (`--corte`, `--factor`), en un único remuestreo desde el original. Con `--factor 1` da lo mismo que `normalizar_sprite.py`. |
 | `limpiar_halo.py` | Sobre un sprite **ya normalizado**: desmatteado del contorno y borrado de huecos encerrados. `--solo-halo` para Yotsuba. `--tenir-borde` quita el filo plateado de los renders con fondo ya quitado por IA (Ichika Cap. 2); `--pelar` lo quita pero deja el borde dentado. |
 | `normalizar_extra.py` | Lo mismo para Isanari y Raiha. Raiha por altura con su fila de ojos; Isanari con `--entero`, `--pelar` y `--alargar` (sección 3). |
 | `escalar_cgs.py` | Pasa un lote de CG y fondos a 1920×1080 con Lanczos y WebP 95. Realce de nitidez **solo a las fuentes JPEG** y con umbral. |
@@ -678,6 +679,7 @@ son las lecciones que valen para todo lo que venga:
   - El script avisa si queda contenido en la fila 0.
   - Primer caso: `yotsuba_seria` (N = 50, 760 × 980). Desde el 26/11/2026 los
     cinco sprites de Yotsuba van así (lazo completo).
+  - Itsuki, sprites de calle del Cap. 2: N = 30 (760 × 960) en los cinco.
   - Los bustos recortados desde arriba ya lo tienen en cuenta: `sprite_busto()`
     (`07_ui.rpy`) suma las N filas en la barra de progreso (`14_progreso_chicas.rpy`)
     y en las tarjetas de Finales (`final_sprite`, `08_extras.rpy`), y
