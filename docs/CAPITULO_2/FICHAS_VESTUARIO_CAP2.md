@@ -11,11 +11,13 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 07/12/2026 (A18b, CG de Nino e Itsuki):** prompts de los CG en §2bis; torera de Nino abierta y ciruela; fajín de Itsuki, falda hasta el tobillo y cerezas confirmadas (sin plan B). Detalle en §0, §1, §2 y §2bis.
 
-**Revisión del 10/12/2026 (A03, sprites de Miku):** por decisión de Adrian la rebeca de Miku pasa a ser corta, a la cintura, y el jersey va metido en la falda. Prompts nuevos y desviaciones aceptadas en §1 y §2. `cg_miku_acuario` sigue con la rebeca larga: pendiente de retoque.
+**Revisión del 10/12/2026 (A03, sprites de Miku):** por decisión de Adrian la rebeca de Miku pasa a ser corta, a la cintura, y el jersey va metido en la falda. Prompts nuevos y desviaciones aceptadas en §1 y §2. `cg_miku_acuario` se rehízo el 13/12 (A18c).
 
 **Revisión del 12/12/2026 (A04, sprites de Nino):** set cerrado con los cinco prompts sin cambios. Desviaciones aceptadas (pichi más pálido, torera ciruela abierta, pelo coral) en §1; normalizado, halo con antenas protegidas y lo que vigilar en §2. GUIA_ARTE §2 y §4 actualizadas.
 
 **Revisión del 13/12/2026 (A05, sprites de Itsuki):** set cerrado. Se añade `legs straight` a los cinco prompts. Desviaciones aceptadas, normalizado con `--extra-arriba 30` y cuerpo alineado por el fajín en §1 y §2.
+
+**Revisión del 13/12/2026 (A18c, retoque de `cg_miku_acuario`):** el CG de Miku se rehace en plano americano, con la rebeca a la cintura, el jersey metido y el protagonista fuera de cuadro. Prompts con pesos en §2bis.
 
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
@@ -128,7 +130,7 @@ como en el Cap. 1. `sonrojada` cambia a las manos detrás de la espalda, para no
 ensancharla ni confundirla con `escondida`; `escondida` va con la cabeza ladeada y una
 sola mano subiendo el cuello. No se exigió la misma postura de piernas en las cinco: en la
 prueba de normalizado el sprite se corta por encima de la rodilla. `cg_miku_acuario`
-sigue con la rebeca larga y el jersey por fuera: queda pendiente retocarlo.
+se rehízo el 13/12 (A18c) con esta silueta.
 
 ### Yotsuba · «Overol verde»
 
@@ -683,56 +685,34 @@ hugging own legs, hugging knees, knees drawn up to her chest, knees against her 
 
 LoRA: `中野三玖 アニメ(サンプル)Tsubaki.2バージョン` · 0.8 + serie 0.3 · Pro
 
-Sostiene 20-21 líneas (l. 1379-1442). **Es el único de los cinco donde la luz puede
-salir fría**, y por eso lleva doble fuente: clave ámbar de foco de expositor desde el
-techo sobre ella y sobre el cartel, derrame naranja del pasillo por la puerta que tiene
-detrás —la puerta en la que él se queda parado, que es la coartada de «No me oyó
-llegar»— y el tanque **solo como relleno frío por la izquierda**. El borde cálido de la
-espalda es lo que despega la rebeca celeste del panel oscuro.
+Sostiene 20-21 líneas (l. 1330-1388 de `03_cap2_apertura.rpy`; el `scene` está en la 1327), de «Miku estaba parada frente al tanque» a «Porque siguen ahí, aunque ya nadie pelee por ellos». **Rehecho el 13/12/2026 (A18c).** El de A18a tenía la rebeca larga y el jersey por fuera, y era tan lejano que la cara medía unos 140 px a 1080 (las otras cuatro, 215-300).
 
-**Protagonista: mano y antebrazo cortados por la esquina inferior derecha**,
-desenfocados, apoyados en el marco de la puerta.
+**Encuadre:** plano americano (`cowboy shot`), de la cabeza a la parte alta del muslo, cortado justo bajo el bajo de la falda. Ella va en la mitad derecha, con el cuerpo hacia el tanque de la izquierda y la cara en tres cuartos. La cara mide unos 290 px a 1080. **Protagonista fuera de cuadro**: la cámara es él en la entrada («No me oyó llegar»). La luz cálida la justifican el foco del expositor y el pasillo ámbar del fondo.
 
-**Nota de orden:** el CG de Miku se hizo **antes** que sus sprites (A03, jue 10), al
-contrario que Yotsuba e Ichika. El CG fija la **silueta** —rebeca estrecha por encima
-de la rodilla, falda corta, medias negras enteras, mocasines, flequillo con los dos
-ojos, jersey liso— pero **no el color**: aquí la rebeca mide `#B0D8E8` por la clave
-ámbar y en los sprites tiene que volver a `#5DADE2` plano.
+**Expresión:** absorta, leyendo el cartel. Boca cerrada con una sonrisa mínima y ojos bajados de lado, no a cámara («O hizo como que no»). La risa abierta viene después del CG, con Raiha.
 
-**Lección del 10/12 (A03):** en los sprites la rebeca pasó a la cintura y el jersey
-quedó metido en la falda, así que el CG se desfasó. **Desde el 10/12 la silueta la
-fijan los sprites**, no el CG: si cambian, se retoca el CG (`cg_miku_acuario` está
-pendiente). Vale igual para Nino e Itsuki: sus CG (A18b) también se hicieron antes que
-sus sprites (A04 y A05).
+**Keeper:** render 2 de la segunda tanda (semilla: la apunta Adrian). Retoque: la mano derecha (dedos en garra), con la herramienta de manos de PixAI. Escalado sin bajar la saturación (126).
 
+**Pesos:** sintaxis `(token:1.2)` de A1111 (Tsubaki.2 es SD 1.5). Entre 1.15 y 1.3 para lo que la LoRA pierde, 0.8 para la sonrisa leve y nada por encima de 1.3.
+
+Positivo:
 ```
-single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, camera at eye level, slight high angle looking down at her, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, her body turned toward the tank on the left, her head turned slightly down, her face in three quarter view toward the viewer, her face clearly visible, her eyes turned toward the placard, figure filling the full height of the frame, her head near the top edge, her loafers near the bottom edge, both feet inside the frame, 1girl, solo, only one person in the entire image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, long straight bangs, both eyes clearly visible, blue eyes, clear attentive eyes, quietly interested expression, absorbed and content, faint calm smile, softly curved mouth, relaxed level eyebrows, calm composed face, reading the exhibit placard in front of her, standing still, feet together, arms folded loosely in front of her, hands half hidden in her long sleeves, blue headphones around her neck, headphones resting on the turtleneck collar, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, plain sweater, simple vertical ribbed texture from the collar down to the hem, loose relaxed fit over her torso, open knitted cardigan in light sky blue, cardigan hem ending just above her knees, knee length cardigan, narrow straight cardigan falling vertically from her shoulders, slim silhouette, soft knit with little volume, natural shoulder seams, long cardigan sleeves covering half of her hands, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, solid black tights, dark tights covering her legs all the way from the skirt down to her shoes, navy blue loafers, indoors, small quiet aquarium exhibit room, large water tank on the left side of the frame, one large ancient coelacanth inside the tank, prehistoric lobe finned fish, dark steel blue grey fish, deep blue grey scales with pale speckles, thick fleshy stalked fins, heavy armoured scales, blunt heavy head, slow moving deep sea fish, dull matte body, the whole fish inside the tank, small illuminated exhibit placard on the wall in front of her, placard text too small to read, open doorway behind her on the right, warm lit corridor beyond the doorway, dark wall panels, background softly out of focus, only two or three recognizable background elements, a blurred male hand resting on the doorframe in the lower right corner, cut off by the frame edge, out of focus foreground object, sharp focus on the girl, soft blurred foreground, warm amber exhibit spotlight from the ceiling falling on her face and on the placard, saturated golden warm key light, warm orange glow spilling from the corridor doorway behind her, warm rim light along her hair and shoulders separating her from the dark background, pale cyan tank glow only as a cool fill on her left side, warm light on her cheek, warm saturated colors, the sky blue cardigan clearly lighter and warmer than the dark background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, (cowboy shot:1.3), medium shot from her head down to her upper thighs, frame cut just below her skirt hem, her figure filling the full height of the frame, small margin above her hair, camera at eye level, slight high angle looking down at her, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, her body turned toward the tank on the left, her head turned slightly down, (her face in three quarter view toward the viewer, her face clearly visible:1.15), 1girl, solo, only one person in the entire image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, (long straight bangs, both eyes clearly visible:1.25), blue eyes, (quietly absorbed expression, calm and content, closed mouth:1.2), (light smile:0.8), relaxed level eyebrows, soft attentive eyes, (eyes looking sideways and down toward the placard:1.15), reading the small exhibit placard beside the tank, standing still, (arms relaxed at her sides, both hands fully visible, sleeves ending at her wrists:1.2), (blue headphones around her neck, headphones resting on the turtleneck collar:1.25), plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, (sweater tucked into the skirt waistband, skirt waistband clearly visible:1.3), (short open knitted cardigan, waist length cardigan, cardigan hem ending at her waist:1.3), (skirt fully visible below the cardigan, cardigan hem resting on the skirt waistband:1.25), cardigan in medium sky blue, azure blue knit, slim fitted cardigan, cardigan lying close against her sides, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, dark tights visible below the skirt hem, indoors, small quiet aquarium exhibit room, large water tank on the left side of the frame, one large ancient coelacanth further back inside the tank, prehistoric lobe finned fish, dark steel blue grey fish, deep blue grey scales with pale speckles, thick fleshy stalked fins, blunt heavy head, dull matte body, the whole fish inside the tank, small illuminated exhibit placard on the tank frame beside her, placard text too small to read, open doorway behind her on the right with a warm lit corridor beyond, dark wall panels, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, (warm amber exhibit spotlight from the ceiling falling on her face:1.15), saturated golden warm key light, warm orange glow spilling from the corridor doorway behind her, warm rim light along her hair and shoulders separating her from the dark background, pale cyan tank glow only as a cool fill on her left side, warm light on her cheek, warm saturated colors, the sky blue cardigan clearly lighter than the dark background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
 ```
 
 Negativo:
-
 ```
-sad, melancholy, downcast, gloomy, lonely, depressed, frowning, pouting, tearful, sulking, worried, tired, sleepy, drowsy, blank expression, vacant stare, drooping eyebrows, sad eyebrows, furrowed brow, closed eyes, smiling broadly, grin, open mouth smile, laughing, strict side profile view of the face, goldfish, koi, carp, bream, golden fish, yellow fish, orange fish, shiny golden scales, bright metallic fish, glossy fish, small fish, school of fish, fish cut off by the frame edge, pamphlet, leaflet, brochure, paper in her hands, holding a book, large legible text, latin alphabet lettering, heart, heart shape, heart pattern, heart shaped panel on the chest, printed motif, graphic print, logo on the sweater, two tone sweater, colour blocked top, patterned knit, bandeau, tube top, strapless top, corset, purple top, lavender top, mauve knit, violet fabric, second garment over the sweater, brown tights, olive tights, grey tights, knee high socks, over the knee socks, thigh high socks, bare thighs, hoodie, hood, zipper, drawstring, headphones on her ears, headphones on top of her head, single merged blue garment, oversized baggy cardigan, dropped shoulders, long skirt, skirt below the knee, long bangs covering one eye, one eye hidden behind hair, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, blue light on her skin, dark underlit scene, night scene, desaturated washed out colors, water tank filling the background, aquarium tunnel, elevator, elevator doors, sliding doors, swimming pool, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, small figure in a large empty room, distant full shot, feet outside the frame, cropped legs, 2girls, 3girls, multiple girls, duplicate character, twins, crowd of people, male face, boy's face, second face, full male figure, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, chains, jewelry, dark skin, high heels, boots, extra fingers, deformed hands, fused fingers
+(full body:1.2), (feet, shoes, loafers:1.1), (distant shot, wide shot, small figure in a large room, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.1), (long cardigan, knee length cardigan, cardigan below the waist, cardigan covering the skirt:1.3), (untucked sweater, sweater hem hanging over the skirt, sweater covering the waistband:1.3), oversized baggy cardigan, dropped shoulders, (sleeves past wrists, sleeves past fingers, hands hidden in sleeves:1.25), arms crossed, hands behind back, (hair over one eye, bangs covering her eyes, one eye hidden behind hair:1.3), (headphones on her ears, headphones on top of her head, headphones over her mouth:1.25), pearl necklace, (broad smile, grin, open mouth smile, laughing, teeth:1.2), (looking at viewer:1.1), sad, melancholy, downcast, gloomy, lonely, tearful, frowning, pouting, sleepy, drowsy, blank expression, vacant stare, drooping eyebrows, furrowed brow, closed eyes, strict side profile view of the face, heart, heart shape, heart pattern, heart shaped panel on the chest, printed motif, graphic print, logo on the sweater, two tone sweater, colour blocked top, patterned knit, bandeau, tube top, strapless top, corset, purple top, lavender top, mauve knit, violet fabric, second garment over the sweater, single merged blue garment, hoodie, hood, zipper, drawstring, brown tights, olive tights, grey tights, knee high socks, thigh high socks, bare thighs, long skirt, skirt below the knee, goldfish, koi, carp, golden fish, orange fish, shiny golden scales, glossy fish, small fish, school of fish, fish cut off by the frame edge, pamphlet, brochure, paper in her hands, holding a book, large legible text, latin alphabet lettering, blue color cast over the whole image, monochrome blue tint, (cool blue lighting on her face, blue light on her skin:1.15), dark underlit scene, night scene, desaturated washed out colors, water tank filling the background, aquarium tunnel, elevator, elevator doors, sliding doors, swimming pool, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, (2girls, multiple girls, duplicate character, twins:1.2), reflection of a girl in the glass, crowd of people, (male hand, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, chains, jewelry, dark skin, high heels, boots, extra fingers, deformed hands, fused fingers
 ```
 
 **Qué vigilar:**
-- **Que la clave sea el foco ámbar y no el tanque.** Es el único de los cinco donde
-  esto puede fallar, y §7 no admite un CG en tonos fríos.
-- **La puerta en cuadro.** Es la coartada de la luz cálida y de «No me oyó llegar».
-- **El pez oscuro, mate y entero.** Sin los nueve tokens de celacanto y los ocho de
-  carpa en negativo sale un pez dorado tipo carpa, que contradice «Igualito a los
-  fósiles» y el «Parece de piedra» de Raiha cuatro líneas después.
-- **El jersey liso, de un solo gris.** Sin el negativo salía con un **corazón malva**
-  en el pecho (17-31 % de la zona). Con él baja al 1-6 %, que ya es solo sombreado.
-  No usar `separate layer`: ese token es el que hizo que el modelo inventara una
-  segunda prenda encima.
-- **Tranquila, no apagada** (CAP2 §10), y tampoco sonriendo abierta: que se ría de
-  verdad pasa **después** del CG, con Raiha delante (l. 1424).
-- **El cartel con texto japonés pequeño.** Es escenografía diegética y no entra en
-  `IMAGENES_CON_TEXTO.md`; un cartel en alfabeto latino sí habría que versionarlo a
-  cuatro idiomas.
-- **El tanque en el lado izquierdo**, no llenando el fondo: si lo llena, la rebeca
-  celeste desaparece dentro de él.
+- **El largo de la rebeca es lo que más cuesta.** Sin `skirt fully visible below the cardigan` (el token que llevaban los sprites), las cuatro de la primera tanda salieron con la rebeca hasta la cadera aunque el bloque de la rebeca estaba a 1.3. Con él, una de cuatro quedó a la cintura. Si se regenera, se repite con la semilla del keeper; no se sube el peso.
+- **En plano medio se quitan del negativo `cropped legs` y `feet outside the frame`**: ahora queremos las piernas cortadas.
+- **Las manos:** 3 de 8 renders escondieron una mano o las dos, aunque `hands behind back` está en el negativo. Se elige el render con las dos manos a la vista; los dedos se arreglan con la herramienta de manos de PixAI, no regenerando.
+- **El mechón entre los ojos** es el del sprite: vale mientras se vean los dos iris.
+- **No mira a cámara** en ninguno de los ocho: `(looking at viewer:1.1)` en el negativo basta.
+- **El pez** puede quedar cortado por el borde izquierdo: se acepta si se ven la cabeza y las aletas lobuladas.
+- **Sin protagonista en cuadro.** Su mano en primer plano era la fuente de las manos deformes del CG anterior.
 
 ---
 
@@ -823,8 +803,7 @@ smiling, grin, open mouth, laughing, eating, food in her mouth, chopsticks in he
   más probable es la torera ciruela de Nino pasando a la rebeca de Miku. Hay que
   encerrarla en su dueña con `plum cropped cardigan only on this girl`.
 - **Miku en chibis y CG de grupo:** rebeca corta a la cintura y jersey metido en la
-  falda, como en sus sprites; no se toma de referencia `cg_miku_acuario` (sigue con la
-  rebeca larga hasta que se retoque).
+  falda, como en sus sprites y en `cg_miku_acuario` (rehecho el 13/12).
 - **El rosa de Ichika** solo está en el pelo y en el tirante. Su color en pantalla lo
   pone la interfaz: la cinta washi, la polaroid y la caja de texto.
 - **`radiante`** es también el sprite del 60 % de la barra, que se recorta en busto

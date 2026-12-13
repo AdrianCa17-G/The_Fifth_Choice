@@ -256,7 +256,7 @@ G06 (pulido). Del domingo 13, A05: **los 25 sprites de calle están cerrados**. 
 | Jue 10 ✅ | A03 · Sprites de calle de Miku (5). G06 · Cita de Itsuki «La deuda»: borrador → corrección · *Code:* U03 · «Hora de decidir» + tarjetas polaroid + caja «DECISIÓN» | Manual + Chat + Code |
 | Vie 11 ✅ | R02 · Devlog en reel (semanas 1 y 2) + presentación del Discord. G05 · Pulido · *Code:* **T01 anulado** → sin sesión de traducción | Chat |
 | Sáb 12 ✅ | A04 · Sprites de calle de Nino (5). G06 · Pulido · *Code:* M02 · Marco de minijuegos «Álbum» + entrada y salida | Manual + Chat + Code |
-| **Dom 13** | A05 ✅ · Sprites de calle de Itsuki (5) → **los 25 sprites cerrados**. A18c · Retoque de `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) · *Code:* C04 · Integrar las citas de Nino e Itsuki | Manual + Code |
+| **Dom 13** | A05 ✅ · Sprites de calle de Itsuki (5) → **los 25 sprites cerrados**. A18c ✅ · Retoque de `cg_miku_acuario` (rebeca a la cintura, jersey metido en la falda) · *Code:* C04 · Integrar las citas de Nino e Itsuki | Manual + Code |
 
 ### S3 · lun 14 – dom 20 dic (~20 h) · punto de control 1
 
@@ -452,7 +452,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | D02 | GUIA_ARTE §2 con el vestuario del Cap. 2 | F0 | A00 | S1 | ✅ | |
 | G03 | Cita de Ichika | F2 | G01 | S1–S2 | ✅ | Borrador corregido el sáb 5 (adelanto); pulido el lun 7 |
 | A18 | CG del acuario, 5 individuales | F3 | A00, G01 | S1–S2 | ✅ | **a** el dom 6 (Yotsuba, Ichika, Miku; el de Miku con corrección de brazos y ojos en ChatGPT pegada con máscara) · **b** el lun 7 (Nino: B3 + edición en ChatGPT de ojos, manos y borde, más corrección a mano; Itsuki: render 1 sin retoque). Estrenan la ropa de calle |
-| A18c | Retoque de `cg_miku_acuario` | F3 | A03 | S2 | ⬜ | **Dom 13.** Rebeca a la cintura y jersey metido en la falda (cambio de atuendo del 10/12) |
+| A18c | Retoque de `cg_miku_acuario` | F3 | A03 | S2 | ✅ | Dom 13. Rehecho en plano americano: rebeca a la cintura, jersey metido, protagonista fuera de cuadro. Render 2 de la segunda tanda + arreglo de la mano derecha con la herramienta de manos de PixAI. Prompts con pesos en FICHAS §2bis |
 | D04 | Corregir la tabla de assets de CAP2_DEFINICION §11 | F0 | — | S1 | ✅ | CG 36 → 45 |
 | U01 | Base del álbum (papel, washi, estilo por capítulo) | F1 | — | S1–S2 | ✅ | Adelantado al sáb 5: `ui/album/` (papel + washi ×5, ~97 KB), `ui_estilo` y `ui_png()`; GUIA_UI §4 |
 | U02 | Cortinillas | F1 | U01 | S2 | ✅ | Hecho el lun 7: `with obturador` (0,68 s, cambio de lugar dentro de una cita o de la apertura) y `with pagina` (0,72 s, hub, minijuego y secciones) en `13b_cortinillas_album.rpy`; solo con `ui_estilo` «album» (si no, dissolve mudo). Sonidos derivados de `camara` y `hoja` (sin material nuevo ni créditos). Prueba: `jump cortinillas_album_prueba`; GUIA_UI §4. Se integran en C03/C04/C05 |

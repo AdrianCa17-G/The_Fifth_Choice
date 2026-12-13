@@ -53,7 +53,7 @@ define SD1_PLANOS = [
     ("miku c2_sonrojada", "ph_bg_biblioteca", 25),
 ]
 
-## Sin cg_miku_acuario: está pendiente de retoque.
+## Sin cg_miku_acuario: el devlog 1 se grabó antes de rehacerlo (A18c, 13/12).
 define SD1_CGS = ["cg_yotsuba_acuario", "cg_ichika_acuario", "cg_nino_acuario", "cg_itsuki_acuario"]
 
 define SD1_FONDO_FINAL = "bg_azotea_tarde"
