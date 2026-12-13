@@ -12,14 +12,14 @@ ha tocado. Revisión sobre la carpeta del Drive «Quintillizas Proyecto» (33 ar
 
 | Personaje | Voz | Líneas (Prólogo + Cap. 1) |
 |---|---|---|
-| Nino | **Hikari** | 354 |
-| Itsuki | **Nyomi** | 288 |
 | Ichika | **Valchica** | 242 |
-| Yotsuba | **Dudevant** | 240 |
+| Nino | **Hikari** | 354 |
 | Miku | **Maruu** | 227 |
+| Yotsuba | **Dudevant** | 240 |
+| Itsuki | **Nyomi** | 288 |
 | Raiha | **Kikkun** | 129 |
-| Maruo | **ThunderFD** | 105 |
 | Isanari | **uutavy** (Yuto) | 82 |
+| Maruo | **ThunderFD** | 105 |
 | Profesor | **ThunderFD** | 16 |
 | Reserva Cap. 2 y 3 | **Mitsuki** | — |
 
