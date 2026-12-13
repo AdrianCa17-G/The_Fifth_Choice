@@ -587,7 +587,7 @@ Son color, no tramas (§7.5).
   | Itsuki | «Cerezas»: blusa crema de volante, falda roja hasta el tobillo con cerezas, fajín rojo oscuro | Horquillas de estrella y ahoge | `c2_orgullosa` |
 
   Descripción completa en GUIA_ARTE §2; prompts en `FICHAS_VESTUARIO_CAP2.md`. **Los 25 sprites de calle
-  están cerrados (13/12/2026)**; falta la revisión en fila del set completo.
+  están cerrados (13/12/2026)**; revisión en fila del set completo hecha.
 - **Sprites de calle: sin LoRA de serie**, solo el de personaje a 0.8 (GUIA_ARTE §1),
   igual que los sprites del Cap. 1, del menú y del hub.
 - **Lo que el guion ya da por hecho** (no cambiar el atuendo sin revisar estas líneas):
