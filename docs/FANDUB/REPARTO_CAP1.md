@@ -305,6 +305,32 @@ En las líneas con el nombre del protagonista todos lo saltaron bien en el casti
 | **Kikkun** (Raiha) | Ruido de fondo de −60 a −70 dBFS: buscar la fuente (ventilador, PC) y bajar un poco la ganancia, que en otras tomas llegó a recortar |
 | **uutavy** (Isanari) | Limpio. WAV en lugar de MP3 |
 
+### 5.1 Si dos voces se confunden
+
+Ichika (Valchica) e Itsuki (Nyomi) quedan a 0,7 semitonos de tono medio, y Yotsuba (Dudevant) y Raiha (Kikkun) a
+0,8. Eso es solo la altura: pueden distinguirse bien por timbre. **No mandar nada por adelantado.** Escuchar la
+primera escena entregada donde salgan juntas (Yotsuba y Raiha: prólogo y apertura del Cap. 1; Ichika e Itsuki:
+cualquier escena de grupo) y, solo si se confunden, pasar estas indicaciones, que salen de la ficha:
+
+**Ichika e Itsuki** — Ichika baja y se suelta; Itsuki se vuelve nítida y recta.
+- **Valchica (Ichika):** Ichika es la mayor y es actriz. Un pelín más grave y relajada, con sonrisa en la voz:
+  estirar las vocales, jugar con las pausas, que suene a que siempre se está burlando un poquito. Nunca correcta
+  ni seria, salvo cuando se le cae la máscara.
+- **Nyomi (Itsuki):** Itsuki es formal y orgullosa. Dicción muy clara, consonantes marcadas, ritmo parejo y firme,
+  como alguien que cuida cada palabra. Enojada mantiene la dignidad: sube la intensidad, no el desorden. Nada de
+  tono juguetón.
+
+**Yotsuba y Raiha** — Yotsuba suena a adolescente deportista; Raiha, a niña pequeña. Kikkun ya lo hizo bien, así que
+el ajuste va casi todo para Dudevant.
+- **Dudevant (Yotsuba):** Yotsuba es atleta y anima a todo el mundo. La energía sale con fuerza, como gritando desde
+  la cancha, no aguda ni chillona. Chica de preparatoria llena de pilas, no niña. Cuando se apaga, cae de golpe:
+  bajito y sin fuerza.
+- **Kikkun (Raiha):** seguir con la voz de niña del casting, que es justo lo que se busca. Mandona y preguntona en
+  casa, bajita y tierna en los momentos suaves.
+
+**Truco:** pasarle a cada una el audio de casting de la otra («esta es Itsuki; tu Ichika tiene que sonar distinta
+a esto»), para que sepa de qué separarse.
+
 ---
 
 ## 6. Cómo se hizo
