@@ -42,3 +42,7 @@ desktop.ini
 # ── Llaves de firma y compilaciones ─────────────────────────────────────────
 *.keystore
 *-dists/
+
+# ── Casting de doblaje (fandub) ─────────────────────────────────────────────
+# Audios de terceros descargados del Drive: nunca al repo ni a game/.
+Quintillizas Proyecto/
