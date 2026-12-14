@@ -10,18 +10,21 @@ ha tocado. Revisión sobre la carpeta del Drive «Quintillizas Proyecto» (33 ar
 
 ## Reparto
 
-| Personaje | Voz | Líneas (Prólogo + Cap. 1) |
-|---|---|---|
-| Ichika | **Valchica** | 242 |
-| Nino | **Hikari** | 354 |
-| Miku | **Maruu** | 227 |
-| Yotsuba | **Dudevant** | 240 |
-| Itsuki | **Nyomi** | 288 |
-| Raiha | **Kikkun** | 129 |
-| Isanari | **uutavy** (Yuto) | 82 |
-| Maruo | **ThunderFD** | 105 |
-| Profesor | **ThunderFD** | 16 |
-| Reserva Cap. 2 y 3 | **Mitsuki** | — |
+| Personaje | Voz | A grabar | Interiores | Coro | Llamada |
+|---|---|---|---|---|---|
+| Ichika | **Valchica** | 278 | 44 | 4 | — |
+| Nino | **Hikari** | 435 | 84 | 4 | — |
+| Miku | **Maruu** | 264 | 43 | 4 | — |
+| Yotsuba | **Dudevant** | 296 | 44 | 4 | — |
+| Itsuki | **Nyomi** | 335 | 54 | 4 | — |
+| Raiha | **Kikkun** | 131 | — | — | — |
+| Isanari | **uutavy** (Yuto) | 80 | — | — | — |
+| Maruo | **ThunderFD** | 104 | — | — | 8 |
+| Profesor | **ThunderFD** | 13 | — | — | — |
+| Reserva Cap. 2 y 3 | **Mitsuki** | — | — | — | — |
+
+Totales de los guiones del 14 de diciembre (texto congelado en `6c6d777`). Interiores, coro y llamada ya van
+dentro de «A grabar». Los guiones se regeneran con `tools/generar_guiones_fandub.py`.
 
 Cumple las reglas: una voz por personaje, ninguna actriz hace dos hermanas ni hermana + Raiha, y todas salen de
 las favoritas. Cómo se llegó a este reparto, en §4.
@@ -290,7 +293,7 @@ chica joven (547 Hz). Queda para personajes nuevos del Cap. 2 y 3.
 No se rehace nada del casting. Esto es lo que cada quien tiene que tener en cuenta desde el primer archivo de
 producción.
 
-**Para todos:** un archivo por línea con el nombre de la ficha (`ichika_01.wav`), WAV de 44,1 o 48 kHz, sin puerta
+**Para todos:** un archivo por línea con el nombre de la columna Archivo del guion (`ichika_0001.wav`, 4 cifras), WAV de 44,1 o 48 kHz, sin puerta
 de ruido, sin limitador ni efectos, picos por debajo de −1 dBFS y sin recortar. La normalización la hacemos aquí.
 En las líneas con el nombre del protagonista todos lo saltaron bien en el casting; seguir igual.
 
@@ -301,7 +304,7 @@ En las líneas con el nombre del protagonista todos lo saltaron bien en el casti
 | **Dudevant** (Yotsuba) | Exporta a **16 kHz** con limitador y suena apagada: grabar y exportar en WAV a 48 kHz, sin limitador. En los apagones de Yotsuba («Mis hermanas son mejores que yo…», «…¿Verdad?») caer de golpe: bajito y sin energía. «¡Veintidós!» es exclamación, no pregunta |
 | **Hikari** (Nino) | Quitar la **puerta de ruido** (le corta finales de palabra; hasta un 70 % del archivo en silencio digital) y mandar WAV. En las líneas dolidas («Siempre soy yo», «Y estoy cansada…»), que la voz se quiebre **sin subir el volumen ni gritar** |
 | **Valchica** (Ichika) | Quitar la puerta de ruido. «Bueno, al menos la mayoría de nosotras no» es afirmación, no pregunta. En la máscara caída (las líneas cansadas), cortar las frases y bajar la voz, como pide la ficha |
-| **Maruu** (Miku) | Voz baja pero con cuerpo, sin llegar al susurro: en 227 líneas un susurro se pierde bajo la música. Leer los tiempos verbales como en el guion («no se **podía**», «no **existían**», «**Perdón**»). WAV en lugar de AAC |
+| **Maruu** (Miku) | Voz baja pero con cuerpo, sin llegar al susurro: en 264 líneas un susurro se pierde bajo la música. Leer los tiempos verbales como en el guion («no se **podía**», «no **existían**», «**Perdón**»). WAV en lugar de AAC |
 | **Kikkun** (Raiha) | Ruido de fondo de −60 a −70 dBFS: buscar la fuente (ventilador, PC) y bajar un poco la ganancia, que en otras tomas llegó a recortar |
 | **uutavy** (Isanari) | Limpio. WAV en lugar de MP3 |
 
