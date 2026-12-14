@@ -46,3 +46,6 @@ desktop.ini
 # ── Casting de doblaje (fandub) ─────────────────────────────────────────────
 # Audios de terceros descargados del Drive: nunca al repo ni a game/.
 Quintillizas Proyecto/
+
+# Guiones de producción del fandub (se regeneran; no van al repo).
+dist_fandub/
