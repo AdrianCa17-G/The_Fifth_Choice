@@ -743,3 +743,10 @@ pone de repuesto la flor de su color con la inicial.
   sitio, deja de empalmar.
 - **Las demás van más pequeñas** (`mj_chibi_vista`, zoom 0.34 por defecto), como
   las corredoras del relevo de Yotsuba.
+- **Raiha (Cap. 2, A13):** un solo chibi, `raiha_neutral.png`, con el mismo formato
+  (512×512, pies en la fila ~496). Hoy no tiene ninguno. Sale pequeño (zoom 0.27) en su
+  tarjeta de señuelo de «El juego de las cinco»; mientras falte, la tarjeta enseña una «R».
+- **Iconos de objetos de «El juego de las cinco»** (Cap. 2, A13): `game/images/mj_y3/<clave>.png`,
+  512×512 con fondo transparente, el objeto solo y centrado: `guion`, `receta`, `entrada`,
+  `libreta`, `corazon` (en una muñeca, sin cara) y `llavero`. En difícil se ven en blanco y
+  negro: que se reconozcan por la forma.

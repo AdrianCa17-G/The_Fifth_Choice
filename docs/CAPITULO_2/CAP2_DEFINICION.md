@@ -561,6 +561,11 @@ Son color, no tramas (§7.5).
   | Yotsuba | El juego de las cinco (reconocer a cada hermana por un detalle) | Observación | Relevo de las cinco |
   | Itsuki | La ruta de los puestos (recordar la cita para armar el menú) | Memoria | Cadena de conversiones |
 
+- **Yotsuba, mecánica de partida (M03a, 15/12/2026):** `y3` en `10_mj_yotsuba_cap2.rpy`.
+  Fotos de cerca (detalles de la ropa de calle y objetos de las citas visitadas) y se
+  toca de quién es, sin reloj; la última es el corazón de la rueda. Difícil: blanco y
+  negro y Raiha de señuelo (el llavero lo lleva Yotsuba). Resultado en
+  `cumple_mj["yotsuba"]`. Se pule en M03b con el diseño de M01a.
 - El pastel de Miku llega a la mesa según la decisión de su beat; su minijuego, si
   se activa, es arreglarlo a tiempo.
 - El pastel de bodas del Cap. 3 sería de **construcción** (montar y decorar), un
@@ -784,6 +789,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Pistas nuevas: una por cita y otra para el cumpleaños | 6 |
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
+| Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco», A13) | 1 |
+| Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta, corazon, llavero; A13) | 6 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja «DECISIÓN», «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
 | Texturas de papel y cinta washi en los cinco colores | Set de UI |
@@ -863,6 +870,10 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
     de Ren'Py («Couldn't find file»). `cita_nino.ogg` y `cita_itsuki.ogg` tampoco (AU01): sin
     música. Basta con soltar los archivos en las rutas ya definidas.
   - Prueba: `jump cap2_citas_prueba` (GUIA_UI §4).
+- **M03a (15/12/2026):** los minijuegos del cumpleaños se registran con
+  `mj_registrar(..., cap=2)`: `mj_ejecutar` mira `rama_cap(h, 2)`, guarda en `cumple_mj[h]`
+  y usa `persistent.mj_ganado_<juego>` (MARCO_COMUN §10). Sin eso pisaban `e6_mj` del Cap. 1.
+  Extras todavía tiene un minijuego por hermana (`E6_MJ_JUEGO`): los del Cap. 2 entran en M03b/C07.
 
 ---
 

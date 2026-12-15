@@ -16,11 +16,12 @@
 ##  Prueba:  jump mj_probar_yotsuba_cap2  (consola Shift+O)
 ##
 ##  [NUEVO] arte provisional:
-##    · chibis de Yotsuba con la ropa de calle: hoy los del Cap. 1 (images/chibis/).
-##    · objetos: images/mj_y3/<clave>.png (512×512, fondo transparente):
+##    · chibis de Yotsuba con la ropa de calle (A11): hoy los del Cap. 1 (images/chibis/).
+##    · objetos (A13): images/mj_y3/<clave>.png (512×512, fondo transparente):
 ##      guion, receta, entrada, libreta, corazon, llavero. Mientras falten,
 ##      la foto enseña el objeto escrito.
-##    · chibi de Raiha para su tarjeta: hoy una «R».
+##    · chibi de Raiha (A13): images/chibis/raiha_neutral.png. Hoy no tiene
+##      ninguno; mientras falte, su tarjeta enseña una «R».
 ##    · fondo del cumpleaños (departamento decorado): hoy bg_departamento.
 ################################################################################
 
@@ -490,8 +491,14 @@ screen mj_y3(hermana, params, inicio, intento, fallos, nivel, titulo):
                                     xanchor 0.5
                                     ypos (POLAROID_BORDE + hueco_t + 6)
                                     yanchor 1.0
+                            elif renpy.loadable(MJ_CHIBI_RUTA + "raiha_neutral.png"):
+                                add Transform(MJ_CHIBI_RUTA + "raiha_neutral.png", zoom=Y3_CHIBI_ZOOM):
+                                    xpos (Y3_TARJETA_W // 2)
+                                    xanchor 0.5
+                                    ypos (POLAROID_BORDE + hueco_t + 6)
+                                    yanchor 1.0
                             else:
-                                ## [NUEVO] chibi de Raiha.
+                                ## [NUEVO] chibi de Raiha (A13): mientras falte, una «R».
                                 text "R":
                                     style "mj_cifra_grande"
                                     size 90
