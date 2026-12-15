@@ -75,6 +75,13 @@ define MJ_PARAMS = {
                     "testigos": 9, "cura": 6, "senuelo": 0.0, "ocultar": 1.0, "zona": True,
                     "salida_falsa": "ignora", "puntos_control": [7]},
     },
+    ## Cap. 2 · El juego de las cinco (10_mj_yotsuba_cap2.rpy). escala = lado del
+    ## recorte respecto al del detalle; color False = blanco y negro.
+    "y3": {
+        "dificil":  {"rondas": 10, "oportunidades": 3, "escala": 0.8, "color": False, "senuelo": True,  "puntos_control": [5]},
+        "media":    {"rondas": 8,  "oportunidades": 4, "escala": 1.1, "color": True,  "senuelo": False, "puntos_control": [4]},
+        "asistida": {"rondas": 5,  "oportunidades": 6, "escala": 1.6, "color": True,  "senuelo": False, "puntos_control": [3]},
+    },
     "i1": {
         "dificil":  {"lineas": 12, "mascara_ini": 25, "energia_ini": 90,  "mascara_actuada": 32, "mascara_sincera": 20, "energia_actuada": 6,  "energia_sincera": 26, "peso_mascara": 1.0, "mantener": 0.70, "tiempo_linea": 2.6, "puntos_control": [6]},
         "media":    {"lineas": 10, "mascara_ini": 25, "energia_ini": 90,  "mascara_actuada": 16, "mascara_sincera": 22, "energia_actuada": 9,  "energia_sincera": 22, "peso_mascara": 0.7, "mantener": 0.50, "tiempo_linea": 3.4, "puntos_control": [4, 8]},
@@ -257,11 +264,19 @@ init python:
 ##  PARTE C · MARCO DE MINIJUEGOS (funciones y clases)
 ################################################################################
 
-    def mj_registrar(clave, pantalla, titulo, persistente=True):
+    def mj_registrar(clave, pantalla, titulo, persistente=True, cap=1):
         """Enchufa un minijuego. Su screen recibe: hermana, params, inicio, intento,
         fallos, nivel, titulo; y debe devolver {"resultado": "ganado"|"perdido"|"saltado",
-        "progreso": n, "datos": {...}}. Debe declarar modal True y zorder 95."""
-        MJ_REGISTRO[clave] = {"pantalla": pantalla, "titulo": titulo, "persistente": persistente}
+        "progreso": n, "datos": {...}}. Debe declarar modal True y zorder 95.
+        cap=2 (cumpleaños): rama del Cap. 2, resultado en cumple_mj y bandera de
+        repetición propia del juego (no pisa el minijuego del Cap. 1 de la hermana)."""
+        MJ_REGISTRO[clave] = {"pantalla": pantalla, "titulo": titulo, "persistente": persistente, "cap": cap}
+
+    def mj_bandera_ganado(juego, hermana):
+        """Nombre del persistent de «ya superaste este minijuego»."""
+        if MJ_REGISTRO[juego].get("cap", 1) == 2:
+            return "mj_ganado_" + juego
+        return "e6_mj_ganado_" + hermana
 
     def mj_nivel():
         """Nivel base: «media» si MC fue cálido con Nino en su beat; si no, «dificil».
@@ -348,7 +363,11 @@ init python:
         e6_verificar(reg is not None, "Minijuego '" + str(juego) + "' no está en MJ_REGISTRO (registrados: " + ", ".join(sorted(MJ_REGISTRO.keys())) + ").")
         e6_verificar(juego in MJ_PARAMS, "Faltan parámetros de '" + juego + "' en MJ_PARAMS.")
         e6_verificar(hermana in E6_ORDEN_CANON, "Hermana desconocida: " + str(hermana))
-        est = store.e6_estado.get(hermana)
+        cap = reg.get("cap", 1)
+        if cap == 2:
+            est = rama_cap(hermana, 2)
+        else:
+            est = store.e6_estado.get(hermana)
         if est is not None:
             e6_verificar(est == "calida", "I3: minijuego solo en cálida; " + hermana + " está en '" + est + "'.")
 
@@ -358,7 +377,7 @@ init python:
         if modo == "normal" and renpy.variant("touch"):
             modo = MJ_MODO_TACTIL
         ## En Extras se viene a jugar: ni se salta solo ni pregunta si repetir.
-        repeticion = bool(getattr(persistent, "e6_mj_ganado_" + hermana, False))
+        repeticion = bool(getattr(persistent, mj_bandera_ganado(juego, hermana), False))
         if store.mj_extra:
             repeticion = False
             if modo == "saltar":
@@ -370,6 +389,7 @@ init python:
             "pantalla": reg["pantalla"],
             "titulo": reg["titulo"],
             "persistente": reg["persistente"],
+            "cap": cap,
             "boost": (store.nino_rama_beat == "calida"),
             "modo": modo,
             "repeticion": repeticion,
@@ -453,11 +473,15 @@ init python:
         return renpy.display_menu([(_("Jugarlo otra vez"), "jugar"), (_("Saltarlo"), "saltar")])
 
     def mj_cerrar(resultado):
-        """Restaura la interfaz, anota e6_mj[hermana] (sin puntos: P-09) y cierra el rollback."""
+        """Restaura la interfaz, anota e6_mj[hermana] (cumple_mj si es del Cap. 2;
+        sin puntos: P-09) y cierra el rollback."""
         e = store.mj_estado
         mj_bloquear(False)
         h = e["hermana"]
-        store.e6_mj[h] = {
+        destino = store.e6_mj
+        if e.get("cap", 1) == 2:
+            destino = store.cumple_mj
+        destino[h] = {
             "juego": e["juego"],
             "resultado": resultado,
             "intentos": e["intentos"],
@@ -467,7 +491,7 @@ init python:
             "datos": dict(e["datos"]),
         }
         if resultado == "ganado" and e["persistente"] and not store.mj_extra:
-            setattr(persistent, "e6_mj_ganado_" + h, True)
+            setattr(persistent, mj_bandera_ganado(e["juego"], h), True)
         renpy.block_rollback()
 
     class MJReloj(object):

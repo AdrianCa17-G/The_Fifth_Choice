@@ -221,6 +221,7 @@ Para añadir piezas al álbum: **polaroid** (U03) `Frame("ui/album/polaroid.png"
 - Pasar `chibi=` siempre (al menos `"neutral"`): la polaroid está pensada con la chibi delante y la entrada empalma con ella. El minijuego de prueba (`mj_prueba`) no la pasa: tras la entrada la chibi desaparece (también en el Cap. 1).
 - Si pintan texto propio a la izquierda de x 440, ir en tinta (`mj_etiqueta_papel`, `mj_cifra_papel`), no en blanco: debajo hay papel. Si una fila del HUD lleva color propio (`mj_hud_fila(..., color_etiqueta)`), que se lea sobre papel.
 - Panel de inicio y botones: cada minijuego dibuja el suyo en el área (sobre el velo). Los botones son `cinta_boton` (paralelogramo del Cap. 1) hasta que se decida su versión álbum.
+- Registrarse con `mj_registrar(clave, pantalla, titulo, True, cap=2)` (M03a, 15/12/2026). Con `cap=2`, `mj_ejecutar` comprueba la rama del Cap. 2 (`rama_cap(h, 2)`), guarda el resultado en `cumple_mj[h]` y usa `persistent.mj_ganado_<clave>` para «Ya superaste este minijuego». Sin eso, pisaría el `e6_mj` del Cap. 1 y el I3 miraría la rama del Cap. 1. Primer caso: `y3` (`10_mj_yotsuba_cap2.rpy`).
 
 Mientras no se adapten, los cinco minijuegos funcionan, pero lo que dibujan a la izquierda de x 440 queda encima o debajo de la columna, y su chibi sigue en la posición antigua.
 
