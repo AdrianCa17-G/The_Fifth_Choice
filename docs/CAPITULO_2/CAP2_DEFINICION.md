@@ -138,11 +138,20 @@ Reglas comunes:
 - **El beat es la hermana con las demás; la cita es la hermana a solas con él.**
 
 ### Beat 1 · Yotsuba · «La cuenta atrás»
-- Yotsuba propone organizar el cumpleaños y empieza a contar los días que faltan.
-  Desde aquí, el reloj del capítulo tiene su voz.
-- Hace la lista de regalos de sus cuatro hermanas, pero ella no aparece en la lista.
-- **Decisión:** qué hace él al notarlo (señalarlo, ayudarla con la lista sin decir
-  nada o dejarlo pasar). El eco llega en el cumpleaños.
+- Escrito (G07, 15/12/2026): ver 03_cap2_beat_Yotsuba.rpy. Sala del departamento,
+  último día de vacaciones; Yotsuba escribe «30» en el calendario y hace la lista
+  de regalos de las cuatro.
+- Grieta: «Yo no voy en la lista. Yo voy en el calendario.» El primer cumpleaños
+  sin su madre (el año de la mudanza) se les pasó a las cinco; ella lo salvó a
+  última hora con cinco pudines y las demás creen que lo planeó. Desde entonces
+  cuenta desde 30. De la madre, solo ese recuerdo, sin objetos.
+- **Decisión** (`yotsuba_beat_cap2` = calida/tibia/fria, sin puntos): cálida, «este año
+  la cuenta la llevo yo» y un quinto renglón con su nombre que llenan sus
+  hermanas; tibia, la cuenta entre los dos; fría, ayudarla con el plan.
+- Cálida: Ichika sabe lo de los pudines (esa noche le dejó la puerta sin llave) y
+  Nino escribe «Esto es cosa nuestra» junto al renglón. Se cobra en el cumpleaños.
+- Sin eco de la fría de otra hermana en este beat.
+- CG: `cg_yotsuba_calendario` y `cg_yotsuba_lista` (individuales).
 - Ecos: 13 (§6). Celos de Yotsuba en la interc. 2 (§7).
 
 ### Beat 2 · Ichika · «El horario de las cinco»
