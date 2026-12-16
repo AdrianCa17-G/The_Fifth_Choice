@@ -2,9 +2,10 @@
 # -*- coding: utf-8 -*-
 """
 generar_ui.py — Genera los PNG de la interfaz en game/ui/.
-Uso (desde la carpeta herramientas/):  python generar_ui.py [cap1|album]
+Uso (desde la carpeta herramientas/):  python generar_ui.py [cap1|album|mapa]
   cap1   el estilo duro del Cap. 1, en game/ui/
-  album  el «Álbum de primavera» del Cap. 2, en game/ui/album/
+  album  el «Álbum de primavera» del Cap. 2, en game/ui/album/ (incluye mapa)
+  mapa   solo las piezas del mapa del hub del Cap. 2 (U04a), en game/ui/album/
   (sin argumento, los dos)
 Requiere: pip install pillow
 """
@@ -1203,6 +1204,267 @@ def album_mj_cinta():
     return img
 
 
+# Mapa del hub del Cap. 2 «Flor de rutas» (U04a, hub_corcho.rpy): un corcho con el
+# plano de la ciudad, la casa en el centro y cinco rutas hacia las polaroids.
+# MAPA_POL, MAPA_BORDE, MAPA_VENTANA y MAPA_RUTA tienen que coincidir con hub_corcho.rpy.
+MAPA_POL = (360, 600)             # polaroid del mapa: marco + foto vertical + pie
+MAPA_BORDE = 18                   # marco arriba y a los lados; pie = 600 - 18 - 480 = 102
+MAPA_VENTANA = (324, 480)         # la foto (27:40), de la cabeza a los muslos
+MAPA_HUECO = (115, 192)           # = la polaroid del mapa a 0,32
+MAPA_RUTA = (900, 14)             # tira de la ruta: Ren'Py la recorta al largo y la gira
+MAPA_PLANO = (1680, 980)          # el plano, centrado en la pantalla
+CORCHO_COLOR = (188, 142, 96)
+TINTA = (62, 46, 36)              # = MJ_TINTA_PAPEL (#3E2E24)
+
+
+def mapa_corcho():
+    """Tesela de corcho: base cálida con gránulos claros y oscuros."""
+    lado = 256
+    azar = random.Random(31)
+    img = Image.new("RGB", (lado, lado), CORCHO_COLOR)
+    d = ImageDraw.Draw(img)
+    for k in range(1400):
+        x = azar.uniform(0, lado)
+        y = azar.uniform(0, lado)
+        r = azar.uniform(0.6, 2.6)
+        t = azar.uniform(0.08, 0.30)
+        color = mezclar(CORCHO_COLOR, (236, 204, 156), t)
+        if k % 2 == 0:
+            color = mezclar(CORCHO_COLOR, (96, 60, 34), t)
+        for dx in (-lado, 0, lado):
+            for dy in (-lado, 0, lado):
+                d.ellipse((x + dx - r, y + dy - r, x + dx + r, y + dy + r), fill=color)
+    return teselar(img, lado)
+
+
+def trazo(d, puntos, color, ancho, azar, temblor=1.5):
+    """Línea a mano: cada punto se mueve un poco al azar."""
+    pts = []
+    for x, y in puntos:
+        pts.append((x + azar.uniform(-temblor, temblor), y + azar.uniform(-temblor, temblor)))
+    d.line(pts, fill=color, width=ancho, joint="curve")
+
+
+def mapa_plano():
+    """Plano de la ciudad en acuarela clara sobre papel crema, con sombra sobre el
+    corcho. Tenue a propósito: las polaroids son lo que se mira."""
+    w, h = MAPA_PLANO
+    m = 28                         # margen para la sombra
+    s = 2                          # supersampling ligero: es un PNG grande
+    azar = random.Random(47)
+    W, H = (w + 2 * m) * s, (h + 2 * m) * s
+
+    papel = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    hoja = Image.new("L", (W, H), 0)
+    ImageDraw.Draw(hoja).rounded_rectangle((m * s, m * s, (m + w) * s, (m + h) * s), radius=6 * s, fill=255)
+
+    sombra = hoja.filter(ImageFilter.GaussianBlur(14 * s)).point(lambda v: int(v * 0.45))
+    papel = Image.composite(Image.new("RGBA", (W, H), (40, 24, 12, 255)), papel, sombra)
+    sombra_img = Image.new("RGBA", (W, H), (40, 24, 12, 0))
+    sombra_img.putalpha(ImageChops.offset(sombra, 0, 8 * s))
+
+    base = Image.new("RGBA", (W, H), PAPEL_COLOR + (255,))
+    dibujo = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(dibujo)
+
+    def P(x, y):
+        return ((m + x) * s, (m + y) * s)
+
+    # manchas de acuarela: parque abajo a la izquierda, plaza arriba a la derecha
+    for cx, cy, rx, ry, color in ((330, 760, 260, 170, (178, 214, 160)),
+                                  (1380, 240, 170, 120, (200, 222, 176)),
+                                  (840, 120, 140, 80, (226, 206, 178)),
+                                  (1320, 800, 190, 120, (214, 200, 190))):
+        for k in range(6):
+            dx = azar.uniform(-30, 30)
+            dy = azar.uniform(-20, 20)
+            x0, y0 = P(cx - rx + dx, cy - ry + dy)
+            x1, y1 = P(cx + rx + dx, cy + ry + dy)
+            d.ellipse((x0, y0, x1, y1), fill=color + (40,))
+
+    # el río: una curva ancha de lado a lado
+    rio = []
+    for k in range(41):
+        t = k / 40.0
+        rio.append(P(-20 + t * (w + 40), 560 + 120 * math.sin(t * 3.2 + 0.6)))
+    d.line(rio, fill=(170, 206, 222, 150), width=58 * s, joint="curve")
+    d.line(rio, fill=(150, 192, 214, 120), width=30 * s, joint="curve")
+
+    # calles: dos avenidas, una cuadrícula torcida y callejas
+    calle = (214, 196, 172, 255)
+    for k in range(9):
+        x = 120 + k * 180 + azar.uniform(-30, 30)
+        trazo(d, [P(x, 0), P(x + azar.uniform(-60, 60), h / 2.0), P(x + azar.uniform(-60, 60), h)], calle, 5 * s, azar, 6 * s)
+    for k in range(6):
+        y = 90 + k * 165 + azar.uniform(-25, 25)
+        trazo(d, [P(0, y), P(w / 2.0, y + azar.uniform(-50, 50)), P(w, y + azar.uniform(-40, 40))], calle, 5 * s, azar, 6 * s)
+    avenida = (204, 184, 158, 255)
+    trazo(d, [P(0, 300), P(600, 420), P(1100, 380), P(w, 470)], avenida, 13 * s, azar, 3 * s)
+    trazo(d, [P(620, 0), P(700, 400), P(760, 700), P(820, h)], avenida, 13 * s, azar, 3 * s)
+    # puentes sobre el río
+    for x in (700, 1180):
+        x0, y0 = P(x - 10, 520)
+        x1, y1 = P(x + 10, 720)
+        d.rectangle((x0, y0, x1, y1), fill=(222, 206, 182, 255))
+
+    # manzanas: bloques pequeños de tinta muy tenue
+    for k in range(70):
+        x = azar.uniform(40, w - 80)
+        y = azar.uniform(40, h - 60)
+        bw = azar.uniform(18, 46)
+        bh = azar.uniform(14, 34)
+        x0, y0 = P(x, y)
+        x1, y1 = P(x + bw, y + bh)
+        d.rectangle((x0, y0, x1, y1), outline=TINTA + (44,), width=2 * s)
+
+    dibujo = dibujo.filter(ImageFilter.GaussianBlur(1.2 * s))
+    base = Image.alpha_composite(base, dibujo)
+    base.putalpha(hoja)
+
+    img = Image.alpha_composite(sombra_img, base)
+    return img.resize((w + 2 * m, h + 2 * m), Image.LANCZOS)
+
+
+def mapa_casa():
+    """El departamento en el centro del plano: una casita a mano, en tinta."""
+    ancho, alto = 110, 100
+    azar = random.Random(53)
+    img = Image.new("RGBA", (ancho * SS, alto * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    papel = POLAROID_BLANCO + (235,)
+    d.ellipse((6 * SS, 8 * SS, 104 * SS, 98 * SS), fill=papel)
+    tinta = TINTA + (255,)
+    g = 4 * SS
+    trazo(d, [(30 * SS, 52 * SS), (55 * SS, 28 * SS), (80 * SS, 52 * SS)], tinta, g, azar, SS)
+    trazo(d, [(36 * SS, 48 * SS), (36 * SS, 80 * SS), (74 * SS, 80 * SS), (74 * SS, 48 * SS)], tinta, g, azar, SS)
+    trazo(d, [(50 * SS, 80 * SS), (50 * SS, 64 * SS), (60 * SS, 64 * SS), (60 * SS, 80 * SS)], tinta, 3 * SS, azar, SS)
+    return img.resize((ancho, alto), Image.LANCZOS)
+
+
+def mapa_ruta(punteada):
+    """Tira horizontal blanca (se tiñe): la ruta punteada de un plan libre o la
+    ruta en tinta (con el grosor temblando un poco) de la que tiene el foco."""
+    ancho, alto = MAPA_RUTA
+    img = Image.new("RGBA", (ancho * SS, alto * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    cy = alto * SS / 2.0
+    blanco = (255, 255, 255, 255)
+    if punteada:
+        x = 4
+        while x < ancho:
+            d.rounded_rectangle((x * SS, cy - 2.5 * SS, min(ancho, x + 16) * SS, cy + 2.5 * SS), radius=2 * SS, fill=blanco)
+            x = x + 28
+    else:
+        azar = random.Random(61)
+        x = 0
+        while x < ancho:
+            g = azar.uniform(2.6, 3.6)
+            d.ellipse((x * SS - g * SS, cy - g * SS, x * SS + g * SS, cy + g * SS), fill=blanco)
+            x = x + 1
+    return img.resize((ancho, alto), Image.LANCZOS)
+
+
+def mapa_chincheta():
+    """Chincheta vista desde arriba: cabeza con volumen en grises (se tiñe del
+    color de la hermana) y su sombra en el corcho."""
+    lado = 44
+    img = Image.new("RGBA", (lado * SS, lado * SS), (0, 0, 0, 0))
+    sombra = Image.new("L", (lado * SS, lado * SS), 0)
+    ImageDraw.Draw(sombra).ellipse((14 * SS, 16 * SS, 40 * SS, 42 * SS), fill=120)
+    sombra = sombra.filter(ImageFilter.GaussianBlur(3 * SS))
+    img.paste((20, 12, 6, 255), (0, 0), sombra)
+    d = ImageDraw.Draw(img)
+    for k in range(14, 0, -1):
+        v = int(150 + 105 * (1 - k / 14.0))
+        off = (14 - k) * 0.35
+        d.ellipse(((22 - k + off - 2) * SS, (20 - k + off - 2) * SS, (22 + k + off - 2) * SS, (20 + k + off - 2) * SS), fill=(v, v, v, 255))
+    d.ellipse((13 * SS, 11 * SS, 19 * SS, 17 * SS), fill=(255, 255, 255, 230))
+    return img.resize((lado, lado), Image.LANCZOS)
+
+
+def mapa_polaroid():
+    """Polaroid del mapa, a su medida (MAPA_POL): blanco roto, ventana cuadrada
+    transparente con el canto de la emulsión y pie ancho para el plan."""
+    ancho, alto = MAPA_POL
+    b = MAPA_BORDE
+    vw, vh = MAPA_VENTANA
+    img = Image.new("RGBA", (ancho * SS, alto * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((0, 0, ancho * SS - 1, alto * SS - 1), radius=4 * SS, fill=POLAROID_BLANCO + (255,))
+    ventana = (b * SS, b * SS, (b + vw) * SS - 1, (b + vh) * SS - 1)
+    d.rectangle(ventana, fill=(0, 0, 0, 0))
+    d.rectangle(ventana, outline=mezclar(POLAROID_BLANCO, (120, 104, 90), 0.35) + (255,), width=SS)
+    return img.resize((ancho, alto), Image.LANCZOS)
+
+
+def mapa_sombra():
+    """Sombra suave de la polaroid sobre el corcho (40 px de margen)."""
+    ancho, alto = MAPA_POL[0] + 80, MAPA_POL[1] + 80
+    alfa = Image.new("L", (ancho, alto), 0)
+    ImageDraw.Draw(alfa).rectangle((40, 40, ancho - 40, alto - 40), fill=150)
+    alfa = alfa.filter(ImageFilter.GaussianBlur(12))
+    img = Image.new("RGBA", (ancho, alto), (30, 18, 8, 255))
+    img.putalpha(alfa)
+    return img
+
+
+def mapa_hueco():
+    """Hueco de una tarde: marco punteado blanco (se tiñe de tinta), del tamaño de
+    la polaroid del mapa a 0,32 (MAPA_HUECO)."""
+    ancho, alto = MAPA_HUECO
+    img = Image.new("RGBA", (ancho * SS, alto * SS), (0, 0, 0, 0))
+    d = ImageDraw.Draw(img)
+    d.rounded_rectangle((2 * SS, 2 * SS, (ancho - 2) * SS, (alto - 2) * SS), radius=6 * SS, fill=(255, 255, 255, 40))
+    lados = [((6, 3), (ancho - 6, 3)), ((ancho - 3, 6), (ancho - 3, alto - 6)),
+             ((ancho - 6, alto - 3), (6, alto - 3)), ((3, alto - 6), (3, 6))]
+    for (x0, y0), (x1, y1) in lados:
+        largo = math.hypot(x1 - x0, y1 - y0)
+        t = 0.0
+        while t < largo:
+            t1 = min(largo, t + 9)
+            a = (x0 + (x1 - x0) * t / largo, y0 + (y1 - y0) * t / largo)
+            b = (x0 + (x1 - x0) * t1 / largo, y0 + (y1 - y0) * t1 / largo)
+            d.line((a[0] * SS, a[1] * SS, b[0] * SS, b[1] * SS), fill=(255, 255, 255, 255), width=3 * SS)
+            t = t + 15
+    return img.resize((ancho, alto), Image.LANCZOS)
+
+
+def mapa_sello():
+    """Sello de tinta de una tarde ya jugada: doble aro con la tinta irregular
+    (blanco, se tiñe según la rama). El texto «TARDE n» lo pone Ren'Py."""
+    lado = 132
+    azar = random.Random(71)
+    forma = Image.new("L", (lado * SS, lado * SS), 0)
+    d = ImageDraw.Draw(forma)
+    c = lado * SS / 2.0
+    for r, g in ((60, 6), (50, 2)):
+        d.ellipse((c - r * SS, c - r * SS, c + r * SS, c + r * SS), outline=255, width=g * SS)
+    forma = forma.resize((lado, lado), Image.LANCZOS)
+    valores = []
+    for i in range(lado * lado):
+        valores.append(azar.randint(150, 255))
+    grano = Image.new("L", (lado, lado))
+    grano.putdata(valores)
+    grano = grano.filter(ImageFilter.GaussianBlur(0.8))
+    img = Image.new("RGBA", (lado, lado), (255, 255, 255, 255))
+    img.putalpha(ImageChops.multiply(forma, grano))
+    return img
+
+
+def estilo_mapa():
+    """Solo las piezas del mapa del hub del Cap. 2 (U04a), en game/ui/album/."""
+    guardar(mapa_corcho(), "album/mapa_corcho.png")
+    guardar(mapa_plano(), "album/mapa_plano.png")
+    guardar(mapa_casa(), "album/mapa_casa.png")
+    guardar(mapa_ruta(True), "album/mapa_ruta.png")
+    guardar(mapa_ruta(False), "album/mapa_ruta_tinta.png")
+    guardar(mapa_chincheta(), "album/mapa_chincheta.png")
+    guardar(mapa_polaroid(), "album/mapa_polaroid.png")
+    guardar(mapa_sombra(), "album/mapa_sombra.png")
+    guardar(mapa_hueco(), "album/mapa_hueco.png")
+    guardar(mapa_sello(), "album/mapa_sello.png")
+
+
 def estilo_album():
     """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
     (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
@@ -1222,9 +1484,10 @@ def estilo_album():
     for k in range(5):
         nombre, motivo, semilla = HERMANAS[k]
         guardar(album_mj_polaroid(motivo, COLORES_HERMANAS[k], semilla), "album/mj_polaroid_" + nombre + ".png")
+    estilo_mapa()
 
 
-ESTILOS = {"cap1": estilo_cap1, "album": estilo_album}
+ESTILOS = {"cap1": estilo_cap1, "album": estilo_album, "mapa": estilo_mapa}
 
 
 if __name__ == "__main__":
@@ -1233,5 +1496,5 @@ if __name__ == "__main__":
         pedidos = ["cap1", "album"]
     for pedido in pedidos:
         if pedido not in ESTILOS:
-            sys.exit("Estilo desconocido: " + pedido + " (cap1 o album)")
+            sys.exit("Estilo desconocido: " + pedido + " (cap1, album o mapa)")
         ESTILOS[pedido]()

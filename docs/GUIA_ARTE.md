@@ -730,6 +730,13 @@ Si un lazo o el ahoge sobresale, se pasa coronilla en HUB_DESTINOS (Yotsuba 124,
 son las filas del primer y el último píxel con alfa ≥ 20, medidas de antemano para no abrir el PNG en el juego.
 Si se borra el par, el juego lo vuelve a medir solo.
 
+**Cap. 2 (U04a, mapa «Flor de rutas»):** otras cinco imágenes exclusivas, en
+`game/images/hubs/cap2/<hermana>_hub.png`: pose y expresión propias del mapa (ni las del Cap. 1 ni
+las de los sprites), con la ropa de calle del Cap. 2. PNG **transparente de 810×1200** (27:40), de la
+cabeza a los muslos, centrada, con la coronilla a unos 60 px del borde de arriba. Sin fondo: el juego
+la pone delante del fondo de su cita, dentro de la foto de su polaroid (324×480 en pantalla).
+Mientras no existan, el mapa usa su sprite `c2_` recortado.
+
 ## 12. Chibis
 
 Exclusivos de los minijuegos del Evento 6: `game/images/chibis/<hermana>_<expresion>.png`,

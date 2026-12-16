@@ -114,7 +114,7 @@ APERTURA → interc. 1 → HUB 1 → cita → interc. 2 → BEAT Yotsuba
 
 | Pieza | Qué es |
 |---|---|
-| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04 |
+| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04. **U04a (16/12):** el corcho «Flor de rutas» (`hub_corcho.rpy`) sustituye al mapa provisional; «Cita completada» queda para U04b |
 | **Cita** | La escena con la hermana elegida. Lo único que da puntos |
 | **Interconexión** | El tejido entre bloques: pasa el tiempo, la hermana visitada reacciona, las no visitadas se quejan, hay celos (§7) y se prepara lo siguiente |
 
@@ -234,9 +234,13 @@ Reglas comunes:
   estado del Cap. 1.
   - En el mapa aparecen los cinco planes; aceptar uno es decirles que no a las otras
     cuatro.
-  - **Pendiente:** el texto de cada plan en el mapa (una línea por hermana) aún no está
-    escrito. El mapa provisional (C03a) solo muestra los nombres; hay que escribirlo
-    antes de U04.
+  - **Texto de cada plan en el mapa (U04a, 16/12/2026)**, el mismo en los tres hubs, en
+    el pie de su polaroid:
+    - Ichika: «Esta tarde tengo un papel libre. Es tuyo.» · Salón de actos
+    - Nino: «Hoy cocino yo. Tú cargas las bolsas.» · Calle comercial
+    - Miku: «Me sobra una entrada.» · Museo de historia
+    - Yotsuba: «¡Tengo dos entradas! ¿Vienes?» · Parque de diversiones
+    - Itsuki: «Cuatro bocados. Te los debo.» · Calle de puestos
   - Nadie lo llama «cita» en voz alta, salvo Isanari o Raiha en broma.
 - **Las no visitadas en el Cap. 1:** la cita abre cumpliendo la promesa del E6
   (`e6_promesas`) y sigue como cualquier otra. Si el jugador ya cumplió esa promesa
@@ -698,7 +702,7 @@ lo que no está escrito ahí queda para G12:
 | Logo del menú | Nuevo, solo en el menú del Cap. 2: misma composición y la flor de siempre, con los sprites de calle `c2_` y detalles del álbum (`generar_logo.py`). El del Cap. 1 se queda en su menú. U05 |
 | Tema del menú | Pista nueva para el menú del Cap. 2 (se elige en AU01; créditos en `16_creditos.rpy` y `CREDITOS.md`). Ojo: `config.main_menu_music` es fija y poner `Play` dentro de la pantalla reinicia la música al entrar y salir de los submenús (GUIA_RENPY §3) |
 | Tarjeta de capítulo | `cortinilla_cap2_inicio` en estilo álbum, cuando haya título del Cap. 2. U05 |
-| Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1 |
+| Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4); faltan las cinco fotos de PixAI (§11) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
 | Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel teñido de su color, washi en dos esquinas), como las polaroids: **hecha (U03)**. Las cajas de diálogo se quedan como en el Cap. 1 |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
@@ -862,6 +866,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco», A13) | 1 |
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta, corazon, llavero; A13) | 6 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
+| Fotos del mapa del hub (PixAI, transparentes, 810×1200, pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja «DECISIÓN», «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
 | Texturas de papel y cinta washi en los cinco colores | Set de UI |
 
@@ -959,9 +964,9 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **`00_definiciones.rpy`, §8 (comentario):** dice que «el jugador no ve ningún
   número». La barra ya muestra los puntos. Solo es documentación.
 - **Calendario:** comprobar la primavera del Cap. 2 contra el viaje escolar del Cap. 3.
-- **Mapa del hub (08/12, C03a):** falta escribir el texto de los cinco planes (§5,
-  «Cómo llegan») y la animación de «Cita completada» tras cada cita. Las dos cosas son
-  de U04; mientras tanto, el mapa provisional solo muestra los nombres.
+- **Mapa del hub (08/12, C03a):** el texto de los cinco planes y el corcho quedaron
+  hechos en U04a (16/12). Falta la animación de «Cita completada» (U04b) y las cinco
+  fotos de PixAI del mapa (§11).
 - **Probar las partidas de la v1.1** con el código del Cap. 2 (§6).
 - **Seguridad:** `android.keystore` y `bundle.keystore` están versionados en el repo
   público del Cap. 1. Guardar una copia segura fuera del repo, hacer privado el repo

@@ -1,8 +1,9 @@
 ################################################################################
 ##  03_cap2_hubs.rpy — Los tres hubs del Capítulo 2.
 ##
-##  MAPA PROVISIONAL (C03a): el de las bandas del Cap. 1 (mapa_hub con cap=2, sin
-##  la línea del lugar) hasta el corcho con polaroids de U04.
+##  MAPA (U04a): el corcho «Flor de rutas» (mapa_corcho, hub_corcho.rpy) con el
+##  estilo álbum; sin él (entrada por consola sin cap2_inicio), el de bandas del
+##  Cap. 1 (mapa_hub con cap=2). «Cita completada» llega en U04b.
 ##  Guion: docs/CAPITULO_2/CAP2_DEFINICION.md §3 y §5.
 ################################################################################
 
@@ -16,13 +17,21 @@ define CAP2_CITAS_LISTAS = ["yotsuba", "ichika", "miku", "nino", "itsuki"]
 ## Cada cita marca su <h>_visitada_cap2 y vuelve con return; el hub solo apunta el orden.
 label cap2_hub(n=1):
 
-    scene bg_negro
-    with pagina
+    ## La página gira hacia el corcho vacío y las polaroids se clavan encima.
+    if ui_estilo == "album":
+        scene mapa_corcho_fondo
+        with pagina
+    else:
+        scene bg_negro
+        with pagina
 
     play music hub fadein 1.5
 
     $ quick_menu = False
-    call screen mapa_hub(n, cap=2)
+    if ui_estilo == "album":
+        call screen mapa_corcho(n)
+    else:
+        call screen mapa_hub(n, cap=2)
     $ quick_menu = True
     $ destino = _return
 
