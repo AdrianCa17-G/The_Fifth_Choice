@@ -50,7 +50,8 @@ Cada hermana la responde según su rama del capítulo:
   que no pagó) y las cinco llegan por el chat del grupo. Estructura en §8.
 - **El reloj del capítulo** son los días que faltan para el 5 de mayo, la misma
   función que tenía «Quedan X» en el Cap. 1 (`tiempo_restante` ya existe). Lo cuenta
-  Yotsuba en voz alta desde su beat.
+  Yotsuba en voz alta desde su beat; si ese beat fue cálido o tibio, en el de Ichika
+  el número lo dice él (G08).
 - **Las clases del contrato siguen de fondo** («El contrato… habla de una
   graduación»), pero en pantalla solo sale lo que pasa fuera de ellas.
 - **La obra de primavera de Ichika** se está ensayando en el capítulo. El estreno
@@ -138,30 +139,82 @@ Reglas comunes:
 - **El beat es la hermana con las demás; la cita es la hermana a solas con él.**
 
 ### Beat 1 · Yotsuba · «La cuenta atrás»
-- Escrito (G07, 15/12/2026): ver 03_cap2_beat_Yotsuba.rpy. Sala del departamento,
-  último día de vacaciones; Yotsuba escribe «30» en el calendario y hace la lista
-  de regalos de las cuatro.
+- Escrito (G07: borrador corregido 15/12/2026, pulido 16/12/2026): ver
+  03_cap2_beat_Yotsuba.rpy. Sala del departamento, último día de vacaciones; faltan
+  30 días. Yotsuba escribe «30» en el calendario y hace la lista de regalos de las
+  cuatro. Se llega desde la interc. 2 y se sale a la interc. 3.
+- Marca al llegar (`yotsuba_marca_beat`: rama de su cita si ya pasó; si no, la del
+  Cap. 1): cálida, le mira primero la muñeca; tibia, se le arrima en la mesa durante
+  la clase; fría, «¡Gracias por la clase, tutor!». Sin marca si no la visitó nunca.
 - Grieta: «Yo no voy en la lista. Yo voy en el calendario.» El primer cumpleaños
   sin su madre (el año de la mudanza) se les pasó a las cinco; ella lo salvó a
   última hora con cinco pudines y las demás creen que lo planeó. Desde entonces
   cuenta desde 30. De la madre, solo ese recuerdo, sin objetos.
-- **Decisión** (`yotsuba_beat_cap2` = calida/tibia/fria, sin puntos): cálida, «este año
-  la cuenta la llevo yo» y un quinto renglón con su nombre que llenan sus
-  hermanas; tibia, la cuenta entre los dos; fría, ayudarla con el plan.
-- Cálida: Ichika sabe lo de los pudines (esa noche le dejó la puerta sin llave) y
-  Nino escribe «Esto es cosa nuestra» junto al renglón. Se cobra en el cumpleaños.
+- **Decisión** (`yotsuba_beat_cap2` = calida/tibia/fria, sin puntos; en pantalla: fría,
+  tibia, cálida):
+  - Cálida, «este año la cuenta la llevo yo»: le quita el rotulador y escribe un
+    quinto renglón con su nombre, vacío, para que lo llenen sus hermanas (sin
+    contarles lo de los pudines). Al día siguiente él escribe el 29.
+  - Tibia, la cuenta entre los dos: un día cada uno («29: él» en la muñeca de ella);
+    la lista sigue con cuatro renglones, en su bolsillo.
+  - Fría, ayudarla con el plan: hacen el presupuesto; las cuentas salen exactas porque
+    son cuatro. Al día siguiente el 29 ya está con su letra y ella sigue contando sola.
+- Cálida: Ichika, desde el sofá, sabe lo de los pudines (esa noche le dejó la puerta
+  sin llave); él le deja la lista. Al día siguiente, en el refrigerador, Nino escribe
+  «Esto es cosa nuestra» junto al renglón. Se cobra en el cumpleaños (§9).
 - Sin eco de la fría de otra hermana en este beat.
-- CG: `cg_yotsuba_calendario` y `cg_yotsuba_lista` (individuales).
-- Ecos: 13 (§6). Celos de Yotsuba en la interc. 2 (§7).
+- Cierra con `tiempo_restante = "29 días"`: desde aquí el reloj del capítulo tiene voz.
+- CG: `cg_yotsuba_calendario` (Llegada) y `cg_yotsuba_lista` (Grieta), individuales.
+- Ecos: cobra el 13 (§6; con `dedos`, ella lo pilla contando). Siembra la decisión
+  (cumpleaños), el llavero de Raiha (cálida: sigue sin saber qué quiere), la lista de
+  regalos (víspera y mesa del cumpleaños) y «la ropa la elijo yo» de Nino (Cap. 3).
+- Celos de Yotsuba en la interc. 2 (§7).
 
 ### Beat 2 · Ichika · «El horario de las cinco»
-- Hay que cuadrar la Golden Week: los ensayos, el club de Yotsuba, la cocina de Nino,
-  las clases y la fiesta.
-- Ichika lo resuelve de cabeza delante de todas. Es la primera vez que su talento
-  matemático se ve en público, y lo tapa con un chiste.
-- Reparte todos los huecos y no se deja ninguno para ella.
-- **Decisión:** qué hace él con el hueco que no se dejó.
-- Celos de Ichika en la interc. 4 (§7).
+- Escrito (G08: borrador corregido 16/12/2026; pulido pendiente, vie 18): ver
+  03_cap2_beat_Ichika.rpy. Restaurante familiar de la estación, el sábado antes de la
+  Golden Week; faltan 11 días. Las cinco y él; Ichika llega tarde del ensayo. Se llega
+  desde la interc. 4 y se sale a la interc. 5.
+- Abre con el número del día: si el beat de Yotsuba fue frío lo dice ella («¡Faltan
+  11!»); si no, lo dice él.
+- Hay que cuadrar la Golden Week: seis días, el club y el torneo de Yotsuba, la cocina
+  de Nino el 4, una mañana de cocina sola para Miku, dos tardes de compras para Itsuki,
+  una clase por tarde y nadie presente cuando compran su regalo. Él no lo cuadra en
+  tres servilletas.
+- Marca al llegar (`ichika_marca_beat`, misma regla que Yotsuba): dónde se sienta.
+  Cálida, a su lado sin preguntar; tibia, enfrente, y le roba una papa frita
+  («Impuesto de llegada»); fría, una silla en la punta, junto al pasillo, sin quitarse
+  el bolso; sin visita, el sitio libre de la ventana.
+- Ichika lo resuelve de corrido en el reverso del mantel, sin mirar el papel, delante
+  de todas. Lo tapa con un chiste: «Me lo aprendí como un guion. Memoria de actriz.»
+  Yotsuba corrige una fecha (el torneo es el 2) y ella lo recalcula en dos segundos:
+  un guion no se recalcula.
+- Grieta: él revisa el mantel como un examen. En la fila de Ichika todas las tardes
+  están llenas, y el 3 (festivo) pone «Ensayo (sola)». Sin ese cuadro todo cuadra
+  igual: era su única tarde libre y la llenó a propósito. «Si estás ocupada todas las
+  tardes, nadie se fija en ti.» No confiesa nada del pasado: la pilla una cuenta.
+- **Decisión** (`ichika_beat_cap2` = calida/tibia/fria, sin puntos; en pantalla: tibia,
+  cálida, fría):
+  - Cálida, tachar ese ensayo y dejarle la tarde libre: el hueco existe y se ve; si
+    preguntan, contesta él. En el cierre Nino ve el tachón, empiezan las preguntas y
+    él dice que esa tarde es de Ichika. Ella se ríe sin ensayarlo, se guarda el mantel
+    y le pide que no cuente que no fue memoria.
+  - Tibia, hacer él una de sus tareas (decorar el 4): «tutor decorador». No toca el 3;
+    antes del postre ella ya escribió «Ensayo» en el hueco del 4 que él le dejó.
+  - Fría, su horario funciona: lo pasa a limpio en cinco servilletas, con su «Ensayo
+    (sola)» copiado cinco veces. Ella se va antes del postre.
+- Cierra con `tiempo_restante = "11 días"`.
+- Fija datos que leen otras escenas: la tarde del 4, la cocina para Nino (línea ya
+  escrita en «La receta» si el beat pasó); la mañana del 3, la cocina para Miku sin
+  preguntarle (beat de Miku); «lo repartiste entero y no te dejaste nada» («La escena»,
+  Mov. 2, si el beat pasó).
+- CG: `cg_ichika_mantel` (Llegada, el cálculo) y `cg_ichika_cuadro` (Grieta, el dedo
+  sobre el cuadro), individuales. Fondo nuevo `bg_restaurante_familiar`.
+- Ecos: siembra la decisión, que se cobra en el cumpleaños (§9).
+- **Celos (interc. 4, §7):** se activan si la cita del hub 2 (`hub_visitadas_cap2[1]`)
+  fue cálida con otra hermana y `ichika_marca_beat` no es la fría. En el beat se
+  cobran en la Grieta: Ichika no se dejó ninguna clase y le dio la suya a esa hermana
+  («A [hermana] le va a servir más que a mí»). G15 tiene que usar la misma condición.
 
 ### Beat 3 · Miku · «El pastel»
 - Miku hace a escondidas el pastel de cumpleaños de las cinco. Le sale mal, como en
@@ -545,6 +598,18 @@ Son color, no tramas (§7.5).
 8. Barra con leyenda.
 9. Créditos, «Continuará» y `cap3_inicio`.
 
+**Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
+lo que no está escrito ahí queda para G12:
+
+| Siembra | Valores | Dónde se cobra |
+|---|---|---|
+| `yotsuba_beat_cap2` | calida / tibia / fria | Cumpleaños, sin detallar en el .rpy. Cálida: el quinto renglón de la lista, con el «Esto es cosa nuestra» de Nino |
+| La lista de regalos (beat de Yotsuba) | — | Víspera y la mesa del cumpleaños (los regalos) |
+| El llavero de Raiha (cálida de Yotsuba: sigue sin saber qué quiere) | — | Cumpleaños (siembra de la apertura, §6) |
+| `ichika_beat_cap2` | calida | Momento de Ichika: se duerme en el sofá a media fiesta y sus hermanas la tapan |
+| | tibia | Tiene libre lo que él le cubrió y lo llena con otra cosa |
+| | fria | Pasa la fiesta de pie, repartiendo, y sale en la foto con un plato |
+
 **Minijuegos: cinco, uno por hermana, con la misma fórmula que el E6.**
 - Cada hermana tiene su momento en la fiesta. **Su minijuego solo se activa si su
   cita del Cap. 2 fue cálida**, así que cada partida tiene como mucho tres.
@@ -762,6 +827,10 @@ CG de la cita de Itsuki (G06): `cg_itsuki_libreta` (Llegada), `cg_itsuki_puestos
 CG de la cita de Nino (G05): `cg_nino_bolsas` (Llegada), `cg_nino_regateo` (la cita),
 `cg_nino_mancha` (Grieta), `cg_nino_toldo` (Decisión) y `cg_nino_cuello` (cálida).
 
+CG de los beats: Yotsuba (G07) `cg_yotsuba_calendario` (Llegada) y `cg_yotsuba_lista` (Grieta);
+Ichika (G08) `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta). Todos en
+`images/cg/cap2_beats/` (A14a, A14b).
+
 Todos los CG respetan la regla del protagonista: nunca se le ve la cara (de espaldas,
 desenfocado o cortado).
 
@@ -775,6 +844,7 @@ desenfocado o cortado).
 | Museo de historia, sala del Sengoku | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`, por Transform) | Cita de Itsuki |
+| Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
 
@@ -821,7 +891,10 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | `<h>_rama_cap2`, `<h>_visitada_cap2` | Cómo terminó cada cita |
 | `hub_visitadas_cap2` | Orden de las citas, para los celos y los ecos |
 | `desaires_cap2`, `clima_cap2` (`invitado` / `amigo` / `tutor`) | Clima del capítulo |
-| `yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2` | Decisión de cada beat |
+| `yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2` | Decisión de cada beat (`calida` / `tibia` / `fria`, como `nino_rama_beat`). Las dos primeras tienen `default None` en `00_definiciones.rpy` |
+| `yotsuba_marca_beat`, `ichika_marca_beat` | Rama que marca la llegada del beat: la de la cita del Cap. 2 si ya pasó, si no la del Cap. 1; `None` sin visita. `default` en el archivo de cada beat |
+| `ichika_celos_beat` | Hermana de la cita cálida del hub 2 si saltan los celos de la interc. 4; `None` si no. `default` en `03_cap2_beat_Ichika.rpy` |
+| `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días» y el de Ichika en «11 días» |
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |

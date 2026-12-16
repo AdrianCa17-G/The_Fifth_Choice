@@ -469,8 +469,8 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A05 | Sprites de calle · Itsuki | F1 | A00 | S2 | ✅ | Dom 13 (13/12/2026): 25/25 sprites de calle del Cap. 2 cerrados; revisión en fila del set completo hecha. Cinco sprites c2 de 760×960 (`--extra-arriba 30`), `--ipd 74,0` en la `neutral`, fajín alineado en vertical (`normalizar_estirado.py`), halo con el pelado de A04 (FICHAS §2) |
 | M02 | Marco de minijuegos «Álbum» | F1 | U01 | S2 | ✅ | Hecho el sáb 12, elegido por `ui_estilo` sin tocar la API de `mj_marco`/`mj_ejecutar`: la columna es una página de papel con la polaroid de la hermana (chibi delante), dos washi y dos pegatinas; HUD en tinta, cinta de washi, velo cálido. Entrada con `with pagina` real (2,0 s, empalme píxel a píxel); salidas «ganado» (flash + washi que pega la foto + la página se vuelve) y «saltado». Sin audio nuevo (`pagina`, `visor`). PNG en `ui/album/` (`mj_columna`, `mj_polaroid_<h>`, `mj_destello`, `mj_cinta`). Cap. 1 idéntico píxel a píxel. **Sin comprobar:** Android real y partida guardada a mitad de la animación. Los botones (`cinta_boton`) siguen con el estilo del Cap. 1. MARCO_COMUN §8 ter |
 | C04 | Integrar citas de Nino e Itsuki | F3 | C03, G05, G06 | S2 | ✅ | Dom 13: Nino e Itsuki en los hubs (las cinco citas integradas) y `jump cap2_citas_prueba`. Provisional: CG y fondos (A09, A10) y pistas (AU01). Sin comprobar: cortinillas a la vista, Android/táctil y una partida de la build v1.1 publicada |
-| G07 | Beat de Yotsuba | F2 | G02–G06 | S3 | ✅ | |
-| G08 | Beat de Ichika | F2 | G07 | S3 | ⬜ | |
+| G07 | Beat de Yotsuba | F2 | G02–G06 | S3 | ✅ | Borrador corregido el mar 15, pulido el mié 16 (1.554 palabras sumando ramas, sin contar las opciones de menú), `03_cap2_beat_Yotsuba.rpy`. Sin integrar en los hubs (C05) |
+| G08 | Beat de Ichika | F2 | G07 | S3 | 🟨 | Borrador corregido el mié 16 (1.799 palabras sumando ramas, sin contar las opciones de menú), `03_cap2_beat_Ichika.rpy`. **Pendiente:** pulido el vie 18. Sin integrar en los hubs (C05). Fondo nuevo `bg_restaurante_familiar` [NUEVO], sin tarea de arte todavía |
 | M01a | Diseño de los minijuegos de Yotsuba, Nino e Itsuki | F3 | G02, G05, G06 | S3 | ⬜ | |
 | M03 | Minijuego de Yotsuba | F3 | M01a, M02 | S3 | 🟨 | **M03a hecho el mar 15** (adelantado a M01a): «El juego de las cinco» (`y3`, `10_mj_yotsuba_cap2.rpy`), observación sin reloj. Yotsuba enseña una foto de cerca (recorte de un sprite `c2_` o un objeto de una cita visitada) y se toca de quién es; un fallo quita una oportunidad, descarta la opción y abre la foto. La última siempre es el corazón de la rueda. Difícil: blanco y negro + Raiha de señuelo (el llavero lo lleva Yotsuba, préstamo de A5). Marco: `mj_registrar(..., cap=2)` comprueba `rama_cap(h, 2)`, escribe en `cumple_mj` y usa `persistent.mj_ganado_<juego>` (sin eso, pisaba `e6_mj` y saltaba el I3 con la rama del Cap. 1). Nivel base provisional: la regla del Cap. 1 hasta M01a. Comprobado con testcases en el PC (ganar, perder y reintentar, señuelo, media; `e6_mj` intacto). **Pendiente M03b:** pulido y regla de dificultad de M01a; entrada en Extras (hoy solo `persistent.mj_jugado_y3`; Extras tiene un minijuego por hermana). **[NUEVO]:** iconos de objetos (`images/mj_y3/`) y chibi de Raiha (A13), chibis de calle (A11) y fondo decorado. **Sin comprobar:** táctil/Android y partida guardada a mitad. Prueba: `jump mj_probar_yotsuba_cap2` |
 | AU01 | Elegir las pistas con licencia | F3 | G02–G06 | S3 | ⬜ | 6 + decidir la 7.ª (acuario) + el tema del menú principal del Cap. 2. Créditos en `16_creditos.rpy` y `CREDITOS.md` |
@@ -492,7 +492,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G11 | Cumpleaños 1 (llegada, mesa, regalos) | F2 | G10 | S5 | ⬜ | |
 | C06 | Integrar beat de Miku + víspera | F3 | C05, G09, G10 | S5 | ⬜ | |
 | G12 | Cumpleaños 2 (momentos de las cinco) | F2 | G11, M01a, M01b | S5 | ⬜ | **Deja el hueco `[NUEVO]` de 10-11 líneas por hermana para el CG de la §7 bis** |
-| A14a | CG del beat de Yotsuba (2) | F3 | G07 | S5 | ⬜ | |
+| A14a | CG del beat de Yotsuba (2) | F3 | G07 | S5 | ⬜ | `cg_yotsuba_calendario` (Llegada) y `cg_yotsuba_lista` (Grieta), en `images/cg/cap2_beats/` |
 | M06 | Minijuego de Ichika | F3 | M01b, M02 | S5 | ⬜ | |
 | G13 | Cumpleaños 3 + chat | F2 | G12 | S5 | ⬜ | |
 | RV1 | Revisión narrativa · Yotsuba | F4 | G01–G12 | S5 | ⬜ | Mié 30, día propio |
@@ -506,7 +506,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | C08 | Integrar interconexiones + celos + eco de la fría | F3 | G14, G15 | S6 | ⬜ | Jue 7 |
 | **RV6** | **Revisión narrativa · MC y secundarios** | F4 | G01–G15 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). Es la que toca todo el capítulo: va primera del bloque B para que ninguna tanda de inglés quede expuesta |
 | C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12) |
-| A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Sáb 9. Completo: ya no se recorta a 2 |
+| A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Sáb 9. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: los fija G09 |
 | RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio |
 | TA-1 | **Inglés: apertura + cita y beat de Yotsuba** (~8.000) | F4 | RV1, RV6 | S6 | ⬜ | **Nuevo (12/12).** Sáb 9 |
 | A11 | Chibis de Yotsuba, Itsuki y Nino (15) | F1 | A01, A04, A05 | S6 | ⬜ | Dom 10. 5 expresiones: ya no se recorta a 3 |
