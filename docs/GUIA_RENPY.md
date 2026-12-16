@@ -261,6 +261,13 @@ sound en medio lo corta.
 **Pantalla + `renpy.pause` nunca con `modal True`**: la pausa no termina y el
 juego se cuelga sin error. Ver `GUIA_UI.md` §5.
 
+**Testcases: el juego no se cierra solo al acabar la suite.** Si el último caso se
+queda en una pantalla que espera una elección (un mapa, un menú), la ventana sigue
+abierta y parece colgada hasta que salta el `timeout`. Terminar la suite con
+`run Quit(confirm=False)` y lanzar las pruebas en ventana (en el arnés, `init`
+con `_preferences.fullscreen = False`), en una copia del proyecto con `--savedir`
+propio para no tocar los `.rpyc` ni las partidas.
+
 **Salir de un call sin volver (un final malo desde un beat):** $ renpy.pop_call() y luego 
 jump. Sin el pop_call, la pila queda con un return pendiente.
 

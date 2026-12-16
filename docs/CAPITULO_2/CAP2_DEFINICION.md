@@ -114,7 +114,7 @@ APERTURA → interc. 1 → HUB 1 → cita → interc. 2 → BEAT Yotsuba
 
 | Pieza | Qué es |
 |---|---|
-| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04. **U04a (16/12):** el corcho «Flor de rutas» (`hub_corcho.rpy`) sustituye al mapa provisional; «Cita completada» queda para U04b |
+| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04. **U04a (16/12):** el corcho «Flor de rutas» (`hub_corcho.rpy`) sustituye al mapa provisional; «Cita completada» queda para U04b y las fotos del mapa para A21 |
 | **Cita** | La escena con la hermana elegida. Lo único que da puntos |
 | **Interconexión** | El tejido entre bloques: pasa el tiempo, la hermana visitada reacciona, las no visitadas se quejan, hay celos (§7) y se prepara lo siguiente |
 
@@ -789,6 +789,9 @@ Estimación (palabras de diálogo, todas las ramas):
 - Vocabulario global y sencillo (rueda de la fortuna, overol, parque de diversiones, fila,
   celular, bus). Rotulador se mantiene: es el término publicado del Cap. 1. Números largos
   en cifras (104, 360, 1:14); las cuentas cortas del MC, en letras.
+- **La cuenta atrás del 5 de mayo, siempre en cifras** («30», «Faltan 11», «29 días»),
+  también en el texto: es el reloj del capítulo y la interfaz la escribe igual («Quedan
+  11 días»). Se fijó con el pulido de G07 (16/12/2026).
 
 ---
 
@@ -952,6 +955,11 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   `mj_registrar(..., cap=2)`: `mj_ejecutar` mira `rama_cap(h, 2)`, guarda en `cumple_mj[h]`
   y usa `persistent.mj_ganado_<juego>` (MARCO_COMUN §10). Sin eso pisaban `e6_mj` del Cap. 1.
   Extras todavía tiene un minijuego por hermana (`E6_MJ_JUEGO`): los del Cap. 2 entran en M03b/C07.
+- **U04a (16/12/2026):** con `ui_estilo` «album», `cap2_hub(n)` hace `scene mapa_corcho_fondo`
+  + `with pagina` y `call screen mapa_corcho(n)` (`hub_corcho.rpy`), que devuelve la hermana igual
+  que `mapa_hub`; sin el estilo, sigue el mapa de bandas. `mapa_hub` no cambia. Los textos de los
+  planes viven en `CORCHO_PLANES` (§5). Faltan «Cita completada» (U04b), las fotos de PixAI (A21)
+  y los fondos de las citas (A06–A10), que también son el fondo de cada polaroid.
 
 ---
 

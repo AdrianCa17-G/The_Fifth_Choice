@@ -660,7 +660,7 @@ label cap2_beat_ichika_m4:
     ##  Tibia:  Yotsuba celebra al «tutor decorador». Antes del postre, Ichika ya
     ##          ha escrito «ensayo» en el hueco que él le dejó.
     ##  Fría:   cada una se lleva su servilleta. Ichika se va pronto, al ensayo.
-    ##  Común:  «Once días. Y Ichika ya los tenía repartidos todos.» tiempo_restante.
+    ##  Común:  «11 días. Y Ichika ya los tenía repartidos todos.» tiempo_restante.
     ##  Siembra (cumpleaños, G12): cálida, se duerme en el sofá a media fiesta y sus
     ##  hermanas la tapan; tibia, tiene libre lo que él le cubrió y lo llena con otra
     ##  cosa; fría, pasa la fiesta de pie, repartiendo, y sale en la foto con un plato.
@@ -818,7 +818,7 @@ label cap2_beat_ichika_m4:
 
     stop music fadeout 2.0
 
-    mc_pensamiento "Once días. Y Ichika ya los tenía repartidos todos."
+    mc_pensamiento "11 días. Y Ichika ya los tenía repartidos todos."
 
     if ichika_beat_cap2 == "calida":
 
