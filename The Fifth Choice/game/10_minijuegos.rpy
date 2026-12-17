@@ -45,6 +45,12 @@ define E6_MJ_JUEGO = {
     "itsuki": "it1", "miku": "m3",
 }
 
+## Minijuegos del cumpleaños (Cap. 2), por hermana. Extras → Minijuegos →
+## Capítulo 2 los lee de aquí; M04–M07 añaden las otras cuatro.
+define CUMPLE_MJ_JUEGO = {
+    "yotsuba": "y3",
+}
+
 define MJ_NIVELES = ["dificil", "media", "asistida"]
 define MJ_FALLOS_MEDIO = 2       ## fallos → asistencia a medio camino
 define MJ_FALLOS_COMPLETO = 4    ## fallos → asistencia completa (un nivel más)
@@ -278,14 +284,37 @@ init python:
             return "mj_ganado_" + juego
         return "e6_mj_ganado_" + hermana
 
-    def mj_nivel():
-        """Nivel base: «media» si MC fue cálido con Nino en su beat; si no, «dificil».
-        En Extras manda el nivel que se eligió en el selector."""
+    def mj_beats_calidos():
+        """Beats del Cap. 2 que acabaron en cálida (0–3). None cuenta como no cálido."""
+        n = 0
+        for v in (store.yotsuba_beat_cap2, store.ichika_beat_cap2, store.miku_beat_cap2):
+            if v == "calida":
+                n += 1
+        return n
+
+    def mj_nivel(cap=1):
+        """Nivel base. En Extras manda el nivel que se eligió en el selector.
+        Cap. 1: «media» si MC fue cálido con Nino en su beat; si no, «dificil».
+        Cap. 2 (regla A de M01a): «media» con 2 o 3 beats cálidos; si no, «dificil»."""
         if store.mj_extra_nivel in MJ_NIVELES:
             return store.mj_extra_nivel
+        if cap == 2:
+            if mj_beats_calidos() >= 2:
+                return "media"
+            return "dificil"
         if store.nino_rama_beat == "calida":
             return "media"
         return "dificil"
+
+    def mj_hasta(e, base):
+        """Nivel al que lleva la asistencia. Cap. 1: un escalón (desde difícil, el suelo
+        es media). Cap. 2: siempre hacia asistida."""
+        if e.get("cap", 1) == 2:
+            return 2
+        hasta = base + 1
+        if hasta > 2:
+            hasta = 2
+        return hasta
 
     def mj_mezclar(a, b, t):
         """Interpola numéricos entre dos niveles; lo demás salta a b si t >= 0.5."""
@@ -319,23 +348,27 @@ init python:
         return 0.0
 
     def mj_params_para(e):
-        """Parámetros vigentes: nivel base + asistencia (un solo escalón).
-        Sin boost: dificil → media (suelo = media). Con boost: media → asistida."""
-        base = MJ_NIVELES.index(mj_nivel())
-        hasta = base + 1
-        if hasta > 2:
-            hasta = 2
+        """Parámetros vigentes: nivel base + asistencia (mj_hasta).
+        Cap. 1, sin boost: dificil → media (suelo = media); con boost: media → asistida.
+        Cap. 2: de la base hacia asistida."""
+        base = MJ_NIVELES.index(mj_nivel(e.get("cap", 1)))
+        hasta = mj_hasta(e, base)
         tabla = MJ_PARAMS[e["juego"]]
         t = mj_paso(mj_fallos_efectivos(e))
         return mj_mezclar(tabla[MJ_NIVELES[base]], tabla[MJ_NIVELES[hasta]], t)
 
     def mj_nivel_efectivo(e):
-        base = MJ_NIVELES.index(mj_nivel())
-        if mj_paso(mj_fallos_efectivos(e)) >= 0.5:
-            base = base + 1
-        if base > 2:
-            base = 2
-        return MJ_NIVELES[base]
+        base = MJ_NIVELES.index(mj_nivel(e.get("cap", 1)))
+        hasta = mj_hasta(e, base)
+        paso = mj_paso(mj_fallos_efectivos(e))
+        nivel = base
+        if paso >= 1.0:
+            nivel = hasta
+        elif paso >= 0.5:
+            nivel = base + 1
+        if nivel > hasta:
+            nivel = hasta
+        return MJ_NIVELES[nivel]
 
     def mj_calcular_checkpoint(puntos, progreso, actual):
         mejor = actual
@@ -490,6 +523,8 @@ init python:
             "boost": e["boost"],
             "datos": dict(e["datos"]),
         }
+        if e.get("cap", 1) == 2:
+            destino[h]["beats"] = mj_beats_calidos()
         if resultado == "ganado" and e["persistente"] and not store.mj_extra:
             setattr(persistent, mj_bandera_ganado(e["juego"], h), True)
         renpy.block_rollback()
@@ -593,7 +628,7 @@ label mj_ejecutar(juego, hermana):
             return "saltado"
 
     ## Entrada animada (10_mj_transicion.rpy): una sola vez, no en cada reintento.
-    call mj_transicion("entrada", hermana, mj_estado["titulo"]) from _call_mj_transicion_2
+    call mj_transicion("entrada", hermana, mj_estado["titulo"], mj_estado["cap"]) from _call_mj_transicion_2
 
 label .intento:
 
@@ -604,12 +639,12 @@ label .intento:
     ## Las salidas van ANTES de mj_cerrar: así el menú rápido, el rollback y el
     ## skip siguen bloqueados mientras duran.
     if mj_res["resultado"] == "ganado":
-        call mj_transicion("ganado", hermana, mj_estado["titulo"]) from _call_mj_transicion_3
+        call mj_transicion("ganado", hermana, mj_estado["titulo"], mj_estado["cap"]) from _call_mj_transicion_3
         $ mj_cerrar("ganado")
         return "ganado"
 
     if mj_res["resultado"] == "saltado":
-        call mj_transicion("saltado", hermana, mj_estado["titulo"]) from _call_mj_transicion_4
+        call mj_transicion("saltado", hermana, mj_estado["titulo"], mj_estado["cap"]) from _call_mj_transicion_4
         $ mj_cerrar("saltado")
         return "saltado"
 
@@ -618,7 +653,7 @@ label .intento:
     if mj_estado["fallos"] >= MJ_FALLOS_SALTO:
         $ mj_resp = mj_ofrecer_salto()
         if mj_resp == "saltar":
-            call mj_transicion("saltado", hermana, mj_estado["titulo"]) from _call_mj_transicion_5
+            call mj_transicion("saltado", hermana, mj_estado["titulo"], mj_estado["cap"]) from _call_mj_transicion_5
             $ mj_cerrar("saltado")
             return "saltado"
 

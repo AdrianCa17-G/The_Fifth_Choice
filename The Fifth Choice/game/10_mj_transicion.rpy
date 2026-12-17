@@ -8,6 +8,7 @@
 ##
 ##  USO: solo desde mj_ejecutar (10_minijuegos.rpy). Ningún minijuego la llama.
 ##      call mj_transicion("entrada", hermana, titulo)   # una vez, antes de .intento
+##      (cuarto argumento, cap=2: antetítulo «MINIJUEGO · CUMPLEAÑOS»)
 ##      call mj_transicion("ganado",  hermana, titulo)   # antes de mj_cerrar
 ##      call mj_transicion("saltado", hermana, titulo)   # «Que lo haga ella»
 ##
@@ -278,7 +279,12 @@ screen mjtr_titulo_bloque(hermana, titulo, claro, recoge, ante_t, titulo_t):
         yanchor 0.5
         spacing 6
 
-        text (__("MINIJUEGO") + " · " + ui_mayus(__(E6_MATERIA[hermana]))):
+        ## Cap. 2: el antetítulo es la ocasión, no la materia (M03b).
+        if mjtr_cap == 2:
+            $ mjtr_ante = _("Cumpleaños")
+        else:
+            $ mjtr_ante = E6_MATERIA[hermana]
+        text (__("MINIJUEGO") + " · " + ui_mayus(__(mjtr_ante))):
             style "mjtr_ante"
             color claro
             xalign 0.5
@@ -688,11 +694,13 @@ transform mjtr_pagina_vuelve(espera):
 ################################################################################
 
 default mjtr_album = False
+default mjtr_cap = 1
 default mjtr_dismiss_previo = True
 
-label mj_transicion(tipo="entrada", h="ichika", titulo=""):
+label mj_transicion(tipo="entrada", h="ichika", titulo="", cap=1):
 
     $ mjtr_album = (ui_estilo == "album")
+    $ mjtr_cap = cap
 
     ## Álbum con «Transiciones» apagado: directo (el Cap. 1 no cambia).
     if mjtr_album and preferences.transitions == 0:

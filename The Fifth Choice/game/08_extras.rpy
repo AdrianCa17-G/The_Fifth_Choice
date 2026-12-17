@@ -858,6 +858,7 @@ default persistent.prog_ultimo = None
 
 ## Variables que llegan por el scope del Replay.
 default mj_extra_h = "yotsuba"
+default mj_extra_cap = 1
 default ea_tipo = ""
 default ea_h = "ichika"
 default ea_v = ""
@@ -943,6 +944,13 @@ init python:
 
     def mj_jugado(juego):
         return bool(getattr(persistent, "mj_jugado_" + juego, False))
+
+    def mj_hay_cap2():
+        """Se jugó algún minijuego del cumpleaños: Extras enseña las pestañas."""
+        for juego in CUMPLE_MJ_JUEGO.values():
+            if mj_jugado(juego):
+                return True
+        return False
 
     def extra_foto_hub3():
         """Al cerrar el hub 3: guarda el estado para Repetir → Semana de exámenes."""
@@ -1072,10 +1080,18 @@ screen extra_fondo(fondo, borde):
     add Transform(Frame("ui/opcion_marco.png", 40, 40, 40, 40), matrixcolor=TintMatrix(borde))
 
 
-screen extra_mj_tarjeta(h, nivel):
+screen extra_mj_tarjeta(h, nivel, cap=1):
 
-    $ juego = E6_MJ_JUEGO[h]
-    $ jugado = mj_jugado(juego)
+    ## Cap. 2: el minijuego del cumpleaños; una hermana sin él sale cerrada.
+    if cap == 2:
+        $ juego = CUMPLE_MJ_JUEGO.get(h)
+        $ ocasion = _("Cumpleaños")
+        $ pista = _("Juégalo en el cumpleaños.")
+    else:
+        $ juego = E6_MJ_JUEGO[h]
+        $ ocasion = E6_MATERIA[h]
+        $ pista = _("Juégalo en la semana de exámenes.")
+    $ jugado = (juego is not None and mj_jugado(juego))
     $ color = PETALO_COLOR[h]
     $ fondo = "#2A2236"
     $ borde = "#6E6680"
@@ -1091,7 +1107,7 @@ screen extra_mj_tarjeta(h, nivel):
         xysize (190, 390)
         background None
         sensitive jugado
-        action Replay("extra_mj", scope=final_scope({"mj_extra": True, "mj_extra_h": h, "mj_extra_nivel": nivel}), locked=False)
+        action Replay("extra_mj", scope=final_scope({"mj_extra": True, "mj_extra_h": h, "mj_extra_nivel": nivel, "mj_extra_cap": cap}), locked=False)
         hover_sound audio.sfx_hover
         activate_sound audio.sfx_click
         at tarjeta_hover
@@ -1106,9 +1122,9 @@ screen extra_mj_tarjeta(h, nivel):
             spacing 8
 
             text titulo xalign 0.5 text_align 0.5 xsize 166 font gui.name_text_font size 22 color "#FFF8FC"
-            text (__(h.capitalize()) + " · " + __(E6_MATERIA[h])) xalign 0.5 text_align 0.5 size 16 color borde
+            text (__(h.capitalize()) + " · " + __(ocasion)) xalign 0.5 text_align 0.5 size 16 color borde
             if not jugado:
-                text _("Juégalo en la semana de exámenes.") xalign 0.5 text_align 0.5 xsize 166 size 16 color "#8F8AA0"
+                text __(pista) xalign 0.5 text_align 0.5 xsize 166 size 16 color "#8F8AA0"
 
 
 screen extra_anim_tarjeta(a):
@@ -1191,26 +1207,47 @@ screen extra_minijuegos():
     tag menu
 
     default nivel = "media"
+    default cap = 1
 
-    ## Sin el selector, nivel None = la dificultad por defecto del juego.
+    ## Las pestañas solo salen si ya se jugó algún minijuego del cumpleaños;
+    ## hasta entonces la pantalla es la del Cap. 1, sin cambios.
+    $ hay_cap2 = mj_hay_cap2()
+    if not hay_cap2:
+        $ cap = 1
+
+    ## Cap. 1: sin el selector, nivel None = la dificultad por defecto del juego.
+    ## Cap. 2: el selector sale siempre (regla A de M01a).
+    $ con_selector = (cap == 2 or persistent.nino_beat_calido)
     $ nivel_replay = None
-    if persistent.nino_beat_calido:
+    if con_selector:
         $ nivel_replay = nivel
+    $ cabecera = _("Los cinco minijuegos de la semana de exámenes. Diviértete jugándolos.")
+    if cap == 2:
+        $ cabecera = _("Los minijuegos del cumpleaños de las cinco.")
+    $ separa = 40
+    if hay_cap2:
+        $ separa = 26
 
     use game_menu(_("Minijuegos")):
 
         vbox:
             ypos 70
-            spacing 40
+            spacing separa
 
-            text _("Los cinco minijuegos de la semana de exámenes. Diviértete jugándolos.") size 24 color "#CFC6E0"
+            if hay_cap2:
+                hbox:
+                    spacing 12
+                    use cinta_boton(_("Capítulo 1"), SetScreenVariable("cap", 1), "", 220, 56, 21)
+                    use cinta_boton(_("Capítulo 2"), SetScreenVariable("cap", 2), "", 220, 56, 21)
+
+            text __(cabecera) size 24 color "#CFC6E0"
 
             hbox:
                 spacing 13
                 for h in E6_ORDEN_EXAMEN:
-                    use extra_mj_tarjeta(h, nivel_replay)
+                    use extra_mj_tarjeta(h, nivel_replay, cap)
 
-            if persistent.nino_beat_calido:
+            if con_selector:
                 vbox:
                     spacing 16
                     text _("DIFICULTAD") style "etiqueta_opcion"
@@ -1297,6 +1334,9 @@ screen extra_repetir():
 
 label extra_mj:
 
+    if mj_extra_cap == 2:
+        jump extra_mj_cap2
+
     scene expression MJ_PRUEBA_FONDO[mj_extra_h]
     with Dissolve(0.4)
 
@@ -1305,6 +1345,27 @@ label extra_mj:
         $ renpy.music.play(getattr(audio, mj_extra_h), channel="music", fadein=1.0)
 
     call mj_ejecutar(E6_MJ_JUEGO[mj_extra_h], mj_extra_h) from _call_mj_ejecutar_5
+
+    stop music fadeout 1.5
+    scene bg_negro
+    with Dissolve(0.6)
+
+    return
+
+
+## Cap. 2: como en el cumpleaños (álbum, su cita cálida) y con las cinco citas
+## hechas, para que salgan todas las fotos. Es un Replay: nada de esto queda.
+label extra_mj_cap2:
+
+    $ ui_estilo = "album"
+    $ setattr(store, mj_extra_h + "_rama_cap2", "calida")
+    $ hub_visitadas_cap2 = list(PETALO_ORDEN)
+
+    scene bg_departamento
+    with Dissolve(0.4)
+    $ renpy.music.play(getattr(audio, mj_extra_h), channel="music", fadein=1.0)
+
+    call mj_ejecutar(CUMPLE_MJ_JUEGO[mj_extra_h], mj_extra_h) from _call_mj_ejecutar_extra_cap2
 
     stop music fadeout 1.5
     scene bg_negro

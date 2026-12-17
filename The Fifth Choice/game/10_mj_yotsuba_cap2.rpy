@@ -1,8 +1,9 @@
 ################################################################################
 ##  10_mj_yotsuba_cap2.rpy — Y3 · El juego de las cinco (Cap. 2, cumpleaños)
 ##
-##  Verbo: OBSERVACIÓN. M03a (15/12/2026): mecánica lista para pulir en M03b;
-##  el diseño formal (docs/MINIJUEGOS/MJ_YOTSUBA_CAP2.md) sale de M01a.
+##  Verbo: OBSERVACIÓN. M03a (15/12/2026), pulido en M03b (17/12/2026) con el
+##  diseño de M01a: docs/MINIJUEGOS/MJ_YOTSUBA_CAP2.md. Nivel base y caída tras
+##  un fallo: regla A del Cap. 2 (mj_nivel(2), mj_hasta en 10_minijuegos.rpy).
 ##
 ##  Yotsuba enseña una foto de cerca (un recorte de un sprite de calle c2_ o un
 ##  objeto de una cita que se hizo) y el jugador toca de quién es. Sin reloj.
@@ -18,8 +19,9 @@
 ##  [NUEVO] arte provisional:
 ##    · chibis de Yotsuba con la ropa de calle (A11): hoy los del Cap. 1 (images/chibis/).
 ##    · objetos (A13): images/mj_y3/<clave>.png (512×512, fondo transparente):
-##      guion, receta, entrada, libreta, corazon, llavero. Mientras falten,
-##      la foto enseña el objeto escrito.
+##      guion, receta, entrada, libreta. Mientras falten, la foto enseña el
+##      objeto escrito. El corazón y el llavero ya salen de los CG de la cita
+##      (Y3_CG, A06); si algún día hay icono, manda el icono.
 ##    · chibi de Raiha (A13): images/chibis/raiha_neutral.png. Hoy no tiene
 ##      ninguno; mientras falte, su tarjeta enseña una «R».
 ##    · fondo del cumpleaños (departamento decorado): hoy bg_departamento.
@@ -71,6 +73,13 @@ define Y3_OBJETOS = {
 define Y3_CORAZON = ("corazon", _("Un corazón recto, de rotulador, en una muñeca"), _("Salió en la rueda de la fortuna."))
 define Y3_LLAVERO = ("llavero", _("Un llavero del tiburón ballena"), _("Cuelga del bolsillo de un overol."))
 
+## Fotos recortadas de los CG de la cita de Yotsuba (A06): (imagen, centro x,
+## centro y, lado del recorte). Se abren al fallar, como la ropa.
+define Y3_CG = {
+    "corazon": ("images/cg/cap2_citas/yotsuba_rueda.webp", 1190, 840, 240),
+    "llavero": ("images/cg/cap2_citas/yotsuba_entradas.webp", 1080, 496, 220),
+}
+
 ## Globo de Yotsuba. Sin vocabulario del Relevo (testigo, tramo, meta, vuelta).
 define Y3_GLOBOS = {
     "inicio":  [_("¡A ver si nos distingues!"), _("¡Mira bien! ¡Sin prisa!")],
@@ -86,15 +95,19 @@ init python:
     def y3_sprite(h):
         return "sprites/" + h + "_sprites/cap2/" + h + "_c2_neutral.png"
 
-    def y3_recorte(i, escala, abre):
-        """Rectángulo (x, y, lado, lado) del detalle i dentro de su sprite."""
-        d = Y3_DETALLES[i]
-        w, alto = renpy.image_size(y3_sprite(d[0]))
-        lado = d[3] * escala * (Y3_ABRE ** abre)
+    def y3_caja(ruta, cx, cy, lado_base, escala, abre):
+        """Rectángulo (x, y, lado, lado) centrado en (cx, cy), dentro de la imagen."""
+        w, alto = renpy.image_size(ruta)
+        lado = lado_base * escala * (Y3_ABRE ** abre)
         lado = min(lado, w, alto)
-        x = min(max(d[1] - lado / 2.0, 0), w - lado)
-        y = min(max(d[2] - lado / 2.0, 0), alto - lado)
+        x = min(max(cx - lado / 2.0, 0), w - lado)
+        y = min(max(cy - lado / 2.0, 0), alto - lado)
         return (int(x), int(y), int(lado), int(lado))
+
+    def y3_recorte(i, escala, abre):
+        """Rectángulo del detalle i dentro de su sprite."""
+        d = Y3_DETALLES[i]
+        return y3_caja(y3_sprite(d[0]), d[1], d[2], d[3], escala, abre)
 
     def y3_rondas(p, visitadas):
         """Rondas: detalles de ropa (una por hermana antes de repetir), los objetos
@@ -140,9 +153,12 @@ init python:
         """Invariantes de las rondas y de los recortes, en los tres niveles y en los
         intermedios de la asistencia. La llama la etiqueta de prueba."""
         tabla = MJ_PARAMS["y3"]
+        ## Los tres niveles y los medios caminos de la asistencia (Cap. 2: de
+        ## difícil también se cae hacia asistida).
         niveles = [tabla["dificil"], tabla["media"], tabla["asistida"],
                    mj_mezclar(tabla["dificil"], tabla["media"], 0.5),
-                   mj_mezclar(tabla["media"], tabla["asistida"], 0.5)]
+                   mj_mezclar(tabla["media"], tabla["asistida"], 0.5),
+                   mj_mezclar(tabla["dificil"], tabla["asistida"], 0.5)]
         casos = [[], ["yotsuba"], ["ichika", "yotsuba", "nino"], ["miku", "yotsuba", "itsuki"],
                  ["ichika", "nino", "miku", "yotsuba", "itsuki"]]
         for p in niveles:
@@ -162,12 +178,26 @@ init python:
                         if x["tipo"] == "llavero":
                             e6_verificar(p["senuelo"], "Y3: llavero sin señuelo")
                     e6_verificar(len(vistos) >= 2, "Y3: menos de dos fotos de ropa")
+        ## Recortes: todas las escalas y todo lo que se puede abrir (un fallo por
+        ## oportunidad, más los dos pasos de la foto resuelta).
+        escalas = []
+        abre_max = 0
+        for p in niveles:
+            escalas.append(p["escala"])
+            abre_max = max(abre_max, int(p["oportunidades"]) + 2)
+        cajas = []
         for i in range(len(Y3_DETALLES)):
-            w, alto = renpy.image_size(y3_sprite(Y3_DETALLES[i][0]))
-            for escala in (0.8, 1.1, 1.6):
-                for abre in range(6):
-                    x, y, lado, _l = y3_recorte(i, escala, abre)
-                    e6_verificar(x >= 0 and y >= 0 and x + lado <= w and y + lado <= alto, "Y3: recorte fuera del sprite (" + str(i) + ")")
+            d = Y3_DETALLES[i]
+            cajas.append((y3_sprite(d[0]), d[1], d[2], d[3]))
+        for k in Y3_CG:
+            e6_verificar(renpy.loadable(Y3_CG[k][0]), "Y3: falta el CG " + Y3_CG[k][0])
+            cajas.append(Y3_CG[k])
+        for c in cajas:
+            w, alto = renpy.image_size(c[0])
+            for escala in escalas:
+                for abre in range(abre_max + 1):
+                    x, y, lado, _l = y3_caja(c[0], c[1], c[2], c[3], escala, abre)
+                    e6_verificar(x >= 0 and y >= 0 and x + lado <= w and y + lado <= alto, "Y3: recorte fuera de la imagen (" + c[0] + ")")
 
     class MJY3(object):
         """Estado vivo de El juego de las cinco. Lo crea la screen (default), no se
@@ -234,19 +264,26 @@ init python:
             return "?"
 
         def foto(self):
-            """Displayable de la foto, o None si es un objeto sin icono (se escribe)."""
+            """Displayable de la foto, o None si es un objeto sin icono ni CG (se escribe).
+            Objetos: manda el icono de A13; si no hay, el recorte del CG (Y3_CG)."""
             r = self.ronda()
+            abre = self.abre
+            if self.resuelta():
+                abre = abre + 2
             if r["tipo"] == "detalle":
-                abre = self.abre
-                if self.resuelta():
-                    abre = abre + 2
                 caja = y3_recorte(r["detalle"], self.p["escala"], abre)
                 d = Transform(y3_sprite(r["h"]), crop=caja, xysize=(Y3_FOTO, Y3_FOTO))
             else:
-                ruta = Y3_OBJ_RUTA + r["obj"][0] + ".png"
-                if not renpy.loadable(ruta):
+                clave = r["obj"][0]
+                ruta = Y3_OBJ_RUTA + clave + ".png"
+                if renpy.loadable(ruta):
+                    d = Transform(ruta, xysize=(Y3_FOTO, Y3_FOTO))
+                elif clave in Y3_CG:
+                    c = Y3_CG[clave]
+                    caja = y3_caja(c[0], c[1], c[2], c[3], self.p["escala"], abre)
+                    d = Transform(c[0], crop=caja, xysize=(Y3_FOTO, Y3_FOTO))
+                else:
                     return None
-                d = Transform(ruta, xysize=(Y3_FOTO, Y3_FOTO))
             if not self.p["color"]:
                 d = Transform(d, matrixcolor=SaturationMatrix(0.0))
             return d
@@ -590,15 +627,26 @@ label mj_probar_yotsuba_cap2:
     $ yotsuba_rama_cap2 = "calida"
     $ cumple_mj = {}
     $ persistent.mj_ganado_y3 = False
+    $ y3_beats_previos = (yotsuba_beat_cap2, ichika_beat_cap2, miku_beat_cap2)
 
     menu:
         "Probar Y3 · ¿qué nivel base?"
 
-        "Difícil":
+        "Regla A · 1 beat cálido (sale difícil)":
+            $ mj_extra_nivel = None
+            $ yotsuba_beat_cap2 = "calida"
+            $ ichika_beat_cap2 = "tibia"
+            $ miku_beat_cap2 = None
+        "Regla A · 2 beats cálidos (sale media)":
+            $ mj_extra_nivel = None
+            $ yotsuba_beat_cap2 = "calida"
+            $ ichika_beat_cap2 = "fria"
+            $ miku_beat_cap2 = "calida"
+        "Forzar difícil":
             $ mj_extra_nivel = "dificil"
-        "Media":
+        "Forzar media":
             $ mj_extra_nivel = "media"
-        "Asistida":
+        "Forzar asistida":
             $ mj_extra_nivel = "asistida"
 
     menu:
@@ -617,5 +665,6 @@ label mj_probar_yotsuba_cap2:
     $ ui_estilo = y3_estilo_previo
     $ y3_res = _return
     $ y3_info = cumple_mj["yotsuba"]
-    $ narrator("Resultado: " + str(y3_res) + " · intentos " + str(y3_info["intentos"]) + " · nivel " + y3_info["nivel"] + " · datos " + str(y3_info["datos"]).replace("{", "{{"))
+    $ yotsuba_beat_cap2, ichika_beat_cap2, miku_beat_cap2 = y3_beats_previos
+    $ narrator("Resultado: " + str(y3_res) + " · intentos " + str(y3_info["intentos"]) + " · nivel " + y3_info["nivel"] + " · beats " + str(y3_info["beats"]) + " · datos " + str(y3_info["datos"]).replace("{", "{{"))
     return

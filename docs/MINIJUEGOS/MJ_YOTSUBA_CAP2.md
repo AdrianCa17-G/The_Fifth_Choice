@@ -1,7 +1,7 @@
 # Y3 · El juego de las cinco (Yotsuba, Cap. 2)
 
 Diseño de M01a (17/12/2026). Documenta M03a tal como está en `game/10_mj_yotsuba_cap2.rpy`
-(15/12/2026) y cierra lo que quedó pendiente para M03b. Marco: `MARCO_COMUN.md`.
+(15/12/2026) y el pulido de M03b (17/12/2026). Marco: `MARCO_COMUN.md`.
 **Si este documento y el código no coinciden, manda el código.**
 
 ## 1. En una línea
@@ -30,7 +30,11 @@ Yotsuba enseña una foto de cerca y el jugador toca de quién es. **Verbo: obser
 - **Un objeto por cita que se hizo** (`hub_visitadas_cap2`): el guion (Ichika), la tarjeta
   de receta (Nino), la entrada del museo (Miku), la libreta (Itsuki).
 - **En difícil, el llavero del tiburón ballena:** lo lleva Yotsuba, aunque es de Raiha (A5).
-- **La última, siempre:** el corazón de la muñeca. «Me encontraste.»
+  La foto es un recorte de `cg_yotsuba_entradas` (el llavero en el peto del overol).
+- **La última, siempre:** el corazón de la muñeca, recortado de `cg_yotsuba_rueda`.
+  «Me encontraste.»
+- Los recortes de los CG (`Y3_CG`) se abren al fallar, como la ropa. Si algún día hay icono
+  del objeto en `images/mj_y3/`, manda el icono.
 
 ## 5. Acierto y fallo
 
@@ -63,8 +67,12 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
 - **Tras un fallo:** la asistencia del Cap. 2 va **de la base hacia asistida** (en el Cap. 1
   iba un solo escalón y desde difícil el suelo era media). 2 fallos, medio camino
   (`mj_mezclar` con t = 0,5); 4 fallos, asistida. A los 6 se ofrece «Que lo haga ella», como ahora.
-- **En Extras manda el selector**, siempre visible en la fila del Cap. 2, empezando en media.
+- **En Extras manda el selector**, siempre visible en la pestaña del Cap. 2, empezando en media.
 - No da puntos, se puede saltar y se repite en Extras.
+- **Código (M03b):** `mj_beats_calidos()`, `mj_nivel(cap)` y `mj_hasta(e, base)` en
+  `10_minijuegos.rpy`; `mj_params_para` y `mj_nivel_efectivo` los usan con `e["cap"]`. Con
+  `cap=1` el resultado es el de antes (comprobado con todos los juegos del Cap. 1, con y sin
+  boost y en modo asistido, de 0 a 8 fallos).
 
 ## 7. Qué lee
 
@@ -77,20 +85,26 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
 
 - `cumple_mj["yotsuba"]` = `{juego, resultado, intentos, fallos, nivel, boost, datos}`, con
   `datos = {errores, raiha, rondas}` (`raiha` = veces que se tocó a Raiha).
-- En M03b: `boost` **no cambia de significado** (lo lee el menú de depuración y las partidas
-  viejas lo guardan como True/False). Se añade un campo aparte, `beats` (0–3).
+- Desde M03b, solo en `cumple_mj`: `beats` (0–3), los beats cálidos con los que se jugó.
+  `boost` **no cambia de significado** (lo lee el menú de depuración y las partidas viejas lo
+  guardan como True/False).
 - `persistent.mj_jugado_y3` al jugar un intento; `persistent.mj_ganado_y3` al ganar fuera de Extras.
 
 ## 9. Extras (M03b)
 
-- Extras → Minijuegos pasa a tener dos filas: **Capítulo 1** (las cinco de hoy) y
-  **Capítulo 2** (una tarjeta por minijuego del cumpleaños, desbloqueada con
-  `mj_jugado_<juego>`). Hoy `E6_MJ_JUEGO` solo admite uno por hermana.
-- Selector de dificultad siempre visible en la fila del Cap. 2 (no depende de
-  `persistent.nino_beat_calido`).
-- El Replay pasa `ui_estilo = "album"`, `yotsuba_rama_cap2 = "calida"` y las cinco citas en
-  `hub_visitadas_cap2`, para que salgan todos los objetos. Sin eso, el marco sale con el
-  estilo del Cap. 1 y solo hay fotos de ropa.
+- Extras → Minijuegos tiene dos pestañas, **Capítulo 1** y **Capítulo 2** (`cinta_boton`,
+  como en Animaciones). Solo salen cuando ya se jugó algún minijuego del cumpleaños
+  (`mj_hay_cap2()`); hasta entonces la pantalla es la del Cap. 1, igual píxel a píxel.
+- **Capítulo 2:** una tarjeta por hermana en el mismo orden, sacada de
+  `CUMPLE_MJ_JUEGO = {"yotsuba": "y3"}` (`10_minijuegos.rpy`); M04–M07 añaden las suyas. Las que
+  no existen o no se han jugado salen como «???» con «Juégalo en el cumpleaños.». El
+  subtítulo dice «Yotsuba · Cumpleaños».
+- Selector de dificultad siempre visible en la pestaña del Cap. 2 (no depende de
+  `persistent.nino_beat_calido`); empieza en media.
+- La tarjeta lanza `Replay("extra_mj")` con `mj_extra_cap = 2`, que salta a `extra_mj_cap2`:
+  `ui_estilo = "album"`, `<hermana>_rama_cap2 = "calida"`, las cinco citas en
+  `hub_visitadas_cap2` (salen todos los objetos), `bg_departamento` y el tema de la hermana.
+  Como es un Replay, no toca `cumple_mj` de la partida ni marca `mj_ganado_y3`.
 
 ## 10. Lo que no repite del Relevo de las cinco (Y2)
 
@@ -100,7 +114,9 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
 
 ## 11. Assets [NUEVO]
 
-- Iconos de objetos (6, `images/mj_y3/<clave>.png`, 512×512, A13). Mientras falten, el objeto sale escrito.
+- Iconos de objetos (4: guion, receta, entrada, libreta; `images/mj_y3/<clave>.png`, 512×512,
+  A13). Mientras falten, el objeto sale escrito. El corazón y el llavero ya no necesitan
+  icono: salen de los CG de A06.
 - Chibi de Raiha (`images/chibis/raiha_neutral.png`, A13). Mientras falte, una «R».
 - Chibis de calle de las cinco (A11–A12). Hoy salen las del Cap. 1.
 - Fondo del departamento decorado.
@@ -117,19 +133,28 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
 - **El corazón** es la última foto: G12 no tiene que explicarlo, pero no debe repetirlo justo después.
 - Líneas de fallo: las de `MJ_FALLOS["yotsuba"]` («¡Otra vez!») sirven tal cual.
 
-## 13. Qué pule M03b
+## 13. Qué pulió M03b (17/12/2026)
 
-1. La regla A y la caída hacia asistida, solo con `cap=2` (`mj_nivel`, `mj_params_para`,
-   `mj_nivel_efectivo`; campo `beats`). El Cap. 1 queda idéntico.
-2. El antetítulo de la entrada (`10_mj_transicion.rpy`, l. 281): hoy pone «MINIJUEGO ·
-   JAPONÉS» (`E6_MATERIA`). Con `cap=2`, «MINIJUEGO · CUMPLEAÑOS». Es texto nuevo para traducir.
+1. La regla A y la caída hacia asistida, solo con `cap=2` (§6; campo `beats`). El Cap. 1 queda
+   idéntico.
+2. El antetítulo de la entrada: `call mj_transicion(tipo, h, titulo, cap)` guarda `mjtr_cap`;
+   con `cap=2` pone «MINIJUEGO · CUMPLEAÑOS» en vez de la materia. Los dos estilos lo comparten.
 3. La entrada en Extras (§9).
-4. Probar en táctil/Android y una partida guardada a mitad (pendientes de M03a).
+4. Fotos reales del corazón y del llavero (§4). `y3_autocomprobar` lee las escalas y la
+   apertura máxima de `MJ_PARAMS` (antes, números fijos) y comprueba también los recortes de
+   los CG y el medio camino difícil → asistida.
+5. Comprobado con testcases en el PC: ganar con el señuelo en difícil; perder, caer hasta
+   asistida y «Que lo haga ella»; media por la regla A con un reintento; asistida; «Ya
+   superaste este minijuego» → saltar; Extras (pestañas, asistida, ganar, vuelta a Extras);
+   rollback cerrado tras el minijuego; guardar y cargar con `cumple_mj`; guardar a mitad y
+   cargar (el intento vuelve a empezar). `e6_mj` intacto en todos.
 
+**Sin comprobar:** Android real y táctil.
 **Fuera, salvo que se pida:** una foto que dependa del gesto (el boleto con las tres rayitas):
 es arte y texto nuevos.
 
 ## 14. Cómo probar
 
 `jump mj_probar_yotsuba_cap2` (consola, Shift+O): `y3_autocomprobar()` y después el
-minijuego con el álbum, la cita cálida, el nivel base y las citas que se elijan.
+minijuego con el álbum y la cita cálida. El nivel sale de la regla A (1 o 2 beats cálidos; los
+beats de la partida se restauran al acabar) o se fuerza; también se eligen las citas hechas.

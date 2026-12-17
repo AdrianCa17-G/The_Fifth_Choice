@@ -654,7 +654,7 @@ lo que no está escrito ahí queda para G12:
   - **Tras un fallo:** de la base hacia asistida (2 fallos, medio camino; 4, asistida; 6,
     «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
     asistida; el Cap. 1 no cambia.
-  - **Extras:** fila propia del Cap. 2 con el selector siempre visible (empieza en media).
+  - **Extras:** pestaña «Capítulo 2» en Minijuegos con el selector siempre visible (empieza en media).
   - Se aplica en M03b (Yotsuba) y nace así en M04 y M05.
 - **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
   la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el

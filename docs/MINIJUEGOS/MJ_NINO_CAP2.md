@@ -99,7 +99,7 @@ Queda la última hamburguesa. Nino: «¿Para quién es la última?»
 
 ## 11. Extras
 
-Su tarjeta en la fila del Cap. 2, con el selector (`MJ_YOTSUBA_CAP2.md` §9). El Replay pasa
+Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md` §9): basta con añadir `"nino": "n2"` a `CUMPLE_MJ_JUEGO`. El Replay pasa
 `ui_estilo = "album"` y `nino_rama_cap2 = "calida"`. El cierre se juega igual.
 
 ## 12. Lo que no repite de Compras para seis (N1′)

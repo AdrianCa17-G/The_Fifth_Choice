@@ -89,7 +89,7 @@ Cap. 3, al lado de `itsuki_disculpa_cap2`.
 
 ## 9. Extras
 
-Su tarjeta en la fila del Cap. 2, con el selector (`MJ_YOTSUBA_CAP2.md` §9). El Replay pasa
+Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md` §9): basta con añadir `"itsuki": "it2"` a `CUMPLE_MJ_JUEGO`. El Replay pasa
 `ui_estilo = "album"` e `itsuki_rama_cap2 = "calida"`.
 
 ## 10. Lo que no repite de Cadena de conversiones (It1)
