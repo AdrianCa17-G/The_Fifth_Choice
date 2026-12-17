@@ -757,6 +757,7 @@ pone de repuesto la flor de su color con la inicial.
   (512×512, pies en la fila ~496). Hoy no tiene ninguno. Sale pequeño (zoom 0.27) en su
   tarjeta de señuelo de «El juego de las cinco»; mientras falte, la tarjeta enseña una «R».
 - **Iconos de objetos de «El juego de las cinco»** (Cap. 2, A13): `game/images/mj_y3/<clave>.png`,
-  512×512 con fondo transparente, el objeto solo y centrado: `guion`, `receta`, `entrada`,
-  `libreta`, `corazon` (en una muñeca, sin cara) y `llavero`. En difícil se ven en blanco y
-  negro: que se reconozcan por la forma.
+  512×512 con fondo transparente, el objeto solo y centrado: `guion`, `receta`, `entrada` y
+  `libreta`. En difícil se ven en blanco y negro: que se reconozcan por la forma. El corazón
+  y el llavero no llevan icono desde M03b (17/12/2026): el juego los recorta de
+  `cg_yotsuba_rueda` y `cg_yotsuba_entradas` (`Y3_CG`).

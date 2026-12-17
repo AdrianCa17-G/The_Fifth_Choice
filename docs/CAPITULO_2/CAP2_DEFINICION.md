@@ -887,7 +887,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
 | Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco», A13) | 1 |
-| Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta, corazon, llavero; A13) | 6 |
+| Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 810×1200, pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja «DECISIÓN», «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |

@@ -268,6 +268,16 @@ abierta y parece colgada hasta que salta el `timeout`. Terminar la suite con
 con `_preferences.fullscreen = False`), en una copia del proyecto con `--savedir`
 propio para no tocar los `.rpyc` ni las partidas.
 
+**Testcases: `advance` espera la línea siguiente** (M03b). Cierra la línea, pero no
+termina hasta que empieza otra línea de diálogo: si lo que viene es una screen (un
+minijuego) se agota a los 5 s. Para cerrar una línea suelta, `click pos (x, y) until
+screen "<la screen>" timeout 10`. Además: `click "X" timeout N` no compila (el
+timeout solo va con `until`), `pause until screen "say"` ya se cumple bajo un
+minijuego (el say sigue en pantalla), y `run Rollback()` se agota cuando el rollback
+está bloqueado (comprobarlo con `renpy.can_rollback()`). La copia del proyecto lleva el
+`persistent` de `game/saves`: si allí `persistent.mj_modo` vale «saltar» (menú de
+depuración), los minijuegos se saltan solos; forzar «normal» en el arnés.
+
 **Salir de un call sin volver (un final malo desde un beat):** $ renpy.pop_call() y luego 
 jump. Sin el pop_call, la pila queda con un return pendiente.
 
