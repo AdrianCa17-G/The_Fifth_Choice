@@ -353,7 +353,8 @@ corta.
   camisa («No vas a venir así al cumpleaños»), siembra su lado de la moda («Un día de
   estos te arreglo entero») y se le escapa un «Así te ves guapo». Antes decía su
   nombre; se cambió por el doblaje.
-- No sale ninguna cocina en pantalla: el plato aparece en la mesa del cumpleaños.
+- No sale ninguna cocina en pantalla: el plato aparece en la mesa del cumpleaños. La
+  excepción es su minijuego (M01a), que se juega en `bg_cocina`.
 
 ### Miku · «La guía» · museo de historia, sala del Sengoku
 - Escrita (G04, 08-09/12/2026): ver `03_cap2_Miku.rpy`.
@@ -618,7 +619,7 @@ lo que no está escrito ahí queda para G12:
 - Cada hermana tiene su momento en la fiesta. **Su minijuego solo se activa si su
   cita del Cap. 2 fue cálida**, así que cada partida tiene como mucho tres.
 - No dan puntos. Se pueden saltar y se repiten en Extras.
-- La dificultad viene de pensar, no de hacer cuentas (§7.7).
+- La dificultad viene de pensar, no de hacer cuentas.
 - La mecánica de cada uno queda abierta. Esta es la propuesta de partida para la
   sesión de minijuegos:
 
@@ -635,12 +636,31 @@ lo que no está escrito ahí queda para G12:
   toca de quién es, sin reloj; la última es el corazón de la rueda. Difícil: blanco y
   negro y Raiha de señuelo (el llavero lo lleva Yotsuba). Resultado en
   `cumple_mj["yotsuba"]`. Se pule en M03b con el diseño de M01a.
+- **Diseño de M01a (17/12/2026):** fichas en `docs/MINIJUEGOS/MJ_YOTSUBA_CAP2.md` (Y3, tal
+  como está construido), `MJ_NINO_CAP2.md` (N2 · «Los pasos de la receta»: la receta que
+  reescribió en la cálida, por turnos con dos fuegos, en `bg_cocina`) y `MJ_ITSUKI_CAP2.md`
+  (It2 · «La ruta de los puestos»: repasa la ruta, cierra la libreta y se arma el encargo de
+  memoria). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
+  (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
 - El pastel de Miku llega a la mesa según la decisión de su beat; su minijuego, si
   se activa, es arreglarlo a tiempo.
 - El pastel de bodas del Cap. 3 sería de **construcción** (montar y decorar), un
   verbo distinto de la deducción del Cap. 2.
-- **Pendiente para la sesión de minijuegos:** la regla de dificultad base del Cap. 2.
-  En el Cap. 1 dependía del beat de Nino.
+- **Regla de dificultad base del Cap. 2 (M01a, 17/12/2026: regla A «Cómo las cuidaste»).**
+  En el Cap. 1 dependía del beat de Nino; en el Cap. 2 cuentan los tres beats.
+  - **Base:** beats cálidos del Cap. 2 (`yotsuba_beat_cap2`, `ichika_beat_cap2`,
+    `miku_beat_cap2`). 2 o 3 → media; 0 o 1 → difícil. Igual para los cinco minijuegos.
+    Asistida nunca es base. Depende de que G09 guarde `miku_beat_cap2` con los mismos valores.
+  - **Tras un fallo:** de la base hacia asistida (2 fallos, medio camino; 4, asistida; 6,
+    «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
+    asistida; el Cap. 1 no cambia.
+  - **Extras:** fila propia del Cap. 2 con el selector siempre visible (empieza en media).
+  - Se aplica en M03b (Yotsuba) y nace así en M04 y M05.
+- **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
+  la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el
+  llavero si se tocó a Raiha; Nino, quién se come la última y «la primera hamburguesa es
+  tuya»; Itsuki, la «segunda ronda» que la lleva a los puestos (propuesta), la línea de
+  `libreta` y **tres líneas de fallo nuevas** (las de `MJ_FALLOS` son del examen).
 
 ---
 
