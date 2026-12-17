@@ -28,31 +28,33 @@
 image bg_parque_diversiones = "images/bg/cap2_citas/parque_diversiones.webp"
 
 ## CG 1 · Llegada (sección de Yotsuba en la Galería). Plano POV, sin el MC.
-## Yotsuba bajo el arco de la entrada, con una entrada en alto en cada mano y una
-## sonrisa enorme. El llavero del tiburón ballena colgando del bolsillo del overol.
+## Yotsuba delante del arco de la entrada, con un boleto en alto en cada mano y una
+## sonrisa enorme. El llavero del tiburón ballena colgando de la hebilla del tirante.
+## La rueda de la fortuna al fondo, a la derecha.
 image cg_yotsuba_entradas = "images/cg/cap2_citas/yotsuba_entradas.webp"
 
-## CG 2 · La cita (sección de Yotsuba). Los dos en el primer asiento del carrito,
-## bajando: Yotsuba con los brazos arriba, riéndose a carcajadas; el MC a su lado,
-## agarrado a la barra, con la cabeza echada hacia atrás contra el respaldo. Por el
-## ángulo no se le ve la cara (solo el cuello y el pelo).
+## CG 2 · La cita (sección de Yotsuba). El carrito pasando la cima, visto desde la
+## cámara de la atracción: Yotsuba con los brazos arriba, riéndose a carcajadas. El MC
+## a su lado, cortado por el borde izquierdo: solo el brazo (manga corta azul marino).
+## Sin cara ni pelo.
 image cg_yotsuba_montana_rusa = "images/cg/cap2_citas/yotsuba_montana_rusa.webp"
 
 ## CG 3 · La Grieta (sección de Yotsuba). Plano POV, sin el MC. Yotsuba en la fila
-## de las tazas, mirando el celular con las dos manos. La sonrisa a medio borrar.
-## Detrás, las tazas girando y la rueda de la fortuna.
+## de las tazas, mirando el celular con las dos manos; el llavero cuelga del celular.
+## La sonrisa, más pequeña. Detrás, las tazas y la rueda de la fortuna.
 image cg_yotsuba_celular = "images/cg/cap2_citas/yotsuba_celular.webp"
 
-## CG 4 · La Decisión (sección de Yotsuba). Plano POV, sin el MC. Yotsuba ya de pie,
-## medio girada hacia la salida, con el brazo estirado y el celular en alto (la misma
-## pose que el cronómetro de cg_yotsuba_cronometro, Cap. 1). Sonrisa entera.
+## CG 4 · La Decisión (sección de Yotsuba). Plano POV, sin el MC. Yotsuba ya fuera de
+## la fila, con el brazo estirado y el celular en alto; el llavero cuelga como el
+## cronómetro de cg_yotsuba_cronometro (Cap. 1). Sonrisa entera.
 image cg_yotsuba_enviar = "images/cg/cap2_citas/yotsuba_enviar.webp"
 
 ## CG 5 · Momento cálido (sección de Yotsuba). Solo en la rama cálida. Tono romántico.
 ## Dentro de la cabina de la rueda de la fortuna, arriba del todo, al atardecer; luz
-## naranja por la ventana. Yotsuba, sonrojada hasta las orejas, sostiene con las dos
-## manos la muñeca del MC y le dibuja un corazón con el rotulador, mirando la muñeca.
-## Del MC solo se ven el antebrazo y la mano, entrando por el borde del cuadro.
+## naranja por la ventana. Yotsuba, sonrojada hasta las orejas, le sujeta la mano al MC
+## con una mano y con la otra le dibuja un corazón en la muñeca derecha (sin reloj),
+## mirando la muñeca. Del MC solo se ven el antebrazo y la mano, entrando por la
+## esquina del cuadro.
 image cg_yotsuba_rueda = "images/cg/cap2_citas/yotsuba_rueda.webp"
 
 ## Fondo del atardecer (misma imagen, tono de tarde; igual que la pista del Cap. 1).

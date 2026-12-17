@@ -68,6 +68,7 @@ que no caducan.
 | Yotsuba | 中野四葉 サンプル(アニメ)Tsubaki.2バージョン | Tsubaki.2 nativo | 0.8 |
 | Itsuki | 中野五月 サンプル(アニメ)Tsubaki.2バージョン | Tsubaki.2 nativo | 0.8 |
 | Raiha | «Raiha Uesugi - The Quintessential Quintuplets», trigger `raihau, hair bow, striped shirt, blue overalls` | Illustrious XL → usar Haruka v2 | 0.7 – 0.85 |
+| Futaro (protagonista) | Existe en PixAI (dato de Adrian, 17/12/2026). Nombre: ____ | ____ | ____ |
 
 Las cinco hermanas tienen LoRA propio y **nativo de Tsubaki.2**: enganchan a su
 valor nominal sin subirles la fuerza, al contrario que Raiha. Con LoRA de
@@ -78,9 +79,11 @@ Con LoRA de personaje **hay que quitar la redundancia del prompt**, no sumarla:
 competir con él es lo que rompe el parecido. El de Raiha trae los ojos turquesa
 y el lazo lila del anime, y son el canon: no se corrigen.
 
-**Futaro no tiene LoRA.** Esa es la razón de fondo de que salga como silueta
-negra cada vez que se le pide de frente. La solución no es prompting: es
-encuadrarlo de espaldas, desenfocado y cortado por el borde.
+**Futaro sí tiene LoRA de personaje en PixAI** (17/12/2026; hasta hoy aquí ponía que
+no). Adrian quiere generar varias tandas con él para el personaje que el jugador va a
+diseñar. **Las reglas del protagonista no cambian por esto:** se sigue encuadrando de
+espaldas, desenfocado y cortado por el borde (§7). Todos los CG hechos hasta A06 van sin
+su LoRA; sin ella, de frente sale como silueta negra.
 
 ### Pesos de LoRA — ya calibrados
 
@@ -558,7 +561,7 @@ Todos los CG comparten este lenguaje. Cualquier CG nuevo debe cumplirlo:
 
 ### CG con Futaro en cuadro — el POV
 
-No tiene LoRA, así que de frente sale roto. El lenguaje ya validado en
+Estos CG se hacen sin su LoRA (existe, §1), y así de frente sale roto. El lenguaje ya validado en
 `cg_manija_edificio` y `cg_itsuki_azotea` es el que se repite en todos los CG
 nuevos donde él aparece:
 

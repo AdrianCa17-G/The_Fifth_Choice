@@ -19,6 +19,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 13/12/2026 (A18c, retoque de `cg_miku_acuario`):** el CG de Miku se rehace en plano americano, con la rebeca a la cintura, el jersey metido y el protagonista fuera de cuadro. Prompts con pesos en §2bis.
 
+**Revisión del 17/12/2026 (A06, CG de la cita de Yotsuba y fondo del parque):** ropa del protagonista en el Cap. 2 al final de §1; prompts, keepers y lecciones de los 5 CG y del fondo al final de §2bis.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -165,6 +167,35 @@ tengan ni una arruga.
 | Rasgo fijo | Pelo rojo muy largo (más abajo de la cintura), horquillas de estrella doradas y un ahoge |
 
 **Lo que salió en los sprites (13/12):** la falda sale coral algo más claro que #EC7063 (mediana #EB7973-#F5867F en las capturas), nunca rosa ni magenta. El bajo llega al tobillo solo en algunos renders; en el resto queda a media pantorrilla aunque lleve los tres tokens de largo. Se acepta porque el lienzo corta a media falda y en el juego el bajo no se ve; para chibis y menú, la referencia es la `neutral`, que sí llega al tobillo. Las cerezas aguantan (plan A); en cada tanda sale alguna hoja suelta o media cereza, y se elige el render que las tiene por debajo del corte. El fajín sale ancho, rojo oscuro y con lazo delante en todos los renders. La blusa cambia de textura según el render (alforzas, fruncido, canalé), con el mismo color y el mismo cuello de volante, y se acepta. Las horquillas salen amarillo dorado, una a cada lado; el ahoge sale uno solo y no se pide en el prompt. La LoRA varía la proporción cabeza/cuerpo entre renders: en `sonrojada` y `orgullosa` el fajín caía unos 20 px más abajo y se encogió el cuerpo en vertical.
+
+### Protagonista · «Manga corta azul marino» (decisión del 17/12/2026)
+
+**Idea:** un atuendo para todo el capítulo, como las hermanas. Encaja con que cuente el
+dinero («Siempre había algo más barato que hacer»).
+
+| Prenda | Descripción |
+|---|---|
+| Camisa | Azul marino, de manga corta, abotonada y llevada **abierta** |
+| Camiseta | Blanca y lisa, por debajo |
+| Pantalón | Chino beige |
+| Calzado | Zapatillas grises |
+| Reloj | Negro y sencillo, **en la muñeca izquierda**. Lo pide el texto: «Me quité el reloj» (l. 492) y «Me miró la muñeca para saberlo» (l. 501) |
+
+**Reglas para los CG:**
+- **Nunca la cara, el pelo, la oreja ni la mejilla.** Lo que sale de él es el brazo: el borde de
+  la manga azul marino y el antebrazo al aire, con una mano más grande que la de ella.
+  El pelo se queda fuera por si algún día se puede personalizar (CAP2_DEFINICION §13).
+- Tokens que funcionaron: `short sleeved navy blue shirt sleeve on his upper arm, bare
+  forearm, a large male hand, the rest of him cut off by the ... frame edge, out of focus`.
+  En el negativo, a 1.3: `male face, boy's face, second face, male eyes, ear, cheek at the
+  frame edge, male hair, dark hair at the frame edge, male head`.
+- **El reloj en los CG que van después del menú de gesto:** en la rama `reloj` ya no lo lleva.
+  Si se le ve una muñeca, que sea la **derecha** (sin reloj en ninguna rama). Así se hizo
+  `cg_yotsuba_rueda`.
+- `cg_ichika_acuario` y `cg_nino_acuario` ya tienen su mano en cuadro. Si llevan manga larga, no
+  se rehacen: el acuario es otro día, en marzo. El atuendo cuenta desde las citas.
+  `cg_foto_acuario` (pendiente) lo enseña del cuello para abajo y es el primero que tiene que
+  llevarlo, o decidir antes qué lleva ese domingo.
 
 ---
 
@@ -789,6 +820,284 @@ smiling, grin, open mouth, laughing, eating, food in her mouth, chopsticks in he
 - **La falda hasta el tobillo** necesita los tres tokens de largo y `knee length skirt,
   midi skirt, bare shins` en el negativo; el borrador del sprite la sacaba midi.
 - **Las cerezas aguantan** en el borrador del sprite y en el CG: plan A confirmado.
+
+---
+
+### CG de la cita de Yotsuba y fondo del parque (A06, 17/12/2026)
+
+Los números de línea (l.) de esta sección son los de `03_cap2_Yotsuba.rpy` en el commit 8b29b9f.
+
+**Configuración:** la de los CG del acuario.
+- Tsubaki.2 Pro (7.800), con campo negativo.
+- LoRA de personaje `中野四葉 サンプル(アニメ)Tsubaki.2バージョン` a 0.8 + LoRA de serie a 0.3.
+- 1280×720, y después `escalar_cgs.py`.
+- Pesos `(token:1.2)` entre 1.15 y 1.3.
+
+**Fondo:** sin LoRA de personaje, con la de serie a 0.3.
+
+**Lecciones nuevas de A06 (valen para los CG de las otras cuatro citas):**
+- **El lazo de Yotsuba toca la fila 0 en todos los renders horizontales de A06** (24 de 24),
+  con el peso que sea. **En los CG se aceptan las puntas cortadas si el nudo y las «orejas» se
+  leen enteros.** En los sprites la regla no cambia (GUIA §9).
+- **Los brazos en alto en plano medio se salen por arriba** (8 de 8 en la primera tanda del CG 2).
+  Con `elbows slightly bent`, `her head placed lower in the frame` y `wide empty sky above her
+  raised hands` el keeper quedó solo con las yemas en el borde. Mejor el brazo estirado **de
+  lado** (CG 4) que hacia arriba.
+- **El plano torcido vuelve en el plano americano con las manos en alto** (2 de 4 en el CG 1 y 1 de 4
+  en el CG 2), aunque esté vetado en el negativo. Si sale en más de la mitad de la tanda, se repite con
+  la semilla del mejor; no se suben pesos.
+- **`looking at viewer` va en el negativo siempre que el texto diga que no lo mira.** En el CG 5,
+  sin él, 2 de 4 miraban a cámara; con `(looking at viewer, eye contact, ...:1.25)`, 0 de 4.
+- **La sonrisa «a medio borrar» no la da la LoRA**: lo más que da es una sonrisa suave con la boca
+  cerrada (4 de 4). Se acepta como la versión apagada de la sonrisa grande de los CG anteriores.
+- **Si hay celular en cuadro, el llavero se cuelga del celular** (8 de 8 en los CG 3 y 4). Se fija
+  así desde el CG 3; ver «Continuidad del llavero».
+- **El sitio del corazón** necesita `on the inside of his wrist, just below the palm` en el
+  positivo y `heart drawn on the palm, heart on the back of the hand` en el negativo. Aun así
+  salió en la muñeca en 1 de 4. Se elige el render por el sitio, no se corrige después.
+- **Con el celular en alto y de espaldas, se lee como que ella le saca una foto.** Pedirlo de
+  canto. En el keeper salió con la pantalla a cámara, en blanco y sin texto: se acepta.
+
+**Continuidad del llavero:** es un tiburón ballena de peluche azul marino con la panza blanca, de
+una correa corta.
+- En el CG 1 cuelga de la hebilla del tirante.
+- **Desde el CG 3 cuelga del celular**, que vive en el bolsillo del peto («Se tocó el llavero
+  del bolsillo», l. 862).
+- En el CG 4 cuelga del celular en alto, igual que el cronómetro de `cg_yotsuba_cronometro`.
+- El salto entre el CG 1 y el CG 3 se acepta.
+- **Referencia para el icono `llavero` de A13: el del keeper del CG 3.**
+
+**Bloque de continuidad del parque** (sale del fondo y se copia literal en los CG con el parque
+detrás): `white ferris wheel frame with pastel pink and lilac gondolas, trees with fresh green
+spring leaves, strings of small colorful pennant flags, small food stalls with colorful striped
+awnings, pale cream square paving stones`.
+
+---
+
+### bg_parque_diversiones · el paseo del parque
+
+**Semilla:** ____ · **Keeper:** render 2 de la primera tanda.
+
+**Configuración:** sin LoRA de personaje y con la de serie a 0.3.
+
+**Contenido:** el .rpy (l. 26-27) lo pide *dentro* del parque, con puestos, la montaña rusa y la
+rueda de la fortuna. La entrada solo sale en el CG 1, así que **el arco no va en el fondo**.
+
+**Composición:**
+- El centro queda despejado para el sprite en `0.5`.
+- La rueda entera va a la derecha: el sprite tapa los radios de la izquierda y deja a la vista el
+  eje y la mitad derecha. La necesitan las l. 85, 558, 851 y 1100.
+- La montaña rusa va a la izquierda.
+
+Se comprobó de cerca que no hay ninguna figura en el punto de fuga ni texto en los puestos.
+
+**Lo que se acepta:** el cielo de día mide `#A9D2D5`, contra el rosa dorado del CG 1 (`#EEB49E`),
+así que en la l. 118 hay un salto de temperatura. Es el precio de que el atardecer se distinga.
+
+**Transform de atardecer** (l. 59-62): se simuló sobre el keeper. Se lee como tarde, pero el
+cielo azul con `TintMatrix("#f2d2b8")` se vuelve verde azulado grisáceo. Si molesta en el juego,
+se arregla en la matriz, sin regenerar.
+
+Positivo:
+```
+masterpiece, best quality, absurdres, scenery, outdoors, (no humans, empty amusement park, unoccupied, scenery only:1.2), camera at eye level, horizon line roughly horizontal, horizon in the lower half of the frame, wide paved promenade leading straight into the distance through the middle of the frame, open empty space in the center of the frame, pale cream square paving stones, (a giant ferris wheel standing on the right side of the frame, the whole ferris wheel visible:1.2), white ferris wheel frame with pastel pink and lilac gondolas, (a roller coaster track with a tall curving lift hill on the left side in the distance:1.15), a row of small food stalls with colorful striped awnings along both sides of the promenade, strings of small colorful pennant flags stretched across the promenade, trees with fresh green spring leaves behind the stalls, pale warm spring sky, soft light blue sky fading to warm cream near the horizon, soft white clouds, bright warm late morning sunlight, warm golden light on the paving stones, soft warm shadows, bright colors, pastel colors, warm saturated colors, soft shading, detailed background, go-toubun no hanayome style, anime background art, wide shot
+```
+
+Negativo:
+```
+(1girl, 1boy, people, person, crowd, visitors, character, human figure, silhouette:1.3), girl, boy, child, face, mascot, costumed character, animal, archway, entrance arch, gate, turnstile, ticket booth, elevator, elevator doors, sliding doors, doorway, door frame, indoors, night, sunset, dusk, orange evening sky, red sky, pink sky, illuminated rides, neon lights, fireworks, rain, overcast sky, dark clouds, snow, autumn leaves, orange trees, dutch angle, tilted camera, rotated composition, diagonal horizon, fisheye, bird's eye view, top down view, aerial view, low angle, worm's eye view, ferris wheel in the center of the frame, ferris wheel cut in half, roller coaster in the center of the frame, water park, swimming pool, beach, large legible text, signboard text, latin alphabet lettering, logo, watermark, text, signature, frame, border, decorative frame, multiple views, split panel, letterboxing, blue color cast over the whole image, monochrome blue tint, desaturated washed out colors, blurry
+```
+
+---
+
+### cg_yotsuba_entradas · Llegada
+
+**Semilla:** ____ · **Keeper:** render 1 de la primera tanda. **Retoque:** ninguno.
+
+**Líneas:** sostiene 13, de la l. 92 a la 116. Es tronco común, porque las ramas empiezan en la l. 124.
+
+**Protagonista:** fuera de cuadro. Es la cámara: ella le enseña los boletos.
+
+**Encuadre:**
+- Plano americano a la altura de los ojos, con un picado leve. Los boletos y el llavero son
+  pequeños, y de cuerpo entero no se leerían.
+- El arco del parque a la izquierda y la rueda a la derecha. La rueda la necesita la l. 112.
+
+**Del keeper:**
+- El llavero cuelga de la hebilla del tirante, con su anilla.
+- Hay un boleto en cada mano, sin texto legible.
+- El verde mide `#C9E578` (el sprite, `#B0C868`): es el mismo tono con más luz.
+
+**Lo que se acepta:**
+- Sale centrada y de frente: se pidió en el tercio izquierdo.
+- El arco queda detrás de ella, no encima.
+- El suelo sale quemado: al escalar, no bajar la saturación.
+- Las puntas del lazo están cortadas (regla nueva).
+- No lleva cronómetro, aunque en la tibia (l. 174) ya lo llevaba colgado: el sprite `c2_sonriendo`
+  de la l. 121 tampoco lo lleva.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, frame cut just below the hem of her shorts, her figure filling the full height of the frame, her head near the top edge, (ribbon tips fully inside the frame with a small margin above:1.2), camera at eye level, slight high angle looking down at her, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the left third of the frame, her body turned very slightly to one side, her bib facing the viewer, her face turned to the viewer, 1girl, solo, only one person in the entire image, only one face in the image, nakano yotsuba, short orange hair, bob cut, large green rabbit ear hair ribbon on top of her head, green hair bow, blue eyes, (huge open mouth smile, beaming excited grin:1.15), bright sparkling eyes, looking straight at the viewer, standing upright, straight back, (holding one paper ticket in each hand:1.25), (both hands raised to shoulder height on either side of her face, showing the two tickets to the viewer:1.2), elbows bent, small rectangular pastel colored admission tickets, ticket printing too small to read, (small plush whale shark keychain dangling from her bib pocket:1.2), dark blue grey whale shark with white spots, loose fit overall shorts, baggy short dungarees in fresh mint green, green shoulder straps with buttons, (completely flat bib panel, wide stiff boxy bib, flat rectangular chest panel:1.2), loose fabric hanging straight down from the straps, one rectangular front pocket on the bib, loose white long sleeve t-shirt worn under the green bib, (sleeves pushed up to mid forearm, cuffed rolled sleeves bunched at the elbow, bare forearms:1.25), bare wrists, bare thighs below the shorts, outdoors, amusement park, sunny plaza in front of a large colorful decorative archway, one painted arch pillar behind her shoulder, the curve of the arch crossing the top of the frame behind her head, a giant ferris wheel standing still in the background on the right side of the frame, the ferris wheel partly cut off by the frame edge, strings of small colorful pennant flags, a few small blurred visitors far in the background, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, pale warm spring sky with soft clouds, bright warm mid morning sunlight coming from behind the viewer, (saturated golden sunlight on her face and clothes:1.15), warm golden key light from the front, warm rim light along her hair and shoulders, warm bounce light from the pale paving stones, strong horizontal highlight bands in her hair, warm saturated colors, vivid fresh green clothing, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(full body:1.2), (feet, shoes, sneakers, socks:1.15), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.15), dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, from below, bird's eye view, top down view, centered symmetrical composition, lying down, reclining, leaning forward, (ribbon cut off by the top edge:1.15), (both tickets in one hand, fan of tickets, stack of tickets, many tickets:1.2), large legible text, latin alphabet lettering, signboard text, logo, park name, (stopwatch, stopwatch around her neck, whistle, lanyard:1.2), (writing on her wrist, number on her wrist, ink on her skin, marker pen:1.2), smartphone, phone in her hand, cotton candy, balloon, park map, (large stuffed toy, plush doll in her arms:1.15), breasts, large breasts, cleavage, bust line, chest curve under the bib, rounded bib, curved fitted bib, fitted bodice, tight clothing, (long sleeves covering the wrists, cuffs at the wrists, sleeves past the wrists:1.2), school uniform, blazer, sailor collar, yellow vest, neck ribbon, blue denim overalls, dark olive green overalls, bare midriff, jacket, coat, elevator, elevator doors, sliding doors, doorway, door frame, turnstile, ticket barrier, ticket booth window, (2girls, multiple girls, duplicate character, twins:1.2), crowd close to the camera, people standing beside her, (male hand, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, night, sunset, orange evening sky, illuminated rides, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, overcast sky, desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, bracelet, necklace, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+Respecto al negativo del acuario, se quitan `chains` y `jewelry` (podían borrar la anilla del
+llavero) y la banda blanca del fleco (es la firma de la LoRA, §2bis).
+
+---
+
+### cg_yotsuba_montana_rusa · la cita
+
+**Semilla:** ____ · **Keeper:** render 2 de la segunda tanda (ojos abiertos y asientos amarillos).
+**Retoque:** ninguno.
+
+**Líneas:** sostiene 13, de la l. 305 a la 329.
+
+**El momento:** el comentario pide la bajada, pero 7 de esas 13 líneas son la subida. Por eso se
+dibujó **el instante en que el carrito pasa la cima**. El `scene` no se puede mover a «Y bajamos.»,
+porque se quedaría en 6 líneas.
+
+**Protagonista:** en el borde izquierdo, solo el brazo con la manga corta azul marino. Sin cara ni
+pelo.
+
+**Encuadre:** la cámara de la atracción, montada delante del carrito y mirando a los asientos. Es el
+único ángulo en el que ella sale de frente y a él lo corta el borde lateral.
+
+**Lo que se acepta:**
+- Él no se agarra a ninguna barra (no hay barra en el keeper).
+- Las yemas de ella y las puntas del lazo tocan el borde de arriba.
+
+**La primera tanda se rehízo entera** por dos motivos: en los cuatro el lazo y la mano derecha se
+salían por arriba, y en uno se le veían la oreja y la mejilla a él.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium shot of the front seat of a roller coaster car, seen from the front of the car:1.25), on ride camera view, the car tipping over the top of the lift hill, camera at eye level with the seated riders, her body upright and vertical in the frame, horizon line roughly horizontal, she sits off center toward the right half of the frame, medium shot from above her raised hands down to her waist, seated, (her head placed lower in the frame, her face near the middle of the frame height:1.2), (wide empty sky above her raised hands:1.25), (both hands and the ribbon tips fully inside the frame with a clear margin above:1.3), 1girl, solo, only one girl in the image, only one face in the image, nakano yotsuba, short orange hair, bob cut, hair blown back by the wind, large green rabbit ear hair ribbon on top of her head, green hair bow, blue eyes, (laughing out loud with joy, wide open mouth laugh, eyes crinkled with happiness:1.2), looking ahead past the viewer, (both arms raised above her head, elbows slightly bent, open hands in the air:1.2), loose fit overall shorts, baggy short dungarees in fresh mint green, green shoulder straps with buttons, (completely flat bib panel, wide stiff boxy bib, flat rectangular chest panel, loose fabric hanging straight down from the straps:1.25), one rectangular front pocket on the bib, loose white long sleeve t-shirt worn under the green bib, (sleeves pushed up to mid forearm, cuffed rolled sleeves bunched at the elbow, bare forearms:1.2), glossy red roller coaster car, padded yellow lap bar across both seats, (on the far left edge of the frame a blurred male arm gripping the yellow lap bar, short sleeved navy blue shirt sleeve on his upper arm, bare forearm, a large male hand, the rest of him cut off by the left frame edge, out of focus:1.25), sharp focus on the girl, outdoors, roller coaster track curving behind the car against the sky, amusement park far below in the background, white ferris wheel frame with pastel pink and lilac gondolas in the distance, trees with fresh green spring leaves, strings of small colorful pennant flags, small food stalls with colorful striped awnings far below, background slightly motion blurred, only two or three recognizable background elements, pale warm spring sky with soft clouds, bright warm late morning sunlight from the front, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her windblown hair, strong horizontal highlight bands in her hair, warm saturated colors, vivid fresh green clothing, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(full body:1.2), (legs, knees, shoes, feet:1.15), standing, (distant shot, wide shot, small figures:1.2), (close-up, face focus, portrait:1.15), (hands cut off by the top edge, ribbon cut off by the top edge, fingers touching the top edge:1.3), dutch angle, tilted camera, rotated composition, diagonal horizon, upside down, low angle, worm's eye view, bird's eye view, top down view, from behind, back view, (2girls, multiple girls, duplicate character, twins, second girl in the car:1.3), (male face, boy's face, second face, male eyes, ear, cheek at the frame edge, male hair, dark hair at the frame edge, male head:1.3), full male figure, male torso, (dark long sleeved jacket, black sleeve, long sleeved male arm:1.15), other passengers, crowd, (third arm on the girl, extra arms on the girl, extra hands:1.2), scared, terrified, screaming in fear, crying, tears, sweat drops, speed lines, comic effects, motion lines across her face, (long sleeves covering her wrists, sleeves past her wrists:1.2), stopwatch, lanyard, smartphone, writing on her wrist, marker pen, cotton candy, (breasts, large breasts, cleavage, chest curve under the bib, rounded bib, curved fitted bib:1.2), tight clothing, school uniform, blazer, sailor collar, yellow vest, neck ribbon, blue denim overalls, dark olive green overalls, bare midriff, night, sunset, orange evening sky, illuminated rides, water splash, log flume, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, overcast sky, desaturated washed out colors, large legible text, logo, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_yotsuba_celular · Grieta
+
+**Semilla:** ____ · **Keeper:** render 4 de la primera tanda. **Retoque:** ninguno.
+
+**Líneas:** sostiene 14, de la l. 583 a la 609.
+
+**Protagonista:** fuera de cuadro.
+
+**Encuadre:**
+- De la cabeza a la cadera y a la altura de los ojos. Un picado le esconde los ojos bajo el flequillo.
+- Ella en la mitad derecha, girada hacia las tazas y la rueda.
+
+**Del keeper:**
+- Sujeta el celular con las dos manos, con el pulgar sobre la pantalla.
+- El peto es el más plano de la tanda.
+- Saturación media de 89 sobre 255.
+
+**Lo que se acepta:**
+- La sonrisa suave con la boca cerrada en vez de «a medio borrar». Sostiene también el «lo dijo
+  contenta» de la l. 607.
+- El llavero cuelga del celular.
+- Las puntas del lazo están cortadas.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium shot from above her ribbon down to her hips:1.25), (clear margin above the ribbon, her head placed slightly lower in the frame:1.2), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right third of the frame, her body turned three quarters to the left, (her head tilted down toward the phone, her face clearly visible in three quarter view:1.2), 1girl, solo, only one person in the entire image, only one face in the image, nakano yotsuba, short orange hair, bob cut, large green rabbit ear hair ribbon on top of her head, green hair bow, blue eyes, (fading smile, the smile slowly leaving her face, the corners of her mouth relaxing, quiet uncertain look:1.2), (eyes lowered to the phone screen, reading:1.15), (holding a white smartphone with both hands at chest height, both thumbs resting on the screen:1.25), the back of the phone facing the viewer, screen hidden from the viewer, standing still, small plush whale shark keychain dangling from the strap buckle of her overalls, dark blue grey whale shark, loose fit overall shorts, baggy short dungarees in fresh mint green, green shoulder straps with buttons, (completely flat bib panel, wide stiff boxy bib, flat rectangular chest panel:1.2), one rectangular front pocket on the bib, loose white long sleeve t-shirt worn under the green bib, (sleeves pushed up to mid forearm, cuffed rolled sleeves bunched at the elbow, bare forearms:1.2), outdoors, amusement park, waist high metal queue railing beside her, teacup ride behind her on the left side of the frame, large pastel teacups spinning, the spinning teacups motion blurred, white ferris wheel frame with pastel pink and lilac gondolas in the distance above the teacups, trees with fresh green spring leaves, strings of small colorful pennant flags, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, pale warm spring sky, bright warm early afternoon sunlight from the left, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her hair and shoulders, strong horizontal highlight bands in her hair, warm saturated colors, vivid fresh green clothing, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(full body:1.2), (legs, knees, shoes, feet:1.15), (distant shot, wide shot, small figure:1.2), (close-up, face focus, portrait:1.15), (ribbon cut off by the top edge:1.2), dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, back view, face hidden by her bangs, (big smile, grin, open mouth smile, laughing:1.2), crying, tears, sad, gloomy, frowning, angry, shocked, sweat drops, comic effects, (phone screen facing the viewer, visible screen text, chat bubbles, legible text, latin alphabet lettering:1.2), glowing blue screen light on her face, (2girls, multiple girls, duplicate character, twins:1.2), people in the queue, crowd, other visitors, (male hand, male arm, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, stopwatch, lanyard, writing on her wrist, marker pen, cotton candy, (long sleeves covering her wrists, sleeves past her wrists:1.2), (breasts, large breasts, cleavage, chest curve under the bib, rounded bib, curved fitted bib:1.2), tight clothing, school uniform, blazer, sailor collar, yellow vest, neck ribbon, blue denim overalls, dark olive green overalls, bare midriff, night, sunset, orange evening sky, illuminated rides, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, overcast sky, desaturated washed out colors, logo, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_yotsuba_enviar · Decisión
+
+**Semilla:** ____ · **Keeper:** render 4 de la primera tanda. **Retoque:** ninguno.
+
+**Líneas:** sostiene 12, de la l. 628 a la 650. Después vienen el fondo, el sprite y las tarjetas.
+
+**Protagonista:** fuera de cuadro.
+
+**Encuadre:**
+- Plano americano, el mismo que el CG 1: la cita abre y se decide con el mismo plano.
+- El brazo estirado de lado y el llavero colgando del celular, como el cronómetro de
+  `cg_yotsuba_cronometro` en el Cap. 1. Por eso el cronómetro va en el negativo.
+
+**Del keeper:**
+- El llavero tiene el tamaño del CG 3. En otros dos candidatos salió como un peluche más grande que el celular.
+- El fondo es el paseo, con la rueda y una taza.
+- Saturación media de 78,8.
+
+**Lo que se acepta:**
+- Le habla de frente en vez de «medio girada hacia la salida» (4 de 4). 10 de las 12 líneas son
+  ella hablándole a él.
+- La pantalla mira a la cámara, en blanco. Él ve el pulgar sobre «Enviar» (l. 648).
+- La esquina del celular y las puntas del lazo rozan el borde de arriba.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, frame cut just below the hem of her shorts, her figure filling most of the frame height, (clear margin above the ribbon, her head placed slightly lower in the frame:1.2), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right third of the frame, (her body turned three quarters toward the left side of the frame, half turned away toward the exit:1.2), (looking back at the viewer over her shoulder, her face clearly visible:1.2), 1girl, solo, only one person in the entire image, only one face in the image, nakano yotsuba, short orange hair, bob cut, large green rabbit ear hair ribbon on top of her head, green hair bow, blue eyes, (bright full smile, cheerful open mouth grin, sparkling eyes:1.2), (one arm stretched out to the side at head height, holding a white smartphone up high in her hand:1.25), (the phone seen from its side edge, screen facing away from the viewer toward the left:1.15), her thumb resting near the bottom of the screen, (small plush whale shark keychain hanging from the phone on a short strap, dangling below her raised hand:1.2), dark navy blue whale shark plush with a white belly, other arm relaxed at her side, standing, loose fit overall shorts, baggy short dungarees in fresh mint green, green shoulder straps with buttons, (completely flat bib panel, wide stiff boxy bib, flat rectangular chest panel:1.2), one rectangular front pocket on the bib, loose white long sleeve t-shirt worn under the green bib, (sleeves pushed up to mid forearm, cuffed rolled sleeves bunched at the elbow, bare forearms:1.2), outdoors, amusement park, wide paved promenade leading away into the distance on the left side of the frame, pale cream square paving stones, small food stalls with colorful striped awnings, strings of small colorful pennant flags, white ferris wheel frame with pastel pink and lilac gondolas in the distance, trees with fresh green spring leaves, a pastel teacup ride softly blurred behind her on the right, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, pale warm spring sky, bright warm early afternoon sunlight from the left, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her hair and shoulders, strong horizontal highlight bands in her hair, warm saturated colors, vivid fresh green clothing, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(full body:1.2), (feet, shoes, sneakers, socks:1.15), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, face focus, portrait, bust shot:1.15), (ribbon cut off by the top edge, phone cut off by the frame edge, hand cut off by the frame edge:1.2), dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, (back view, face turned away, face hidden:1.2), (selfie, taking a photo of the viewer, phone camera pointed at the viewer, phone screen facing the viewer, visible screen text, chat bubbles, legible text, latin alphabet lettering:1.2), (holding the phone with both hands:1.15), (stopwatch, stopwatch on a cord, lanyard, whistle:1.25), writing on her wrist, marker pen, cotton candy, running, jumping, both feet off the ground, motion blur on her body, sad, crying, tears, worried, frowning, sweat drops, comic effects, (2girls, multiple girls, duplicate character, twins:1.2), crowd, other visitors, people on the promenade, (male hand, male arm, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, (long sleeves covering her wrists, sleeves past her wrists:1.2), (breasts, large breasts, cleavage, chest curve under the bib, rounded bib, curved fitted bib:1.2), tight clothing, school uniform, blazer, sailor collar, yellow vest, neck ribbon, blue denim overalls, dark olive green overalls, bare midriff, night, sunset, orange evening sky, illuminated rides, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, overcast sky, desaturated washed out colors, logo, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_yotsuba_rueda · momento cálido
+
+**Semilla:** ____ · **Keeper:** render 4 de la segunda tanda. **Retoque:** ninguno.
+
+**Líneas:** sostiene 15, de la l. 1011 a la 1047, contando una sola pareja del `if` de la l. 1027.
+Solo sale en la cálida del Cap. 2; según la rama del Cap. 1 cambia el diálogo, no la imagen.
+
+**El momento:** el comentario pedía que le sostuviera la muñeca con las dos manos **y** dibujara a
+la vez. El texto lo separa en dos momentos (l. 1021 y 1023), así que se dibujó una mano sujetando
+y la otra con el rotulador.
+
+**Protagonista:** su antebrazo y su mano entran por la esquina inferior derecha. La muñeca va
+enfocada (el corazón tiene que leerse) y el antebrazo se desenfoca hacia el borde. Es la
+**muñeca derecha**, la que no lleva reloj en ninguna rama del gesto.
+
+**Encuadre:**
+- POV desde el banco de enfrente de la cabina.
+- La ventana con la ciudad naranja (l. 1013).
+- La luz más saturada de toda la cita.
+
+**Del keeper:**
+- El corazón está en la muñeca, recto y limpio.
+- Mira hacia abajo, sonríe con la boca cerrada y está roja hasta las orejas.
+- Hay tres manos, y se sabe de quién es cada una.
+
+**La primera tanda se descartó** porque faltaba `looking at viewer` en el negativo: 2 de 4
+miraban a cámara, y el texto dice «No me miró» (l. 1017). El resto se descartó por el sitio del
+corazón (en la palma o en el dorso) o porque faltaba el lazo.
+
+**Lo que se acepta:** sale centrada, y las puntas del lazo tocan el borde.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium close shot of her seated inside a small ferris wheel gondola, from her head down to her lap:1.25), (clear margin above the ribbon, her head placed slightly lower in the frame:1.2), camera at eye level, viewer seated on the bench opposite her, her body upright and vertical in the frame, horizon line roughly horizontal, she sits off center toward the right half of the frame, (her head bowed toward his wrist, her face clearly visible in three quarter view:1.2), 1girl, solo, only one girl in the image, only one face in the image, nakano yotsuba, short orange hair, bob cut, large green rabbit ear hair ribbon on top of her head, green hair bow, blue eyes, (deep blush across her cheeks, red ears, blushing up to her ears:1.25), (gentle shy concentrated expression, small soft closed mouth smile:1.2), (eyes looking down at his wrist, downcast eyes, her gaze fixed on the heart she is drawing:1.25), (one of her hands gently holding a male wrist from below, her other hand drawing on the inside of his wrist with a black felt tip marker:1.25), (a small neat symmetrical heart drawn in black ink on the inside of his wrist, just below the palm:1.25), (a male forearm and hand entering from the lower right corner of the frame, bare forearm, a large male hand, palm up, the rest of him outside the frame:1.25), the edge of a short navy blue sleeve barely visible at the frame corner, his wrist in sharp focus, his forearm softly out of focus toward the frame edge, loose fit overall shorts, baggy short dungarees in fresh mint green, green shoulder straps with buttons, (completely flat bib panel, wide stiff boxy bib, flat rectangular chest panel:1.2), loose white long sleeve t-shirt worn under the green bib, (sleeves pushed up to mid forearm, cuffed rolled sleeves bunched at the elbow, bare forearms:1.2), indoors, inside a small pastel pink ferris wheel gondola, padded bench seat, large window behind her, view through the window of the amusement park far below and a city glowing orange at sunset, (warm orange sunset light pouring in through the window:1.2), saturated golden orange key light on her face and hands, warm rim light along her hair, strong horizontal highlight bands in her hair, warm saturated colors, romantic atmosphere, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(looking at viewer, eye contact, looking up at the viewer, eyes looking at the camera:1.25), (full body:1.2), (legs, knees, shoes, feet:1.15), (distant shot, wide shot, small figures:1.2), (extreme close-up, face only:1.15), (ribbon cut off by the top edge:1.2), dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, bird's eye view, top down view, back view, face hidden by her bangs, (2girls, multiple girls, duplicate character, twins, reflection of a girl in the window:1.3), (male face, boy's face, second face, male head, male hair, male torso, full male figure:1.3), (wristwatch, watch on his wrist, bracelet:1.25), (heart drawn on the palm, heart on the back of the hand, crooked heart, lopsided heart, large heart:1.2), (numbers written on the skin, letters written on the wrist, text on the skin:1.2), floating hearts, heart symbols in the air, sparkles, comic effects, sweat drops, (third hand, extra hands, extra arms:1.2), kiss, hugging, open mouth smile, laughing, grin, crying, tears, sad, frowning, (long sleeves covering her wrists:1.2), (breasts, large breasts, cleavage, chest curve under the bib, rounded bib:1.2), tight clothing, stopwatch, lanyard, smartphone, whale shark keychain, cotton candy, school uniform, blazer, yellow vest, neck ribbon, blue denim overalls, daytime blue sky, midday light, night, dark scene, blue color cast over the whole image, monochrome blue tint, cool lighting, desaturated washed out colors, large legible text, logo, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
 
 ---
 

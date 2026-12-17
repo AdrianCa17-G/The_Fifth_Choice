@@ -959,7 +959,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   + `with pagina` y `call screen mapa_corcho(n)` (`hub_corcho.rpy`), que devuelve la hermana igual
   que `mapa_hub`; sin el estilo, sigue el mapa de bandas. `mapa_hub` no cambia. Los textos de los
   planes viven en `CORCHO_PLANES` (§5). Faltan «Cita completada» (U04b), las fotos de PixAI (A21)
-  y los fondos de las citas (A06–A10), que también son el fondo de cada polaroid.
+  y los fondos de las otras cuatro citas (A07–A10; el del parque ya está, A06), que también
+  son el fondo de cada polaroid.
 
 ---
 
@@ -975,6 +976,20 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **Mapa del hub (08/12, C03a):** el texto de los cinco planes y el corcho quedaron
   hechos en U04a (16/12). Falta la animación de «Cita completada» (U04b) y las cinco
   fotos de PixAI del mapa (§11).
+- **Retrato del protagonista en la esquina (A06, idea de Adrian, sin decidir).**
+  - **Qué es:** una *side image* de Ren'Py que solo sale con `mc`. Con `mc_pensamiento` y el
+    narrador se oculta sola. Cara y pelo elegibles con `LayeredImage`.
+  - **Choca con** la regla de base «nunca mostrar su rostro».
+  - **Coste:** por recalcular. Se daba por el arte más difícil del juego porque no tenía LoRA,
+    y sí la tiene (GUIA_ARTE §1).
+  - **Si se hace:**
+    - el color de pelo, fijo en oscuro, por `cg_itsuki_azotea`, el único CG que le enseña el pelo de espaldas;
+    - el retrato, con la ropa de cada capítulo;
+    - en el Cap. 2, en una polaroid con washi, no con el triángulo negro del Cap. 1;
+    - desde A06, ningún CG nuevo le enseña el pelo.
+- **`cg_foto_acuario`:** decidir la ropa del protagonista ese domingo antes de generarlo.
+- **Transform de atardecer del parque:** el cielo se vuelve verde azulado grisáceo. Revisarlo en el
+  juego.
 - **Probar las partidas de la v1.1** con el código del Cap. 2 (§6).
 - **Seguridad:** `android.keystore` y `bundle.keystore` están versionados en el repo
   público del Cap. 1. Guardar una copia segura fuera del repo, hacer privado el repo
