@@ -539,4 +539,4 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | ECOS+ | Más ecos de elecciones menores (§7 bis) | F2 | PC2 | S6 | ⬜ | **Se decide el 3 de enero.** Si entra, se escribe antes del 8 de enero (que lo vea RV6) |
 | X03 | Guiones del fandub del Cap. 2 | — | G16 | S10 | ⬜ | v1.3 |
 | X04 | Paquetes de ruso y turco del Cap. 2 | — | P04 | S10 | ⬜ | v1.3 |
-| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | 🟨 | R01 ✅ · R02 ✅ (primer devlog en reel, con el Discord) |
+| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | 🟨 | R01 ✅ · R02 ✅ (primer devlog en reel, con el Discord) · R03 ✅ (las cinco con ropa de calle + álbum de primavera + Llegada de Yotsuba; guion, showcase y textos en `docs/CAPITULO_2/redes/`) |
