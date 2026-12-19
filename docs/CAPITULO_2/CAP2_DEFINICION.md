@@ -114,7 +114,7 @@ APERTURA → interc. 1 → HUB 1 → cita → interc. 2 → BEAT Yotsuba
 
 | Pieza | Qué es |
 |---|---|
-| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04. **U04a (16/12):** el corcho «Flor de rutas» (`hub_corcho.rpy`) sustituye al mapa provisional; «Cita completada» queda para U04b y las fotos del mapa para A21 |
+| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04. **U04a (16/12):** el corcho «Flor de rutas» (`hub_corcho.rpy`) sustituye al mapa provisional; las fotos del mapa quedan para A21. **U04b (19/12):** al volver de la cita, «Cita completada» (`cita_completada`) cierra el hub en negro |
 | **Cita** | La escena con la hermana elegida. Lo único que da puntos |
 | **Interconexión** | El tejido entre bloques: pasa el tiempo, la hermana visitada reacciona, las no visitadas se quejan, hay celos (§7) y se prepara lo siguiente |
 
@@ -736,7 +736,7 @@ lo que no está escrito ahí queda para G12:
 | Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel teñido de su color, washi en dos esquinas), como las polaroids: **hecha (U03)**. Las cajas de diálogo se quedan como en el Cap. 1 |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
-| «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana |
+| «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana: **hecha (U04b)**, una página con un sitio por tarde y el sello «TARDE n» según la rama (GUIA_UI §4) |
 | Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha: **hecho (M02)**, con entrada y salida de paso de página (MARCO_COMUN §8 ter) |
 | Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan |
 | Barra de progreso | Las páginas del álbum |
@@ -1004,9 +1004,11 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **U04a (16/12/2026):** con `ui_estilo` «album», `cap2_hub(n)` hace `scene mapa_corcho_fondo`
   + `with pagina` y `call screen mapa_corcho(n)` (`hub_corcho.rpy`), que devuelve la hermana igual
   que `mapa_hub`; sin el estilo, sigue el mapa de bandas. `mapa_hub` no cambia. Los textos de los
-  planes viven en `CORCHO_PLANES` (§5). Faltan «Cita completada» (U04b), las fotos de PixAI (A21)
-  y los fondos de las otras cuatro citas (A07–A10; el del parque ya está, A06), que también
+  planes viven en `CORCHO_PLANES` (§5). Faltan las fotos de PixAI (A21) y los fondos de las otras cuatro citas (A07–A10; el del parque ya está, A06), que también
   son el fondo de cada polaroid.
+- **U04b (19/12/2026):** `cap2_hub` hace `call cita_completada` justo después de apuntar la cita en
+  `hub_visitadas_cap2`. No recibe nada, no guarda estado de partida ni toca puntos: lee la última
+  de la lista y su rama (`hub_rama(h, 2)`). Sin el estilo álbum no hace nada.
 - **G08 (18/12/2026):** `marca_beat(hermana)` devuelve la rama que marca la llegada de un beat
   (la del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; `None` sin visita). Vive en
   `03_cap2_beat_Ichika.rpy`; C05 la mueve a `17_continuidad.rpy`, junto a `rama_cap()`.
@@ -1023,8 +1025,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   número». La barra ya muestra los puntos. Solo es documentación.
 - **Calendario:** comprobar la primavera del Cap. 2 contra el viaje escolar del Cap. 3.
 - **Mapa del hub (08/12, C03a):** el texto de los cinco planes y el corcho quedaron
-  hechos en U04a (16/12). Falta la animación de «Cita completada» (U04b) y las cinco
-  fotos de PixAI del mapa (§11).
+  hechos en U04a (16/12) y «Cita completada» en U04b (19/12). Faltan las cinco fotos de
+  PixAI del mapa (§11).
 - **Retrato del protagonista en la esquina (A06, idea de Adrian, sin decidir).**
   - **Qué es:** una *side image* de Ren'Py que solo sale con `mc`. Con `mc_pensamiento` y el
     narrador se oculta sola. Cara y pelo elegibles con `LayeredImage`.

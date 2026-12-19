@@ -3,7 +3,7 @@
 ##
 ##  MAPA (U04a): el corcho «Flor de rutas» (mapa_corcho, hub_corcho.rpy) con el
 ##  estilo álbum; sin él (entrada por consola sin cap2_inicio), el de bandas del
-##  Cap. 1 (mapa_hub con cap=2). «Cita completada» llega en U04b.
+##  Cap. 1 (mapa_hub con cap=2). Al volver de la cita, «Cita completada» (U04b).
 ##  Guion: docs/CAPITULO_2/CAP2_DEFINICION.md §3 y §5.
 ################################################################################
 
@@ -44,6 +44,7 @@ label cap2_hub(n=1):
         call cap2_cita_pendiente(destino) from _call_cap2_cita_pendiente
     $ ui_escena("normal")
     $ hub_visitadas_cap2.append(destino)
+    call cita_completada from _call_cita_completada
     return
 
 

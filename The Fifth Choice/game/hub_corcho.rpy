@@ -11,7 +11,7 @@
 ##  según la rama, hub_tono).
 ##
 ##  Solo con ui_estilo "album" (cap2_hub elige la pantalla): el Cap. 1 y el mapa
-##  de bandas (hub_mapa.rpy) no se tocan. Sin «Cita completada» (U04b).
+##  de bandas (hub_mapa.rpy) no se tocan. Al final, «Cita completada» (U04b).
 ##  PNG: ui/album/mapa_*.png, de generar_ui.py mapa. MAPA_POL, MAPA_BORDE,
 ##  MAPA_VENTANA y MAPA_RUTA están copiados allí: cambia los dos sitios.
 ##  Prueba: consola (Shift+O) → jump mapa_corcho_prueba
@@ -197,7 +197,6 @@ screen mapa_corcho(hub_actual=1):
 ## botón en un transform que cambia con el foco puede quitarle el foco (GUIA_UI §4).
 screen corcho_polaroid(p, foto, foco):
     $ h = p["hermana"]
-    $ pie = __(p["nombre"]) + " · " + __(p["lugar"])
 
     ## Táctil: el primer toque solo selecciona; el segundo elige.
     $ accion = [Function(renpy.fix_rollback), Return(h)]
@@ -223,27 +222,32 @@ screen corcho_polaroid(p, foto, foco):
         add foto pos (CORCHO_BORDE, CORCHO_BORDE)
         add "ui/album/mapa_polaroid.png"
 
-        ## El pie: el plan a mano, y su nombre y el lugar en su tono.
-        vbox:
-            xpos CORCHO_BORDE ypos (CORCHO_BORDE + CORCHO_VENTANA[1] + 8)
-            xsize CORCHO_VENTANA[0]
-            spacing 6
-            text p["linea"]:
-                font gui.libreta_font
-                size 23 color CORCHO_TINTA
-                line_spacing -2
-                xalign 0.5 text_align 0.5
-            text pie:
-                substitute False
-                font HUD_FUENTE
-                size 14 kerning 1 color TARJETA_TONO[h]
-                layout "nobreak"
-                xalign 0.5 text_align 0.5
+        use corcho_pie(p)
 
         add "ui/album/mapa_chincheta.png" matrixcolor TintMatrix(PETALO_COLOR[h]) xcenter (CORCHO_POL[0] // 2) ycenter 14
 
     if foco is not None and foco != h:
         add Solid("#1B1026", xysize=CORCHO_POL) at corcho_velo(p["pos"], p["giro"])
+
+
+## El pie de la polaroid: el plan a mano, y su nombre y el lugar en su tono.
+screen corcho_pie(p):
+    $ pie = __(p["nombre"]) + " · " + __(p["lugar"])
+    vbox:
+        xpos CORCHO_BORDE ypos (CORCHO_BORDE + CORCHO_VENTANA[1] + 8)
+        xsize CORCHO_VENTANA[0]
+        spacing 6
+        text p["linea"]:
+            font gui.libreta_font
+            size 23 color CORCHO_TINTA
+            line_spacing -2
+            xalign 0.5 text_align 0.5
+        text pie:
+            substitute False
+            font HUD_FUENTE
+            size 14 kerning 1 color TARJETA_TONO[p["hermana"]]
+            layout "nobreak"
+            xalign 0.5 text_align 0.5
 
 
 ## Donde estaba la polaroid de una cita ya hecha: la marca más clara en el corcho y
@@ -273,17 +277,22 @@ screen corcho_hueco_lleno(k, p, foto):
     fixed:
         xysize (132, 132)
         at corcho_colocar((x + 44, CORCHO_HUECO_Y + 58), -14, 0.85, 1.0)
-        add "ui/album/mapa_sello.png" matrixcolor TintMatrix(tono) alpha 0.9
-        vbox:
-            align (0.5, 0.5)
-            text _("TARDE"):
-                font HUD_FUENTE
-                size 18 kerning 2 color tono
-                xalign 0.5
-            text str(n):
-                font HUD_FUENTE
-                size 34 color tono
-                xalign 0.5
+        use corcho_sello(n, tono)
+
+
+## El sello de tinta «TARDE n» (dentro de un fixed de 132×132).
+screen corcho_sello(n, tono):
+    add "ui/album/mapa_sello.png" matrixcolor TintMatrix(tono) alpha 0.9
+    vbox:
+        align (0.5, 0.5)
+        text _("TARDE"):
+            font HUD_FUENTE
+            size 18 kerning 2 color tono
+            xalign 0.5
+        text str(n):
+            font HUD_FUENTE
+            size 34 color tono
+            xalign 0.5
 
 
 ## Hueco vacío: el de esta tarde, marcado; los que faltan, apagados.
@@ -390,4 +399,199 @@ label mapa_corcho_prueba:
     call screen mapa_corcho(prueba_n)
     $ quick_menu = True
     $ renpy.say(narrador, "Elegida: %s (tarde %d)." % (_return, prueba_n))
+    return
+
+
+################################################################################
+##  CITA COMPLETADA (U04b) — «la foto se pega en el álbum»
+##
+##  Al volver de la cita la página gira y deja ver la del álbum: tres sitios, uno
+##  por tarde, con las fotos de las tardes anteriores ya pegadas. La de esta cita
+##  cae en el suyo, la washi de su color se aprieta encima y se estampa el sello.
+##
+##  Uso (solo en cap2_hub, DESPUÉS de apuntar la cita en hub_visitadas_cap2):
+##      call cita_completada from _call_cita_completada
+##  No recibe nada ni guarda nada: la última de hub_visitadas_cap2 es la foto nueva.
+##
+##  Por rama: el sello lleva el tono de hub_tono (color, pálido o gris) y la cálida
+##  va pegada con dos washi; las otras, con una.
+##  Sonido: pagina.mp3 (la pone `with pagina`) y visor.mp3 al apretar la washi.
+##  Con el modo saltar, «Transiciones» apagado, al cargar o al rehacer con la rueda no
+##  sale. Si vuelves atrás y avanzas con clics se repite, como «Hora de decidir».
+##  Prueba: consola (Shift+O) → jump cita_completada_prueba
+################################################################################
+
+## Segundo en que entra cada pieza, desde que la página empieza a girar
+## (PAGINA_TOTAL = 0,72). total = cuánto dura antes del fundido a negro de 0,4 s.
+define CITAC_RITMOS = {
+    "calida": dict(foto=0.80, washi=1.15, sello=1.60, total=2.4),
+    "tibia":  dict(foto=0.80, washi=1.12, sello=1.40, total=2.0),
+    "fria":   dict(foto=0.75, washi=1.05, sello=1.22, total=1.6),
+}
+define CITAC_X = [420, 960, 1500]       # centro de los tres sitios de la página
+define CITAC_Y = 440
+define CITAC_SELLO_Y = 880              # el sello, sobre el papel, bajo su foto
+define CITAC_WASHI = 0.85
+## Las tiras sobre la polaroid: (centro, grados).
+define CITAC_TIRAS = {
+    "calida": [((34, 20), -38), ((326, 20), 38)],
+    "tibia":  [((180, 4), -4)],
+    "fria":   [((180, 4), -4)],
+}
+
+init 2 python:
+    def citac_rama(hermana):
+        """Rama de su cita; sin rama (cap2_cita_pendiente, pruebas) = cálida."""
+        rama = hub_rama(hermana, 2)
+        if rama in CITAC_RITMOS:
+            return rama
+        return "calida"
+
+    def citac_animar():
+        """Las mismas reglas que decision_animar (07_ui.rpy)."""
+        if renpy.in_rollback() or renpy.is_skipping():
+            return False
+        return preferences.transitions != 0
+
+
+screen cita_completada():
+    zorder 95
+
+    default fotos = corcho_fotos()
+
+    $ visitadas = hub_lista(2)
+    $ ultima = len(visitadas) - 1
+    $ r = CITAC_RITMOS[citac_rama(visitadas[ultima])]
+
+    add Tile("ui/album/papel.png", size=(1920, 1080))
+
+    for k in range(3):
+        ## El sitio: marca suave en el papel con su número; la foto lo tapa.
+        add Solid(CORCHO_TINTA, xysize=CORCHO_POL) at corcho_colocar((CITAC_X[k], CITAC_Y), 0, 1.0, 0.07)
+        text str(k + 1):
+            font gui.libreta_font
+            size 130 color CORCHO_TINTA
+            at corcho_colocar((CITAC_X[k], CITAC_Y), 0, 1.0, 0.25)
+
+        if k < ultima:
+            use citac_foto(k, visitadas[k], fotos[visitadas[k]][0], None)
+        elif k == ultima:
+            use citac_foto(k, visitadas[k], fotos[visitadas[k]][0], r)
+
+    timer r["washi"] action Play("audio", "audio/sfx/visor.mp3", relative_volume=0.8)
+
+
+## La foto de la tarde k, con sus washi y su sello. r = ritmos de la que se pega
+## ahora; None = una tarde anterior, quieta.
+screen citac_foto(k, h, foto, r):
+    $ p = corcho_plan(h)
+    $ rama = citac_rama(h)
+    $ t_foto = mjtr_quieto
+    $ t_sello = corcho_colocar((CITAC_X[k], CITAC_SELLO_Y), -14, 1.2, 1.0)
+    if r is not None:
+        $ t_foto = citac_cae(r["foto"])
+        $ t_sello = citac_estampa((CITAC_X[k], CITAC_SELLO_Y), r["sello"])
+
+    fixed:
+        xysize (1920, 1080)
+        at t_foto
+        fixed:
+            xysize CORCHO_POL
+            at corcho_colocar((CITAC_X[k], CITAC_Y), p["giro"], 1.0, 1.0)
+            add "ui/album/mapa_sombra.png" pos (-34, -28)
+            add foto pos (CORCHO_BORDE, CORCHO_BORDE)
+            add "ui/album/mapa_polaroid.png"
+            use corcho_pie(p)
+            for i, (xy, giro) in enumerate(CITAC_TIRAS[rama]):
+                $ t_tira = corcho_colocar(xy, giro, CITAC_WASHI, 1.0)
+                if r is not None:
+                    $ t_tira = citac_pega(xy, giro, r["washi"] + 0.18 * i)
+                add ("ui/album/washi_" + h + ".png") at t_tira
+
+    fixed:
+        xysize (132, 132)
+        at t_sello
+        use corcho_sello(k + 1, hub_tono(h, rama))
+
+
+## La foto cae en su sitio.
+transform citac_cae(espera):
+    alpha 0.0 yoffset -60
+    pause espera
+    easein 0.26 alpha 1.0 yoffset 0
+
+## La washi llega un poco grande y se aprieta (como mjtr_pega).
+transform citac_pega(xy, giro, espera):
+    pos xy anchor (0.5, 0.5)
+    rotate giro zoom 1.07 alpha 0.0
+    pause espera
+    parallel:
+        linear 0.06 alpha 1.0
+    parallel:
+        easeout 0.15 zoom CITAC_WASHI
+
+## El sello baja y se queda.
+transform citac_estampa(xy, espera):
+    pos xy anchor (0.5, 0.5)
+    rotate -14 zoom 1.8 alpha 0.0
+    pause espera
+    parallel:
+        linear 0.08 alpha 1.0
+    parallel:
+        easein 0.16 zoom 1.2
+
+
+default citac_qm_previo = True
+default citac_dismiss_previo = True
+
+label cita_completada:
+
+    if ui_estilo != "album" or not hub_visitadas_cap2:
+        return
+
+    ## Sin animación acaba igual: en negro.
+    if not citac_animar():
+        scene bg_negro
+        return
+
+    $ citac_qm_previo = quick_menu
+    $ quick_menu = False
+    window hide
+
+    ## Blindada mientras gira la página, como la entrada de un minijuego
+    ## (mj_transicion): el clic de la última línea no se la lleva. Después, un clic corta.
+    show screen cita_completada
+    $ citac_dismiss_previo = _dismiss_pause
+    $ _dismiss_pause = False
+    with pagina
+    $ _dismiss_pause = citac_dismiss_previo
+    $ renpy.pause(CITAC_RITMOS[citac_rama(hub_visitadas_cap2[-1])]["total"] - PAGINA_TOTAL)
+
+    scene bg_negro
+    hide screen cita_completada
+    with Dissolve(0.4)
+
+    $ quick_menu = citac_qm_previo
+    window auto
+
+    return
+
+
+## PRUEBA — consola (Shift+O), en una partida de prueba: jump cita_completada_prueba
+## Pide hermana, tarde y rama; las tardes anteriores las llenan otras hermanas.
+## Cambia hub_visitadas_cap2 y las ramas del Cap. 2; no toca puntos.
+label cita_completada_prueba:
+    $ ui_estilo = "album"
+    $ prueba_h = renpy.display_menu([("Ichika", "ichika"), ("Nino", "nino"), ("Miku", "miku"), ("Yotsuba", "yotsuba"), ("Itsuki", "itsuki")])
+    $ prueba_n = renpy.display_menu([("Tarde 1", 1), ("Tarde 2", 2), ("Tarde 3", 3)])
+    $ prueba_r = renpy.display_menu([("Cálida", "calida"), ("Tibia", "tibia"), ("Fría", "fria")])
+    $ hub_visitadas_cap2 = [h for h in PETALO_ORDEN if h != prueba_h][:prueba_n - 1] + [prueba_h]
+    $ setattr(store, hub_visitadas_cap2[0] + "_rama_cap2", "calida")
+    if prueba_n == 3:
+        $ setattr(store, hub_visitadas_cap2[1] + "_rama_cap2", "tibia")
+    $ setattr(store, prueba_h + "_rama_cap2", prueba_r)
+    scene bg_azotea_tarde
+    with dissolve
+    call cita_completada from _call_cita_completada_prueba
+    $ renpy.say(narrador, "Fin: %s, tarde %d, %s." % (prueba_h, prueba_n, prueba_r))
     return
