@@ -162,11 +162,11 @@ Content ID. Términos: licencia, artículo de juegos y artículo de uso de
   −15 LUFS (pico real ≤ −1,3 dBTP). Los últimos 20 ms se mezclaron con los 20 ms
   anteriores al inicio del bucle, para que el salto no haga clic. Salida OGG (calidad
   5). Los puntos de bucle salen de comparar acordes y timbre al final contra el
-  principio; ninguno se ha comprobado a oído.
+  principio; el usuario los escuchó el 19/12 y los siete se oyen bien.
 - **Cómo se tocan.** El `define` lleva el prefijo `<loop X>`: arranca desde el principio
   (la entrada suena una vez) y al llegar al final del ogg vuelve a X segundos. Con
   `play music cita_yotsuba fadein 2.0` basta.
-- **Pendiente:** `cita_miku` es la pista 2 de Noru, la pensada para bucle, bajada del vídeo del canal oficial de OpenTracks en YouTube (mp3 de ~99 kbps, más pobre que los demás): se recortaron el silencio del principio y del final y vuelve al principio entero. Si la web deja bajar la pista 2 en mp3 de calidad, conviene cambiarla. `acuario` es la de peor costura (electrónica con pads): escuchar el salto.
+- **Pendiente:** `cita_miku` es la pista 2 de Noru, la pensada para bucle, bajada del vídeo del canal oficial de OpenTracks en YouTube (mp3 de ~99 kbps, más pobre que los demás): se recortaron el silencio del principio y del final y vuelve al principio entero. Si la web deja bajar la pista 2 en mp3 de calidad, conviene cambiarla.
   El tema del menú del Cap. 2 sigue sin pista (ver el seguimiento de AU01).
 - **Antes de publicar:** la licencia pide cifrar o convertir los audios para que no se
   puedan copiar con facilidad; si no, los términos del juego deben prohibir extraerlos.
