@@ -3,17 +3,18 @@
 ##
 ##  MOV. 1 · Llegada        Nadie cuadra la Golden Week. Ichika llega tarde y lo
 ##                          resuelve de corrido; lo tapa con «me lo aprendí como un guion».
-##  MOV. 2 · Grieta         Él rehace la cuenta: el hueco existía y ella lo tapó.
+##  MOV. 2 · Grieta         Él recorre su fila: el hueco existía y ella lo tapó.
 ##  MOV. 3 · Decisión       Sin puntos; escribe ichika_beat_cap2.
 ##  MOV. 4 · Cierre         Vuelven las demás y el horario queda como él lo dejó.
+##  Pulido final G08 (18/12/2026).
 ##
 ##  Se llega desde cap2_interconexion_4 y se sale a cap2_interconexion_5.
 ##  Lugar: el restaurante familiar de la estación, el sábado antes de la Golden Week.
 ##  Faltan 11 días para el 5 de mayo. Las cinco y él; Ichika llega tarde del ensayo.
 ##
-##  Lee:     ichika_rama_cap2 / ichika_visitada_cap2 (si su cita ya pasó),
-##           rama_de("ichika") / ichika_visitada_cap1 (si no), yotsuba_beat_cap2 (quién
-##           dice el número), hub_visitadas_cap2 + rama_cap() (celos de la interc. 4).
+##  Lee:     marca_beat("ichika") (rama del Cap. 2 si su cita ya pasó, si no la del
+##           Cap. 1, None si nunca la visitó), yotsuba_beat_cap2 (quién dice el
+##           número), hub_visitadas_cap2 + rama_cap() (celos de la interc. 4).
 ##  Escribe: ichika_beat_cap2 = "calida" / "tibia" / "fria" (Mov. 3). Sin puntos.
 ##           tiempo_restante = "11 días" (Mov. 4).
 ##  Fija para otras escenas (no cambiar sin revisarlas):
@@ -21,7 +22,26 @@
 ##           la mañana del 3, la cocina para Miku sin preguntarle (beat de Miku);
 ##           «lo repartiste entero y no te dejaste nada» (cita de Ichika, Mov. 2).
 ##  Guion:   docs/CAPITULO_2/CAP2_DEFINICION.md §4 (Beat 2) y §7 (celos de la interc. 4).
+##
+##  NOTA PARA C05: marca_beat() vive aquí de momento porque la interc. 4 (G15) la
+##  necesita ANTES de entrar a este label. Al integrar, muévela a 17_continuidad.rpy
+##  junto a rama_cap() y contar_ramas_cap(), y borra el init python de este archivo.
 ################################################################################
+
+## --- Rama que marca la llegada de un beat (compartida con G15) ----------------
+## La del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; None si nunca la visitó.
+## La interc. 4 tiene que llamarla con "ichika" para decidir los celos (§7), porque
+## ichika_marca_beat todavía no existe cuando ella corre.
+
+init python:
+
+    def marca_beat(hermana):
+        if getattr(store, hermana + "_visitada_cap2", False):
+            return rama_cap(hermana, 2)
+        if getattr(store, hermana + "_visitada_cap1", False):
+            return rama_de(hermana)
+        return None
+
 
 ## --- [NUEVO] Assets del beat (rutas propuestas; Code las confirma) -----------
 
@@ -33,49 +53,52 @@ image bg_restaurante_familiar = "images/bg/cap2_beats/restaurante_familiar.webp"
 
 ## CG 1 · El cálculo (sección de Ichika en la Galería). CG individual: solo Ichika;
 ## las demás suenan fuera de cuadro. Plano POV desde el banco de enfrente, sin el MC.
-## Ichika inclinada sobre la mesa, escribe con un bolígrafo en el reverso del mantel
-## de papel, ya medio lleno de una cuadrícula a mano. No mira el papel: mira de reojo
-## hacia un lado, fuera de cuadro, con media sonrisa. Junto a su mano, una servilleta
-## arrugada llena de flechas. Vasos de agua alrededor.
+## Sostiene ~17 líneas.
+## Ichika inclinada sobre la mesa, escribe con un bolígrafo de punta mordida en el
+## reverso del mantel de papel, ya medio lleno de una cuadrícula a mano. No mira el
+## papel: mira de reojo hacia un lado, fuera de cuadro, a quien le está hablando,
+## con media sonrisa. Junto a su mano, una servilleta arrugada llena de flechas.
+## Vasos de agua alrededor.
 image cg_ichika_mantel = "images/cg/cap2_beats/ichika_mantel.webp"
 
 ## CG 2 · Grieta (sección de Ichika). CG individual, plano POV desde el banco, sin
-## el MC. El mantel girado hacia quien mira, lleno de la cuadrícula a mano; el dedo
+## el MC. Sostiene ~18 líneas.
+## El mantel girado hacia quien mira, lleno de la cuadrícula a mano; el dedo
 ## índice de Ichika apoyado encima de un solo cuadro, tapándolo. Ella de pie junto a
 ## la mesa, con un vaso de agua recién servido en la otra mano, un poco inclinada.
 ## Sonríe con la boca; los ojos no acompañan. Al fondo, desenfocada, la barra de bebidas.
 image cg_ichika_cuadro = "images/cg/cap2_beats/ichika_cuadro.webp"
 
-## Rama de Ichika que marca este beat: la de su cita si ya pasó; si no, la del Cap. 1.
-## None si no la ha visitado en ningún capítulo (entonces no hay marca).
+## Rama de Ichika que marca este beat (ver marca_beat, arriba).
 default ichika_marca_beat = None
 
 ## Hermana de la cita cálida del hub 2 si se activaron los celos de la interc. 4
 ## (§7); None si no. Se cobra en el Mov. 2 con la tarde de clase.
 default ichika_celos_beat = None
 
+## Nombre de esa hermana para el texto (convención de nombre_h, 00_definiciones.rpy).
+default nombre_celos = ""
+
 
 label cap2_beat_ichika:
 
     ############################################################################
     ##  MOVIMIENTO 1 · Llegada
-    ##  Yotsuba pone el problema sobre la mesa: seis días, cinco agendas y cada
-    ##  regalo se compra sin la que lo recibe. Él no consigue cuadrarlo en tres
-    ##  servilletas. Ichika llega tarde (marca: dónde se sienta), le quita el
-    ##  bolígrafo y lo resuelve de corrido en el reverso del mantel (CG 1, ~14
-    ##  líneas). Lo tapa con el chiste del guion. Yotsuba se equivoca en un dato y
-    ##  ella lo recalcula en dos segundos: un guion no se recalcula.
+    ##  Yotsuba pone el problema sobre la mesa y las condiciones se atascan unas
+    ##  con otras: seis días, cinco agendas y cada regalo se compra sin la que lo
+    ##  recibe. Él no consigue cuadrarlo en tres servilletas. Ichika llega tarde
+    ##  (marca: dónde se sienta), saca su propio bolígrafo y lo resuelve de corrido
+    ##  en el reverso del mantel (CG 1), mirando a sus hermanas y no al papel. Lo
+    ##  tapa con el chiste del guion, que lleva la cuenta dentro. Yotsuba se
+    ##  equivoca en una fecha y ella lo recalcula en dos segundos, con el motivo:
+    ##  un guion no se recalcula.
     ############################################################################
 
-    if ichika_visitada_cap2:
-        $ ichika_marca_beat = ichika_rama_cap2
-    elif ichika_visitada_cap1:
-        $ ichika_marca_beat = rama_de("ichika")
-    else:
-        $ ichika_marca_beat = None
+    $ ichika_marca_beat = marca_beat("ichika")
 
     ## Celos (§7): la cita del hub 2 fue cálida con otra hermana y la última rama
-    ## de Ichika no es la fría. G15 tiene que usar la misma condición.
+    ## de Ichika no es la fría. G15 tiene que usar esta misma condición, llamando a
+    ## marca_beat("ichika") porque ichika_marca_beat aún no está puesta allí.
     $ ichika_celos_beat = None
     if len(hub_visitadas_cap2) >= 2:
         if hub_visitadas_cap2[1] != "ichika" and rama_cap(hub_visitadas_cap2[1], 2) == "calida":
@@ -115,58 +138,79 @@ label cap2_beat_ichika:
 
         yotsuba "¡Y en 5 días empieza la Golden Week!"
 
-    ## --- El problema ------------------------------------------------------------
+    ## --- El problema: las condiciones chocan unas con otras ---------------------
 
     show yotsuba c2_saludando at pj_habla(0.70)
     with disolucion_lenta
 
     yotsuba "Problema: son seis días y nunca estamos libres a la vez."
 
-    yotsuba "Yo tengo entrenamiento en el club todas las mañanas." 
-    
-    yotsuba "¡Y el torneo es el 1, todo el día!"
+    yotsuba "Yo tengo entrenamiento todas las mañanas. ¡Y el torneo es el 1, todo el día!"
 
     show yotsuba c2_saludando at pj_calla(0.70)
     show nino c2_neutral at pj_habla(0.25)
     with dissolve
 
-    nino "El 4 por la tarde, la cocina es mía. Eso no se negocia."
+    nino "El 4 por la tarde la cocina es mía. Eso no se negocia."
 
-    hide nino
-    show miku c2_neutral at pj_habla(0.25)
+    hide yotsuba
+    show nino c2_neutral at pj_calla(0.25)
+    show miku c2_neutral at pj_habla(0.70)
     with dissolve
 
     miku_c2 "Yo necesito la cocina una mañana. Sola."
 
-    show miku c2_neutral at pj_calla(0.25)
-    show nino c2_neutral at pj_habla(0.70)
+    show miku c2_neutral at pj_calla(0.70)
+    show nino c2_neutral at pj_habla(0.25)
     with dissolve
 
-    nino "¿Sola? ¿Para qué?"
+    nino "¿Cómo que sola? La cocina no se pide."
 
-    show nino c2_neutral at pj_calla(0.70)
-    show miku c2_escondida at pj_habla(0.25)
+    show nino c2_neutral at pj_calla(0.25)
+    show miku c2_neutral at pj_habla(0.70)
+    with dissolve
+
+    miku_c2 "Acabas de pedirla tú."
+
+    show miku c2_neutral at pj_calla(0.70)
+    show nino c2_neutral at pj_habla(0.25)
+    with dissolve
+
+    nino "Yo la uso. Es distinto."
+
+    show nino c2_neutral at pj_calla(0.25)
+    show miku c2_escondida at pj_habla(0.70)
     with disolucion_lenta
 
-    miku_c2 "Para nada."
+    miku_c2 "...Para nada. Déjalo."
 
     hide miku
     hide nino
     show itsuki c2_neutral at pj_habla(0.25)
-    show yotsuba c2_sonriendo at pj_calla(0.70)
     with dissolve
 
-    itsuki "Yo solicito dos tardes para comprar regalos. Y que se respeten las horas de comer."
+    itsuki "Solicito dos tardes para comprar regalos."
+
+    itsuki "Y que no se toquen las horas de comer. Ninguno de los seis días."
 
     show itsuki c2_neutral at pj_calla(0.25)
     show yotsuba c2_saludando at pj_habla(0.70)
-    with disolucion_lenta
+    with dissolve
 
     yotsuba "¡Y nadie puede estar cuando compran su regalo! Si no, se acaba la sorpresa."
 
-    yotsuba "Ichika dice que ensaya cuando pueda. Que ella se acomoda a lo que sobre."
+    show yotsuba c2_saludando at pj_calla(0.70)
+    show itsuki c2_orgullosa at pj_habla(0.25)
+    with disolucion_lenta
+
+    itsuki "Y nadie puede decir qué compra. Por eso lo solicito por escrito."
 
     hide itsuki
+    show yotsuba c2_sonriendo at pj_habla(0.70)
+    with dissolve
+
+    yotsuba "Ichika dice que ensaya cuando pueda. Que se acomoda a lo que sobre."
+
     hide yotsuba
     with dissolve
 
@@ -239,7 +283,7 @@ label cap2_beat_ichika:
 
     mc "Es el horario de la Golden Week."
 
-    ichika "Ah. ¿Y por dónde se sale?"
+    ichika "Ah. ¿Y por dónde se sale? Porque yo le veo tres cruces y ninguna estación."
 
     show ichika c2_sonriendo at pj_calla(0.5)
     show nino c2_neutral at pj_habla(0.25)
@@ -260,9 +304,11 @@ label cap2_beat_ichika:
     scene cg_ichika_mantel
     with dissolve
 
-    play sound audio.sfx_papel_mesa
+    play sound audio.sfx_papel_mesa volume 1.5
 
-    narrador "Me quitó el bolígrafo de la mano y empezó a dibujar una cuadrícula. No miraba el papel."
+    narrador "Del bolso sacó su propio bolígrafo, con la punta mordida, y empezó una cuadrícula."
+
+    narrador "Mientras escribía le sostenía la mirada a cada una. La mano iba sola, por debajo."
 
     ichika "Yotsuba, el torneo, ¿hasta qué hora?"
 
@@ -278,7 +324,9 @@ label cap2_beat_ichika:
 
     ichika "No sé nada. Por eso no pregunto."
 
-    narrador "Hablaba con cada una sin dejar de escribir. Ni una vez bajó la vista al mantel."
+    narrador "Le hablaba a la cara a cada una y escribía a ciegas."
+
+    narrador "Les leía la respuesta antes de oírla. No esperaba a que terminaran."
 
     ichika "Itsuki, tú compras el 30 y el 2. Esos días no te va a ver ninguna."
 
@@ -292,12 +340,14 @@ label cap2_beat_ichika:
 
     ichika "Listo. Nadie choca con nadie."
 
-    ## --- El chiste que tapa el talento ------------------------------------------
+    ## --- El chiste que tapa el talento, con la cuenta dentro ---------------------
 
     scene bg_restaurante_familiar
     with dissolve
 
-    narrador "En la mesa nadie dijo nada. El camarero, que venía con los postres, se quedó mirando el mantel."
+    narrador "En la mesa nadie dijo nada."
+
+    narrador "El camarero venía con los postres. Se quedó parado, mirando el mantel."
 
     show nino c2_neutral at pj_habla(0.25)
     with dissolve
@@ -319,7 +369,9 @@ label cap2_beat_ichika:
 
     ichika "¡Ay, por favor! Yotsuba lo mandó todo al chat anoche. Me lo aprendí como un guion."
 
-    ichika "Lo leí tres veces en el tren y ya. Memoria de actriz."
+    ichika "Veinte minutos de tren: tres lecturas de cinco, y cinco de siesta."
+
+    ichika "Memoria de actriz. No tiene más misterio."
 
     show ichika c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
@@ -337,6 +389,8 @@ label cap2_beat_ichika:
 
     mc_pensamiento "Yotsuba mandó lo que pedía cada una. El horario no existía hasta hace cinco minutos."
 
+    mc_pensamiento "Y los veinte minutos de tren se los había repartido mientras hablaba."
+
     ## --- La prueba: un dato cambiado --------------------------------------------
 
     show ichika c2_sonriendo at pj_calla(0.5)
@@ -351,7 +405,9 @@ label cap2_beat_ichika:
 
     narrador "Ichika ni suspiró. Tachó tres cuadros, escribió encima y volvió a girar el mantel."
 
-    ichika "Ya está. Itsuki, compras el 1 en vez del 2. Y la clase de Yotsuba del 2 pasa al 30."
+    ichika "Ya está. Itsuki, compras el 1 en vez del 2: el 2 estamos todas en la grada."
+
+    ichika "Y la clase de Yotsuba del 2 pasa al 30. El 2 llega a casa sin piernas."
 
     show ichika c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
@@ -361,7 +417,7 @@ label cap2_beat_ichika:
     hide yotsuba
     with dissolve
 
-    mc_pensamiento "Un guion se aprende de memoria. Pero no se cambia en dos segundos."
+    mc_pensamiento "Un guion se aprende y ya está. Pero no se cambia en dos segundos."
 
     mc_pensamiento "No se lo había aprendido. Lo estaba calculando ahí mismo, delante de todas."
 
@@ -375,13 +431,14 @@ label cap2_beat_ichika_m2:
 
     ############################################################################
     ##  MOVIMIENTO 2 · Grieta
-    ##  La mesa se vacía. Él lee el mantel como lee un examen, buscando el error,
-    ##  y no hay ninguno. En la fila de Ichika todas las tardes están llenas; la del
-    ##  3 dice «Ensayo (sola)», y el 3 es festivo. Sin ese cuadro, todo cuadra igual:
-    ##  era su hueco y lo tapó a propósito. Celos (si se activaron): su clase se la
-    ##  dio a la hermana de la cita cálida. CG 2 (~13 líneas): el dedo sobre el
-    ##  cuadro. Debajo del cálculo: «Si estás ocupada todas las tardes, nadie se fija
-    ##  en ti.» No confiesa nada del pasado: la pilla una cuenta.
+    ##  La mesa se vacía. Él recorre la fila de Ichika tarde por tarde, en orden:
+    ##  las seis llenas y ninguna clase suya. La del 3 está escrita más pequeña y
+    ##  dice «Ensayo (sola)»; el 3 es festivo y el club no ensaya. No es un hueco
+    ##  que se le olvidó: es un cuadro que se inventó. Celos (si se activaron): su
+    ##  clase se la dio a la hermana de la cita cálida; el nombre lo dice el
+    ##  narrador, nunca ella (doblaje). CG 2: el dedo sobre el cuadro. Debajo del
+    ##  cálculo: «Si estás ocupada todas las tardes, nadie se fija en ti.» No
+    ##  confiesa nada del pasado: la pilla una cuenta, y la cuenta es sobre ella.
     ############################################################################
 
     stop music fadeout 2.0
@@ -405,15 +462,19 @@ label cap2_beat_ichika_m2:
 
     narrador "No había ninguno. Nadie veía comprar su regalo. Nunca había dos en la cocina."
 
-    narrador "La fila de Ichika la dejé para el final."
+    narrador "La fila de Ichika la dejé para el final. Fui tarde por tarde."
 
-    narrador "Ensayo, ensayo, compras, el torneo de Yotsuba, decorar. Todas las tardes llenas."
+    narrador "El 29, ensayo. El 30, ensayo. El 1, compras."
 
-    narrador "Y el 3 por la tarde, con la letra más pequeña que el resto: «Ensayo (sola)»."
+    narrador "El 2, el torneo de Yotsuba, en la grada. El 4, decorar el departamento."
+
+    narrador "Seis tardes y ningún hueco. Y ni una sola clase conmigo en toda la fila."
+
+    narrador "Quedaba el 3. Lo había escrito con letra más pequeña que el resto: «Ensayo (sola)»."
 
     mc_pensamiento "El 3 es festivo. El instituto está cerrado."
 
-    mc_pensamiento "Volví a hacer el horario sin ese ensayo. Todo seguía funcionando."
+    mc_pensamiento "Rehíce el horario sin ese ensayo, por si acaso. Todo seguía encajando."
 
     mc_pensamiento "Esa tarde no se la había pedido nadie. Era su tarde libre. Y la llenó a propósito."
 
@@ -421,9 +482,9 @@ label cap2_beat_ichika_m2:
 
         $ nombre_celos = ichika_celos_beat.capitalize()
 
-        narrador "Y había algo más. En la fila de las clases, Ichika no tenía ninguna."
+        narrador "Busqué dónde había ido a parar su clase. Estaba dos filas más arriba."
 
-        narrador "[nombre_celos!t] tenía dos tardes conmigo. Le había dado la suya."
+        narrador "[nombre_celos!t] tenía dos tardes conmigo. La suya y la de Ichika."
 
         mc_pensamiento "Eso tampoco era un error."
 
@@ -442,9 +503,9 @@ label cap2_beat_ichika_m2:
 
     mc "Si quito ese ensayo, el horario funciona igual. Lo comprobé dos veces."
 
-    ichika "Qué aplicado. ¿Te pago la hora?"
+    ichika "Qué aplicado. Dos revisiones, a 2.000 el rato: te debo 4.000. Te los paso el martes."
 
-    narrador "Seguía sonriendo. Pero la sonrisa le duró medio segundo de más."
+    narrador "La cifra le salió sola. La broma vino después, a buscarla."
 
     mc "No es un descuido. Te sobraba una tarde y la llenaste tú."
 
@@ -456,15 +517,19 @@ label cap2_beat_ichika_m2:
 
     mc "¿Y lo estás?"
 
-    ichika "¿Ves? Ya empezó."
+    ichika "Dormí siete. Siete y media."
+
+    narrador "Fue el único número que corrigió en toda la tarde. Y era sobre ella."
+
+    ichika "...¿Ves? Ya empezó."
 
     if ichika_celos_beat is not None:
 
         mc "¿Y tu clase?"
 
-        ichika "A [nombre_celos!t] le va a servir más que a mí. Yo me lo sé todo de memoria, ¿no?"
+        ichika "A ella le va a servir más que a mí. Yo me lo sé todo, ¿no?"
 
-        mc_pensamiento "Lo dijo sin mirar la fila de las clases. Ni una vez."
+        mc_pensamiento "No miró la fila de las clases para decirlo. Ya sabía lo que había en ella."
 
     ## --- Vuelven las demás -----------------------------------------------------
 
@@ -498,11 +563,12 @@ label cap2_beat_ichika_m3:
     ##  Orden en pantalla: tibia, cálida, fría (la cálida va 2.ª: en el beat de
     ##  Yotsuba iba 3.ª y en el de Nino del Cap. 1, 1.ª).
     ##  Cálida: tacha «Ensayo (sola)» y no escribe nada encima. Se le QUITA algo:
-    ##          el hueco existe y se ve. Si las demás preguntan, contesta él.
+    ##          el hueco existe y se ve. Si las demás preguntan, contesta él. Le
+    ##          pide el bolígrafo a ella, que es el suyo.
     ##  Tibia:  hace él su tarea de decorar. Suena a la más generosa, pero no toca
     ##          el cuadro del 3 (en el Cierre ella llena también el hueco que él le dejó).
-    ##  Fría:   le da la razón (el horario funciona, y es verdad) y lo pasa a limpio
-    ##          para las cinco, con su «Ensayo (sola)» copiado cinco veces.
+    ##  Fría:   le da la razón (el horario funciona, y es verdad) y lo reparte en
+    ##          cinco copias, con su «Ensayo (sola)» escrito cinco veces de su puño.
     ############################################################################
 
     play music ichika fadein 2.0
@@ -521,7 +587,7 @@ label cap2_beat_ichika_m3:
         "Tachar ese ensayo y dejarle la tarde libre.":
             jump cap2_beat_ichika_m3a
 
-        "Su horario funciona. Pasarlo a limpio para todas.":
+        "Su horario funciona. Repartirlo para que lo tengan todas.":
             jump cap2_beat_ichika_m3c
 
 
@@ -533,9 +599,9 @@ label cap2_beat_ichika_m3a:
 
     $ ichika_beat_cap2 = "calida"
 
-    mc "Préstame el bolígrafo."
+    mc "El bolígrafo."
 
-    narrador "Me lo dio sin pensarlo. Creyó que iba a apuntar algo."
+    narrador "Lo soltó en mi mano sin preguntar para qué. Creyó que iba a apuntar algo."
 
     narrador "Taché «Ensayo (sola)». Una raya de lado a lado. No escribí nada encima."
 
@@ -568,7 +634,7 @@ label cap2_beat_ichika_m3a:
     show ichika c2_sonrojada at pj_calla(0.5)
     with disolucion_lenta
 
-    narrador "No volvió a tocar el bolígrafo."
+    narrador "No volvió a tocar el bolígrafo. Se quedó en la mesa, entre los dos."
 
     mc_pensamiento "Le había quitado un ensayo, nada más. Una raya de bolígrafo."
 
@@ -603,7 +669,7 @@ label cap2_beat_ichika_m3b:
 
     ichika "El 3 ensayo. Ya te lo dije."
 
-    narrador "Lo dijo sonriendo, igual que todo lo demás."
+    narrador "Lo dijo sonriendo, igual que todo lo demás. Y no soltó el bolígrafo."
 
     show ichika c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
@@ -625,7 +691,7 @@ label cap2_beat_ichika_m3c:
 
     mc_pensamiento "Es su horario. Y funciona. Lo comprobé dos veces."
 
-    mc "Está bien hecho. Si quieres, lo paso a limpio. Una copia para cada una."
+    mc "Está bien hecho. Si quieres lo reparto. Una copia para cada una."
 
     show ichika c2_sonriendo at pj_habla(0.5)
     with disolucion_lenta
@@ -639,9 +705,11 @@ label cap2_beat_ichika_m3c:
     show ichika c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
 
-    mc_pensamiento "También el del 3. «Ensayo (sola)», cinco veces."
+    mc_pensamiento "También el del 3. «Ensayo (sola)», cinco veces, de mi puño y letra."
 
-    mc_pensamiento "El horario funcionaba, eso era verdad. Ella lo calculó para que funcionara así."
+    mc_pensamiento "Ella lo había escrito pequeño, en un papel que se tira al salir."
+
+    mc_pensamiento "Cuando repartí las copias, ese cuadro dejó de ser suyo. Pasó a ser de las cinco."
 
     jump cap2_beat_ichika_m4
 
@@ -659,7 +727,7 @@ label cap2_beat_ichika_m4:
     ##          de cabeza con ella dentro («una tarde al año. No te acostumbres»).
     ##  Tibia:  Yotsuba celebra al «tutor decorador». Antes del postre, Ichika ya
     ##          ha escrito «ensayo» en el hueco que él le dejó.
-    ##  Fría:   cada una se lleva su servilleta. Ichika se va pronto, al ensayo.
+    ##  Fría:   cada una se lleva su copia. Ichika se va pronto, al ensayo.
     ##  Común:  «11 días. Y Ichika ya los tenía repartidos todos.» tiempo_restante.
     ##  Siembra (cumpleaños, G12): cálida, se duerme en el sofá a media fiesta y sus
     ##  hermanas la tapan; tibia, tiene libre lo que él le cubrió y lo llena con otra
@@ -721,7 +789,9 @@ label cap2_beat_ichika_m4:
 
         narrador "Con cuidado de no arrugar la raya."
 
-        narrador "En la puerta, mientras las demás discutían quién pagaba los postres de Itsuki, se quedó a mi lado."
+        narrador "En la puerta, las demás discutían quién pagaba los postres de Itsuki."
+
+        narrador "Ichika se quedó a mi lado, un paso atrás del grupo."
 
         show ichika c2_neutral at pj_habla(0.5)
         with disolucion_lenta
@@ -776,13 +846,13 @@ label cap2_beat_ichika_m4:
         show ichika c2_guino at pj_calla(0.5)
         with disolucion_lenta
 
-        mc_pensamiento "Le quité una tarea y en ese hueco puso otra."
+        mc_pensamiento "Le quité una tarea y en ese hueco puso otra. Tardó lo que tardó el postre."
 
         mc_pensamiento "Ahora tenía dos ensayos que no le había pedido nadie."
 
     else:
 
-        narrador "Repartí las servilletas. Cada una se quedó con la suya."
+        narrador "Repartí las cinco servilletas. Cada una se quedó con la suya."
 
         show itsuki c2_orgullosa at pj_habla(0.70)
         with dissolve
@@ -799,17 +869,14 @@ label cap2_beat_ichika_m4:
 
         ichika "¡Bueno, me voy! Mi ensayo no se va a hacer solo."
 
-        ichika "Gracias por pasarlo a limpio, tutor. Así nadie se equivoca."
+        ichika "Gracias por las copias, tutor. Así nadie se equivoca."
 
         show ichika c2_sonriendo at pj_calla(0.5)
         with disolucion_lenta
 
         narrador "Se fue antes del postre, con el bolso al hombro y su servilleta en la mano."
 
-        hide ichika
-        with dissolve
-
-        mc_pensamiento "El 3 por la tarde, lleno. Con mi letra."
+        mc_pensamiento "El 3 por la tarde, lleno. En cinco copias y con mi letra."
 
         mc_pensamiento "Así nadie se equivocaba. Y nadie iba a preguntarle nada."
 
