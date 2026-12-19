@@ -72,7 +72,7 @@ image cg_miku_banco = "images/cg/cap2_citas/miku_banco.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
 ## Code puede moverla a 00_definiciones.rpy con las demás pistas.
-define audio.cita_miku = "audio/bgm/cap2/cita_miku.ogg"
+define audio.cita_miku = "<loop 2.276>audio/bgm/cap2/cita_miku.ogg"
 
 ## Visitantes del museo (Mov. 3 a 5). Un solo hablante para cualquier desconocido.
 define visitante = ui_personaje(_("Visitante"), "#95A5A6")

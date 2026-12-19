@@ -65,7 +65,7 @@ image bg_parque_diversiones_atardecer = Transform(
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
 ## Code puede moverla a 00_definiciones.rpy con las demás pistas.
-define audio.cita_yotsuba = "audio/bgm/cap2/cita_yotsuba.ogg"
+define audio.cita_yotsuba = "<loop 27.887>audio/bgm/cap2/cita_yotsuba.ogg"
 
 
 label cap2_cita_yotsuba:

@@ -72,6 +72,13 @@ define CREDITOS = [
         ("linea", "Mad Trick (Prod. Khaim) — KHAIM"),
         ("linea", "Blue Moon — Hayato Sadohara"),
         ("linea", "Dailyfountain — かずち"),
+        ("linea", "Aqua Blue — FLASH☆BEAT"),
+        ("linea", "能天気 — HARU"),
+        ("linea", "リコーダービート2 — Y8MD"),
+        ("linea", "小さな使者 — Heitaro Ashibe"),
+        ("linea", "そらいろ自転車 — Noru"),
+        ("linea", "マカロンとマグカップ — Crep (くれっぷ)"),
+        ("linea", "風のお便り — しんさんわーくす"),
     ]),
     (_("Efectos de sonido"), [
         ("linea", _("効果音ラボ (incluido 振り子時計)")),

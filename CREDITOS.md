@@ -70,6 +70,13 @@ Pistas de [DOVA-SYNDROME](https://dova-s.jp/), hoy **OpenTracks**:
 - *Mad Trick (Prod. Khaim)*, KHAIM
 - *Blue Moon*, Hayato Sadohara
 - *Dailyfountain*, かずち
+- *Aqua Blue*, FLASH☆BEAT
+- 能天気, HARU
+- リコーダービート2, Y8MD
+- 小さな使者, Heitaro Ashibe
+- そらいろ自転車, Noru
+- マカロンとマグカップ, Crep (くれっぷ)
+- 風のお便り, しんさんわーくす
 
 ---
 
@@ -190,6 +197,13 @@ Tracks from [DOVA-SYNDROME](https://dova-s.jp/), now **OpenTracks**:
 - *Mad Trick (Prod. Khaim)*, KHAIM
 - *Blue Moon*, Hayato Sadohara
 - *Dailyfountain*, かずち
+- *Aqua Blue*, FLASH☆BEAT
+- 能天気, HARU
+- リコーダービート2, Y8MD
+- 小さな使者, Heitaro Ashibe
+- そらいろ自転車, Noru
+- マカロンとマグカップ, Crep (くれっぷ)
+- 風のお便り, しんさんわーくす
 
 ---
 

@@ -706,8 +706,9 @@ lo que no está escrito ahí queda para G12:
   ella vuelve).
   `descubrimiento` no suena en las citas del Cap. 2.
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
-- **Pendiente:** falta la pista del acuario (hoy suenan `main_theme` y los temas de
-  cada hermana, provisionales). Decidir si es la 7.ª pista nueva.
+- **AU01 (19/12/2026):** la pista del acuario es la 7.ª (`audio.acuario`, Aqua Blue) y el
+  cumpleaños tiene la suya (`audio.cumpleanos`). Hoy siguen sonando `main_theme` y los
+  temas de cada hermana en el acuario hasta C05/C06. Fuentes y bucles: GUIA_AUDIO §3.
 
 ### Interfaz y estilo: «Álbum de primavera»
 - **Se mantiene la identidad transversal** (GUIA_UI §1): los cinco motivos, el color
@@ -720,7 +721,7 @@ lo que no está escrito ahí queda para G12:
 |---|---|
 | Menú principal | Nuevo, con los sprites de calle. Añade «Empezar el Capítulo 2». Sustituye al del Cap. 1 en cuanto el jugador ha terminado el Cap. 1 (`persistent.cap1_estado`; `ui_estilo` no sirve aquí porque viaja dentro de cada partida y el menú no tiene partida). U05 |
 | Logo del menú | Nuevo, solo en el menú del Cap. 2: misma composición y la flor de siempre, con los sprites de calle `c2_` y detalles del álbum (`generar_logo.py`). El del Cap. 1 se queda en su menú. U05 |
-| Tema del menú | Pista nueva para el menú del Cap. 2 (se elige en AU01; créditos en `16_creditos.rpy` y `CREDITOS.md`). Ojo: `config.main_menu_music` es fija y poner `Play` dentro de la pantalla reinicia la música al entrar y salir de los submenús (GUIA_RENPY §3) |
+| Tema del menú | Pista nueva para el menú del Cap. 2. **AU01 (19/12):** elegido un cover de piano de «Day 1» (Red Velvet, canal Marco D. Piano Tutorial); falta el permiso de su autor y no está en el juego. El cover de «Hatsukoi» (canal ESUG) se reserva para el Cap. 3. Créditos en `16_creditos.rpy` y `CREDITOS.md` cuando haya permiso. Ojo: `config.main_menu_music` es fija y poner `Play` dentro de la pantalla reinicia la música al entrar y salir de los submenús (GUIA_RENPY §3) |
 | Tarjeta de capítulo | `cortinilla_cap2_inicio` en estilo álbum, cuando haya título del Cap. 2. U05 |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4); faltan las cinco fotos de PixAI (§11) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |

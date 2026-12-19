@@ -90,7 +90,7 @@ image cg_itsuki_pincho = "images/cg/cap2_citas/itsuki_pincho.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
 ## Code puede moverla a 00_definiciones.rpy con las demás pistas.
-define audio.cita_itsuki = "audio/bgm/cap2/cita_itsuki.ogg"
+define audio.cita_itsuki = "<loop 28.305>audio/bgm/cap2/cita_itsuki.ogg"
 
 
 label cap2_cita_itsuki:

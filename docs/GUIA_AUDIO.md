@@ -16,6 +16,10 @@ game/audio/bgm/    hogar, cena, cotidiano, incomodo,
 game/audio/bgm/bgm_hermanas/   ichika_tema, nino_tema, miku_tema,
                                yotsuba_tema, itsuki_tema   (.ogg)
 
+game/audio/bgm/cap2/           cita_yotsuba, cita_nino, cita_ichika,
+                               cita_miku, cita_itsuki,
+                               acuario, cumpleanos         (.ogg)
+
 game/audio/sfx/    papel_mesa, timbre, silla, toque_puerta,
                    manija, puerta_abre, correr, portazo,
                    bolsa, hoja, puerta_cierra, taza_mesa,
@@ -125,7 +129,50 @@ volver a exportarlo comprime dos veces.
 | `miku_tema` | The calm seaside | DOVA |
 | `nino_tema` | Mad Trick (Prod. Khaim) | DOVA |
 | `yotsuba_tema` | New Departure | DOVA |
+| `acuario` (Cap. 2) | Aqua Blue (FLASH☆BEAT) | OpenTracks |
+| `cita_yotsuba` (Cap. 2) | 能天気 (HARU) | OpenTracks |
+| `cita_nino` (Cap. 2) | リコーダービート2 (Y8MD) | OpenTracks |
+| `cita_ichika` (Cap. 2) | 小さな使者 (Heitaro Ashibe) | OpenTracks |
+| `cita_miku` (Cap. 2) | そらいろ自転車 (Noru) | OpenTracks |
+| `cita_itsuki` (Cap. 2) | マカロンとマグカップ (Crep) | OpenTracks |
+| `cumpleanos` (Cap. 2) | 風のお便り (しんさんわーくす) | OpenTracks |
 
+
+### Pistas del Capítulo 2 (AU01, 19/12/2026)
+
+Las siete salen de **OpenTracks** (antes DOVA-SYNDROME), con licencia leída en su
+página: uso comercial y en juegos gratuitos o de pago permitido; crédito **no
+obligatorio** (solo lo exigen los juegos de música o ritmo desde 2027) pero pedido con
+gusto, con el título y el autor tal como salen en el sitio, sin cambiarlos. Prohibido
+redistribuir los archivos sueltos, dejarlos fáciles de copiar y registrarlos en
+Content ID. Términos: licencia, artículo de juegos y artículo de uso de
+[opentracks.com](https://opentracks.com/en/help/articles/license/).
+
+| Cue (`define`) | Pista · autor · publicación | Página | `<loop>` | Duración del ogg |
+|---|---|---|---|---|
+| `audio.acuario` | Aqua Blue · FLASH☆BEAT · 2021-06-07 | `bgm/detail/14646` | 60.07 | 132,1 s |
+| `audio.cita_yotsuba` | 能天気 · HARU · 2015-12-12 | `bgm/detail/3927` | 27.887 | 93,8 s |
+| `audio.cita_nino` | リコーダービート2 · Y8MD · 2015-05-09 | `bgm/detail/3132` | 1.393 | 161,4 s |
+| `audio.cita_ichika` | 小さな使者 · Heitaro Ashibe · 2023-11-13 | `bgm/detail/19766` | 1.347 | 124,8 s |
+| `audio.cita_miku` | そらいろ自転車 · Noru · 2022-09-20 | `bgm/detail/17320` | 2.276 | 166,7 s |
+| `audio.cita_itsuki` | マカロンとマグカップ · Crep · 2026-09-19 | `bgm/detail/23866` | 28.305 | 118,7 s |
+| `audio.cumpleanos` | 風のお便り · しんさんわーくす · 2018-12-21 | `bgm/detail/10329` | 33.646 | 187,2 s |
+
+- **Cómo se hicieron.** Cada MP3 se recortó en el final del bucle y se normalizó a
+  −15 LUFS (pico real ≤ −1,3 dBTP). Los últimos 20 ms se mezclaron con los 20 ms
+  anteriores al inicio del bucle, para que el salto no haga clic. Salida OGG (calidad
+  5). Los puntos de bucle salen de comparar acordes y timbre al final contra el
+  principio; ninguno se ha comprobado a oído.
+- **Cómo se tocan.** El `define` lleva el prefijo `<loop X>`: arranca desde el principio
+  (la entrada suena una vez) y al llegar al final del ogg vuelve a X segundos. Con
+  `play music cita_yotsuba fadein 2.0` basta.
+- **Pendiente:** `cita_miku` está hecha con la pista 1 de Noru (se apagaba al final).
+  La pista 2 es la versión pensada para bucle: al llegar, se sustituye el ogg y se quita
+  el `<loop>`. `acuario` es la de peor costura (electrónica con pads): escuchar el salto.
+  El tema del menú del Cap. 2 sigue sin pista (ver el seguimiento de AU01).
+- **Antes de publicar:** la licencia pide cifrar o convertir los audios para que no se
+  puedan copiar con facilidad; si no, los términos del juego deben prohibir extraerlos.
+  Convertimos a OGG y los empaqueta el `.rpa`, pero los términos del juego no lo dicen.
 
 ### `descubrimiento` — ya existe
 
@@ -486,3 +533,19 @@ primera.
 Una pista de 60-75 s (`cena`, `cotidiano`, `hub`, `ichika_tema`, el viento) no debe
 dar más de unas tres vueltas seguidas, a 4 s por línea de diálogo. Quedan apenas por
 encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
+
+### Capítulo 2 (regla de CAP2_DEFINICION, «Música»; integración en C05/C06)
+
+| Situación | Música |
+|---|---|
+| Cita, de la Llegada a la Grieta | Su pista nueva (`cita_<hermana>`) |
+| La Grieta | Silencio |
+| CG 4 (la decisión) | El tema de la hermana (`<hermana>_tema`) |
+| Mov. 5 y momento cálido, rama cálida | Sigue la pista de la cita |
+| Mov. 5, ramas tibia y fría | La pista se corta al empezar; la tibia la retoma cuando ella vuelve |
+| Cualquier cita | `descubrimiento` no suena |
+| Apertura en el acuario | `acuario` (hoy suenan `main_theme` y los temas de hermana, provisionales) |
+| Cumpleaños | `cumpleanos` |
+| Menú principal del Cap. 2 | Sin elegir: el cover de «Day 1» (Red Velvet) está en estudio y falta el permiso de su autor |
+
+Falta medir cuántas líneas cubre cada pista en su cita (§8), con el guion ya integrado.

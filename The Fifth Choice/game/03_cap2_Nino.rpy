@@ -80,7 +80,7 @@ image cg_nino_cuello = "images/cg/cap2_citas/nino_cuello.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
 ## Code puede moverla a 00_definiciones.rpy con las demás pistas.
-define audio.cita_nino = "audio/bgm/cap2/cita_nino.ogg"
+define audio.cita_nino = "<loop 1.393>audio/bgm/cap2/cita_nino.ogg"
 
 
 label cap2_cita_nino:

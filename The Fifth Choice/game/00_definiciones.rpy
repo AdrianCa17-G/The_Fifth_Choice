@@ -523,6 +523,11 @@ define audio.amb_reloj         = "audio/amb_reloj.ogg"
 ## Musica del hub
 define audio.hub = "audio/bgm/hub.ogg"
 
+## Musica del Cap. 2 (AU01): acuario y cumpleanos. Las cinco de las citas (audio.cita_<hermana>) se definen en sus 03_cap2_*.rpy
+## "<loop X>" = el bucle vuelve a X segundos; el ogg ya termina en el punto de bucle (GUIA_AUDIO §3)
+define audio.acuario = "<loop 60.07>audio/bgm/cap2/acuario.ogg"
+define audio.cumpleanos = "<loop 33.646>audio/bgm/cap2/cumpleanos.ogg"
+
 ## Efectos de interfaz (hub)
 define audio.sfx_hhover = "audio/sfx/hub_hover.mp3"
 define audio.sfx_hclick = "audio/sfx/hub_click.mp3"

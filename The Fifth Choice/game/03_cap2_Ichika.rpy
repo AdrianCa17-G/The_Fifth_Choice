@@ -71,7 +71,7 @@ image cg_ichika_salon_vacio = "images/cg/cap2_citas/ichika_salon_vacio.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
 ## Code puede moverla a 00_definiciones.rpy con las demás pistas.
-define audio.cita_ichika = "audio/bgm/cap2/cita_ichika.ogg"
+define audio.cita_ichika = "<loop 1.347>audio/bgm/cap2/cita_ichika.ogg"
 
 
 label cap2_cita_ichika:
