@@ -17,6 +17,7 @@ Uso:
   python tools/revisar_traduccion.py            # english
   python tools/revisar_traduccion.py turkish 01_prologo.rpy   # solo esos archivos de tl/turkish
   python tools/revisar_traduccion.py russian    # glosario y nombres solo si hay reglas para ese idioma
+  python tools/revisar_traduccion.py italian    # desde el español: lo igual al español queda pendiente
   python tools/revisar_traduccion.py --autotest
 Sale con código 1 si hay avisos (los «pendiente» no cuentan).
 """
@@ -68,6 +69,11 @@ GLOSARIO = {
          "sin «Bey/Hanım»: a Maruo y al profesor, «efendim» (guía §5.3)"),
         (r"\bNakano\s+(Hanım|Kız|Kardeş)\w*", "el profesor dice «Nakano.» a secas (guía §5.2)"),
         (r"[¿¡]", "¿ ¡ son del español; en turco no se usan"),
+    ],
+    # Glosario de GLOSARIO_TRADUCTOR_ES.md (el italiano se traduce desde el español).
+    "italian": [
+        (r"-(kun|san|chan|sama)\b|\b(senpai|sensei|onii)\w*", "sin honoríficos (glosario §2.3)"),
+        (r"[¿¡]", "¿ ¡ son del español; en italiano no se usan"),
     ],
 }
 _NOMBRES = ["Futaro", "Uesugi", "Ichika", "Nino", "Miku", "Yotsuba", "Itsuki", "Nakano", "Raiha",
@@ -181,7 +187,8 @@ def revisar(e, idioma):
 
     def sin_traducir(original):
         palabras = re.findall(r"[^\W\d_]+", visible(original).lower().replace("futaro", " "))
-        return en == original and any(p not in iguales for p in palabras)
+        # «¿No?» o «¿¿Nino??» idénticos siguen en español: ¿ ¡ no existen en los otros idiomas.
+        return en == original and (any(p not in iguales for p in palabras) or bool(re.search("[¿¡]", original)))
 
     if idioma == "english":
         if sin_traducir(es) and not motor:
@@ -330,6 +337,15 @@ def autotest():
     assert ru("Hola.", "Hi.", "Hi.") == ["pendiente"]  # relleno con el inglés: sigue pendiente
     assert ru("Nino.", "Nino.", "Nino.") == ["pendiente"] and ru("Nino.", "Нино.", "Nino.") == []
     assert ru("...", "...", "...") == [] and ru("Hola, [mc].", "Привет, [mc].", "Hi, [mc].") == []
+
+    def it(es, en):  # sin referencia «# english:»: el hueco trae el español
+        return [t for t, _ in revisar(e(es, en), "italian")]
+
+    assert it("Hola.", "Hola.") == ["pendiente"] and it("Hola.", "Ciao.") == []
+    assert it("¿No?", "¿No?") == ["pendiente"] and it("¿No?", "No?") == []
+    assert it("No.", "No.") == [] and it("Nino...", "Nino...") == []
+    assert it("¿En serio?", "¿Davvero?") == ["glosario"]
+    assert tipos("¿No?", "¿No?") == ["identica"]
 
     import tempfile
     with tempfile.TemporaryDirectory() as d:

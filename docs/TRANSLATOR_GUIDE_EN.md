@@ -118,8 +118,9 @@ section titles, school subjects) are shown in capitals by the game itself: write
 
 ## 4. Where to start
 
-**Test file: `01_prologo.rpy` (the Prologue).** Translate it first and send it back. Once it is reviewed,
-continue with the rest at your own pace.
+**From now on, one single delivery:** the rest of the Prologue + Chapter 1, all files at once, with no partial
+deliveries. When everything is done, send it to me; I check it automatically when I add it to the game and tell
+you if anything needs fixing. (The Prologue and `02_cap1_apertura` are already reviewed.)
 
 Rough sizes in words, largest first: `02_cap1_evento6` (13,000), `02_cap1_conexiones` (8,800),
 `02_cap1_beat_casa` (3,900), `01_prologo` (3,800), `02_cap1_final_malo` (3,200), `02_cap1_apertura` (2,200),

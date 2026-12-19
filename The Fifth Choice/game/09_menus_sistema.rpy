@@ -35,10 +35,12 @@ define IDIOMAS = [
     ("Español", None),
     ("English", "english"),
     ("{font=fonts/NotoSerif-SemiBold.ttf}Русский{/font}", "russian"),
+    ("Français", "french"),
+    ("Italiano", "italian"),
 ]
 ## Idiomas a medias: solo en modo desarrollador (desde el SDK), nunca en una build.
-## Se quita "russian" de aquí al publicar la v1.2 (tarea R5 del plan).
-define IDIOMAS_EN_PRUEBA = {"russian"}
+## Cada uno se quita de aquí al publicarlo (tareas R5, FR5 e I4 del plan).
+define IDIOMAS_EN_PRUEBA = {"russian", "french", "italian"}
 
 ## Fuentes por idioma. Se cambian por archivo con config.font_replacement_map: así
 ## alcanza también a las rutas guardadas en constantes (HUD_FUENTE, HUB_FUENTE) y en
@@ -57,6 +59,15 @@ translate None python:
     fuentes_idioma({})
 
 translate english python:
+    fuentes_idioma({})
+
+## Las fuentes del juego tienen todo el francés salvo el espacio fino U+202F (la guía
+## del traductor pide U+00A0) y la «Ÿ» en Shippori.
+translate french python:
+    fuentes_idioma({})
+
+## Las fuentes del juego tienen todas las letras italianas y « » ’ (fontTools, I1).
+translate italian python:
     fuentes_idioma({})
 
 ## Shippori Mincho y Klee One no tienen ğ Ğ ş Ş İ. Noto Serif SemiBold (mismo peso,

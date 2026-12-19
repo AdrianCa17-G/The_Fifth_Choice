@@ -39,7 +39,7 @@ Copy these exactly. Translate only the words around them.
 First name + family name (Western order). Almost everyone uses first names only.
 
 **Russian spelling of the names is your choice** (Polivanov system or the spelling Russian fans use). Pick one
-spelling per name, send me the list with the Prologue, and keep it everywhere, including the name tags.
+spelling per name, send me the list with the translation, and keep it everywhere, including the name tags.
 
 | Name | Notes |
 |---|---|

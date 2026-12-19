@@ -256,7 +256,7 @@ Cap. 2, sin cambiar su estructura.
 | F2 · Página, devlog, encuesta EN | ⬜ | | |
 | R0 · Respuesta del traductor de ruso | ✅ | 28/11 | Respondió. Pendiente: si traduce desde el español o desde el inglés, y su nombre para los créditos |
 | R1 · Preparar tl/russian + fuente + paquete | ✅ | 01/12 | Traductor: **winbed13** (Discord), voluntario, traduce desde el inglés; nombre para los créditos pendiente. `tl/russian` por CLI (36 archivos, 5.391 bloques = español) tras copiar `common.rpy` del SDK (`launcher/game/tl/russian/common.rpy`): 281 cadenas del motor ya en ruso; la generación añadió 77 que no traía (quedan en inglés) y 43 viejas que el juego no usa. `tools/referencia_traduccion.py` ahora **rellena** los huecos sin traducir con el inglés (además del comentario `# english:`; se mantuvo ese marcador y no `# EN:` porque lo leen el revisor y la guía del turco): solo toca líneas iguales al español o al inglés de la pasada anterior, así que vale también para el turco sin pisar lo traducido. Revisor: lo idéntico al inglés ya contaba como pendiente; nuevo: en ruso (`NO_LATINOS`) los nombres y unidades tampoco valen como «iguales» («Nino.» → «Нино.»). Ruso: 6.633 entradas, 6.295 pendientes, 0 avisos; inglés sigue en 0 avisos. **Fuentes:** solo Shippori Mincho no tiene cirílico (faltan 67 de 70); Klee One, M PLUS Rounded, Noto Sans JP, Noto Serif y DejaVuSans sí (fontTools). Decidido: `translate russian python` cambia Shippori → **Noto Serif SemiBold** (ya en el juego y en los créditos: no cambia `CREDITOS.md` ni `16_creditos.rpy`). **Selector:** «Русский» en `IDIOMAS` con `{font=…NotoSerif…}` (el botón usa Shippori) y en `IDIOMAS_EN_PRUEBA`: solo sale con `config.developer` (nunca en una build, que además excluye `tl/russian/**`). Lint sin errores (ruso 5.391 bloques). Prueba en ruso con 11 líneas de prueba en cirílico (prólogo, placa de Raiha, menú principal, opción del primer menú, chat, título del minijuego en mayúsculas, botón «Русский» en español): sin cuadritos; líneas quitadas (archivos iguales byte a byte a los de antes), arnés borrado, partidas restauradas (sumas iguales). **Paquete** `dist_traductores/russian_v1.zip` (fuera de git): 34 archivos de `tl/russian` (sin `common.rpy` ni `showcase_v11.rpy`; sin los 12 bloques `*_prueba` ni el botón «Empezar el Capítulo 2», que no está publicado) + `GLOSSARY_EN.md` (= `docs/GLOSSARY_EN_RU.md`, sacado de `TRANSLATOR_GUIDE_EN.md` §3, §5 y §6; el `GLOSARIO_EN.md` en español no se envía) + `README_TRANSLATOR.md` (= `docs/README_TRANSLATOR_RU.md`). Total: **6.273 líneas, 50.802 palabras en inglés**; prólogo: **435 líneas, 3.849 palabras**. Prueba: `01_prologo.rpy`. |
-| R2 · Prueba (prólogo) revisada | ⬜ | | |
+| R2 · Prueba (prólogo) revisada | — | 14/12 | Suprimida: entrega completa de una vez (ver «Reglas comunes») |
 | R3 · Traducción completa recibida | ⬜ | | Sin fecha fija; a su ritmo |
 | R4 · Integración + build privada de prueba | ⬜ | | |
 | R5 · Publicar v1.2 con ruso + créditos | ⬜ | | |
@@ -267,10 +267,29 @@ Cap. 2, sin cambiar su estructura.
 | T3 · Traducción completa recibida | ⬜ | | Sin fecha fija; a su ritmo |
 | T4 · Integración + build privada de prueba | ⬜ | | Al integrar: volver a añadir `("Türkçe", "turkish")` a `IDIOMAS` (`09_menus_sistema.rpy`) y quitar `build.classify("game/tl/turkish/**", None)` de `options.rpy` |
 | T5 · Publicar con turco + créditos | ⬜ | | v1.2 junto al ruso o v1.3, según cuál termine antes |
+| FR0 · Acuerdo con Wayk | ✅ | 13/12 | **Wayk**, voluntario, sin pago, traduce desde el inglés. Créditos: «Wayk». Después quiere hacer el japonés. Prefijo FR (y no F) porque F1/F2 ya son las tareas de publicación de la v1.1. |
+| FR1 · Preparar tl/french + fuentes + paquete | ✅ | 13/12 | `tl/french` por CLI tras copiar `common.rpy` del SDK (`launcher/game/tl/french/common.rpy`). El CLI generó también los 15 `03_cap2_*` y 8 cadenas del Cap. 2 en `00_definiciones` (Verdulero, Vendedor, Puestera) y `08_extras` (5 CG del acuario): **borrados**, solo se traduce el Cap. 1. Quedan 35 archivos con los mismos bloques y cadenas que `tl/russian` en cada uno (`common.rpy` aparte). `tools/referencia_traduccion.py french`: 6.615 huecos, 13 sin referencia, todos en `common.rpy` (menú de desarrollador del motor, ya en inglés; el ruso también los tiene). **Fuentes (fontTools):** Shippori Mincho, Klee One, M PLUS Rounded y Noto Sans JP tienen todas las letras francesas, « » ’ y U+00A0; solo les falta el espacio fino **U+202F** (Noto Serif sí lo tiene) y a Shippori y Noto Sans JP la «Ÿ» (casi no se usa). Decidido: sin cambio de fuentes; la guía pide U+00A0 y prohíbe U+202F (comprobar al integrar). `translate french python` solo vacía el mapa de fuentes (`fuentes_idioma({})`), como el inglés. **Mayúsculas:** `ui_mayus()` = `.upper()` fuera del turco: é→É, ç→Ç, œ→Œ, æ→Æ comprobado. **Selector:** «Français» en `IDIOMAS` y en `IDIOMAS_EN_PRUEBA` (solo con `config.developer`); `options.rpy` excluye `game/tl/french/**` de la build. Lint: sin errores; solo los 45 avisos de imágenes y audio del Cap. 2 que faltan (ya estaban). Revisor: francés 6.603 entradas, 6.275 pendientes, 0 avisos; inglés 0 avisos. Prueba de arranque en francés en una **copia** del proyecto (scratchpad, `--savedir` aparte; el repo y las partidas no se tocaron): menú principal, Opciones con título en mayúsculas («RÉGLAGES « ÇŒ ÉÈ »») y 2 líneas del prólogo con acentos, « » y U+00A0. Todo se ve, sin cuadritos; «Français» cabe en el selector con 4 idiomas, justo. Copia borrada. **Paquete** `dist_traductores/french_v1.zip` (fuera de git): 34 archivos de `tl/french` (sin `common.rpy`, sin los 12 bloques `*_prueba` ni «Empezar el Capítulo 2») + `GLOSSARY_EN.md` (= `docs/GLOSSARY_EN_FR.md`) + `README_TRANSLATOR.md` (= `docs/README_TRANSLATOR_FR.md`). Frente al ruso: 1 cadena más, «Atrás» del menú rápido (V01, posterior al 01/12). Total: **6.274 líneas, 50.901 palabras en inglés**; prólogo: **435 líneas, 3.852 palabras**. Prueba: `01_prologo.rpy`. Fecha límite: 08/01/2027 para la v1.2; si no, v1.3. |
+| FR2 · Prueba (prólogo) revisada | — | 14/12 | Suprimida: entrega completa de una vez (ver «Reglas comunes»). La lista de tu/vous llega con la traducción |
+| FR3 · Traducción completa recibida | ⬜ | | Fecha límite 08/01/2027 para la v1.2; si no, v1.3 |
+| FR4 · Integración + build privada de prueba | ⬜ | | Quitar `build.classify("game/tl/french/**", None)` de `options.rpy`; comprobar que no haya U+202F |
+| FR5 · Publicar con francés + créditos | ⬜ | | Quitar `"french"` de `IDIOMAS_EN_PRUEBA`; créditos «Wayk» |
+| I0 · Acuerdo con Lye | ✅ | 14/12 | **Lye**, voluntario, sin pago, traduce **desde el español**. Créditos: «@RealistikLye». |
+| I1 · Preparar tl/italian + fuentes + paquete | ✅ | 14/12 | `tl/italian` por CLI tras copiar `common.rpy` del SDK (`launcher/game/tl/italian/common.rpy`). Borrados los 15 `03_cap2_*` y las 8 cadenas del Cap. 2 (`00_definiciones`, `08_extras`), como en el francés: mismos bloques y cadenas que `tl/french` en cada archivo (`common.rpy` aparte). **Sin `tools/referencia_traduccion.py`** (rellenaría con el inglés): los huecos traen el español y su comentario en español (6.604 huecos, 0 sin su línea en español). **Revisor:** lo idéntico al español ya contaba como pendiente; nuevo para todos los idiomas: una línea idéntica con ¿ ¡ («¿No?», «¿¿Nino??») cuenta como pendiente y no como traducida; reglas `italian` (sin honoríficos, sin ¿ ¡). Italiano: 6.592 entradas, 6.283 pendientes, 0 avisos; inglés 0 avisos; ruso y francés sin cambios; turco de 9 a 7 avisos (los 2 de glosario eran «¿…?» sin traducir, ahora pendientes). **Fuentes (fontTools):** Shippori Mincho, Klee One, M PLUS Rounded, Noto Sans JP y Noto Serif tienen à è é ì í ò ó ù ú À È É Ì Ò Ù « » ’ (y Í Ó Ú “ ” … — U+00A0): sin cambio; `translate italian python` solo vacía el mapa. `ui_mayus()` = `.upper()`: è→È, à→À comprobado (también dentro del juego). **Selector:** «Italiano» en `IDIOMAS` y en `IDIOMAS_EN_PRUEBA`; `options.rpy` excluye `game/tl/italian/**`. Lint sin errores (los 45 avisos del Cap. 2 de siempre). Prueba de arranque en una **copia** (scratchpad, `--savedir` aparte): 2 líneas del prólogo (diálogo y libreta) y el título de Opciones con acentos, « » y ’: todo se ve; la copia se borró y el repo no se tocó. **Con 5 idiomas el selector no cabe** (solo en modo desarrollador: los nombres se pisan y «Italiano» se corta); ver I3. **Paquete** `dist_traductores/italian_v1.zip` (fuera de git): 34 archivos de `tl/italian` (sin `common.rpy`, sin los 12 bloques `*_prueba` ni «Empezar el Capítulo 2») + `GLOSARIO.md` (= `docs/GLOSARIO_TRADUCTOR_ES.md`, en español, sin notas internas; `GLOSARIO_EN.md` no se envía) + `README_TRADUCTOR.md` (= `docs/README_TRADUCTOR_IT.md`). Total: **6.274 líneas, 48.004 palabras en español**; prólogo: 435 líneas, 3.798 palabras. Sin fila de prueba: entrega completa. |
+| I2 · Traducción completa recibida | ⬜ | | Entrega única (Prólogo + Cap. 1). Fecha límite 08/01/2027 para la v1.2; si no, v1.3 |
+| I3 · Integración + build privada de prueba | ⬜ | | Revisor + lint. Quitar `build.classify("game/tl/italian/**", None)` de `options.rpy`. Arreglar el selector de idiomas antes de publicar con 5 o más |
+| I4 · Publicar con italiano + créditos | ⬜ | | Quitar `"italian"` de `IDIOMAS_EN_PRUEBA`; créditos «@RealistikLye» en `16_creditos.rpy` y `CREDITOS.md` |
 
 Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (explicar en Notas)
 
 ---
+
+## Reglas comunes a las traducciones de colaboradores
+
+**Entrega completa (desde el 14/12/2026, todos los idiomas).** Ya no hay prueba del prólogo. Cada traductor
+entrega la traducción **completa del Prólogo + Cap. 1 de una vez**, sin entregas parciales. Al integrarla, el
+control es solo el automático: `tools/revisar_traduccion.py <idioma>` + lint (y lo propio de cada idioma, como
+buscar U+202F en el francés). Si falla algo, se le devuelve la lista de arreglos técnicos. Las filas R2 y FR2
+quedan suprimidas; el historial del turco (T2, T2b) no cambia, y desde ahí Yekta entrega el resto de una vez.
 
 ## 6. Traducción al ruso (colaborador externo, después de la v1.1)
 
@@ -312,9 +331,9 @@ traducirá desde el inglés, y por dónde prefiere hablar (itch, Discord o email
    - **Hecho el 01/12** (detalle en Progreso, R1). Para rehacer el zip: copiar `tl/russian/*.rpy` sin `common.rpy`
      ni `showcase_v11.rpy`, quitar los bloques `translate russian *_prueba*` y las cadenas aún no publicadas,
      y añadir `docs/README_TRANSLATOR_RU.md` → `README_TRANSLATOR.md` y `docs/GLOSSARY_EN_RU.md` → `GLOSSARY_EN.md`.
-2. **R2 · Prueba corta:** primero solo el prólogo. Revisar con traductor automático y, si se puede, con alguien
-   que hable ruso. Si la calidad convence, sigue con el resto.
-3. **R3 · Traducción completa:** a su ritmo, sin fecha fija. No bloquea el Cap. 2.
+2. ~~**R2 · Prueba corta:** primero solo el prólogo. Revisar con traductor automático y, si se puede, con alguien
+   que hable ruso. Si la calidad convence, sigue con el resto.~~ Suprimida (14/12): entrega completa (ver «Reglas comunes»).
+3. **R3 · Traducción completa:** de una vez, a su ritmo, sin fecha fija. No bloquea el Cap. 2.
 4. **R4 · Integrar:** copiar sus archivos a `game/tl/russian/`, ejecutar `tools/revisar_traduccion.py russian` y lint,
    generar una build privada (Google Drive, no itch) para que él la pruebe y reporte errores. Para esa build, quitar
    `build.classify("game/tl/russian/**", None)` de `options.rpy` y `"russian"` de `IDIOMAS_EN_PRUEBA`
@@ -350,3 +369,52 @@ Qué se le da, qué no y reglas: las mismas de la sección 6, cambiando `russian
 
 Caps. 2 y 3: como traduce desde el inglés, cada capítulo le llega después de terminar el inglés.
 Si cambia una línea en español o en inglés, hay que avisarle.
+
+## 8. Traducción al francés (colaborador externo)
+
+Contexto (13/12/2026): **Wayk** se ofreció a traducir al francés. Voluntario, sin pago,
+traduce **desde el inglés**. Nombre para los créditos: **«Wayk»**. Cuando termine el francés quiere hacer el japonés.
+Solo el Cap. 1 (prólogo incluido); el Cap. 2 se le pasa cuando esté publicado y traducido al inglés.
+
+Qué se le da, qué no y reglas: las mismas de la sección 6, cambiando `russian` por `french`, más:
+- Fecha límite: **08/01/2027** para entrar en la v1.2; si no llega, sale en la v1.3, sin prisa.
+- Puntuación francesa: « » y espacio sin corte **U+00A0** antes de ? ! : ; y dentro de « ». Nunca **U+202F**:
+  las fuentes del juego no lo tienen (FR1).
+- Tu/vous: lo decide él por pareja de personajes y manda la lista con la traducción.
+
+1. FR1 · Preparar: hecho el 13/12 (detalle en Progreso). Para rehacer el zip: como el ruso (§6, R1), con
+   `docs/README_TRANSLATOR_FR.md` → `README_TRANSLATOR.md` y `docs/GLOSSARY_EN_FR.md` → `GLOSSARY_EN.md`.
+   Si se vuelve a pasar Generate Translations → "french", borrar otra vez los `03_cap2_*` y las 8 cadenas del Cap. 2
+   (o rehacer cuando el Cap. 2 tenga inglés).
+2. ~~FR2 · Prueba corta: solo el prólogo, revisado con traductor automático o alguien que hable francés.~~
+   Suprimida (14/12): entrega completa (ver «Reglas comunes»).
+3. FR3 · Traducción completa: de una vez, fecha límite arriba.
+4. FR4 · Integrar: `tools/revisar_traduccion.py french` + lint + buscar U+202F + build privada (Google Drive);
+   quitar `build.classify("game/tl/french/**", None)` de `options.rpy` para esa build.
+5. FR5 · Publicar: builds, créditos («Wayk») en `16_creditos.rpy` y `CREDITOS.md`, devlog; quitar `"french"`
+   de `IDIOMAS_EN_PRUEBA`. Con 5 idiomas, comprobar que el selector cabe.
+
+## 9. Traducción al italiano (colaborador externo)
+
+Contexto (14/12/2026): **Lye** se ofreció a traducir al italiano. Voluntario, sin pago, traduce
+**desde el español** (el único que no pasa por el inglés). Crédito exacto: **«@RealistikLye»**.
+Solo el Cap. 1 (prólogo incluido); el Cap. 2 se le pasa cuando esté publicado.
+
+Qué se le da, qué no y reglas: las mismas de la sección 6, cambiando `russian` por `italian`, pero **todo en
+español**: glosario `docs/GLOSARIO_TRADUCTOR_ES.md` (versión en español de `GLOSSARY_EN_RU.md`; el
+`GLOSARIO_EN.md` sigue siendo interno) y reglas `docs/README_TRADUCTOR_IT.md`. Además:
+- Entrega única: Prólogo + Cap. 1 completos (ver «Reglas comunes»).
+- Fecha límite: **08/01/2027** para entrar en la v1.2; si no llega, sale en la v1.3, sin prisa.
+- Tú/usted del español → *tu*/*Lei*; ¿ ¡ fuera (el revisor los marca).
+
+1. I1 · Preparar: hecho el 14/12 (detalle en Progreso). **No ejecutar `tools/referencia_traduccion.py italian`**:
+   rellenaría los huecos con el inglés. Para rehacer el zip: como el ruso (§6, R1), con
+   `docs/README_TRADUCTOR_IT.md` → `README_TRADUCTOR.md` y `docs/GLOSARIO_TRADUCTOR_ES.md` → `GLOSARIO.md`.
+   Si se vuelve a pasar Generate Translations → "italian", borrar otra vez los `03_cap2_*` y las 8 cadenas del Cap. 2.
+2. I2 · Traducción completa: de una vez, fecha límite arriba.
+3. I3 · Integrar: copiar sus archivos, Generate Translations → "italian" (recupera los `*_prueba` y
+   «Empezar el Capítulo 2»), `tools/revisar_traduccion.py italian` + lint + build privada (Google Drive); quitar
+   `build.classify("game/tl/italian/**", None)` de `options.rpy` para esa build. El selector de idiomas no cabe
+   con 5 (I1): rehacerlo antes de publicar con 5 o más.
+4. I4 · Publicar: builds, créditos («@RealistikLye») en `16_creditos.rpy` y `CREDITOS.md`, devlog; quitar
+   `"italian"` de `IDIOMAS_EN_PRUEBA`.

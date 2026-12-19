@@ -63,10 +63,13 @@ Interface texts (buttons, name tags, menu choices) are at the end of most files.
 
 ## Order
 
-**Start with `01_prologo.rpy` (435 lines, about 3,800 words) as a test, and send it to me before you go on.**
-Once it is reviewed, continue at your own pace in this order (story order, with the menus early):
+**One single delivery: the complete translation of the Prologue and Chapter 1**, all files at once. No partial
+deliveries and no test file first: when everything is done, send it to me. When I add it to the game I run an
+automatic check (tags, lengths, untranslated lines) and tell you if anything needs fixing.
 
-1. `02_cap1_apertura` (the first school day)
+Suggested order (story order, with the menus early):
+
+1. `01_prologo` (435 lines, about 3,800 words) and `02_cap1_apertura` (the first school day)
 2. Interface: `00_definiciones` (name tags), `06_main_menu`, `09_menus_sistema`, `screens`, `07_ui`,
    `13_transiciones`, `hub_mapa`, `02_cap1_hubs`, `14_progreso_chicas`, `options`, `08_extras`
 3. The five afternoon events: `02_cap1_Ichika`, `02_cap1_Nino`, `02_cap1_Miku`, `02_cap1_Yotsuba`, `02_cap1_Itsuki`

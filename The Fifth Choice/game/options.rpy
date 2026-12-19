@@ -207,11 +207,14 @@ init python:
     build.classify("herramientas/**", None)
     build.classify("**.patch", None)
 
-    ## Traducciones de colaboradores aún sin terminar (turco y ruso, hasta su T4/R4)
-    ## y pantallas de prueba. Van antes de "game/**.rpy": gana el primer patrón que encaja.
+    ## Traducciones de colaboradores aún sin terminar (turco, ruso, francés e italiano,
+    ## hasta su T4/R4/FR4/I3) y pantallas de prueba. Van antes de "game/**.rpy": gana el primer patrón que encaja.
     build.classify("game/tl/turkish/**", None)
     build.classify("game/tl/russian/**", None)
+    build.classify("game/tl/french/**", None)
+    build.classify("game/tl/italian/**", None)
     build.classify("game/showcase_devlog1.rpy*", None)
+    build.classify("game/showcase_devlog2.rpy*", None)
 
     build.classify("game/**.rpy", "scripts")
     build.classify("game/**.rpyc", "scripts")
