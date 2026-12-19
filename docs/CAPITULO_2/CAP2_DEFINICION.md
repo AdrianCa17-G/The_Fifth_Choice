@@ -994,13 +994,13 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   - **Provisional:** los CG `cg_nino_bolsas`, `_regateo`, `_mancha`, `_toldo`, `_cuello` y
     `cg_itsuki_libreta`, `_puestos`, `_tachado`, `_taburete`, `_pincho`, y los fondos
     `calle_comercial.webp` y `calle_puestos.webp` (A09, A10) no existen todavía: se ve el tablero
-    de Ren'Py («Couldn't find file»). `cita_nino.ogg` y `cita_itsuki.ogg` tampoco (AU01): sin
-    música. Basta con soltar los archivos en las rutas ya definidas.
+    de Ren'Py («Couldn't find file»). Basta con soltar los archivos en las rutas
+    ya definidas. La música de las cinco citas ya está (AU01, 19/12).
   - Prueba: `jump cap2_citas_prueba` (GUIA_UI §4).
 - **M03a (15/12/2026):** los minijuegos del cumpleaños se registran con
   `mj_registrar(..., cap=2)`: `mj_ejecutar` mira `rama_cap(h, 2)`, guarda en `cumple_mj[h]`
   y usa `persistent.mj_ganado_<juego>` (MARCO_COMUN §10). Sin eso pisaban `e6_mj` del Cap. 1.
-  Extras todavía tiene un minijuego por hermana (`E6_MJ_JUEGO`): los del Cap. 2 entran en M03b/C07.
+  Extras tiene desde M03b una pestaña del Cap. 2 (hoy solo Yotsuba).
 - **U04a (16/12/2026):** con `ui_estilo` «album», `cap2_hub(n)` hace `scene mapa_corcho_fondo`
   + `with pagina` y `call screen mapa_corcho(n)` (`hub_corcho.rpy`), que devuelve la hermana igual
   que `mapa_hub`; sin el estilo, sigue el mapa de bandas. `mapa_hub` no cambia. Los textos de los

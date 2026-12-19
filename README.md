@@ -5,10 +5,10 @@ Arranca donde arranca el anime y sigue por su cuenta: los personajes son los de 
 obra, la historia es propia. Las decisiones del jugador determinan con cuál de las
 cinco quintillizas termina.
 
-**Motor:** Ren'Py 8.5.3 · **Desarrollo:** Adrian (AdrianKiller17) · **Versión:** 1.0 (Prólogo + Capítulo 1)
+**Motor:** Ren'Py 8.5.3 · **Desarrollo:** Adrian (AdrianKiller17) · **Versión:** 1.1 (Prólogo + Capítulo 1)
 
 **Descarga oficial (la única):** [adriankiller17.itch.io/the-fifth-choice](https://adriankiller17.itch.io/the-fifth-choice)
-· Windows, Android y Linux · Solo en español
+· Windows, Android y Linux · Español e inglés
 
 Fangame **no oficial y gratuito**. Es y será completo para todos; se aceptan
 donaciones voluntarias en itch.io, pero ningún contenido depende de donar.
@@ -18,8 +18,9 @@ Aviso legal y atribuciones en [`CREDITOS.md`](CREDITOS.md).
 
 ## Estado
 
-**Prólogo y Capítulo 1 lanzados el 21 de noviembre de 2026.** Faltan dos capítulos
-y los finales.
+**Prólogo y Capítulo 1 lanzados el 21 de noviembre de 2026**; la v1.1, con el inglés, el 28.
+Faltan dos capítulos y los finales. El Capítulo 2 está en producción: el día a día, en
+[`CRONOGRAMA_CAP2.md`](docs/CAPITULO_2/CRONOGRAMA_CAP2.md).
 
 | Fase | Archivos | Estado |
 |---|---|---|
@@ -28,7 +29,7 @@ y los finales.
 | Capítulo 1 | `02_cap1_*.rpy` | ✅ Lanzado — apertura, 3 hubs, 5 eventos de hermana, 3 beats, Evento 6 y final malo (variantes A y B) |
 | Minijuegos | `10_*.rpy` | ✅ Lanzado — uno por hermana, en el Evento 6 |
 | Interfaz | `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy`, `09_menus_sistema.rpy`, `hub_mapa.rpy`, `12`–`16` | ✅ Lanzado |
-| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar: apertura, hubs, las cinco citas y los 25 sprites de calle; faltan beats, interconexiones, víspera, cumpleaños y cierre |
+| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar (19/12/2026). Hecho: apertura, hubs con el mapa de corcho y «Cita completada», las cinco citas, los beats de Yotsuba e Ichika (escritos, sin integrar), el minijuego de Yotsuba, los 25 sprites de calle y 7 pistas de música. Falta: el beat de Miku, interconexiones, víspera, cumpleaños, cierre, cuatro minijuegos y el resto de los CG y fondos |
 | Capítulo 3 | `04_capitulo3.rpy` | ⬜ Pendiente |
 | Finales | `05_finales.rpy` | 🟨 Solo el final malo del Capítulo 1; faltan el cálculo final, los cinco románticos, el final malo del Capítulo 3 y el secreto |
 
@@ -44,7 +45,9 @@ y los finales.
 | [`docs/GUIA_AUDIO.md`](docs/GUIA_AUDIO.md) | Fuentes, licencias, nombres, escala de volumen, montaje |
 | [`docs/GUIA_RENPY.md`](docs/GUIA_RENPY.md) | Convenciones de código y trampas del motor ya encontradas |
 | [`docs/GUIA_UI.md`](docs/GUIA_UI.md) | Interfaz: archivos, recetas (decisiones, hub, chat, barra, créditos) y trampas |
-| [`docs/MINIJUEGOS/`](docs/MINIJUEGOS/) | Marco común y estado final de los cinco minijuegos |
+| [`docs/MINIJUEGOS/`](docs/MINIJUEGOS/) | Marco común, estado final de los cinco minijuegos del Cap. 1 y fichas de los del Cap. 2 (`MJ_<H>_CAP2.md`) |
+| [`docs/CAPITULO_2/`](docs/CAPITULO_2/) | Definición, cronograma con su seguimiento, fichas de vestuario y arte, y `redes/` (reels y devlogs) |
+| [`docs/PLAN_TRADUCCION_Y_ENCUESTA.md`](docs/PLAN_TRADUCCION_Y_ENCUESTA.md) | Traducciones (inglés, turco, ruso, francés e italiano) y encuesta; con los glosarios y las guías para traductores |
 | `docs/PROLOGO.md` (en el repo The_Fifth_Choice_Cap1) | Resumen del prólogo cerrado |
 | [`docs/CAPITULO_1/CAP1.md`](docs/CAPITULO_1/CAP1.md) | Resumen del Capítulo 1 cerrado |
 
@@ -70,15 +73,18 @@ The_Fifth_Choice/
 │   ├── GUIA_ARTE.md · GUIA_AUDIO.md · GUIA_RENPY.md · GUIA_UI.md · IMAGENES_CON_TEXTO.md
 │   ├── CHANGELOG.md · PLAN_TRADUCCION_Y_ENCUESTA.md
 │   ├── GLOSARIO_EN.md · TRANSLATOR_GUIDE_EN.md · CHECKLIST_PRUEBAS_EN.md
+│   ├── README_TRA*.md · GLOSSARY_EN_*.md · GLOSARIO_TRADUCTOR_ES.md (ruso, francés e italiano)
 │   ├── CAPITULO_1/        CAP1.md (resumen del capítulo cerrado)
-│   ├── CAPITULO_2/        CAP2_DEFINICION.md (decisiones para escribirlo)
-│   └── MINIJUEGOS/        MARCO_COMUN.md y MJ_<hermana>.md
+│   ├── CAPITULO_2/        CAP2_DEFINICION.md, CRONOGRAMA_CAP2.md, FICHAS_VESTUARIO_CAP2.md, redes/
+│   ├── FANDUB/            reparto de voces del Cap. 1
+│   └── MINIJUEGOS/        MARCO_COMUN.md, MJ_<hermana>.md y MJ_<hermana>_CAP2.md
 └── The Fifth Choice/      el proyecto de Ren'Py
+    ├── herramientas/      scripts de Python de arte, interfaz y audio
     ├── old-game/          .rpyc de la v1.1 publicada (ver GUIA_RENPY.md, «old-game»)
     └── game/
         ├── *.rpy          ver la tabla de abajo
-        ├── tl/            english/ (completa) y turkish/ (en curso, fuera de la compilación)
-        ├── audio/         bgm/ (13 + bgm_hermanas/ con 5), sfx/ (efectos y cortinillas), ambientes
+        ├── tl/            english/ (Cap. 1 completo); turkish/, russian/, french/ e italian/ (en curso, fuera de la compilación)
+        ├── audio/         bgm/ (13 + bgm_hermanas/ con 5 + cap2/ con 7), sfx/ (efectos y cortinillas), ambientes
         ├── images/        bg/, cg/, sprites/, chibis/, hubs/, menu/
         ├── ui/            PNG de la interfaz, generados por script
         ├── gui/           plantilla del motor, retocada
@@ -87,8 +93,7 @@ The_Fifth_Choice/
 
 Los scripts de Python de arte, interfaz y audio (`herramientas/`: normalizar
 sprites, generar la interfaz, el logo, los fondos del collage, las cortinillas y el
-mapa de pulsos de Miku) viven en la carpeta local del proyecto y **no están en el
-repositorio**.
+mapa de pulsos de Miku) están en `The Fifth Choice/herramientas/`.
 
 `cache/`, `saves/`, `libs/` y los `.rpyc` de `game/` los genera Ren'Py. No se suben: el
 `.gitignore` ya los excluye. Los `.rpyc` de `old-game/` sí se suben: guardan los
@@ -112,21 +117,24 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `02_cap1_evento6.rpy` | Evento 6: semana de exámenes y cierre del capítulo |
 | `02_cap1_final_malo.rpy` | Despido temprano, variantes A y B |
 | `03_cap2_inicio.rpy` | Entrada del Capítulo 2 (`cap2_inicio`, `cap2_desde_menu`) |
-| `03_cap2_*.rpy` | Guion del Capítulo 2: apertura, hubs y las cinco citas; beats, conexiones, víspera, cumpleaños y cierre, aún sin escribir |
+| `03_cap2_*.rpy` | Guion del Capítulo 2: apertura, hubs, las cinco citas y los beats de Yotsuba e Ichika. El beat de Miku, conexiones, víspera, cumpleaños y cierre son esqueletos, aún sin escribir |
 | `05_finales.rpy` | Entrada al final malo del Capítulo 1; aquí irá el resto de finales |
 | `06_main_menu.rpy` | Menú principal |
 | `07_ui.rpy`, `07b_collage.rpy` | HUD, cinta del lugar, decisiones con peso; collage del beat casa |
 | `08_extras.rpy` | Galería, Finales y Extras (minijuegos, animaciones, repetir) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de, Ayuda |
 | `hub_mapa.rpy` | Pantalla del mapa de hubs y animación de tarde completada |
-| `10_minijuegos.rpy`, `10_mj_*.rpy` | Marco común, los cinco minijuegos, chibis y transiciones |
+| `hub_corcho.rpy` | Cap. 2: mapa de corcho «Flor de rutas» y «Cita completada» |
+| `10_minijuegos.rpy`, `10_mj_*.rpy` | Marco común, los cinco minijuegos del Cap. 1, los del Cap. 2 (`10_mj_<hermana>_cap2.rpy`, hoy solo Yotsuba), chibis y transiciones |
 | `11_e6_debug.rpy` | Pruebas del Evento 6 |
 | `12_e6_boletin.rpy` | Boletín de notas |
 | `13_transiciones.rpy` | Cortinillas de capítulo, tarde, examen y finales |
+| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: obturador y paso de página |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar capítulo |
 | `15_chat_grupo.rpy` | Chat de grupo de las quintillizas |
 | `16_creditos.rpy` | Aviso inicial, créditos (fuente única) y «Continuará» |
 | `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`persistent.cap1_estado`), `rama_cap`, `CAP2_DISPONIBLE` |
+| `showcase_devlog*.rpy` | Solo para grabar los reels; fuera de la compilación |
 | `gui.rpy`, `options.rpy`, `screens.rpy` | Configuración del motor |
 
 Los archivos de capítulo contienen su `label` y lo que solo ese bloque usa (sus CG,

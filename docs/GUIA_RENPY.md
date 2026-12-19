@@ -278,6 +278,20 @@ está bloqueado (comprobarlo con `renpy.can_rollback()`). La copia del proyecto 
 `persistent` de `game/saves`: si allí `persistent.mj_modo` vale «saltar» (menú de
 depuración), los minijuegos se saltan solos; forzar «normal» en el arnés.
 
+**Testcases: lo que devuelve `run` se pierde** (U04b). `run Return("x")` no cierra una
+`call screen` y `run RollForward()` no avanza: pulsar el botón de verdad (`click "Yotsuba"`)
+o lanzar el evento (`renpy.queue_event("rollforward")`). Un `click` espera a que acabe la
+transición: para probar uno a mitad de un `with`, `renpy.queue_event("dismiss")` desde
+`config.periodic_callbacks`.
+
+**Comparar capturas entre dos copias** (U04b): fijar `_preferences.physical_size`, usar un
+`--savedir` nuevo en cada una y quitar los `SnowBlossom`. Si no, el tamaño de la ventana y los
+pétalos al azar dan diferencias falsas. Antes, comparar dos ejecuciones de la misma versión.
+
+**`renpy.in_rollback()` es falso si se vuelve atrás y se avanza con un clic** (U04b): solo
+vale durante el «Atrás», al cargar y al rehacer con la rueda. Una animación que lo use se
+repite al avanzar con clics.
+
 **Salir de un call sin volver (un final malo desde un beat):** $ renpy.pop_call() y luego 
 jump. Sin el pop_call, la pila queda con un return pendiente.
 

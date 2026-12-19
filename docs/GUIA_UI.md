@@ -22,7 +22,7 @@ Todo lo aprendido montando la interfaz. **Transversal**: vale para los tres cap�
 | `08_extras.rpy` | Galería (datos en GALERIA), Finales y el popup de versiones (final_versiones) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de, Ayuda, confirmaciones |
 | `hub_mapa.rpy` |	Pantalla del mapa de hubs (`HUB_DESTINOS`, el orden de la tabla es el orden en pantalla)
-| `hub_corcho.rpy` | Mapa del hub del Cap. 2 «Flor de rutas» (`mapa_corcho`, `CORCHO_PLANES`) y `mapa_corcho_prueba` |
+| `hub_corcho.rpy` | Mapa del hub del Cap. 2 «Flor de rutas» (`mapa_corcho`, `CORCHO_PLANES`), «Cita completada» (`cita_completada`, `CITAC_*`) y sus pruebas (`mapa_corcho_prueba`, `cita_completada_prueba`) |
 | `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: `obturador` y `pagina` (transiciones), su sonido (`album_con_sonido`, `config.with_callback`) y `cortinillas_album_prueba` |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar un capítulo (`PROG_IMAGEN`, `progreso_chicas`) |
 | `12_e6_boletin.rpy` | Evento 6: boletín de notas (`boletin_cinco`), tintes del CG de las cinco y su audio. La Galería vive en `08_extras.rpy` |
