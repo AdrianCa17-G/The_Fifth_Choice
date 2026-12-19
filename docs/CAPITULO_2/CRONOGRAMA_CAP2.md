@@ -171,9 +171,8 @@ Maruo), que en el Cap. 2 son color y no tienen trama. Sustituyen a la lectura gl
 - Los ecos que cobra y siembra, y los celos dentro de sus límites (§7 de CAP2_DEFINICION).
 - Los sprites: qué expresión de calle va en cada línea y si alguna escena pide una que no existe.
 - Sale una lista de cambios línea por línea.
-- **La longitud de su cita (regla de Adrian, 19/12/2026):** las cinco llegan a 3.000 palabras, con 10
-  de menos como mucho (CAP2_DEFINICION §10). RV1–RV5 amplían cada una la cita de su hermana, antes
-  de su inglés, y la vuelven a medir.
+- **La longitud de su cita (regla de Adrian, 19/12/2026):** unas 2.500 palabras. Solo se amplía la de
+  Miku (RV3) y, quizá, la de Nino (RV4), antes de su inglés; luego se vuelve a medir (CAP2_DEFINICION §10).
 
 ---
 
@@ -410,7 +409,7 @@ a la v1.3.
 **Descartado y por qué:** 2 CG por minijuego en vez de 1 (el «antes» ya lo hace el marco del
 álbum con su polaroid; serían 3 días de arte que no hay); una 4.ª cita por partida (rompe el
 techo de 9 puntos en tres capítulos); más palabras (cada línea se paga cuatro veces: inglés,
-ruso, turco y guion de fandub), salvo las citas, que suben a 3.000 por la regla del 19/12 (§3); un 6.º minijuego; empezar el Cap. 3.
+ruso, turco y guion de fandub); un 6.º minijuego; empezar el Cap. 3.
 
 ---
 
@@ -504,9 +503,9 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A14a | CG del beat de Yotsuba (2) | F3 | G07 | S5 | ⬜ | `cg_yotsuba_calendario` (Llegada) y `cg_yotsuba_lista` (Grieta), en `images/cg/cap2_beats/` |
 | M06 | Minijuego de Ichika | F3 | M01b, M02 | S5 | ⬜ | |
 | G13 | Cumpleaños 3 + chat | F2 | G12 | S5 | ⬜ | |
-| RV1 | Revisión narrativa · Yotsuba | F4 | G01–G12 | S5 | ⬜ | Mié 30, día propio. Llevar su cita de 2.546 a 3.000 palabras (~454; CAP2_DEFINICION §10) |
+| RV1 | Revisión narrativa · Yotsuba | F4 | G01–G12 | S5 | ⬜ | Mié 30, día propio |
 | C07 | Integrar cumpleaños + chat + `clima_cap2` + `cumple_mj` | F3 | G11–G13, M03–M05 | S5 | ⬜ | Los de Ichika y Miku se enganchan en S6 |
-| RV2 | Revisión narrativa · Ichika | F4 | G03, G08, G11–G13 | S5 | ⬜ | Dom 3, día propio. **DECISIÓN PENDIENTE:** con qué se amplía su cita (G03), de 2.648 a 3.000 palabras: las ~350 que señaló el pulido de G08 (CAP2_DEFINICION §10 y §13). Se puede tocar el texto hasta TA-2 (10 ene) |
+| RV2 | Revisión narrativa · Ichika | F4 | G03, G08, G11–G13 | S5 | ⬜ | Dom 3, día propio. La cita (G03) no se amplía: decidido el 19/12, ya tiene 2.648 palabras (CAP2_DEFINICION §13) |
 | T-UI | **Inglés sin diálogo: interfaz, minijuegos construidos y créditos** | F4 | U01–U06, M02–M06 | S5 | ⬜ | **Nuevo (12/12).** Dom 3. Ninguna revisión lo toca. Lo que se construya después (M07, U06/U07 si se mueven) se recoge en TB-4 |
 | G14 | Interconexiones 1–3 | F2 | G02–G13, RV1, RV2 | S6 | ⬜ | Completas: 7.000 palabras |
 | G15 | Interconexiones 4–6 | F2 | G14 | S6 | ⬜ | Celos de la interc. 4: la misma condición que el beat de Ichika, con `marca_beat("ichika")` (CAP2_DEFINICION §4) |
@@ -517,12 +516,12 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12) |
 | A22 | Fondo del restaurante familiar (`bg_restaurante_familiar`) | F3 | G08 | S6 | ⬜ | Sáb 9, con A14b. `images/bg/cap2_beats/restaurante_familiar.webp`; descripción en la cabecera de `03_cap2_beat_Ichika.rpy` |
 | A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Sáb 9. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: los fija G09 |
-| RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio. Llevar su cita de 2.385 a 3.000 palabras (~615, la que más) |
+| RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio. Ampliar su cita de 2.385 a ~2.500 palabras (~115; CAP2_DEFINICION §10) |
 | TA-1 | **Inglés: apertura + cita y beat de Yotsuba** (~8.000) | F4 | RV1, RV6 | S6 | ⬜ | **Nuevo (12/12).** Sáb 9 |
 | A11 | Chibis de Yotsuba, Itsuki y Nino (15) | F1 | A01, A04, A05 | S6 | ⬜ | Dom 10. 5 expresiones: ya no se recorta a 3 |
-| RV4 | Revisión narrativa · Nino | F4 | G15, RV6 | S6 | ⬜ | Dom 10, día propio. Llevar su cita de 2.446 a 3.000 palabras (~554) |
+| RV4 | Revisión narrativa · Nino | F4 | G15, RV6 | S6 | ⬜ | Dom 10, día propio. **DECISIÓN PENDIENTE:** si su cita pasa de 2.446 a ~2.500 palabras (CAP2_DEFINICION §10) |
 | TA-2 | **Inglés: cita y beat de Ichika** (~5.000) | F4 | RV2, RV6 | S6 | ⬜ | **Nuevo (12/12).** Dom 10 |
-| RV5 | Revisión narrativa · Itsuki | F4 | G15, RV6 | S7 | ⬜ | Mar 12, día propio. Última revisión. Llevar su cita de 2.498 a 3.000 palabras (~502) |
+| RV5 | Revisión narrativa · Itsuki | F4 | G15, RV6 | S7 | ⬜ | Mar 12, día propio. Última revisión. |
 | TB-1 | **Inglés: citas de Miku y Nino + beat de Miku** (~8.000) | F4 | RV3, RV4 | S7 | ⬜ | **Nuevo (12/12).** Mar 12 |
 | G16 | Cierre de las revisiones y congelación del español | F4 | RV1–RV6 | S7 | ⬜ | Mié 13 = PC3 |
 | TB-2 | **Inglés: cita de Itsuki + víspera + cumpleaños 1** (~8.500) | F4 | RV5, G16 | S7 | ⬜ | **Nuevo (12/12).** Mié 13 |

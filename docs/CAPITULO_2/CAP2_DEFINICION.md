@@ -798,27 +798,27 @@ Estimación (palabras de diálogo, todas las ramas):
 | Parte | Estimación |
 |---|---|
 | Apertura | 2.500 |
-| 5 citas (3.000 cada una) | 15.000 |
+| 5 citas (~2.500 cada una) | 12.700 |
 | 3 beats | 4.800 |
 | 6 interconexiones | 7.000 |
 | Víspera | 1.400 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
-| **Total** | **~39.300** |
+| **Total** | **~37.000** |
 
-- **Regla de las citas (Adrian, 19/12/2026): las cinco llegan a 3.000 palabras, sí o sí, con 10 de
-  menos como mucho (mínimo 2.990).** Ninguna hermana tiene una cita más corta que otra. Se cuentan
-  las palabras de diálogo sumando ramas, sin las opciones de menú. Hoy no llega ninguna:
+- **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
+  de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
+  las otras tres se quedan como están, aunque dos pasen un poco:
 
-  | Cita | Palabras (19/12/2026) | Faltan | Se amplía en |
-  |---|---|---|---|
-  | Yotsuba | 2.546 | 454 | RV1 · 30 dic |
-  | Ichika | 2.648 | 352 | RV2 · 3 ene |
-  | Miku | 2.385 | 615 | RV3 · 9 ene |
-  | Nino | 2.446 | 554 | RV4 · 10 ene |
-  | Itsuki | 2.498 | 502 | RV5 · 12 ene |
+  | Cita | Palabras (19/12/2026) | Qué se hace |
+  |---|---|---|
+  | Yotsuba | 2.546 | Nada |
+  | Ichika | 2.648 | Nada |
+  | Miku | 2.385 | Ampliar ~115 en RV3 (9 ene) |
+  | Nino | 2.446 | Quizá ~55: se decide en RV4 (10 ene) |
+  | Itsuki | 2.498 | Nada |
 
-  Se amplía antes de traducir cada cita (CRONOGRAMA §3 bis). Son ~2.500 palabras más en total.
+  Se amplía antes de traducir cada cita (CRONOGRAMA §3 bis).
 
 - **Actualizado el 05/12/2026 (G03):** la cita de Ichika cerró en 2.642 palabras sumando ramas. Las citas suben de 9.500 a 13.000 por el menú de gesto, las seis líneas de la obra en tres versiones y las cinco Llegadas. Ichika es el techo: es la única con cinco Llegadas y con texto de una obra dentro.
 
@@ -1036,11 +1036,11 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
     - el retrato, con la ropa de cada capítulo;
     - en el Cap. 2, en una polaroid con washi, no con el triángulo negro del Cap. 1;
     - desde A06, ningún CG nuevo le enseña el pelo.
-- **DECISIÓN PENDIENTE para RV2 (3 ene): ampliar la cita de Ichika (G03).** El pulido de G08 señaló
-  que puede recuperar ~350 palabras: es justo lo que le falta para las 3.000 de la regla de §10
-  (hoy 2.648). Falta decidir con qué se llenan. En git no hay un texto recortado que recuperar: el
-  borrador tenía 2.639. El Cap. 2 no tiene aún nada traducido: se pueden cambiar líneas hasta que
-  empiece el inglés de Ichika (TA-2, 10 ene). Solo es intocable el texto publicado del Cap. 1.
+- **Cita de Ichika (G03), para RV2 (3 ene): decidido el 19/12, no se amplía.** El pulido de G08 señaló
+  que podía recuperar ~350 palabras, pero con 2.648 ya pasa de las ~2.500 de la regla de §10.
+- **Cita de Nino, para RV4 (10 ene): DECISIÓN PENDIENTE.** Si se le suman ~55 palabras para llegar a 2.500.
+  El Cap. 2 no tiene aún nada traducido: se pueden cambiar líneas hasta que empiece el inglés de cada
+  cita (TB-1, 12 ene, para Miku y Nino). Solo es intocable el texto publicado del Cap. 1.
 - **`cg_foto_acuario`:** decidir la ropa del protagonista ese domingo antes de generarlo.
 - **Transform de atardecer del parque:** el cielo se vuelve verde azulado grisáceo. Revisarlo en el
   juego.
