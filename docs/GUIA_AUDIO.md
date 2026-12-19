@@ -154,7 +154,7 @@ Content ID. Términos: licencia, artículo de juegos y artículo de uso de
 | `audio.cita_yotsuba` | 能天気 · HARU · 2015-12-12 | `bgm/detail/3927` | 27.887 | 93,8 s |
 | `audio.cita_nino` | リコーダービート2 · Y8MD · 2015-05-09 | `bgm/detail/3132` | 1.393 | 161,4 s |
 | `audio.cita_ichika` | 小さな使者 · Heitaro Ashibe · 2023-11-13 | `bgm/detail/19766` | 1.347 | 124,8 s |
-| `audio.cita_miku` | そらいろ自転車 · Noru · 2022-09-20 | `bgm/detail/17320` | 2.276 | 166,7 s |
+| `audio.cita_miku` | そらいろ自転車 (pista 2, la de bucle) · Noru · 2022-09-20 | `bgm/detail/17320` | entero, sin `<loop>` | 142,0 s |
 | `audio.cita_itsuki` | マカロンとマグカップ · Crep · 2026-09-19 | `bgm/detail/23866` | 28.305 | 118,7 s |
 | `audio.cumpleanos` | 風のお便り · しんさんわーくす · 2018-12-21 | `bgm/detail/10329` | 33.646 | 187,2 s |
 
@@ -166,9 +166,7 @@ Content ID. Términos: licencia, artículo de juegos y artículo de uso de
 - **Cómo se tocan.** El `define` lleva el prefijo `<loop X>`: arranca desde el principio
   (la entrada suena una vez) y al llegar al final del ogg vuelve a X segundos. Con
   `play music cita_yotsuba fadein 2.0` basta.
-- **Pendiente:** `cita_miku` está hecha con la pista 1 de Noru (se apagaba al final).
-  La pista 2 es la versión pensada para bucle: al llegar, se sustituye el ogg y se quita
-  el `<loop>`. `acuario` es la de peor costura (electrónica con pads): escuchar el salto.
+- **Pendiente:** `cita_miku` es la pista 2 de Noru, la pensada para bucle, bajada del vídeo del canal oficial de OpenTracks en YouTube (mp3 de ~99 kbps, más pobre que los demás): se recortaron el silencio del principio y del final y vuelve al principio entero. Si la web deja bajar la pista 2 en mp3 de calidad, conviene cambiarla. `acuario` es la de peor costura (electrónica con pads): escuchar el salto.
   El tema del menú del Cap. 2 sigue sin pista (ver el seguimiento de AU01).
 - **Antes de publicar:** la licencia pide cifrar o convertir los audios para que no se
   puedan copiar con facilidad; si no, los términos del juego deben prohibir extraerlos.
