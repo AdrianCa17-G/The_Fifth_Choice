@@ -171,7 +171,7 @@ Reglas comunes:
 - Celos de Yotsuba en la interc. 2 (§7).
 
 ### Beat 2 · Ichika · «El horario de las cinco»
-- Escrito (G08: borrador corregido 16/12/2026; pulido pendiente, vie 18): ver
+- Escrito (G08: borrador corregido 16/12/2026, pulido 18/12/2026; 2.001 palabras): ver
   03_cap2_beat_Ichika.rpy. Restaurante familiar de la estación, el sábado antes de la
   Golden Week; faltan 11 días. Las cinco y él; Ichika llega tarde del ensayo. Se llega
   desde la interc. 4 y se sale a la interc. 5.
@@ -181,24 +181,29 @@ Reglas comunes:
   de Nino el 4, una mañana de cocina sola para Miku, dos tardes de compras para Itsuki,
   una clase por tarde y nadie presente cuando compran su regalo. Él no lo cuadra en
   tres servilletas.
-- Marca al llegar (`ichika_marca_beat`, misma regla que Yotsuba): dónde se sienta.
+- Marca al llegar (`ichika_marca_beat = marca_beat("ichika")`, misma regla que Yotsuba):
+  dónde se sienta.
   Cálida, a su lado sin preguntar; tibia, enfrente, y le roba una papa frita
   («Impuesto de llegada»); fría, una silla en la punta, junto al pasillo, sin quitarse
   el bolso; sin visita, el sitio libre de la ventana.
-- Ichika lo resuelve de corrido en el reverso del mantel, sin mirar el papel, delante
-  de todas. Lo tapa con un chiste: «Me lo aprendí como un guion. Memoria de actriz.»
-  Yotsuba corrige una fecha (el torneo es el 2) y ella lo recalcula en dos segundos:
-  un guion no se recalcula.
-- Grieta: él revisa el mantel como un examen. En la fila de Ichika todas las tardes
-  están llenas, y el 3 (festivo) pone «Ensayo (sola)». Sin ese cuadro todo cuadra
-  igual: era su única tarde libre y la llenó a propósito. «Si estás ocupada todas las
-  tardes, nadie se fija en ti.» No confiesa nada del pasado: la pilla una cuenta.
+- Ichika lo resuelve de corrido en el reverso del mantel, con su propio bolígrafo y
+  mirando a sus hermanas, no al papel. Lo tapa con un chiste que lleva la cuenta dentro:
+  «Me lo aprendí como un guion», «Veinte minutos de tren: tres lecturas de cinco, y cinco
+  de siesta». Yotsuba corrige una fecha (el torneo es el 2, no el 1) y ella lo recalcula
+  en dos segundos: un guion no se recalcula.
+- Grieta: él revisa el mantel como un examen y recorre la fila de Ichika tarde por tarde.
+  Las seis están llenas, sin ninguna clase con él, y el 3 (festivo) pone «Ensayo (sola)».
+  Sin ese cuadro todo cuadra igual: era su única tarde libre y la llenó a propósito. «Si
+  estás ocupada todas las tardes, nadie se fija en ti.» Y al preguntarle si está cansada:
+  «Dormí siete. Siete y media», el único número que corrige. No confiesa nada del pasado:
+  la pilla una cuenta.
 - **Decisión** (`ichika_beat_cap2` = calida/tibia/fria, sin puntos; en pantalla: tibia,
   cálida, fría):
   - Cálida, tachar ese ensayo y dejarle la tarde libre: el hueco existe y se ve; si
     preguntan, contesta él. En el cierre Nino ve el tachón, empiezan las preguntas y
     él dice que esa tarde es de Ichika. Ella se ríe sin ensayarlo, se guarda el mantel
-    y le pide que no cuente que no fue memoria.
+    y, en la puerta, le pide que no cuente que no fue memoria («una tarde libre por
+    Golden Week. Me sale a una al año»).
   - Tibia, hacer él una de sus tareas (decorar el 4): «tutor decorador». No toca el 3;
     antes del postre ella ya escribió «Ensayo» en el hueco del 4 que él le dejó.
   - Fría, su horario funciona: lo pasa a limpio en cinco servilletas, con su «Ensayo
@@ -212,9 +217,12 @@ Reglas comunes:
   sobre el cuadro), individuales. Fondo nuevo `bg_restaurante_familiar`.
 - Ecos: siembra la decisión, que se cobra en el cumpleaños (§9).
 - **Celos (interc. 4, §7):** se activan si la cita del hub 2 (`hub_visitadas_cap2[1]`)
-  fue cálida con otra hermana y `ichika_marca_beat` no es la fría. En el beat se
-  cobran en la Grieta: Ichika no se dejó ninguna clase y le dio la suya a esa hermana
-  («A [hermana] le va a servir más que a mí»). G15 tiene que usar la misma condición.
+  fue cálida con otra hermana y `marca_beat("ichika")` no es `"fria"` (sin visita, `None`,
+  también se activan). En el beat se cobran en la Grieta: Ichika no se dejó ninguna clase y
+  le dio la suya a esa hermana. El nombre lo dice el narrador (`nombre_celos`), nunca ella,
+  por el doblaje: «A ella le va a servir más que a mí. Yo me lo sé todo, ¿no?». G15 tiene que
+  usar la misma condición llamando a `marca_beat("ichika")`: `ichika_marca_beat` todavía no
+  está puesta en la interc. 4.
 
 ### Beat 3 · Miku · «El pastel»
 - Miku hace a escondidas el pastel de cumpleaños de las cinco. Le sale mal, como en
@@ -790,13 +798,27 @@ Estimación (palabras de diálogo, todas las ramas):
 | Parte | Estimación |
 |---|---|
 | Apertura | 2.500 |
-| 5 citas | 13.000 |
+| 5 citas (3.000 cada una) | 15.000 |
 | 3 beats | 4.800 |
 | 6 interconexiones | 7.000 |
 | Víspera | 1.400 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
-| **Total** | **~37.500** |
+| **Total** | **~39.300** |
+
+- **Regla de las citas (Adrian, 19/12/2026): las cinco llegan a 3.000 palabras, sí o sí, con 10 de
+  menos como mucho (mínimo 2.990).** Ninguna hermana tiene una cita más corta que otra. Se cuentan
+  las palabras de diálogo sumando ramas, sin las opciones de menú. Hoy no llega ninguna:
+
+  | Cita | Palabras (19/12/2026) | Faltan | Se amplía en |
+  |---|---|---|---|
+  | Yotsuba | 2.546 | 454 | RV1 · 30 dic |
+  | Ichika | 2.648 | 352 | RV2 · 3 ene |
+  | Miku | 2.385 | 615 | RV3 · 9 ene |
+  | Nino | 2.446 | 554 | RV4 · 10 ene |
+  | Itsuki | 2.498 | 502 | RV5 · 12 ene |
+
+  Se amplía antes de traducir cada cita (CRONOGRAMA §3 bis). Son ~2.500 palabras más en total.
 
 - **Actualizado el 05/12/2026 (G03):** la cita de Ichika cerró en 2.642 palabras sumando ramas. Las citas suben de 9.500 a 13.000 por el menú de gesto, las seis líneas de la obra en tres versiones y las cinco Llegadas. Ichika es el techo: es la única con cinco Llegadas y con texto de una obra dentro.
 
@@ -884,7 +906,9 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 
 | Asset | Cantidad |
 |---|---|
-| Pistas nuevas: una por cita y otra para el cumpleaños | 6 |
+| Pistas nuevas: una por cita y otra para el cumpleaños (AU01: en el juego) | 6 |
+| La 7.ª pista: el acuario de la apertura (AU01: en el juego) | 1 |
+| Tema del menú principal del Cap. 2, aparte (AU01: falta el permiso) | 1 |
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
 | Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco», A13) | 1 |
@@ -923,6 +947,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | `yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2` | Decisión de cada beat (`calida` / `tibia` / `fria`, como `nino_rama_beat`). Las dos primeras tienen `default None` en `00_definiciones.rpy` |
 | `yotsuba_marca_beat`, `ichika_marca_beat` | Rama que marca la llegada del beat: la de la cita del Cap. 2 si ya pasó, si no la del Cap. 1; `None` sin visita. `default` en el archivo de cada beat |
 | `ichika_celos_beat` | Hermana de la cita cálida del hub 2 si saltan los celos de la interc. 4; `None` si no. `default` en `03_cap2_beat_Ichika.rpy` |
+| `nombre_celos` | Nombre de esa hermana para la línea del narrador. `default ""` en `03_cap2_beat_Ichika.rpy` |
 | `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días» y el de Ichika en «11 días» |
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
@@ -982,6 +1007,9 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   planes viven en `CORCHO_PLANES` (§5). Faltan «Cita completada» (U04b), las fotos de PixAI (A21)
   y los fondos de las otras cuatro citas (A07–A10; el del parque ya está, A06), que también
   son el fondo de cada polaroid.
+- **G08 (18/12/2026):** `marca_beat(hermana)` devuelve la rama que marca la llegada de un beat
+  (la del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; `None` sin visita). Vive en
+  `03_cap2_beat_Ichika.rpy`; C05 la mueve a `17_continuidad.rpy`, junto a `rama_cap()`.
 
 ---
 
@@ -1008,6 +1036,11 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
     - el retrato, con la ropa de cada capítulo;
     - en el Cap. 2, en una polaroid con washi, no con el triángulo negro del Cap. 1;
     - desde A06, ningún CG nuevo le enseña el pelo.
+- **DECISIÓN PENDIENTE para RV2 (3 ene): ampliar la cita de Ichika (G03).** El pulido de G08 señaló
+  que puede recuperar ~350 palabras: es justo lo que le falta para las 3.000 de la regla de §10
+  (hoy 2.648). Falta decidir con qué se llenan. En git no hay un texto recortado que recuperar: el
+  borrador tenía 2.639. El Cap. 2 no tiene aún nada traducido: se pueden cambiar líneas hasta que
+  empiece el inglés de Ichika (TA-2, 10 ene). Solo es intocable el texto publicado del Cap. 1.
 - **`cg_foto_acuario`:** decidir la ropa del protagonista ese domingo antes de generarlo.
 - **Transform de atardecer del parque:** el cielo se vuelve verde azulado grisáceo. Revisarlo en el
   juego.

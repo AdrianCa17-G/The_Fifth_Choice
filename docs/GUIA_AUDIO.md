@@ -167,7 +167,7 @@ Content ID. Términos: licencia, artículo de juegos y artículo de uso de
   (la entrada suena una vez) y al llegar al final del ogg vuelve a X segundos. Con
   `play music cita_yotsuba fadein 2.0` basta.
 - **Pendiente:** `cita_miku` es la pista 2 de Noru, la pensada para bucle, bajada del vídeo del canal oficial de OpenTracks en YouTube (mp3 de ~99 kbps, más pobre que los demás): se recortaron el silencio del principio y del final y vuelve al principio entero. Si la web deja bajar la pista 2 en mp3 de calidad, conviene cambiarla.
-  El tema del menú del Cap. 2 sigue sin pista (ver el seguimiento de AU01).
+  El tema del menú del Cap. 2 va aparte: elegido el cover de «Day 1», sin permiso todavía (§9 y seguimiento de AU01).
 - **Antes de publicar:** la licencia pide cifrar o convertir los audios para que no se
   puedan copiar con facilidad; si no, los términos del juego deben prohibir extraerlos.
   Convertimos a OGG y los empaqueta el `.rpa`, pero los términos del juego no lo dicen.
@@ -544,6 +544,6 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Cualquier cita | `descubrimiento` no suena |
 | Apertura en el acuario | `acuario` (hoy suenan `main_theme` y los temas de hermana, provisionales) |
 | Cumpleaños | `cumpleanos` |
-| Menú principal del Cap. 2 | Sin elegir: el cover de «Day 1» (Red Velvet) está en estudio y falta el permiso de su autor |
+| Menú principal del Cap. 2 | Elegido el cover de piano de «Day 1» (Red Velvet, canal Marco D. Piano Tutorial). No está en el juego: falta el permiso de su autor |
 
 Falta medir cuántas líneas cubre cada pista en su cita (§8), con el guion ya integrado.
