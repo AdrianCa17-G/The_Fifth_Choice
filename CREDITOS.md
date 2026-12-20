@@ -47,6 +47,10 @@ Guion, dirección, arte y montaje: **Adrian (AdrianKiller17)**.
 interpretada por Nakano-ke no Itsutsugo. Cover de piano: **TheChiporpoise**
 (YouTube), usado con permiso del autor.
 
+**Tema del menú del Capítulo 2:** «Day 1»: canción original de Red Velvet. Cover de
+piano: **Marco D. Piano Tutorial** (YouTube), usado con permiso del autor:
+[vídeo original](https://www.youtube.com/watch?v=I501fqie8DM).
+
 **音楽：魔王魂**: pistas de [魔王魂](https://maou.audio/) bajo licencia Creative
 Commons Attribution 4.0 International (CC BY 4.0):
 
@@ -173,6 +177,10 @@ Writing, direction, art and editing: **Adrian (AdrianKiller17)**.
 **Main Theme:** "Gotoubun no Kimochi": original song from the anime, performed
 by Nakano-ke no Itsutsugo. Piano cover: **TheChiporpoise** (YouTube), used with
 the author's permission.
+
+**Chapter 2 menu theme:** "Day 1": original song by Red Velvet. Piano cover:
+**Marco D. Piano Tutorial** (YouTube), used with the author's permission:
+[original video](https://www.youtube.com/watch?v=I501fqie8DM).
 
 **音楽：魔王魂**: tracks from [魔王魂](https://maou.audio/) under the Creative
 Commons Attribution 4.0 International license (CC BY 4.0):

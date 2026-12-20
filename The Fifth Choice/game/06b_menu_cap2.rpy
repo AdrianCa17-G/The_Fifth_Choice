@@ -21,6 +21,8 @@
 ##  [NUEVO] Fondo con cerezos: ruta en MENU2_FONDO.
 ################################################################################
 
+define audio.menu_cap2 = "<loop 71.54>audio/bgm/cap2/menu.ogg"
+
 define MENU2_FILA_Y = 476                # = generar_ui.py
 define MENU2_FILA_H = 86                 # = generar_ui.py
 define MENU2_TINTA = "#3E2E24"
@@ -64,6 +66,22 @@ init python:
 
     def menu2_revelada():
         _menu2_estado["revelada"] = True
+
+    ## La música del menú se elige ANTES de que el motor la ponga (_start toca
+    ## config.main_menu_music y luego llama a before_main_menu, que llegaría tarde).
+    ## start_callbacks corre al abrir el juego y en cada vuelta al menú, así que
+    ## también vale para quien termina el Cap. 1 en la misma sesión. Los submenús no
+    ## pasan por aquí: no la reinician.
+    def menu_elegir_musica():
+        if menu_es_cap2():
+            config.main_menu_music = audio.menu_cap2
+        else:
+            config.main_menu_music = _menu_musica_cap1
+
+    config.start_callbacks.append(menu_elegir_musica)
+
+init 999 python:
+    _menu_musica_cap1 = config.main_menu_music      # la de options.rpy
 
 
 screen menu_cap2():
