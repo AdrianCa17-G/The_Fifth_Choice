@@ -229,6 +229,101 @@ label calendario_hoja_prueba:
 
 
 ################################################################################
+##  TARJETA DEL CAPÍTULO 2 (U05) — «La lista de invitados»
+##
+##  La página gira y deja una del álbum vacía; las cinco fotos del mapa (A21) caen
+##  una por nota, y entran el capítulo, el título y la washi «Primavera».
+##  Los tiempos son los de CORT_RITMOS["largo"] (13_transiciones.rpy): el jingle
+##  cort_capitulo.ogg está escrito sobre ellos.
+##  Un clic la corta; saltando o con «Transiciones» apagado no sale (citac_animar).
+##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_prueba
+################################################################################
+
+define CORT2_TOTAL = 5.4
+
+screen cortinilla_cap2():
+    zorder 95
+
+    default fotos = corcho_fotos()
+    $ r = CORT_RITMOS["largo"]
+
+    add Tile("ui/album/papel.png", size=(1920, 1080))
+
+    for i, h in enumerate(PETALO_ORDEN):
+        $ p = corcho_plan(h)
+        fixed:
+            xysize (1920, 1080)
+            at citac_cae(r["hermanas"] + i * r["paso"])
+            fixed:
+                xysize CORCHO_POL
+                at corcho_colocar((320 + 320 * i, 300), p["giro"] * 2, 0.72, 1.0)
+                add "ui/album/mapa_sombra.png" pos (-34, -28)
+                add fotos[h][0] pos (CORCHO_BORDE, CORCHO_BORDE)
+                add "ui/album/mapa_polaroid.png"
+                add corcho_pop(p) pos (CORCHO_BORDE, CORCHO_BORDE)
+                add ("ui/album/washi_" + h + ".png") at corcho_colocar((180, 590), -3, 1.0, 1.0)
+
+    text _("CAPÍTULO 02"):
+        xalign 0.5 ypos 590
+        font HUD_FUENTE size 40 kerning 10 color "#3E2E24"
+        at cort_aparece(r["rotulo"], 0.5)
+
+    text _("La lista de invitados"):
+        xalign 0.5 ypos 660
+        font gui.libreta_font size 120 color "#3E2E24"
+        at cort_aparece(r["titulo"], 0.5)
+
+    fixed:
+        xysize (460, 72)
+        xalign 0.5 ypos 860
+        at cort_aparece(r["cinta"], 0.4)
+        add Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix("#D9D2E6"))
+        text _("Primavera"):
+            align (0.5, 0.5)
+            font gui.libreta_font size 40 color "#3E2E24"
+
+
+label cortinilla_cap2_inicio:
+
+    if ui_estilo != "album" or not citac_animar():
+        scene bg_negro
+        return
+
+    $ cort_qm_previo = quick_menu
+    $ quick_menu = False
+    window hide
+    stop music fadeout 0.6
+
+    ## Blindada mientras gira la página, como «Cita completada».
+    show screen cortinilla_cap2
+    $ cort_sonar("capitulo")
+    $ citac_dismiss_previo = _dismiss_pause
+    $ _dismiss_pause = False
+    with pagina
+    $ _dismiss_pause = citac_dismiss_previo
+    $ renpy.pause(CORT2_TOTAL - PAGINA_TOTAL)
+
+    stop cortinilla fadeout 0.6
+    scene bg_negro
+    hide screen cortinilla_cap2
+    with Dissolve(0.8)
+
+    $ quick_menu = cort_qm_previo
+    window auto
+
+    return
+
+
+label cortinilla_cap2_prueba:
+    $ ui_estilo = "album"
+    scene bg_cuarto_mc
+    with dissolve
+    call cortinilla_cap2_inicio from _call_cortinilla_cap2_prueba
+    $ renpy.say(narrador, "Fin de la tarjeta.")
+    return
+
+
+################################################################################
 ##  PRUEBA
 ################################################################################
 

@@ -156,9 +156,8 @@ label cap2_apertura:
 
     $ ui_escena("normal")
 
-    ## [NUEVO] Tarjeta del Capítulo 2 (U02, estilo «Álbum de primavera»).
-    ## Título y cinta por definir. Cuando exista:
-    ## call cortinilla_cap2_inicio from _call_cortinilla_cap2_inicio
+    ## Tarjeta del capítulo: «La lista de invitados» (U05, 13b_cortinillas_album.rpy).
+    call cortinilla_cap2_inicio from _call_cortinilla_cap2_inicio
 
     ## A1 · El domingo. Cualquier valor raro de e6_domingo cae en «dormir».
     if e6_domingo == "raiha":

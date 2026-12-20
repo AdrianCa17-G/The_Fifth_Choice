@@ -1528,6 +1528,82 @@ def album_cal_tapa():
     return img
 
 
+# Menú principal del Cap. 2 (U05, 06b_menu_cap2.rpy): el álbum abierto. Es UN solo PNG
+# de pantalla completa que va DELANTE de las cinco: la ventana de la foto es
+# transparente y su marco tapa el corte de los sprites. MENU2_* están copiados en el
+# .rpy (MENU2_VENTANA, MENU2_FILA_Y, MENU2_FILA_H): cambia los dos sitios.
+MENU2_LOMO = 740                         # x del pliegue entre las dos páginas
+MENU2_FOTO = (1335, 500, 1090, 890)      # centro x, centro y, ancho y alto de la polaroid
+MENU2_MARCO = (32, 124)                  # borde y pie
+MENU2_GIRO = 1.2                         # grados (antihorario)
+MENU2_FILA_Y, MENU2_FILA_H, MENU2_FILAS = 476, 86, 6
+
+
+def album_menu2():
+    """Las dos páginas, el pliegue, los renglones de la lista y la polaroid grande
+    pegada con una washi de cada hermana."""
+    img = papel_liso(1920, 1080)
+
+    # pliegue: la página se hunde hacia el lomo
+    sombra = Image.new("L", (1920, 1), 0)
+    for x in range(1920):
+        lejos = abs(x - MENU2_LOMO)
+        sombra.putpixel((x, 0), int(95 * math.exp(-lejos / 38.0)))
+    oscuro = Image.new("RGBA", (1920, 1080), (70, 48, 34, 255))
+    oscuro.putalpha(sombra.resize((1920, 1080)))
+    img = Image.alpha_composite(img, oscuro)
+
+    # renglones a lápiz, uno por opción
+    azar = random.Random(77)
+    d = ImageDraw.Draw(img)
+    for k in range(MENU2_FILAS):
+        y = MENU2_FILA_Y + MENU2_FILA_H * (k + 1) - 10
+        pts = []
+        for x in range(92, 662, 10):
+            pts.append((x, y + azar.uniform(-0.8, 0.8)))
+        d.line(pts, fill=mezclar(PAPEL_COLOR, (96, 74, 58), 0.38) + (255,), width=2)
+
+    # polaroid girada: sombra, marco y hueco
+    cx, cy, ancho, alto = MENU2_FOTO
+    borde, pie = MENU2_MARCO
+    marco = Image.new("L", (ancho * 2, alto * 2), 255)
+    hueco = Image.new("L", (ancho * 2, alto * 2), 0)
+    ImageDraw.Draw(hueco).rectangle((borde * 2, borde * 2, (ancho - borde) * 2, (alto - pie) * 2), fill=255)
+
+    def girada(mascara):
+        g = mascara.rotate(MENU2_GIRO, resample=Image.BICUBIC, expand=True)
+        g = g.resize((g.width // 2, g.height // 2), Image.LANCZOS)
+        capa = Image.new("L", (1920, 1080), 0)
+        capa.paste(g, (cx - g.width // 2, cy - g.height // 2))
+        return capa
+
+    marco = girada(marco)
+    hueco = girada(hueco)
+    negro = Image.new("RGBA", (1920, 1080), (40, 24, 14, 255))
+    negro.putalpha(ImageChops.offset(marco, 4, 10).filter(ImageFilter.GaussianBlur(14)).point(lambda v: v * 130 // 255))
+    img = Image.alpha_composite(img, negro)
+    blanco = Image.new("RGBA", (1920, 1080), POLAROID_BLANCO + (255,))
+    blanco.putalpha(marco)
+    img = Image.alpha_composite(img, blanco)
+    canto = ImageChops.subtract(hueco.filter(ImageFilter.MaxFilter(5)), hueco)
+    linea = Image.new("RGBA", (1920, 1080), (120, 104, 90, 255))
+    linea.putalpha(canto.point(lambda v: v * 90 // 255))
+    img = Image.alpha_composite(img, linea)
+    img.putalpha(ImageChops.invert(hueco))
+
+    # una washi de cada hermana sujeta el borde de arriba
+    for k in range(5):
+        nombre, motivo, semilla = HERMANAS[k]
+        tira = album_washi(motivo, COLORES_HERMANAS[k], semilla).resize((150, 40), Image.LANCZOS)
+        tira = tira.rotate([38, -5, 3, -4, -36][k], resample=Image.BICUBIC, expand=True)
+        x = cx + [-520, -262, 0, 262, 522][k]
+        y = cy - alto // 2 + [14, 6, 0, -6, 2][k]
+        capa = Image.new("RGBA", (1920, 1080), (0, 0, 0, 0))
+        capa.paste(tira, (x - tira.width // 2, max(0, y - tira.height // 2)))
+        img = Image.alpha_composite(img, capa)
+    return img
+
+
 def estilo_album():
     """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
     (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
@@ -1544,6 +1620,7 @@ def estilo_album():
     guardar(album_cal_hoja(), "album/cal_hoja.png")
     guardar(album_cal_base(), "album/cal_base.png")
     guardar(album_cal_tapa(), "album/cal_tapa.png")
+    guardar(album_menu2(), "album/menu2_pagina.png")
     guardar(album_mj_columna(), "album/mj_columna.png")
     guardar(album_mj_destello(), "album/mj_destello.png")
     guardar(album_mj_cinta(), "album/mj_cinta.png")

@@ -1,0 +1,191 @@
+################################################################################
+##  06b_menu_cap2.rpy — Menú principal del Capítulo 2 (U05)
+##
+##  EL ÁLBUM ABIERTO. A la izquierda, «la lista de invitados»: cada opción es un
+##  renglón escrito a mano, con el motivo de su hermana de viñeta; al señalarlo se le
+##  pega una washi de su color. A la derecha, la foto de las cinco, que se revela al
+##  abrir el juego; la hermana del renglón señalado conserva el color y las otras se
+##  apagan. No comparte nada con el menú del Cap. 1 (06_main_menu.rpy).
+##
+##  CUÁNDO SALE: menu_es_cap2(), es decir, con el Cap. 1 terminado
+##  (persistent.cap1_estado) y CAP2_DISPONIBLE (17_continuidad.rpy).
+##
+##  CAPAS, de atrás a delante: fondo de la foto → las cinco → menu2_pagina.png, un
+##  solo PNG de pantalla completa con la ventana transparente. El marco tapa el corte
+##  de los sprites c2_ (PROVISIONALES). Sin partículas.
+##  PNG: `python generar_ui.py album` (MENU2_* copiados allí) y
+##       `python generar_logo.py cap2`.
+##
+##  [NUEVO] A23: cinco sprites de cuerpo entero con la ropa de calle. Al llegar:
+##  rutas en MENU2_SPR, MENU2_CORONILLA y MENU2_PIES = 815 (los pies, dentro de la foto).
+##  [NUEVO] Fondo con cerezos: ruta en MENU2_FONDO.
+################################################################################
+
+define MENU2_FILA_Y = 476                # = generar_ui.py
+define MENU2_FILA_H = 86                 # = generar_ui.py
+define MENU2_TINTA = "#3E2E24"
+define MENU2_FONDO = "images/bg/cap2_citas/parque_diversiones.webp"
+
+image menu2_fondo = Transform(MENU2_FONDO, zoom=0.75)
+image menu2_logo = Transform("images/Logo_Menu_cap2.png", zoom=0.42)
+
+init python:
+
+    def menu_es_cap2():
+        return CAP2_DISPONIBLE and bool(persistent.cap1_estado)
+
+    MENU2_SPR = {
+        "ichika":  "images/sprites/ichika_sprites/cap2/ichika_c2_neutral.png",
+        "nino":    "images/sprites/nino_sprites/cap2/nino_c2_neutral.png",
+        "miku":    "images/sprites/miku_sprites/cap2/miku_c2_neutral.png",
+        "yotsuba": "images/sprites/yotsuba_sprites/cap2/yotsuba_c2_neutral.png",
+        "itsuki":  "images/sprites/itsuki_sprites/cap2/itsuki_c2_neutral.png",
+    }
+    ## Fila del PNG donde empieza el pelo, sin el lazo, las antenas ni el ahoge.
+    MENU2_CORONILLA = {"ichika": 56, "nino": 46, "miku": 47, "yotsuba": 112, "itsuki": 88}
+    MENU2_X = {"ichika": 935, "nino": 1133, "miku": 1340, "yotsuba": 1520, "itsuki": 1722}
+    MENU2_ALTO = 640                     # de la coronilla al borde de abajo del PNG
+    MENU2_PIES = 862                     # y de ese borde: detrás del marco de la foto
+
+    _menu2_spr = {}
+
+    def menu2_sprite(hermana):
+        """Sprite escalado; se crea una vez (como menu_sprite)."""
+        if hermana not in _menu2_spr:
+            ruta = MENU2_SPR[hermana]
+            alto = renpy.image_size(ruta)[1] - MENU2_CORONILLA[hermana]
+            _menu2_spr[hermana] = Transform(ruta, zoom=MENU2_ALTO / float(alto))
+        return _menu2_spr[hermana]
+
+    _menu2_estado = {"revelada": False}
+
+    def menu2_por_revelar():
+        return not _menu2_estado["revelada"] and preferences.transitions != 0
+
+    def menu2_revelada():
+        _menu2_estado["revelada"] = True
+
+
+screen menu_cap2():
+
+    default revelar = menu2_por_revelar()
+    on "show" action Function(menu2_revelada)
+
+    $ quien = GetTooltip()
+
+    ## --- LA FOTO ---
+    add "menu2_fondo" pos (700, 60)
+    for h in ["ichika", "itsuki", "nino", "yotsuba", "miku"]:
+        $ color = 1.0
+        $ subida = 0
+        if quien == h:
+            $ subida = -12
+        elif quien in MENU2_SPR:
+            $ color = 0.25
+        add menu2_sprite(h) at menu2_luz(color, subida) xpos MENU2_X[h] xanchor 0.5 ypos MENU2_PIES yanchor 1.0
+    if revelar:
+        add Solid("#EDE4D3") pos (780, 60) xysize (1110, 800) at menu2_revela
+
+    ## --- EL ÁLBUM, con la ventana de la foto transparente ---
+    add "ui/album/menu2_pagina.png"
+
+    text _("¿Qué eres tú para ellas?"):
+        pos (1345, 886) anchor (0.5, 0.5)
+        font gui.libreta_font
+        size 50
+        color MENU2_TINTA
+        at menu2_torcido
+
+    add "menu2_logo" xpos 380 xanchor 0.5 ypos 34
+
+    ## --- LA LISTA ---
+    use menu2_renglon(0, _("Empezar el Capítulo 2"), Start("cap2_desde_menu"), "")
+    use menu2_renglon(1, _("Capítulo 1"), Start(), "ichika")
+    use menu2_renglon(2, _("Cargar"), ShowMenu("load"), "nino")
+    use menu2_renglon(3, _("Galería"), ShowMenu("galeria"), "miku")
+    use menu2_renglon(4, _("Finales"), ShowMenu("finales"), "yotsuba")
+    use menu2_renglon(5, _("Opciones"), ShowMenu("preferences"), "itsuki")
+
+    ## --- UTILIDADES, al pie de la página ---
+    hbox:
+        pos (92, 1000)
+        spacing 14
+        use menu2_pegatina("info", ShowMenu("about"), _("Acerca de"))
+        if renpy.variant("pc"):
+            use menu2_pegatina("ayuda", ShowMenu("help"), _("Ayuda"))
+        ## iOS no permite botón de salir (norma de Apple).
+        if not renpy.variant("ios"):
+            use menu2_pegatina("salir", Quit(confirm=True), _("Salir"))
+
+        if quien and quien not in MENU2_SPR:
+            text quien font gui.libreta_font size 28 color MENU2_TINTA yalign 0.5
+
+    text "v[config.version]" xalign 0.985 yalign 0.985 size 18 color "#3E2E2488"
+
+
+## Un renglón. Sin hermana ("") es neutro y lleva la washi siempre puesta: es la
+## opción principal.
+screen menu2_renglon(n, texto, accion, hermana):
+
+    $ color = "#D9D2E6"
+    $ clave = "flor"
+    if hermana in PETALO_COLOR:
+        $ color = PETALO_COLOR[hermana]
+        $ clave = hermana
+    $ cinta = Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix(color))
+    $ fondo = Null()
+    if hermana == "":
+        $ fondo = cinta
+
+    button:
+        pos (92, MENU2_FILA_Y + n * MENU2_FILA_H + 4)
+        xysize (566, 70)
+        padding (0, 0)
+        background fondo
+        hover_background cinta
+        hover_sound audio.sfx_hover
+        activate_sound audio.sfx_click
+        action accion
+        tooltip hermana
+        at menu2_escribe
+
+        add ("ui/hud_icono_" + clave + ".png") matrixcolor TintMatrix(ui_mezclar(color, "#000000", 0.35)) xpos 24 yalign 0.5
+        text texto:
+            xpos 86 yalign 0.5
+            font gui.libreta_font
+            size 40
+            color MENU2_TINTA
+            layout "nobreak"
+
+
+screen menu2_pegatina(nombre, accion, rotulo):
+    button:
+        xysize (68, 68)
+        padding (0, 0)
+        background ui_icono(nombre, True)
+        hover_background ui_icono(nombre, False)
+        hover_sound audio.sfx_hover
+        activate_sound audio.sfx_click
+        action accion
+        tooltip rotulo
+
+
+## El renglón señalado se adelanta un poco, como si el dedo lo empujara.
+transform menu2_escribe:
+    on idle:
+        ease 0.15 xoffset 0
+    on hover:
+        ease 0.15 xoffset 10
+
+transform menu2_luz(color, subida):
+    matrixcolor SaturationMatrix(1.0)
+    ease 0.18 matrixcolor SaturationMatrix(color) yoffset subida
+
+## La foto sale del blanco, como una polaroid.
+transform menu2_revela:
+    alpha 1.0
+    pause 0.4
+    ease 2.0 alpha 0.0
+
+transform menu2_torcido:
+    rotate -1.2

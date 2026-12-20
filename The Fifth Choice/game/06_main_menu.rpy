@@ -1,6 +1,8 @@
 ################################################################################
 ## 06_main_menu.rpy (v5)
 ## Menú principal - The Fifth Choice
+## main_menu elige: el del Cap. 1 (menu_cap1, aquí) o, con el Cap. 1 terminado, el
+## del Cap. 2 (menu_cap2, 06b_menu_cap2.rpy).
 ## v5: cinco cintas (una por hermana, con su motivo). Al pasar el ratón por una
 ##     se enciende su sprite. Galería y Finales como opciones nuevas. Iconos de
 ##     utilidad (Acerca de, Ayuda, Salir) arriba a la derecha.
@@ -166,6 +168,14 @@ screen boton_menu(texto, accion, hermana):
 screen main_menu():
     tag menu
 
+    if menu_es_cap2():
+        use menu_cap2
+    else:
+        use menu_cap1
+
+
+screen menu_cap1():
+
     ## `default` se evalúa una vez por pantalla: decide si esta apertura lleva entrada animada.
     default entrada = menu_entrada_pendiente()
     on "show" action Function(menu_marcar_entrada)
@@ -230,21 +240,11 @@ screen main_menu():
         at t_tag
 
     ## --- LAS CINCO CINTAS ---
-    ## «Empezar el Capítulo 2» (neutra: no es de ninguna hermana) solo con el Cap. 2
-    ## disponible y la copia del Cap. 1 guardada (17_continuidad.rpy). Con ella las
-    ## cintas se juntan un poco para no pisar el logo.
-    $ menu_cap2 = CAP2_DISPONIBLE and persistent.cap1_estado
-    $ menu_espacio = 25
-    if menu_cap2:
-        $ menu_espacio = 14
-
     vbox:
         xpos 0.06
         yalign 0.88
-        spacing menu_espacio
+        spacing 25
 
-        if menu_cap2:
-            use cinta_boton(_("Empezar el Capítulo 2"), Start("cap2_desde_menu"), "", 440, 68, 30)
         use boton_menu(_("Comenzar"), Start(), "ichika")
         use boton_menu(_("Cargar"), ShowMenu("load"), "nino")
         use boton_menu(_("Galería"), ShowMenu("galeria"), "miku")
