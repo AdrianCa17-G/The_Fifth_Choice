@@ -244,7 +244,19 @@ repetir el Cap. 1 nunca pisa la copia.
 **Menú principal.** Con `CAP2_DISPONIBLE` y `persistent.cap1_estado` sale el menú del Cap. 2
 (`06b_menu_cap2.rpy`), que trae «Empezar el Capítulo 2»; si no, el del Cap. 1 de siempre. Entra por `cap2_desde_menu`, que devuelve la copia al
 store (`cargar_estado_cap1()`) y salta a `cap2_inicio`. Quien no tenga copia
-rejuega el Cap. 1 (el texto leído se salta).
+ve la tarjeta siguiente.
+
+**Quien terminó el Cap. 1 en la v1.1** no tiene `cap1_estado`, pero la v1.1 sí guardaba
+`persistent.foto_hub3` (Extras → Repetir → Semana de exámenes). Con `CAP2_DISPONIBLE` y
+`persistent.cap1_completado`, sobre el menú del Cap. 1 sale la tarjeta `cap2_aviso`
+(`06b_menu_cap2.rpy`): «Seguir al Capítulo 2» o «Ahora no» (vuelve al abrir el juego otra vez).
+- `cap1_desde_v11()` (`17_continuidad.rpy`) reconstruye el estado: puntos y ramas salen de la foto
+  (no cambian después del hub 3) y clima, entrada a los exámenes y promesas, de las reglas del
+  Cap. 1. **Si cambian `cap1_interconexion_6`, `e6_iniciar` o `e6_marcar_ganchos`, cambiar también esta.**
+- `cap2_desde_v11` (`03_cap2_inicio.rpy`) pregunta el domingo, lo único que falta, con las opciones del
+  Evento 6, y guarda `cap1_estado`: desde ahí sale siempre el menú del Cap. 2. Los `eco_*` quedan en `None`.
+- La foto es de la última partida que cerró el hub 3 (también desde Repetir → Días de tutoría), no
+  siempre la que se terminó. Si falta o acabó en despido, la tarjeta ofrece rejugar el Cap. 1.
 
 **Ramas por capítulo.** `rama_cap(h, cap)` lee `<h>_rama_cap1` o `<h>_rama_cap2`.
 `rama_de(h)` y `contar_ramas()` siguen leyendo solo el Cap. 1.

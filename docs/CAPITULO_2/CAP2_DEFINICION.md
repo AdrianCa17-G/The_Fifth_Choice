@@ -462,6 +462,8 @@ Hoy `cap1_continuara` termina con `renpy.full_restart()` (`16_creditos.rpy`,
 - **`cap1_continuara` salta a `cap2_inicio`** en lugar de reiniciar. Así, quien tenga
   una partida guardada antes del final la carga, termina el Cap. 1 y entra al Cap. 2
   con su estado real.
+- Quien lo terminó en la v1.1 sigue desde la tarjeta «Seguir al Capítulo 2» del menú: el estado se
+  saca de `persistent.foto_hub3` y solo se le pregunta el domingo (CAP1 §9). **Hecho (19/12).**
 - Quien no tenga nada rejuega el Cap. 1. El texto ya leído se puede saltar.
 - No hay pantalla para elegir el resultado del Cap. 1.
 - **Hay que probar** que las partidas de la v1.1 cargan bien con el código nuevo.

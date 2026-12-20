@@ -5,6 +5,7 @@
 ### Nuevo
 - Al terminar el Capítulo 1, antes del rol de créditos, la partida guarda una copia de las decisiones que leerá el Capítulo 2 (puntos, ramas, promesas, domingo, chat, motivo y ecos). Repetir el Capítulo 1 desde Extras no la toca.
 - Cinco menús del prólogo y del Capítulo 1 recuerdan qué se eligió (la azotea, «¿Por qué no me rindo?», la cena, el almuerzo de Raiha y las cinco fechas). No cambia ningún texto.
+- Quien terminó el Capítulo 1 en la v1.1 sigue al Capítulo 2 desde una tarjeta del menú, sin cargar ni rejugar nada; solo se le pregunta qué hizo el domingo.
 - Menú principal propio del Capítulo 2 (un álbum abierto), con su logo, su tema y «Empezar el Capítulo 2». Aparece al terminar el Capítulo 1; oculto hasta que el Capítulo 2 exista.
 - Botón «Atrás» en el menú rápido (también el botón atrás de Android, la rueda y Re Pág): se puede volver a leer, pero las decisiones ya tomadas no se pueden cambiar.
 - Al volver atrás a una decisión con tarjetas, las que no se eligieron salen apagadas.
