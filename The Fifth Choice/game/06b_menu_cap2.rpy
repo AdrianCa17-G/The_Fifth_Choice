@@ -207,3 +207,78 @@ transform menu2_revela:
 
 transform menu2_torcido:
     rotate -1.2
+
+
+################################################################################
+##  «CONTINÚA AL CAPÍTULO 2» — sobre el menú del Cap. 1
+##
+##  Para quien terminó el Cap. 1 en la v1.1, que no guardaba persistent.cap1_estado:
+##  con la foto de aquella versión (cap1_desde_v11, 17_continuidad.rpy) sigue sin
+##  cargar ni rejugar nada. Si la foto falta o no sirve, le ofrece rejugar.
+##  PRUEBA: CAP2_DISPONIBLE = True; consola: persistent.cap1_estado = None; volver al
+##  menú (hace falta haber terminado el Cap. 1).
+################################################################################
+
+screen cap2_aviso():
+
+    modal True
+    zorder 150
+
+    default sirve = cap1_desde_v11() is not None
+    $ cerrar = [Function(cap2_aviso_cerrar), Hide("cap2_aviso", dissolve)]
+
+    $ cuerpo = _("Para que el Capítulo 2 recuerde tus decisiones, termina el Capítulo 1 una vez más. Lo que ya leíste se puede saltar.")
+    $ rotulo = _("Jugar el Capítulo 1")
+    $ seguir = [Function(cap2_aviso_cerrar), Start()]
+    if sirve:
+        $ cuerpo = _("Tus decisiones siguen aquí. ¿Continuamos?")
+        $ rotulo = _("Seguir al Capítulo 2")
+        $ seguir = Start("cap2_desde_v11")
+
+    add Solid("#1B1026B0") at cort_aparece(0.0, 0.3)
+
+    fixed:
+        xysize (1000, 860)
+        align (0.5, 0.5)
+        at cort_aparece(0.0, 0.3)
+
+        add Frame("ui/album/polaroid.png", POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE + POLAROID_PIE)
+        add Tile("ui/album/papel.png") pos (20, 20) xysize (960, 820)
+        for i, h in enumerate(PETALO_ORDEN):
+            add ("ui/album/washi_" + h + ".png") zoom 0.7 anchor (0.5, 0.5) pos (140 + 180 * i, 10)
+
+        add "menu2_logo" xalign 0.5 ypos 40
+
+        text _("¡Ya completaste el Capítulo 1!"):
+            xalign 0.5 ypos 446
+            font gui.libreta_font size 56 color MENU2_TINTA
+
+        text __(cuerpo):
+            xalign 0.5 ypos 526 xsize 860
+            text_align 0.5
+            font gui.libreta_font size 34 color MENU2_TINTA
+
+        button:
+            xalign 0.5 ypos 680
+            xysize (560, 90)
+            background Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix("#FFB7C5"))
+            hover_background Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix("#FF9FBE"))
+            hover_sound audio.sfx_hover
+            activate_sound audio.sfx_click
+            action seguir
+            text __(rotulo) align (0.5, 0.5) font gui.libreta_font size 44 color MENU2_TINTA
+
+        button:
+            xalign 0.5 ypos 776
+            xysize (300, 64)
+            background None
+            hover_sound audio.sfx_hover
+            activate_sound audio.sfx_click
+            action cerrar
+            text _("Ahora no"):
+                align (0.5, 0.5)
+                font gui.libreta_font size 32
+                color "#3E2E24AA"
+                hover_color MENU2_TINTA
+
+    key "game_menu" action cerrar

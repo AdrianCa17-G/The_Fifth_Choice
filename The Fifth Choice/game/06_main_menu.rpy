@@ -180,6 +180,10 @@ screen menu_cap1():
     default entrada = menu_entrada_pendiente()
     on "show" action Function(menu_marcar_entrada)
 
+    ## Quien terminó el Cap. 1 en la v1.1: la tarjeta para seguir (06b_menu_cap2.rpy).
+    if cap2_aviso_pendiente():
+        on "show" action Show("cap2_aviso")
+
     $ t_panel = estatico
     $ t_logo = estatico
     $ t_tag = estatico

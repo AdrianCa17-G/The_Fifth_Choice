@@ -51,14 +51,66 @@ init python:
         persistent.cap1_estado = estado
         renpy.save_persistent()
 
-    def cargar_estado_cap1():
-        """Devuelve al store la copia guardada al final del Cap. 1."""
-        estado = persistent.cap1_estado
+    def cargar_estado_cap1(estado=None):
+        """Devuelve al store la copia guardada al final del Cap. 1 (o la que se pase)."""
+        if estado is None:
+            estado = persistent.cap1_estado
         if not estado:
             return
         for nombre in CAP1_ESTADO_VARS:
             if nombre in estado:
                 setattr(store, nombre, cap1_copiar(estado[nombre]))
+
+    ## --- Quien terminó el Cap. 1 antes de que existiera cap1_estado (v1.1) ------
+    ## La v1.1 ya guardaba persistent.foto_hub3 (Extras → Repetir → Semana de
+    ## exámenes). Desde ahí hasta el final no cambian ni los puntos ni las ramas: lo
+    ## demás sale con las mismas reglas del Cap. 1. Solo falta el domingo, que se
+    ## pregunta en cap2_desde_v11 (03_cap2_inicio.rpy).
+
+    def cap1_desde_v11():
+        """Estado del Cap. 1 sacado de la foto de la v1.1, o None si no sirve."""
+        foto = persistent.foto_hub3
+        ramas = ("calida", "tibia", "fria")
+        if not foto or foto.get("despido_cap1") or foto.get("nino_rama_beat") not in ramas:
+            return None
+
+        vistas = []
+        for h in E6_ORDEN_EXAMEN:
+            if foto.get(h + "_rama_cap1") in ramas:
+                vistas.append(foto[h + "_rama_cap1"])
+        if len(vistas) != 3 or vistas.count("fria") > 1:
+            return None
+
+        estado = {}
+        for nombre in CAP1_ESTADO_VARS:
+            if nombre in foto:
+                estado[nombre] = cap1_copiar(foto[nombre])
+
+        ## = cap1_interconexion_6 (clima) y e6_iniciar (entrada y promesas).
+        estado["clima_cap1"] = "mixta"
+        estado["e6_estado_entrada"] = "mixto"
+        if vistas.count("fria") == 0 and vistas.count("calida") >= 2:
+            estado["clima_cap1"] = "buena"
+            estado["e6_estado_entrada"] = "bueno"
+        if foto.get("maruo_ultimatum"):
+            estado["e6_estado_entrada"] = "superado"
+        estado["e6_promesas"] = []
+        for h in E6_ORDEN_EXAMEN:
+            if foto.get(h + "_rama_cap1") not in ramas:
+                estado["e6_promesas"].append(h)
+        estado["e6_disculpa_pendiente"] = True      # e6_intento pasa siempre
+        return estado
+
+    _cap2_aviso = {"cerrado": False}
+
+    def cap2_aviso_pendiente():
+        """¿Enseñar «Continúa al Capítulo 2» (cap2_aviso) en el menú del Cap. 1?"""
+        return (CAP2_DISPONIBLE and bool(persistent.cap1_completado)
+                and not persistent.cap1_estado and not _cap2_aviso["cerrado"])
+
+    def cap2_aviso_cerrar():
+        """Hasta la próxima vez que se abra el juego."""
+        _cap2_aviso["cerrado"] = True
 
     def cap1_estado_faltan():
         """Prueba: variables de la lista que no están en la copia guardada."""
