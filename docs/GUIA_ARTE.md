@@ -735,10 +735,14 @@ Si se borra el par, el juego lo vuelve a medir solo.
 
 **Cap. 2 (U04a, mapa «Flor de rutas»):** otras cinco imágenes exclusivas, en
 `game/images/hubs/cap2/<hermana>_hub.png`: pose y expresión propias del mapa (ni las del Cap. 1 ni
-las de los sprites), con la ropa de calle del Cap. 2. PNG **transparente de 810×1200** (27:40), de la
-cabeza a los muslos, centrada, con la coronilla a unos 60 px del borde de arriba. Sin fondo: el juego
-la pone delante del fondo de su cita, dentro de la foto de su polaroid (324×480 en pantalla).
-Mientras no existan, el mapa usa su sprite `c2_` recortado.
+las de los sprites), con la ropa de calle del Cap. 2. PNG **transparente de 720 px de ancho y 1.280-1.295 de
+alto** (los cinco reales, A21), cortado por la cintura o el fajín con corte recto abajo y con la cabeza pegada al
+borde de arriba. **El código solo mira el ancho:** `corcho_foto` lo escala a 324 px (zoom = 324 / ancho) y la ventana
+de la polaroid enseña 324×480 (27:40), o sea, solo las primeras ~1.067 filas: el corte recto de abajo queda fuera.
+Cualquier ancho vale mientras la cara quede en la mitad de arriba. **Coronilla a la misma altura:** `CORCHO_PLANES` lleva `subir` (filas que se suben: Nino 16, Itsuki 93, Yotsuba 205; la coronilla de las cinco queda en la fila ~22) y el lazo, las antenas y el ahoge que sobresalen de la ventana se dibujan delante del marco (`corcho_pop`). Si se cambia una foto, se vuelve a medir `subir`. Sin fondo: el juego la pone delante del
+fondo de su cita, dentro de la foto de su polaroid. No pasan por `hub_sprite`, `_hub_bbox` ni `coronilla`
+(eso es solo del mapa de bandas del Cap. 1). Se limpian con `limpiar_halo.py --solo-halo`; a Nino, además, el filo
+blanco con las antenas protegidas (§4) y la torera igualada a la de `nino_c2_neutral` (#743C57).
 
 ## 12. Chibis
 

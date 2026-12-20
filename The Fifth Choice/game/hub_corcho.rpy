@@ -38,8 +38,11 @@ image mapa_corcho_fondo = Fixed(
 ## Los cinco planes, en PETALO_ORDEN (de izquierda a derecha, como las bandas del
 ## Cap. 1). pos = centro de la polaroid; giro en grados.
 ##   imagen = la foto del mapa, exclusiva (PixAI, [NUEVO], GUIA_ARTE §11): PNG
-##            transparente de 810×1200 (27:40), de la cabeza a los muslos, con la
+##            transparente de 720 px de ancho (27:40 solo cuenta el ancho), de la cabeza a la cintura, con la
 ##            ropa de calle.
+##   subir  = filas de la imagen que se suben para que la coronilla de las cinco quede a la
+##            misma altura (~fila 22). Lo que sobresale por encima de la ventana (lazo,
+##            antenas, ahoge) se dibuja DELANTE del marco: corcho_pop.
 ##   fondo  = el fondo de su cita (1920×1080), recortado al centro en vertical.
 ##   sustituto = sprite c2_ que se usa mientras no exista la imagen.
 init 2 python:
@@ -53,7 +56,7 @@ init 2 python:
              sustituto="sprites/ichika_sprites/cap2/ichika_c2_guino.png"),
         dict(hermana="nino", nombre=_("Nino"), pos=(580, 412), giro=1.4,
              linea=_("Hoy cocino yo. Tú cargas las bolsas."), lugar=_("Calle comercial"),
-             imagen="images/hubs/cap2/nino_hub.png",
+             imagen="images/hubs/cap2/nino_hub.png", subir=16,
              fondo="images/bg/cap2_citas/calle_comercial.webp",
              sustituto="sprites/nino_sprites/cap2/nino_c2_arreglandose.png"),
         dict(hermana="miku", nombre=_("Miku"), pos=(960, 340), giro=-1.1,
@@ -63,12 +66,12 @@ init 2 python:
              sustituto="sprites/miku_sprites/cap2/miku_c2_escondida.png"),
         dict(hermana="yotsuba", nombre=_("Yotsuba"), pos=(1340, 412), giro=1.8,
              linea=_("¡Tengo dos entradas! ¿Vienes?"), lugar=_("Parque de diversiones"),
-             imagen="images/hubs/cap2/yotsuba_hub.png",
+             imagen="images/hubs/cap2/yotsuba_hub.png", subir=205,
              fondo="images/bg/cap2_citas/parque_diversiones.webp",
              sustituto="sprites/yotsuba_sprites/cap2/yotsuba_c2_saludando.png"),
         dict(hermana="itsuki", nombre=_("Itsuki"), pos=(1720, 340), giro=-1.4,
              linea=_("Cuatro bocados. Te los debo."), lugar=_("Calle de puestos"),
-             imagen="images/hubs/cap2/itsuki_hub.png",
+             imagen="images/hubs/cap2/itsuki_hub.png", subir=93,
              fondo="images/bg/cap2_citas/calle_puestos.webp",
              sustituto="sprites/itsuki_sprites/cap2/itsuki_c2_orgullosa.png"),
     ]
@@ -92,7 +95,8 @@ init 2 python:
                                    matrixcolor=TintMatrix(hub_claro(PETALO_COLOR[h], 0.35))))
         if renpy.loadable(p["imagen"]):
             ancho = renpy.image_size(p["imagen"])[0]
-            capas.append(Transform(p["imagen"], zoom=vw / float(ancho)))
+            z = vw / float(ancho)
+            capas.append(Transform(p["imagen"], zoom=z, yoffset=-int(round(p.get("subir", 0) * z))))
         else:
             ## shortcut: sin la imagen de PixAI, el sprite c2_ recortado de la cabeza a los
             ## muslos; se quita solo cuando exista images/hubs/cap2/<h>_hub.png.
@@ -101,6 +105,26 @@ init 2 python:
         if sepia:
             return Transform(foto, matrixcolor=SepiaMatrix())
         return foto
+
+    _corcho_pops = {}
+
+    def corcho_pop(p, sepia=False):
+        """Lo que la foto sube por encima de la ventana (lazo, antenas, ahoge), para ponerlo
+        DELANTE del marco, en el mismo sitio que la foto. Null si no sube nada.
+        (+8 filas: solapa con la ventana para que no se vea la costura.)"""
+        k = (p["hermana"], sepia)
+        if k not in _corcho_pops:
+            pop = Null()
+            subir = p.get("subir", 0)
+            if subir and renpy.loadable(p["imagen"]):
+                ancho = renpy.image_size(p["imagen"])[0]
+                z = CORCHO_VENTANA[0] / float(ancho)
+                pop = Transform(p["imagen"], crop=(0, 0, ancho, subir + 8), zoom=z,
+                                yoffset=-int(round(subir * z)))
+                if sepia:
+                    pop = Transform(pop, matrixcolor=SepiaMatrix())
+            _corcho_pops[k] = pop
+        return _corcho_pops[k]
 
     def corcho_fotos():
         """{hermana: (foto, foto en sepia)}. Una vez por apertura (default)."""
@@ -221,6 +245,7 @@ screen corcho_polaroid(p, foto, foco):
         add "ui/album/mapa_sombra.png" pos (-34, -28)
         add foto pos (CORCHO_BORDE, CORCHO_BORDE)
         add "ui/album/mapa_polaroid.png"
+        add corcho_pop(p) pos (CORCHO_BORDE, CORCHO_BORDE)
 
         use corcho_pie(p)
 
@@ -273,6 +298,7 @@ screen corcho_hueco_lleno(k, p, foto):
         add "ui/album/mapa_sombra.png" pos (-34, -28)
         add foto pos (CORCHO_BORDE, CORCHO_BORDE)
         add "ui/album/mapa_polaroid.png"
+        add corcho_pop(p, True) pos (CORCHO_BORDE, CORCHO_BORDE)
 
     fixed:
         xysize (132, 132)
@@ -501,6 +527,7 @@ screen citac_foto(k, h, foto, r):
             add "ui/album/mapa_sombra.png" pos (-34, -28)
             add foto pos (CORCHO_BORDE, CORCHO_BORDE)
             add "ui/album/mapa_polaroid.png"
+            add corcho_pop(p) pos (CORCHO_BORDE, CORCHO_BORDE)
             use corcho_pie(p)
             for i, (xy, giro) in enumerate(CITAC_TIRAS[rama]):
                 $ t_tira = corcho_colocar(xy, giro, CITAC_WASHI, 1.0)

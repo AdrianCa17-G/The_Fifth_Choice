@@ -917,7 +917,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco», A13) | 1 |
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
-| Fotos del mapa del hub (PixAI, transparentes, 810×1200, pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
+| Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja «DECISIÓN», «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
 | Texturas de papel y cinta washi en los cinco colores | Set de UI |
 
@@ -1007,7 +1007,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **U04a (16/12/2026):** con `ui_estilo` «album», `cap2_hub(n)` hace `scene mapa_corcho_fondo`
   + `with pagina` y `call screen mapa_corcho(n)` (`hub_corcho.rpy`), que devuelve la hermana igual
   que `mapa_hub`; sin el estilo, sigue el mapa de bandas. `mapa_hub` no cambia. Los textos de los
-  planes viven en `CORCHO_PLANES` (§5). Faltan las fotos de PixAI (A21) y los fondos de las otras cuatro citas (A07–A10; el del parque ya está, A06), que también
+  planes viven en `CORCHO_PLANES` (§5). Las fotos de PixAI ya están (A21, 19/12). Faltan los fondos de las otras cuatro citas (A07–A10; el del parque ya está, A06), que también
   son el fondo de cada polaroid.
 - **U04b (19/12/2026):** `cap2_hub` hace `call cita_completada` justo después de apuntar la cita en
   `hub_visitadas_cap2`. No recibe nada, no guarda estado de partida ni toca puntos: lee la última
