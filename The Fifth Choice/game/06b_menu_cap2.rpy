@@ -13,6 +13,10 @@
 ##  CAPAS, de atrás a delante: fondo de la foto → las cinco → menu2_pagina.png, un
 ##  solo PNG de pantalla completa con la ventana transparente. El marco tapa el corte
 ##  de los sprites c2_ (PROVISIONALES). Sin partículas.
+##  EASTER EGGS: tocar a una hermana en la foto la hace saltar y cambia la frase
+##  (MENU2_FRASES) durante MENU2_ECO segundos; tocarlas en orden de nacimiento
+##  (PETALO_ORDEN) dispara la cámara y sale MENU2_SECRETO.
+##
 ##  PNG: `python generar_ui.py album` (MENU2_* copiados allí) y
 ##       `python generar_logo.py cap2`.
 ##
@@ -27,6 +31,16 @@ define MENU2_FILA_Y = 476                # = generar_ui.py
 define MENU2_FILA_H = 86                 # = generar_ui.py
 define MENU2_TINTA = "#3E2E24"
 define MENU2_FONDO = "images/bg/cap2_citas/parque_diversiones.webp"
+
+define MENU2_ECO = 5.0
+define MENU2_FRASES = {
+    "ichika":  _("¿Tú? Mi público favorito."),
+    "nino":    _("El tutor. ...Por ahora."),
+    "miku":    _("...Alguien que escucha."),
+    "yotsuba": _("¡¡El mejor del equipo!!"),
+    "itsuki":  _("Mi tutor. Aunque coma poco."),
+}
+define MENU2_SECRETO = _("En esta foto falta alguien: tú.")
 
 image menu2_fondo = Transform(MENU2_FONDO, zoom=0.75)
 image menu2_logo = Transform("images/Logo_Menu_cap2.png", zoom=0.42)
@@ -89,30 +103,79 @@ screen menu_cap2():
     default revelar = menu2_por_revelar()
     on "show" action Function(menu2_revelada)
 
+    ## Easter eggs: la tocada, cuántos toques van y cuántas seguidas en orden.
+    default tocada = ""
+    default toques = 0
+    default orden = 0
+
     $ quien = GetTooltip()
+    $ secreto = (orden == len(PETALO_ORDEN))
+    $ animar = (preferences.transitions != 0)
+    $ foco = tocada
+    if quien in MENU2_SPR and not secreto:
+        $ foco = quien
 
     ## --- LA FOTO ---
     add "menu2_fondo" pos (700, 60)
     for h in ["ichika", "itsuki", "nino", "yotsuba", "miku"]:
         $ color = 1.0
         $ subida = 0
-        if quien == h:
+        if foco == h:
             $ subida = -12
-        elif quien in MENU2_SPR:
+        elif foco in MENU2_SPR and not secreto:
             $ color = 0.25
-        add menu2_sprite(h) at menu2_luz(color, subida) xpos MENU2_X[h] xanchor 0.5 ypos MENU2_PIES yanchor 1.0
+        $ gesto = menu2_luz(color, subida)
+        if animar and secreto:
+            $ gesto = menu2_brinco(toques, 0.1 * PETALO_ORDEN.index(h), 0)
+        elif animar and tocada == h and foco == h:
+            $ gesto = menu2_brinco(toques, 0.0, -12)
+        add menu2_sprite(h) at gesto xpos MENU2_X[h] xanchor 0.5 ypos MENU2_PIES yanchor 1.0
     if revelar:
         add Solid("#EDE4D3") pos (780, 60) xysize (1110, 800) at menu2_revela
+    if secreto and animar:
+        add Solid("#FFFFFF") pos (780, 60) xysize (1110, 800) at menu2_destello
 
     ## --- EL ÁLBUM, con la ventana de la foto transparente ---
     add "ui/album/menu2_pagina.png"
 
-    text _("¿Qué eres tú para ellas?"):
+    $ frase = _("¿Qué eres tú para ellas?")
+    if secreto:
+        $ frase = MENU2_SECRETO
+    elif tocada:
+        $ frase = MENU2_FRASES[tocada]
+    text __(frase):
         pos (1345, 886) anchor (0.5, 0.5)
         font gui.libreta_font
         size 50
         color MENU2_TINTA
         at menu2_torcido
+
+    ## --- TOCAR LA FOTO ---
+    for h in PETALO_ORDEN:
+        $ seguidas = 0
+        if orden < len(PETALO_ORDEN) and h == PETALO_ORDEN[orden]:
+            $ seguidas = orden + 1
+        elif h == PETALO_ORDEN[0]:
+            $ seguidas = 1
+        $ sonido = audio.sfx_hover
+        if seguidas == len(PETALO_ORDEN):
+            $ sonido = audio.sfx_camara
+        button:
+            pos (MENU2_X[h], 170) xanchor 0.5
+            xysize (180, 640)
+            padding (0, 0)
+            background None
+            activate_sound sonido
+            action [SetLocalVariable("tocada", h), SetLocalVariable("orden", seguidas), SetLocalVariable("toques", toques + 1)]
+            tooltip h
+            alt h.capitalize()
+
+    ## Al rato vuelve a la frase de siempre. Dos ramas: cada toque estrena reloj (un
+    ## solo timer seguiría contando desde el primero).
+    if tocada and toques % 2:
+        timer MENU2_ECO action [SetLocalVariable("tocada", ""), SetLocalVariable("orden", 0)]
+    elif tocada:
+        timer MENU2_ECO action [SetLocalVariable("tocada", ""), SetLocalVariable("orden", 0)]
 
     add "menu2_logo" xpos 380 xanchor 0.5 ypos 34
 
@@ -198,6 +261,19 @@ transform menu2_escribe:
 transform menu2_luz(color, subida):
     matrixcolor SaturationMatrix(1.0)
     ease 0.18 matrixcolor SaturationMatrix(color) yoffset subida
+
+## Saltito al tocarla. `toque` no se usa: al cambiar, el salto empieza otra vez.
+transform menu2_brinco(toque, espera, fin):
+    matrixcolor SaturationMatrix(1.0)
+    pause espera
+    easeout 0.13 yoffset -44
+    easein 0.15 yoffset 0
+    easeout 0.09 yoffset -16
+    easein 0.10 yoffset fin
+
+transform menu2_destello:
+    alpha 0.9
+    ease 0.6 alpha 0.0
 
 ## La foto sale del blanco, como una polaroid.
 transform menu2_revela:
