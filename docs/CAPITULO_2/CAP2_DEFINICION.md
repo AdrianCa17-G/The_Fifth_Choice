@@ -305,7 +305,8 @@ corta.
   | Nino, Itsuki | 8 | 5 | 1 | 14 |
 - **La apertura tiene 8 CG nuevos.**
   - **5 individuales**, `cg_<hermana>_acuario`, en la sección de cada hermana de la
-    Galería. Cada una pasa de 13 a 14 CG.
+    Galería. Cada una pasa de 13 a 14 CG. Con el collage del beat de casa (U08, mié 30 de
+    diciembre) serán 15 cuadros por hermana: el collage no es un CG nuevo.
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
 - **La sección «Capítulo 2» necesita al menos 9 CG:** los 3 de la apertura, la víspera
