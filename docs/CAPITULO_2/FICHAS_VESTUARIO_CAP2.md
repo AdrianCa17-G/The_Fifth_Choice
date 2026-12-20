@@ -21,6 +21,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 17/12/2026 (A06, CG de la cita de Yotsuba y fondo del parque):** ropa del protagonista en el Cap. 2 al final de §1; prompts, keepers y lecciones de los 5 CG y del fondo al final de §2bis.
 
+**Revisión del 19/12/2026 (A07, CG de la cita de Ichika y fondo del salón de actos):** prompts, keepers y lecciones de los 5 CG y del fondo al final de §2bis. Regla nueva: como mucho 3 tandas por CG; si en las 12 imágenes no hay keeper, se adapta el texto a la mejor.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -1097,6 +1099,264 @@ single seamless illustration, one continuous frame, widescreen visual novel CG, 
 Negativo:
 ```
 (looking at viewer, eye contact, looking up at the viewer, eyes looking at the camera:1.25), (full body:1.2), (legs, knees, shoes, feet:1.15), (distant shot, wide shot, small figures:1.2), (extreme close-up, face only:1.15), (ribbon cut off by the top edge:1.2), dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, bird's eye view, top down view, back view, face hidden by her bangs, (2girls, multiple girls, duplicate character, twins, reflection of a girl in the window:1.3), (male face, boy's face, second face, male head, male hair, male torso, full male figure:1.3), (wristwatch, watch on his wrist, bracelet:1.25), (heart drawn on the palm, heart on the back of the hand, crooked heart, lopsided heart, large heart:1.2), (numbers written on the skin, letters written on the wrist, text on the skin:1.2), floating hearts, heart symbols in the air, sparkles, comic effects, sweat drops, (third hand, extra hands, extra arms:1.2), kiss, hugging, open mouth smile, laughing, grin, crying, tears, sad, frowning, (long sleeves covering her wrists:1.2), (breasts, large breasts, cleavage, chest curve under the bib, rounded bib:1.2), tight clothing, stopwatch, lanyard, smartphone, whale shark keychain, cotton candy, school uniform, blazer, yellow vest, neck ribbon, blue denim overalls, daytime blue sky, midday light, night, dark scene, blue color cast over the whole image, monochrome blue tint, cool lighting, desaturated washed out colors, large legible text, logo, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### CG de la cita de Ichika y fondo del salón de actos (A07, 19/12/2026)
+
+Los números de línea (l.) de esta sección son los de `03_cap2_Ichika.rpy` con los cambios de A07
+(l. 104 y 110, y los comentarios de los assets, sin mover ninguna línea).
+
+**Configuración:** la de los CG de A06.
+- Tsubaki.2 Pro (7.800), con campo negativo.
+- LoRA de personaje `中野一花 サンプル(アニメ)Tsubaki.2バージョン` a 0.8 + LoRA de serie a 0.3.
+- 1280×720, tandas de 4, y después `escalar_cgs.py`.
+- Pesos `(token:1.2)` entre 1.15 y 1.3.
+
+**Fondo:** sin LoRA de personaje, con la de serie a 0.3. Se hace **antes** que los CG: de su keeper
+sale la perspectiva y el bloque de continuidad.
+
+**Regla nueva (Adrian, 19/12/2026): como mucho 3 tandas por CG.** Si en las 12 imágenes no hay
+keeper, se adapta el texto o la escena a la mejor imagen, en vez de seguir generando. El CG 1
+gastó 6 tandas antes de esta regla.
+
+**Lecciones nuevas de A07 (valen para los CG de las otras tres citas):**
+- **Ningún token de cámara con «back» ni «behind».** `view from the back of the auditorium`
+  sacó a Ichika de espaldas en 8 de 8, con `back view` a 1.25 en el negativo. Al cambiarlo por
+  `seen from the audience seats` salió de frente en 4 de 4.
+- **Respaldos de asientos en primer plano con la figura detrás = público mirando el escenario.**
+  El modelo la pone abajo, delante del escenario y de espaldas, gane lo que gane la orientación.
+- **Nombrar «her left hand / her right hand» también la gira de espaldas** (4 de 4 en dos tandas
+  seguidas con la misma semilla de un render de frente). Para objetos en las dos manos, `in each
+  hand`.
+- **Los brazos abiertos con un objeto en cada mano tiran a la vista de espaldas.** Si el texto lo
+  permite, mejor ajustar el texto a la imagen (así se cerró el CG 1).
+- **La receta del hombro en el borde lateral funciona a la primera** para que salga el protagonista
+  tocado por ella (CG 2): manga corta azul marino y brazo cortados por el borde izquierdo y
+  desenfocados, ella en tres cuartos hacia él. La nuca queda vetada: desde A06 ningún CG enseña su pelo.
+- **Un CG de Grieta y uno de Decisión pueden salir de la misma tanda.** El CG 4 es el render 1 de
+  la tanda del CG 3: mismo foco, telón y encuadre, y un solo cambio (de mirar a la nada a mirarlo
+  a él). Es la pareja «misma semilla, un solo cambio» de GUIA_ARTE §7 sin generar nada más.
+- **El pantalón blanco se vuelve beige o amarillo con la luz ámbar.** En un plano cercano se
+  resuelve cortando el encuadre por encima de la cintura (CG 5), no enfriando la luz.
+- **En plano cercano y de frente, el tirante de Ichika se cae** en más de la mitad de los renders.
+  Es aleatorio: se elige por render. Pedir un escote alto para taparlo cambia la prenda (se probó
+  en una 4.ª tanda del CG 5 y se descartó).
+- **Una edición en ChatGPT para añadir un segundo objeto en las manos salió peor** que el original
+  (CG 1). No se usó.
+- **El fondo se pide de frente, pero sale en diagonal en la mitad de la tanda** (2 de 4). Se elige
+  el frontal: es la base de la perspectiva de los CG.
+- **En el momento cálido, sin protagonista en cuadro** (decisión de Adrian): la cámara es él y ella
+  lo mira a los ojos. Queda más limpio en la Galería.
+
+**Bloque de continuidad del salón** (sale del fondo y se copia literal en los CG con el salón
+detrás; en los CG de noche, solo el suelo, el telón, el foco y las filas en penumbra):
+`low wooden stage platform with a straight front edge, polished honey colored wooden stage floor,
+heavy deep crimson velvet stage curtains drawn back and tied at both sides, matching red pleated
+valance across the top of the stage, plain dark brown wooden back wall, a metal folding chair with
+a wooden seat on the left side of the stage, a small wooden table and a second metal folding chair
+on the right side of the stage, oval warm golden spotlight circle on the center of the stage floor,
+rows of dark burgundy upholstered audience seats with wooden armrests, a central aisle with a
+wooden floor between the seats, cream walls with dark wooden wainscoting`.
+
+---
+
+### bg_salon_actos · el salón desde los asientos
+
+**Semilla:** ____ · **Keeper:** render 4 de la primera tanda. **Retoque:** ninguno.
+
+**Configuración:** sin LoRA de personaje y con la de serie a 0.3.
+
+**Contenido:** el .rpy (l. 33-34) lo pide desde los asientos, con escenario bajo, dos sillas y una
+mesa, el telón recogido a los lados y las luces de sala encendidas. La versión de solo foco,
+`bg_salon_actos_una_luz` (l. 39-42), sale por Transform: una sola imagen.
+
+**Composición:**
+- De frente, con el borde del escenario recto y horizontal: es la base de la perspectiva de los CG.
+- El centro queda libre para el sprite en `0.5`, con el óvalo del foco marcado en el suelo.
+- La silla de la izquierda (la de él, l. 232) a la izquierda; la mesa y la otra silla, a la derecha.
+- Los asientos solo en las esquinas de abajo, con un pasillo central.
+
+**Lo que se acepta:**
+- Sillas plegables de metal con asiento de madera.
+- La composición simétrica (es un fondo de sprite, no un CG).
+- **Transform `una_luz`** (simulado sobre el keeper): se lee más oscuro y el foco manda, pero las
+  paredes crema y el techo quedan algo claros. Si molesta en el juego, se baja el brillo en la
+  matriz, sin regenerar.
+
+**Descartados:** el 2 y el 3, en diagonal; el 1, con el foco casi invisible.
+
+Positivo:
+```
+masterpiece, best quality, absurdres, scenery, indoors, (no humans, empty school auditorium, unoccupied, scenery only:1.2), camera at eye level, horizon line roughly horizontal, (view from the middle rows of the audience seats straight toward the stage:1.2), medium distance view, the stage filling most of the width of the frame, the front edge of the stage running horizontally across the frame, low wooden stage platform about knee height, polished wooden stage floor, (open empty space in the center of the stage:1.25), (a soft warm golden spotlight circle on the empty stage floor in the center:1.15), a single simple wooden chair on the left side of the stage, a small wooden table and a second simple wooden chair on the right side of the stage, (heavy deep crimson velvet stage curtains drawn back and gathered at both sides of the frame:1.2), plain dark wooden back wall of the stage, (backs of two rows of empty audience seats only in the lower corners of the frame:1.15), dark red upholstered folding seats with wooden armrests, the hall ceiling barely visible at the top edge, warm ceiling lights of the hall all turned on, bright warm evenly lit hall, warm golden light on the wooden stage floor, soft warm shadows, warm saturated colors, soft shading, detailed background, go-toubun no hanayome style, anime background art
+```
+
+Negativo:
+```
+(1girl, 1boy, people, person, crowd, audience, character, human figure, silhouette, mannequin:1.3), girl, boy, face, performer, actor, (chair in the center of the stage, table in the center of the stage:1.2), many chairs on the stage, stage props, painted scenery backdrop, (podium, lectern, microphone stand, grand piano:1.15), flags, banner, (large legible text, signboard text, latin alphabet lettering, japanese text on the wall, logo:1.2), closed curtains, curtains covering the stage, door, doorway, door frame, exit door, elevator, elevator doors, sliding doors, window, glass window, reflections on glass, cinema screen, projection screen, movie theater, concert hall, opera house, ornate balconies, chandelier, outdoors, (cool blue lighting, blue color cast over the whole image, monochrome blue tint, purple stage lights, colored stage lights, laser lights, stage smoke:1.15), dark underlit scene, night, desaturated washed out colors, dutch angle, tilted camera, rotated composition, diagonal horizon, fisheye, bird's eye view, top down view, aerial view, low angle, worm's eye view, distant view of the whole hall, tiny stage far away, ceiling filling the frame, frame, border, decorative frame, multiple views, split panel, letterboxing, watermark, text, signature, blurry
+```
+
+---
+
+### cg_ichika_guiones · Llegada
+
+**Semilla:** ____ · **Keeper:** render 1 de la cuarta tanda. **Retoque:** dedos con la herramienta
+de manos de PixAI, si hace falta.
+
+**Líneas:** sostiene 12, de la l. 104 a la 126. Es tronco común, porque las Llegadas por rama
+empiezan en la l. 134.
+
+**Protagonista:** fuera de cuadro. La cámara es él, que entra por detrás.
+
+**El texto se adaptó a la imagen.** En 6 tandas el modelo la sacó de espaldas en 22 de 24
+renders (lecciones de arriba). Se eligió el keeper de espaldas y se cambiaron dos líneas:
+- l. 104: «en la orilla del escenario» → «**al pie del escenario**». Además arregla una
+  incoherencia: en la l. 232 ella «se subió al escenario de un salto».
+- l. 110: «se quedó mirando los asientos vacíos» → «**se quedó mirando la silla de la izquierda**»,
+  la del compañero que se fue, la que le da a él (l. 232) y hacia la que dice la última frase en
+  la cálida (l. 795).
+
+**Del keeper:**
+- De espaldas, al pie del escenario, con la cara de perfil mirando a la izquierda, hacia la silla.
+- Un guion abierto en cada mano y los brazos separados.
+- El hombro izquierdo desnudo con el tirante, el amarillo pastel y el telón a la derecha.
+
+**Lo que se acepta:** la pose de espaldas marca el pantalón blanco por detrás; el colorete.
+
+**Este prompt no se reutiliza tal cual:** saca a Ichika de espaldas. Queda aquí para poder
+regenerar el keeper con su semilla.
+
+Positivo (el de la cuarta tanda):
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (seen from the audience seats, long lens view, compressed perspective:1.15), (cowboy shot:1.3), medium shot from her head down to her thighs, her figure filling most of the frame height, small margin above her hair, camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, (she stands at the front edge of the stage, off center toward the right half of the frame:1.2), (three quarter view of her from her left side, her chest and face turned toward the empty audience seats:1.2), (her face in three quarter view, her face clearly visible:1.15), 1girl, solo, only one person in the entire image, only one face in the image, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, (quiet unguarded expression, calm pensive face, closed mouth:1.2), soft tired eyes, (eyes gazing out over the empty audience seats, absent faraway look:1.15), (holding two separate open scripts, one open script in her left hand and another open script in her right hand, both arms spread apart to her sides at waist height:1.3), white paper pages, script text too small to read, standing still, loose oversized knitted sweater, soft pastel yellow sweater, pale pastel lemon knit, sweater slipping off only her left shoulder, (left shoulder bare and facing the viewer:1.2), right shoulder fully covered by the sweater, right sleeve pulled up over the right shoulder, thin pink spaghetti strap lying on her bare left shoulder, a single thin pink strap crossing the bare shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt at her waist, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, (blurred tops of empty audience seat backs along the bottom edge of the frame:1.15), out of focus foreground, sharp focus on the girl, indoors, school auditorium, polished honey colored wooden stage floor, plain dark brown wooden back wall, heavy deep crimson velvet stage curtain drawn back and tied at the right side behind her, a metal folding chair with a wooden seat on the left side of the stage, background softly out of focus, only two or three recognizable background elements, warm ceiling lights of the hall all turned on, (saturated golden warm light on her face and sweater:1.15), warm golden key light from the hall ceiling, warm rim light along her hair and shoulders separating her from the dark back wall, warm saturated colors, pastel yellow knit glowing warm, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(from behind, back view, back to the viewer, looking back over her shoulder, buttocks focus:1.25), (full body:1.2), (feet, shoes, sneakers:1.15), (distant shot, wide shot, small figure, tiny figure on a big stage:1.2), (close-up, portrait, face focus, bust shot:1.15), (looking at viewer, eye contact:1.2), (smile, grin, open mouth smile, laughing, teasing smile, winking, one eye closed:1.2), open mouth, sad, crying, tears, gloomy, frowning, sleepy, closed eyes, yawning, (both scripts in one hand, closed script, single book, stack of papers:1.15), (holding one book with both hands, reading a single book held in front of her chest:1.2), (large legible text, latin alphabet lettering, text on the pages:1.15), smartphone, energy drink can, (audience, people in the seats, crowd, other students:1.2), (male hand, hand in the foreground, extra hands, extra arms:1.2), arms raised above her head, hands cut off by the frame edge, door, doorway, door frame, elevator, window, reflections on glass, low angle, worm's eye view, from below, cool blue lighting, blue color cast over the whole image, monochrome blue tint, colored stage lights, dark underlit scene, desaturated washed out colors, hair ribbons, hair bow, twin ribbons, long hair, reddish pink hair, dark rose pink hair, red hair, orange hair, blue jeans, denim blue trousers, blue pants, green skirt, pleated skirt, school uniform, blazer, sailor collar, yellow vest, skinny tight pants, leggings, mustard yellow, orange sweater, sweater tied around the waist, both shoulders bare, off shoulder dress, bare midriff, high heels, boots, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, 2girls, 3girls, multiple girls, duplicate character, twins, male face, boy's face, second face, full male figure, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_ichika_escena · la cita
+
+**Semilla:** ____ · **Keeper:** render 2 de la primera tanda. **Retoque:** dedos con la herramienta
+de manos de PixAI, si hace falta.
+
+**Líneas:** sostiene 13, de la l. 312 a la 336. Tronco común (antes del menú de gesto).
+
+**Protagonista:** el hombro y la manga corta azul marino por el borde izquierdo, cortados y
+desenfocados. Sin cara, pelo ni oreja, y sin muñeca: el reloj no importa. El comentario del .rpy
+pedía su espalda y su nuca; se cambió porque le enseñaba el pelo.
+
+**Encuadre:** plano americano con la cámara a un lado. Ella en tres cuartos hacia la izquierda, con
+el hombro desnudo a cámara, y las dos manos sobre él: lo está colocando.
+
+**Del keeper:** es el único con las manos apoyadas de verdad sobre él y con ella derecha; ríe con
+los ojos cerrados y sin guiño («la risa que no ensaya», l. 326).
+
+**Lo que se acepta:**
+- Ella apoya las dos manos en el hombro que se ve (con la cámara de lado, el otro no puede salir).
+- La camisa de él se lee lisa: de lado no se ve que va abierta sobre la camiseta blanca.
+- El colorete.
+
+**Descartados:** el 4, por algo oscuro en la esquina que se lee como pelo de él; el 1 y el 3, con
+las manos en el aire y la cadera echada atrás.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her thighs, her figure filling most of the frame height, small margin above her hair, camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, (three quarter view of her from her left side, her body and face turned toward the left edge of the frame:1.2), (her face clearly visible:1.15), 1girl, solo, only one girl in the image, only one face in the image, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, (laughing happily, genuine open laugh, eyes crinkled with joy, natural unposed laugh:1.2), (both her arms reaching toward the left edge of the frame, her hands resting on the shoulders of someone standing at the left edge:1.25), long sleeves covering half of her hands, (on the far left edge of the frame a blurred male shoulder and upper arm, short sleeved navy blue shirt sleeve on his upper arm, the rest of him cut off by the left frame edge and the top frame edge, out of focus:1.25), sharp focus on the girl, loose oversized knitted sweater, soft pastel yellow sweater, pale pastel lemon knit, sweater slipping off only her left shoulder, (left shoulder bare and facing the viewer:1.15), right shoulder fully covered by the sweater, thin pink spaghetti strap lying on her bare left shoulder, a single thin pink strap crossing the bare shoulder, sweater hem resting at the waist, thin black belt at her waist, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, indoors, school auditorium stage, polished honey colored wooden stage floor, plain dark brown wooden back wall, heavy deep crimson velvet stage curtain drawn back and tied at the right side, background softly out of focus, only two or three recognizable background elements, (warm golden stage spotlight from above falling on her:1.15), warm ceiling lights of the hall turned on, saturated golden warm key light on her face and sweater, warm rim light along her hair and shoulders separating her from the dark back wall, warm saturated colors, pastel yellow knit glowing warm, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(from behind, back view, back to the viewer, looking back over her shoulder, buttocks focus:1.25), (male face, boy's face, second face, male eyes, ear, cheek at the frame edge, male hair, dark hair at the frame edge, male head:1.3), (full male figure, male torso, male back, man standing in the foreground:1.2), (male hand, male wrist, wristwatch:1.15), (full body:1.2), (feet, shoes, sneakers:1.15), (distant shot, wide shot, small figure:1.2), (close-up, portrait, face focus, bust shot:1.15), (looking at viewer, eye contact:1.15), (winking, one eye closed, teasing smile, smirk, sly grin:1.2), sad, crying, tears, sleepy, holding a book, papers in her hands, (extra arms, third hand, extra hands:1.2), hug, kiss, audience, people in the seats, crowd, door, doorway, elevator, window, reflections on glass, low angle, worm's eye view, from below, cool blue lighting, blue color cast over the whole image, monochrome blue tint, colored stage lights, dark underlit scene, desaturated washed out colors, hair ribbons, hair bow, twin ribbons, long hair, reddish pink hair, dark rose pink hair, red hair, orange hair, blue jeans, denim blue trousers, blue pants, green skirt, pleated skirt, school uniform, blazer, sailor collar, yellow vest, skinny tight pants, leggings, mustard yellow, orange sweater, sweater tied around the waist, both shoulders bare, off shoulder dress, bare midriff, high heels, boots, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, 2girls, 3girls, multiple girls, duplicate character, twins, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_ichika_blanco · Grieta y cg_ichika_esperando · Decisión
+
+**Los dos salen de la misma tanda y del mismo prompt.**
+
+**Semillas:** CG 3 ____ · CG 4 ____.
+**Keepers:** CG 3, render 3 de la primera tanda; CG 4, render 1 de la misma tanda.
+**Retoque:** dedos con la herramienta de manos de PixAI, si hace falta.
+
+**Líneas:**
+- CG 3: sostiene 13, de la l. 515 a la 539.
+- CG 4: sostiene 16, de la l. 571 a la 601. Después vienen el fondo, el sprite y las tarjetas.
+- Los dos son tronco común.
+
+**Protagonista:** fuera de cuadro en los dos. La cámara es él, en el lateral del escenario.
+El comentario del .rpy ponía la cámara del CG 4 «desde los asientos»; se cambió porque el texto
+dice «Se giró media vuelta hacia mí» y él está en el escenario con el guion abierto (l. 549).
+
+**Del CG 3:** labios entreabiertos y mirada perdida fuera de cuadro; en tres cuartos; el guion
+cerrado colgando de la mano, sin ninguna esquina doblada (eso sería de la rama `apunte`); un solo
+foco dorado y el resto a oscuras.
+
+**Del CG 4:** girada hacia la cámara, lo mira y espera, con el guion cerrado contra la pierna
+(l. 583). Mismo foco, telón y encuadre que el CG 3.
+
+**Lo que se acepta:** la LoRA marca el pecho más que el sprite; en el CG 3 asoma también el otro
+tirante; el colorete.
+
+**Descartados:** el 2, con el cuerpo girado al otro lado (el hombro desnudo queda en el lado
+equivocado) y mirando a cámara; el 4, sin guion.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her thighs, her figure filling most of the frame height, small margin above her hair, camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, (three quarter view of her from her left side, her body and face turned toward the left edge of the frame:1.2), (her face clearly visible:1.15), 1girl, solo, only one person in the entire image, only one face in the image, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, (lips slightly parted, frozen in the middle of a sentence:1.2), (blank unfocused eyes staring into nothing, lost faraway gaze:1.2), absent unguarded expression, (a closed script hanging from one hand at her side, other arm relaxed:1.2), closed booklet with neat edges, standing still in the center of the stage, loose oversized knitted sweater, soft pastel yellow sweater, pale pastel lemon knit, sweater slipping off only her left shoulder, (left shoulder bare and facing the viewer:1.15), right shoulder fully covered by the sweater, thin pink spaghetti strap lying on her bare left shoulder, a single thin pink strap crossing the bare shoulder, long sleeves covering half of her hands, sweater hem resting at the waist, thin black belt at her waist, white jeans, white denim straight leg pants, wide straight cut trouser leg, relaxed loose fit through the leg, indoors, dark school auditorium stage during a rehearsal, polished honey colored wooden stage floor glowing under the light, (a single warm golden spotlight from directly above, a cone of warm light falling only on her:1.25), (the rest of the auditorium in deep darkness behind her, faint dark rows of empty seats barely visible:1.15), heavy deep crimson velvet stage curtain tied at the right side, half in shadow, only two or three recognizable background elements, saturated golden warm key light on her face and sweater, strong warm rim light along her hair and shoulders, deep warm shadows, high contrast, warm saturated colors, pastel yellow knit glowing warm, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(from behind, back view, back to the viewer, looking back over her shoulder, buttocks focus:1.25), (looking at viewer, eye contact:1.2), (smile, grin, laughing, teasing smile, winking, one eye closed:1.2), crying, tears, frowning, angry, closed eyes, sleepy, (open script, reading a book, open pages, two scripts:1.2), dog-eared page, folded page corner, (hall lights on, brightly lit auditorium, lit audience seats:1.15), (cool blue lighting, blue spotlight, blue color cast over the whole image, monochrome blue tint, colored stage lights, purple light:1.15), desaturated washed out colors, (full body:1.2), (feet, shoes, sneakers:1.15), (distant shot, wide shot, small figure:1.2), (close-up, portrait, face focus, bust shot:1.15), (audience, people in the seats, crowd:1.2), (male face, male hand, hand in the foreground, extra hands, extra arms:1.2), microphone, smartphone, energy drink can, door, doorway, elevator, window, reflections on glass, low angle, worm's eye view, from below, hair ribbons, hair bow, twin ribbons, long hair, reddish pink hair, dark rose pink hair, red hair, orange hair, blue jeans, denim blue trousers, blue pants, green skirt, pleated skirt, school uniform, blazer, sailor collar, yellow vest, skinny tight pants, leggings, mustard yellow, orange sweater, sweater tied around the waist, both shoulders bare, off shoulder dress, bare midriff, high heels, boots, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, 2girls, 3girls, multiple girls, duplicate character, twins, boy's face, second face, full male figure, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_ichika_salon_vacio · momento cálido
+
+**Semilla:** ____ · **Keeper:** render 2 de la tercera tanda. **Retoque:** ninguno.
+
+**Líneas:** sostiene 16, de la l. 930 a la 960. Solo sale en la cálida del Cap. 2; el gesto `luz`
+y los demás acaban con la misma luz, así que es una sola imagen.
+
+**El momento:** ella ya abajo, al pie del escenario, y él arriba (l. 930-932: «quedaba un poco más
+abajo que yo»). Aprieta el guion cerrado contra el pecho con las dos manos encima y lo mira a los
+ojos. El comentario del .rpy la ponía de pie en la orilla; se siguió el texto.
+
+**Protagonista:** fuera de cuadro (decisión de Adrian). La cámara es él: picado leve.
+
+**Del keeper:**
+- El tirante sube y se apoya en el hombro izquierdo; en los otros tres se cae o el suéter cae de
+  los dos hombros.
+- Las dos manos sobre el guion; mira directo a cámara, con sonrisa suave y la boca cerrada.
+- Descentrado a la derecha, con los asientos vacíos detrás y el borde del escenario delante.
+- Encuadre cortado por encima de la cintura: sin el pantalón beige de las tandas anteriores.
+
+**Lo que se acepta:**
+- La sonrisa suave en vez de «sin sonrisa de actriz»: la LoRA no da nada más serio, y no es la
+  cómplice ni el guiño.
+- Asoma el borde de la camiseta de tirantes en el escote. Adrian lo vio algo revelador, pero la
+  4.ª tanda, con escote alto, cambió la prenda y se descartó.
+- La sala, algo más iluminada que «el foco casi en nada» del texto.
+- El colorete.
+
+**Tandas:** en la 1.ª salía su hombro en la esquina y el pantalón beige; en la 2.ª, sin él, el
+pantalón seguía amarillento y el tirante se caía.
+
+Positivo (el de la tercera tanda):
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium close shot from her head down to her chest, frame cut above her waist:1.25), small margin above her hair, (slight high angle looking down at her:1.15), camera at the viewer's eye level from the stage above her, her body upright and vertical in the frame, she stands off center toward the right half of the frame, (her face tilted up toward the viewer, her face clearly visible:1.2), her upper body tilted slightly toward the viewer, 1girl, solo, only one girl in the image, only one face in the image, nakano ichika, short light pink hair, pastel pink hair, soft baby pink hair, plain hair with no ribbons, blue eyes, (looking up at the viewer, direct eye contact:1.25), (soft sincere expression, earnest tender gaze, lips gently closed:1.2), quiet intimate moment, (holding a closed script against her chest with both hands, both hands resting flat on top of the script:1.25), long sleeves covering half of her hands, loose oversized knitted sweater, soft pastel yellow sweater, pale pastel lemon knit, sweater slipping off only her left shoulder, left shoulder bare, right shoulder fully covered by the sweater, thin pink spaghetti strap lying on her bare left shoulder, a single thin pink strap crossing the bare shoulder, sharp focus on the girl, indoors, empty school auditorium after rehearsal, she stands on the hall floor just below the front edge of the wooden stage, (rows of empty dark burgundy upholstered audience seats behind her fading into warm darkness:1.15), a central aisle with a wooden floor between the seats, cream walls with dark wooden wainscoting barely visible in the dim light, background softly out of focus, only two or three recognizable background elements, (dim warm amber glow of a fading stage spotlight from above behind the viewer falling on her upturned face:1.2), her face and sweater clearly lit, warm golden key light on her face, soft warm rim light along her hair and shoulders, deep warm shadows in the empty hall, romantic atmosphere, warm saturated colors, pastel yellow knit glowing warm, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(waist, belt, hips, pants, jeans:1.15), (male shoulder, navy blue sleeve at the frame edge, person in the foreground, blurred foreground object:1.2), (from behind, back view, back to the viewer, looking back over her shoulder, buttocks focus:1.25), (smile, grin, laughing, teasing smile, smirk, sly grin, winking, one eye closed:1.2), (looking away, looking to the side, eyes looking down, closed eyes:1.15), crying, tears, sad, frowning, sleepy, (open script, reading a book, open pages, two scripts:1.2), dog-eared page, folded page corner, (male face, boy's face, second face, male eyes, ear, cheek at the frame edge, male hair, dark hair at the frame edge, male head:1.3), (full male figure, male torso, male hand, male wrist, wristwatch:1.2), (extra arms, third hand, extra hands:1.2), kiss, hug, (hall lights on, brightly lit auditorium:1.15), (cool blue lighting, blue spotlight, blue color cast over the whole image, monochrome blue tint, colored stage lights, purple light:1.15), dark underlit face, face in shadow, desaturated washed out colors, (full body:1.2), (feet, shoes, sneakers, legs:1.15), (distant shot, wide shot, small figure:1.2), (extreme close-up, face only:1.15), (audience, people in the seats, crowd:1.2), smartphone, energy drink can, door, doorway, elevator, window, reflections on glass, low angle, worm's eye view, from below, hair ribbons, hair bow, twin ribbons, long hair, reddish pink hair, dark rose pink hair, red hair, orange hair, blue jeans, denim blue trousers, blue pants, green skirt, pleated skirt, school uniform, blazer, sailor collar, yellow vest, skinny tight pants, leggings, mustard yellow, orange sweater, sweater tied around the waist, both shoulders bare, off shoulder dress, bare midriff, high heels, boots, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, 2girls, 3girls, multiple girls, duplicate character, twins, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, dark skin, extra fingers, deformed hands, fused fingers
 ```
 
 ---

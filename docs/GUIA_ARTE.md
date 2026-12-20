@@ -82,7 +82,7 @@ y el lazo lila del anime, y son el canon: no se corrigen.
 **Futaro sí tiene LoRA de personaje en PixAI** (17/12/2026; hasta hoy aquí ponía que
 no). Adrian quiere generar varias tandas con él para el personaje que el jugador va a
 diseñar. **Las reglas del protagonista no cambian por esto:** se sigue encuadrando de
-espaldas, desenfocado y cortado por el borde (§7). Todos los CG hechos hasta A06 van sin
+espaldas, desenfocado y cortado por el borde (§7). Todos los CG hechos hasta A07 van sin
 su LoRA; sin ella, de frente sale como silueta negra.
 
 ### Pesos de LoRA — ya calibrados

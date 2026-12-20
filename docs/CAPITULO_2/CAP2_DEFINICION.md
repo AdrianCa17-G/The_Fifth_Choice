@@ -868,6 +868,9 @@ CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_mon
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y
 `cg_yotsuba_rueda` (cálida).
 
+CG de la cita de Ichika (G03): `cg_ichika_guiones` (Llegada), `cg_ichika_escena` (la cita),
+`cg_ichika_blanco` (Grieta), `cg_ichika_esperando` (Decisión) y `cg_ichika_salon_vacio` (cálida).
+
 CG de la cita de Miku (G04): `cg_miku_vestibulo` (Llegada), `cg_miku_armadura` (la cita),
 `cg_miku_estandarte` (Grieta), `cg_miku_mirada` (Decisión) y `cg_miku_banco` (cálida).
 
@@ -889,7 +892,7 @@ desenfocado o cortado).
 | Fondo | Uso |
 |---|---|
 | Acuario | Apertura |
-| Salón de actos | Cita de Ichika |
+| Salón de actos (`bg_salon_actos` + versión de solo foco, `bg_salon_actos_una_luz`, por Transform) | Cita de Ichika |
 | Calle comercial de barrio (`bg_calle_comercial` + versión de tarde, `bg_calle_comercial_tarde`, por Transform) | Cita de Nino |
 | Museo de historia, sala del Sengoku | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
@@ -1044,6 +1047,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   El Cap. 2 no tiene aún nada traducido: se pueden cambiar líneas hasta que empiece el inglés de cada
   cita (TB-1, 12 ene, para Miku y Nino). Solo es intocable el texto publicado del Cap. 1.
 - **`cg_foto_acuario`:** decidir la ropa del protagonista ese domingo antes de generarlo.
+- **Transform `una_luz` del salón de actos (A07):** las paredes y el techo quedan algo claros para
+  «solo el foco». Revisarlo en el juego; si hace falta, se baja el brillo en la matriz, sin regenerar.
 - **Transform de atardecer del parque:** el cielo se vuelve verde azulado grisáceo. Revisarlo en el
   juego.
 - **Probar las partidas de la v1.1** con el código del Cap. 2 (§6).

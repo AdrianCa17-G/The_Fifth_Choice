@@ -41,32 +41,32 @@ image bg_salon_actos_una_luz = Transform(
     matrixcolor = BrightnessMatrix(-0.12) * SaturationMatrix(0.85) * TintMatrix("#f0dcc0")
 )
 
-## CG 1 · Llegada (sección de Ichika en la Galería). Plano POV desde la puerta del
-## fondo, sin el MC. Ichika en la orilla del escenario, de perfil, con un guion
-## abierto en cada mano y los brazos separados. Filas de asientos en primer plano.
+## CG 1 · Llegada (sección de Ichika en la Galería). Plano desde la sala, sin el MC.
+## Ichika al pie del escenario, de espaldas a la cámara, con un guion abierto en cada
+## mano y los brazos separados; la cara de perfil, mirando la silla de la izquierda.
 image cg_ichika_guiones = "images/cg/cap2_citas/ichika_guiones.webp"
 
 ## CG 2 · La cita (sección de Ichika). Los dos de pie en el escenario, bajo el foco.
-## Ichika de frente, con las dos manos en los hombros del MC, colocándolo donde
-## quiere; se ríe. Del MC se ve la espalda y la nuca: queda de espaldas al cuadro.
+## Ichika en tres cuartos, con las dos manos en el hombro del MC, colocándolo donde
+## quiere; se ríe. Del MC solo entran el hombro y la manga, desenfocados, por la izquierda.
 image cg_ichika_escena = "images/cg/cap2_citas/ichika_escena.webp"
 
-## CG 3 · La Grieta (sección de Ichika). Plano POV desde el escenario, sin el MC.
-## Ichika en el centro, bajo el único foco, con el guion cerrado colgando de una
-## mano. La boca entreabierta a media frase y los ojos en ningún sitio. La sala,
-## negra detrás de ella.
+## CG 3 · La Grieta (sección de Ichika). Plano desde el lateral del escenario, donde
+## está él, sin el MC. Ichika en tres cuartos, bajo el único foco, con el guion cerrado
+## colgando de una mano. La boca entreabierta a media frase y los ojos en ningún sitio.
+## La sala, a oscuras.
 image cg_ichika_blanco = "images/cg/cap2_citas/ichika_blanco.webp"
 
-## CG 4 · La Decisión (sección de Ichika). Plano POV desde los asientos, sin el MC.
-## Ichika media vuelta hacia la cámara, dentro del foco, con el guion cerrado contra
-## la pierna. Mira a quien tiene delante y espera. El resto del salón, en negro.
+## CG 4 · La Decisión (sección de Ichika). Mismo plano y misma tanda que el CG 3, sin
+## el MC. Ichika girada hacia la cámara, dentro del foco, con el guion cerrado contra la
+## pierna. Mira a quien tiene delante y espera. El resto del salón, en penumbra.
 image cg_ichika_esperando = "images/cg/cap2_citas/ichika_esperando.webp"
 
 ## CG 5 · Momento cálido (sección de Ichika). Solo en la rama cálida. Tono
-## romántico. El salón ya vacío, con el único foco apagándose al fondo. Ichika de
-## pie en la orilla del escenario, inclinada hacia quien tiene delante, con el
-## guion cerrado contra el pecho y las dos manos encima. Mira a los ojos, sin
-## sonrisa de actriz. Del MC solo entra el hombro por el borde del cuadro.
+## romántico. El salón ya vacío. Ichika abajo, al pie del escenario, y la cámara arriba,
+## donde está él (picado leve). Aprieta el guion cerrado contra el pecho con las dos
+## manos encima y lo mira a los ojos, sin sonrisa de actriz. Sin el MC en cuadro:
+## la cámara es él.
 image cg_ichika_salon_vacio = "images/cg/cap2_citas/ichika_salon_vacio.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
@@ -101,13 +101,13 @@ label cap2_cita_ichika:
     scene cg_ichika_guiones
     with dissolve
 
-    narrador "Ahí estaba Ichika en la orilla del escenario, con un guion abierto en cada mano."
+    narrador "Ahí estaba Ichika al pie del escenario, con un guion abierto en cada mano."
 
     narrador "Leía las dos partes, cambiando de voz, y se contestaba sola."
 
     mc_pensamiento "Lleva seis semanas durmiéndose de pie y todavía le sobran dos papeles."
 
-    narrador "Se paró en medio de una frase y se quedó mirando los asientos vacíos."
+    narrador "Se paró en medio de una frase y se quedó mirando la silla de la izquierda."
 
     mc_pensamiento "Esa cara no la pone cuando sabe que la miran."
 
