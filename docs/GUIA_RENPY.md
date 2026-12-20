@@ -13,7 +13,7 @@ con horas: leer antes de tocar código.
 variables, fondos, sprites, transforms, audio, funciones, la pantalla de nombre y
 `label start`.
 
-La interfaz vive aparte: `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy` y
+La interfaz vive aparte: `06_main_menu.rpy`, `06b_menu_cap2.rpy`, `07_ui.rpy`, `08_extras.rpy` y
 `09_menus_sistema.rpy` (ver `GUIA_UI.md`). El resto de archivos que no son guion:
 
 | Archivo | Qué contiene |
@@ -241,6 +241,11 @@ para decidir «primera vez» (la entrada animada del menú principal).
 **La música del menú principal se reinicia** si el `Play` va dentro de la
 pantalla: usar `define config.main_menu_music`, que suena una sola vez aunque se
 entre y salga de los submenús.
+
+**Para que esa música dependa del estado**, cambiar `config.main_menu_music` en un
+`config.start_callbacks`: corre al abrir el juego y en cada vuelta al menú, **antes** de que el
+motor la ponga. `label before_main_menu` llega tarde: la pista vieja ya ha empezado. Ejemplo:
+`menu_elegir_musica` (`06b_menu_cap2.rpy`).
 
 **`config.all_character_callbacks`** se ejecuta en cada línea de diálogo: sirve
 para detectar cambios de fondo y enseñar la cinta del lugar con `renpy.show_screen`.

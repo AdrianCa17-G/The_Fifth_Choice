@@ -18,7 +18,7 @@ game/audio/bgm/bgm_hermanas/   ichika_tema, nino_tema, miku_tema,
 
 game/audio/bgm/cap2/           cita_yotsuba, cita_nino, cita_ichika,
                                cita_miku, cita_itsuki,
-                               acuario, cumpleanos         (.ogg)
+                               acuario, cumpleanos, menu   (.ogg)
 
 game/audio/sfx/    papel_mesa, timbre, silla, toque_puerta,
                    manija, puerta_abre, correr, portazo,
@@ -136,6 +136,7 @@ volver a exportarlo comprime dos veces.
 | `cita_miku` (Cap. 2) | そらいろ自転車 (Noru) | OpenTracks |
 | `cita_itsuki` (Cap. 2) | マカロンとマグカップ (Crep) | OpenTracks |
 | `cumpleanos` (Cap. 2) | 風のお便り (しんさんわーくす) | OpenTracks |
+| `menu_cap2` (Cap. 2) | «Day 1» (Red Velvet), cover de piano | Marco D. Piano Tutorial (con permiso) |
 
 
 ### Pistas del Capítulo 2 (AU01, 19/12/2026)
@@ -167,7 +168,7 @@ Content ID. Términos: licencia, artículo de juegos y artículo de uso de
   (la entrada suena una vez) y al llegar al final del ogg vuelve a X segundos. Con
   `play music cita_yotsuba fadein 2.0` basta.
 - **Pendiente:** `cita_miku` es la pista 2 de Noru, la pensada para bucle, bajada del vídeo del canal oficial de OpenTracks en YouTube (mp3 de ~99 kbps, más pobre que los demás): se recortaron el silencio del principio y del final y vuelve al principio entero. Si la web deja bajar la pista 2 en mp3 de calidad, conviene cambiarla.
-  El tema del menú del Cap. 2 va aparte: elegido el cover de «Day 1», sin permiso todavía (§9 y seguimiento de AU01).
+- **Tema del menú (`audio.menu_cap2`, `menu.ogg`, 19/12/2026).** Cover de piano de «Day 1», de Marco D. Piano Tutorial ([vídeo](https://www.youtube.com/watch?v=I501fqie8DM)). Permiso del autor, textual: «Hi, Adrian. You can use the song with all freedom, just put my video in your credits.» Por eso los créditos llevan el enlace al vídeo: no quitarlo. Sale de un MP3 de 96 kbps. `<loop 71.54>`, 191,5 s, −14,9 LUFS, pico −1,2 dBTP: salta donde la onda de las dos vueltas es idéntica, 120 s justos. Empalme revisado con Earshot (mismos ataques y mismo pulso que sin cortar); falta que lo escuche Adrian.
 - **Antes de publicar:** la licencia pide cifrar o convertir los audios para que no se
   puedan copiar con facilidad; si no, los términos del juego deben prohibir extraerlos.
   Convertimos a OGG y los empaqueta el `.rpa`, pero los términos del juego no lo dicen.
@@ -544,6 +545,6 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Cualquier cita | `descubrimiento` no suena |
 | Apertura en el acuario | `acuario` (hoy suenan `main_theme` y los temas de hermana, provisionales) |
 | Cumpleaños | `cumpleanos` |
-| Menú principal del Cap. 2 | Elegido el cover de piano de «Day 1» (Red Velvet, canal Marco D. Piano Tutorial). No está en el juego: falta el permiso de su autor |
+| Menú principal del Cap. 2 | `menu_cap2` (cover de «Day 1»); lo elige `menu_elegir_musica`. Suena sin cortes en los submenús y para con la tarjeta del capítulo |
 
 Falta medir cuántas líneas cubre cada pista en su cita (§8), con el guion ya integrado.

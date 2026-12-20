@@ -29,7 +29,7 @@ Faltan dos capítulos y los finales. El Capítulo 2 está en producción: el dí
 | Capítulo 1 | `02_cap1_*.rpy` | ✅ Lanzado — apertura, 3 hubs, 5 eventos de hermana, 3 beats, Evento 6 y final malo (variantes A y B) |
 | Minijuegos | `10_*.rpy` | ✅ Lanzado — uno por hermana, en el Evento 6 |
 | Interfaz | `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy`, `09_menus_sistema.rpy`, `hub_mapa.rpy`, `12`–`16` | ✅ Lanzado |
-| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar (19/12/2026). Hecho: apertura, hubs con el mapa de corcho y «Cita completada», las cinco citas, los beats de Yotsuba e Ichika (escritos, sin integrar), el minijuego de Yotsuba, los CG de las citas de Yotsuba e Ichika, los 25 sprites de calle y 7 pistas de música. Falta: el beat de Miku, interconexiones, víspera, cumpleaños, cierre, cuatro minijuegos y el resto de los CG y fondos |
+| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar (19/12/2026). Hecho: apertura, hubs con el mapa de corcho y «Cita completada», las cinco citas, los beats de Yotsuba e Ichika (escritos, sin integrar), el minijuego de Yotsuba, los CG de las citas de Yotsuba e Ichika, los 25 sprites de calle, 7 pistas de música y el menú principal con su tema. Falta: el beat de Miku, interconexiones, víspera, cumpleaños, cierre, cuatro minijuegos y el resto de los CG y fondos |
 | Capítulo 3 | `04_capitulo3.rpy` | ⬜ Pendiente |
 | Finales | `05_finales.rpy` | 🟨 Solo el final malo del Capítulo 1; faltan el cálculo final, los cinco románticos, el final malo del Capítulo 3 y el secreto |
 

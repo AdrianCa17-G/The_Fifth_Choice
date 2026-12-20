@@ -727,10 +727,10 @@ lo que no está escrito ahí queda para G12:
 
 | Elemento | Cap. 2 |
 |---|---|
-| Menú principal | Nuevo, con los sprites de calle. Añade «Empezar el Capítulo 2». Sustituye al del Cap. 1 en cuanto el jugador ha terminado el Cap. 1 (`persistent.cap1_estado`; `ui_estilo` no sirve aquí porque viaja dentro de cada partida y el menú no tiene partida). U05 |
-| Logo del menú | Nuevo, solo en el menú del Cap. 2: misma composición y la flor de siempre, con los sprites de calle `c2_` y detalles del álbum (`generar_logo.py`). El del Cap. 1 se queda en su menú. U05 |
-| Tema del menú | Pista nueva para el menú del Cap. 2. **AU01 (19/12):** elegido un cover de piano de «Day 1» (Red Velvet, canal Marco D. Piano Tutorial); falta el permiso de su autor y no está en el juego. El cover de «Hatsukoi» (canal ESUG) se reserva para el Cap. 3. Créditos en `16_creditos.rpy` y `CREDITOS.md` cuando haya permiso. Ojo: `config.main_menu_music` es fija y poner `Play` dentro de la pantalla reinicia la música al entrar y salir de los submenús (GUIA_RENPY §3) |
-| Tarjeta de capítulo | `cortinilla_cap2_inicio` en estilo álbum, cuando haya título del Cap. 2. U05 |
+| Menú principal | «El álbum abierto»: **hecho (U05)**, propio del capítulo y sin nada del menú del Cap. 1 (GUIA_UI §4). Sustituye al del Cap. 1 cuando existe `persistent.cap1_estado` y `CAP2_DISPONIBLE` es True (`ui_estilo` no sirve aquí porque viaja dentro de cada partida y el menú no tiene partida). «Capítulo 1» rejuega desde el principio; terminarlo otra vez sustituye el estado con el que empieza el Cap. 2. Faltan los sprites y el fondo definitivos (A23) |
+| Logo del menú | **Hecho (U05)**, solo en el menú del Cap. 2: misma composición con los sprites de calle `c2_`, cantoneras y washi (`generar_logo.py cap2`). El del Cap. 1 se queda en su menú |
+| Tema del menú | **Hecho (AU01, 19/12):** cover de piano de «Day 1» (Red Velvet, canal Marco D. Piano Tutorial), con permiso de su autor. `menu_elegir_musica` (`config.start_callbacks`) lo elige antes de que suene el menú (GUIA_RENPY §3). El cover de «Hatsukoi» (canal ESUG) se reserva para el Cap. 3 |
+| Tarjeta de capítulo | `cortinilla_cap2_inicio`: «La lista de invitados», cinta «Primavera». **Hecha (U05)** (GUIA_UI §4) |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4); faltan las cinco fotos de PixAI (§11) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
 | Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel teñido de su color, washi en dos esquinas), como las polaroids: **hecha (U03)**. Las cajas de diálogo se quedan como en el Cap. 1 |
@@ -738,7 +738,7 @@ lo que no está escrito ahí queda para G12:
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
 | «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana: **hecha (U04b)**, una página con un sitio por tarde y el sello «TARDE n» según la rama (GUIA_UI §4) |
 | Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha: **hecho (M02)**, con entrada y salida de paso de página (MARCO_COMUN §8 ter) |
-| Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan |
+| Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan: **hecho (U05)**, `call calendario_hoja(30, 29)` (GUIA_UI §4) |
 | Barra de progreso | Las páginas del álbum |
 | Chat y «Continuará» | Mismo lenguaje de álbum y fotos |
 | Tarjetas de Finales (Extras) | La silueta se va aclarando con el progreso hasta el sprite de boda (U07, ver abajo) |
@@ -848,6 +848,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 |---|---|
 | Set de calle por hermana (`c2_neutral`, `c2_sonriendo`, `c2_sonrojada`, propia, `c2_radiante`). Propias: `c2_guino`, `c2_arreglandose`, `c2_escondida`, `c2_saludando`, `c2_orgullosa` | 25 |
 | Maruo, 2 sprites (con la v1.2, junto al nuevo `cg_maruo_reunion`) | 2 |
+| Menú principal del Cap. 2 [NUEVO]: cuerpo entero con la ropa de calle, exclusivos del menú (A23, vie 15 de enero, prescindible; hoy salen los `c2_neutral`) | 5 |
 | Raiha `emocionada`, la usa la apertura (A13, jue 14 de enero; falta el PNG) | 1 |
 
 ### CG
@@ -900,6 +901,7 @@ desenfocado o cortado).
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
+| Fondo de primavera con cerezos para la foto del menú [NUEVO] (A23; hoy, el parque) | Menú principal del Cap. 2 |
 
 Se reutilizan el departamento, la cocina (`bg/cap1_beats`), la casa de los Uesugi
 (`comedor`, `cuarto_mc`) y los fondos del Cap. 1 para la variante `promesa` de la
@@ -911,7 +913,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 |---|---|
 | Pistas nuevas: una por cita y otra para el cumpleaños (AU01: en el juego) | 6 |
 | La 7.ª pista: el acuario de la apertura (AU01: en el juego) | 1 |
-| Tema del menú principal del Cap. 2, aparte (AU01: falta el permiso) | 1 |
+| Tema del menú principal del Cap. 2, aparte (AU01: en el juego) | 1 |
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
 | Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco», A13) | 1 |
@@ -971,8 +973,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   - Escenas con las seis: Raiha en 0.10 y las cinco de 0.40 a 0.88.
 - **C02 (03/12/2026):** `miku_c2` y `raiha emocionada` ya están definidos en
   `03_cap2_apertura.rpy`. `stop music` al empezar `cap2_apertura` no hace falta: cada
-  variante del domingo arranca con `play music hogar`. Sigue pendiente la tarjeta
-  `cortinilla_cap2_inicio` (el título del Cap. 2 sigue sin definir).
+  variante del domingo arranca con `play music hogar`. La tarjeta `cortinilla_cap2_inicio`
+  está desde U05.
 - **06/12/2026:** `miku_c2`, `raiha emocionada` y los sprites `c2_` (incluidos los
   cinco `c2_radiante`) viven ya en `00_definiciones.rpy`.
 - **C03a (08/12/2026):** `cap2_hub(n)` (`03_cap2_hubs.rpy`) muestra `mapa_hub(n, cap=2)`,
@@ -1012,6 +1014,10 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **U04b (19/12/2026):** `cap2_hub` hace `call cita_completada` justo después de apuntar la cita en
   `hub_visitadas_cap2`. No recibe nada, no guarda estado de partida ni toca puntos: lee la última
   de la lista y su rama (`hub_rama(h, 2)`). Sin el estilo álbum no hace nada.
+- **U05 (19/12/2026):** `call calendario_hoja(antes, ahora)` va después de cambiar `tiempo_restante`
+  (que ya queda guardado aunque la animación no salga). El calendario no está fijo en el mapa: en el
+  hub 3 (Golden Week) enseñaría «11 días» cuando faltan 6 o menos. Si G14/G15 o C06 cambian
+  `tiempo_restante`, basta con otra llamada; con un solo día hará falta «Queda 1 día».
 - **G08 (18/12/2026):** `marca_beat(hermana)` devuelve la rama que marca la llegada de un beat
   (la del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; `None` sin visita). Vive en
   `03_cap2_beat_Ichika.rpy`; C05 la mueve a `17_continuidad.rpy`, junto a `rama_cap()`.

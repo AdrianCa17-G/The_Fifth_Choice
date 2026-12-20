@@ -394,7 +394,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | `normalizar_extra.py` | Lo mismo para Isanari y Raiha. Raiha por altura con su fila de ojos; Isanari con `--entero`, `--pelar` y `--alargar` (sección 3). |
 | `escalar_cgs.py` | Pasa un lote de CG y fondos a 1920×1080 con Lanczos y WebP 95. Realce de nitidez **solo a las fuentes JPEG** y con umbral. |
 | `generar_ui.py` | Genera los PNG de la interfaz en `game/ui/` (cajas, cintas, tarjetas, iconos, decoración por hermana). Ver `GUIA_UI.md` |
-| `generar_logo.py` | Arma el logo del menú con los sprites `neutral` de las hermanas |
+| `generar_logo.py` | Arma el logo del menú con los sprites `neutral` de las hermanas; con `cap2`, el del Cap. 2 (§10) |
 | `recortar_menu.py` | Quita el fondo y recorta al contenido un sprite del menú (cuerpo completo) |
 | `quitar_fondo_ia.py` |	Quita el fondo de un render con rembg (modelo de anime). Flujo: este → `normalizar_sprite.py` → `limpiar_halo.py --solo-halo` |
 | `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90 |
@@ -718,10 +718,32 @@ hasta los zapatos**, a diferencia de los del juego, que se cortan bajo la rodill
   pelo; con `MENU_GUIA = True` aparece una línea verde que el pelo de las cinco
   debe tocar.
 - Tras reemplazar un sprite, borrar `game/cache`.
-- El logo se genera por script (`generar_logo.py`) con los sprites `neutral`: no
+- El logo se genera por script (`generar_logo.py`, desde `herramientas/`) con los sprites `neutral`: no
   regenerarlo con IA, porque las siluetas salían inconsistentes.
 - Para publicar no se usa arte oficial: los PNG bajados de internet al principio se
   sustituyeron por estos.
+
+### Menú del Capítulo 2 (U05, 19/12/2026)
+
+El menú del Cap. 2 (`06b_menu_cap2.rpy`) es el álbum abierto, con las cinco dentro de una
+foto grande. **Provisional:** salen los `c2_neutral` (el marco de la foto tapa su corte bajo
+la rodilla) y el fondo del parque.
+
+**[NUEVO] A23 (vie 15 ene, por la tarde; prescindible):**
+- **Cinco sprites** en `images/menu/cap2/<h>_menu_c2.png`: 768×1280, cuerpo entero hasta los
+  zapatos, la ropa de calle de §2, mismo proceso que los del Cap. 1 (`recortar_menu.py`,
+  Yotsuba con `--sin-huecos`). Posan para una foto: mirando a cámara, más alegres que los
+  `c2_neutral` y con los brazos cerca del cuerpo (solo hay unos 200 px entre hermanas).
+- **Un fondo** de primavera con cerezos, 1920×1080, sin personas, en
+  `images/bg/cap2_menu/cerezos.webp`. Se ve recortado dentro de la foto: lo importante, al centro.
+- **Al integrarlos (P01, sáb 16):** rutas en `MENU2_SPR` y `MENU2_FONDO`; `MENU2_CORONILLA` con la
+  fila donde empieza el pelo (sin lazo, antenas ni ahoge); `MENU2_PIES = 815`, para que los
+  zapatos queden dentro de la foto, y `MENU2_X` si se pisan.
+
+**Logo del Cap. 2:** `python generar_logo.py cap2` → `images/Logo_Menu_cap2.png`. Sin parámetro
+genera el del Cap. 1 (`Logo_Menu_v2.png`), que sale idéntico. Usa los `c2_neutral`; para otros
+sprites, cambiar `SPRITES["cap2"]` y volver a ejecutarlo. El recorte espera el lienzo del juego
+(760×930 más las filas del lazo o el ahoge), así que con los del menú hay que ajustar `silueta()`.
 
 ## 11. Sprites del hub
 

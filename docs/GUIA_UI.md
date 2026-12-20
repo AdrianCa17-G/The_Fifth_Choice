@@ -18,19 +18,20 @@ Todo lo aprendido montando la interfaz. **Transversal**: vale para los tres cap�
 | `00_definiciones.rpy` | los `Character` (con `ui_personaje`) |
 | `07_ui.rpy` | funciones de UI, flor, HUD, cinta del lugar, decisiones con peso |
 | `07b_collage.rpy` |	Collage de pensamientos del beat casa (datos `COLLAGE_CG` y `COLLAGE_POS`)
-| `06_main_menu.rpy` | menú principal |
+| `06_main_menu.rpy` | menú principal: `main_menu` elige entre `menu_cap1` (aquí) y `menu_cap2` |
+| `06b_menu_cap2.rpy` | menú principal del Cap. 2 «El álbum abierto» y la elección de su música |
 | `08_extras.rpy` | Galería (datos en GALERIA), Finales y el popup de versiones (final_versiones) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de, Ayuda, confirmaciones |
 | `hub_mapa.rpy` |	Pantalla del mapa de hubs (`HUB_DESTINOS`, el orden de la tabla es el orden en pantalla)
 | `hub_corcho.rpy` | Mapa del hub del Cap. 2 «Flor de rutas» (`mapa_corcho`, `CORCHO_PLANES`), «Cita completada» (`cita_completada`, `CITAC_*`) y sus pruebas (`mapa_corcho_prueba`, `cita_completada_prueba`) |
-| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: `obturador` y `pagina` (transiciones), su sonido (`album_con_sonido`, `config.with_callback`) y `cortinillas_album_prueba` |
+| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: `obturador` y `pagina` (transiciones), su sonido (`album_con_sonido`, `config.with_callback`) y `cortinillas_album_prueba`; el calendario de hojas (`calendario_hoja`) y la tarjeta del capítulo (`cortinilla_cap2_inicio`) |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar un capítulo (`PROG_IMAGEN`, `progreso_chicas`) |
 | `12_e6_boletin.rpy` | Evento 6: boletín de notas (`boletin_cinco`), tintes del CG de las cinco y su audio. La Galería vive en `08_extras.rpy` |
 | `15_chat_grupo.rpy` | Chat del grupo «¡Equipo Quintillizas + Tutor!» (`chat_grupo`, `chat_ver`) y los mensajes de sus tres apariciones (`CHAT_DEBUT`, `CHAT_SEMANA`, `chat_sabado`, `chat_e6`) |
 | `16_creditos.rpy` | Créditos (fuente única: `CREDITOS_AVISO`, `CREDITOS_GRATIS`, `CREDITOS`), aviso inicial (`splashscreen`), rol (`creditos_rol`) y «Continuará» (`continuara`, `cap1_continuara`) |
 | `screens.rpy` | `say`, `choice`, menú rápido |
 | `herramientas/generar_ui.py` | genera todos los PNG de `game/ui/` |
-| `herramientas/generar_logo.py` | genera el logo con los sprites `neutral` |
+| `herramientas/generar_logo.py` | genera el logo con los sprites `neutral` (`cap2`: el del Cap. 2) |
 | `herramientas/recortar_menu.py` | prepara los sprites del menú |
 | `herramientas/generar_fondos_collage.py` | Genera `game/ui/collage_fondo_<hermana>.webp` |
 
@@ -64,6 +65,9 @@ Los fondos del collage: python `generar_fondos_collage.py`. Importa `generar_ui.
   - Coste: el obturador es un `ImageDissolve` con dos PNG a 960×540 (`ui/album/obturador_mascara.png`, `obturador_laminas.png`, de `generar_ui.py album`); la página, una matriz por fotograma (`perspective` + `RotateMatrix`), sin PNG ni shaders propios. Nada de Python por fotograma.
   - Tiempos en `OBT_*` y `PAGINA_*`; `OBT_CIERRE` y `PAGINA_GIRO` están copiados en `ALBUM_SFX` de `generar_cortinillas.py`: si cambias uno, cambia el otro y regenera (`python generar_cortinillas.py album`).
   - Prueba: consola → `jump cortinillas_album_prueba` (dos obturadores, dos páginas y las dos con el estilo del Cap. 1, que deben salir como un dissolve mudo).
+- **Calendario de hojas (Cap. 2, U05, `13b_cortinillas_album.rpy`):** `$ tiempo_restante = _("29 días")` y, después, `call calendario_hoja(30, 29)`. Es el «Quedan X» del Cap. 2: la escena se apaga, entra el calendario de Yotsuba (cabecera en su verde), a los 0,55 s la hoja vieja se arranca con `hoja.mp3` y cae, y sale «Quedan 29 días». Dura 1,75 s + 0,3 s de fundido. Solo con `ui_estilo` «album». Mismas reglas que «Cita completada» (`citac_animar`): un clic corta (0,3 s blindados); no sale saltando, con Transiciones apagado ni en rollback. El valor se guarda antes de animar, así que nunca queda a medias. Tiempos en `CAL_*`; PNG `ui/album/cal_*.png` (`generar_ui.py album`). Prueba: consola → `jump calendario_hoja_prueba`.
+- **Tarjeta del Cap. 2 (U05, `13b_cortinillas_album.rpy`):** `call cortinilla_cap2_inicio`, al empezar `cap2_apertura`. La página gira, caen las cinco fotos del mapa y entran «CAPÍTULO 02», «La lista de invitados» y la washi «Primavera». Usa los tiempos de `CORT_RITMOS["largo"]`, sobre los que está escrito `cort_capitulo.ogg`: si cambian, cambia el sonido. 5,4 s + 0,8 s de fundido; un clic la corta. Prueba: consola → `jump cortinilla_cap2_prueba`.
+- **Menú principal del Cap. 2 «El álbum abierto» (U05, `06b_menu_cap2.rpy`):** sale con `menu_es_cap2()` (`persistent.cap1_estado` y `CAP2_DISPONIBLE`). **No comparte nada con el del Cap. 1, a propósito** (decisión de Adrian: único de este capítulo). Izquierda, la lista de invitados: cada opción es un renglón a mano (`menu2_renglon`) con el motivo de su hermana; al señalarlo se le pega una washi de su color, y en la foto solo esa hermana conserva el color. «Empezar el Capítulo 2» es neutra y lleva la washi siempre. Derecha, la foto de las cinco, que sale del blanco la primera vez que se abre el menú (no con Transiciones apagado). **Capas:** fondo, cinco sprites y encima `ui/album/menu2_pagina.png`, un solo PNG de pantalla completa con la ventana transparente: el marco recorta la foto. Sin partículas. Renglones en `MENU2_FILA_Y`/`MENU2_FILA_H`, copiados en `generar_ui.py`. Arte definitivo y logo: GUIA_ARTE §10.
 - **Capítulo en los guardados:** `$ save_name = "Capítulo 2"` al empezar cada capítulo.
 - **Final revivible:** crear label final_<clave> que termine en return. La carta o caja de Finales se vuelve clicable sola cuando el final está conseguido y el label existe (final_label() usa renpy.has_label).
 - **Final con versiones:** añadir cada versión a FINALES_TEMPRANO (08_extras.rpy) con su label y su scope, y poner su flag persistent.final_malo_temprano_<v>_visto en el cierre del final. El popup la muestra bloqueada hasta que se vea.
