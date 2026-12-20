@@ -893,5 +893,6 @@ label cap2_beat_ichika_m4:
 
     ## El reloj del capítulo (CAP2_DEFINICION §1). La UI lo enseña («Quedan 11 días»).
     $ tiempo_restante = _("11 días")
+    call calendario_hoja(12, 11) from _call_calendario_hoja_ichika
 
     jump cap2_interconexion_5

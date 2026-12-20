@@ -757,4 +757,6 @@ label cap2_beat_yotsuba_m4:
 
     stop music fadeout 2.0
 
+    call calendario_hoja(30, 29) from _call_calendario_hoja_yotsuba
+
     jump cap2_interconexion_3

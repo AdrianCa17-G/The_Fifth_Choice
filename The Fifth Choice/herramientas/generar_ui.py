@@ -1465,6 +1465,69 @@ def estilo_mapa():
     guardar(mapa_sello(), "album/mapa_sello.png")
 
 
+# Calendario de hojas (U05, screen calendario_hoja en 13b_cortinillas_album.rpy). Es
+# el de Yotsuba, que lleva la cuenta: la cabecera va en su verde. CAL_* están copiados
+# en el .rpy: cambia los dos sitios.
+CAL_HOJA = (420, 470)
+CAL_TAPA = (460, 100)
+CAL_SOMBRA = 40                   # margen de la sombra de la base
+
+
+def papel_liso(ancho, alto):
+    """Papel del álbum a medida (la tesela repetida)."""
+    papel = album_papel()
+    capa = Image.new("RGB", (ancho, alto))
+    for x in range(0, ancho, PAPEL_LADO):
+        for y in range(0, alto, PAPEL_LADO):
+            capa.paste(papel, (x, y))
+    return capa.convert("RGBA")
+
+
+def album_cal_hoja():
+    """Una hoja: papel con el borde de arriba rasgado (se ve al arrancarla; pegada,
+    lo tapa la cabecera) y un canto fino para separarla de la de debajo."""
+    ancho, alto = CAL_HOJA
+    azar = random.Random(55)
+    pts = [E(0, alto)]
+    for x in range(0, ancho + 1, 7):
+        pts.append(E(x, azar.randint(2, 15)))
+    pts.append(E(ancho, alto))
+    forma = Image.new("L", (ancho * SS, alto * SS), 0)
+    ImageDraw.Draw(forma).polygon(pts, fill=255)
+    forma = forma.resize((ancho, alto), Image.LANCZOS)
+    img = papel_liso(ancho, alto)
+    canto = mezclar(PAPEL_COLOR, (120, 96, 74), 0.45) + (255,)
+    ImageDraw.Draw(img).line((0, 0, 0, alto - 1, ancho - 1, alto - 1, ancho - 1, 0), fill=canto, width=2)
+    img.putalpha(forma)
+    return img
+
+
+def album_cal_base():
+    """El cartón de detrás, con su sombra: asoma 20 px a los lados y abajo."""
+    ancho, alto = CAL_TAPA[0], CAL_HOJA[1] + 90
+    m = CAL_SOMBRA
+    alfa = Image.new("L", (ancho + 2 * m, alto + 2 * m), 0)
+    ImageDraw.Draw(alfa).rounded_rectangle((m, m + 8, m + ancho, m + alto + 8), radius=12, fill=170)
+    img = Image.new("RGBA", alfa.size, (20, 12, 8, 255))
+    img.putalpha(alfa.filter(ImageFilter.GaussianBlur(12)))
+    carton = Image.new("RGBA", (ancho, alto), mezclar(PAPEL_COLOR, (120, 92, 66), 0.55) + (255,))
+    carton.putalpha(mascara_redondeada(ancho, alto, 12))
+    img.alpha_composite(carton, (m, m))
+    return img
+
+
+def album_cal_tapa():
+    """La cabecera: tira del verde de Yotsuba con las dos grapas que sujetan las hojas."""
+    ancho, alto = CAL_TAPA
+    img = Image.new("RGBA", (ancho, alto), mezclar(COLORES_HERMANAS[3], (40, 70, 50), 0.30) + (255,))
+    d = ImageDraw.Draw(img)
+    d.rectangle((0, alto - 5, ancho, alto), fill=mezclar(COLORES_HERMANAS[3], (20, 40, 30), 0.55) + (255,))
+    for x in (70, ancho - 70):
+        d.rounded_rectangle((x - 22, 12, x + 22, 20), radius=4, fill=(226, 222, 214, 255))
+    img.putalpha(mascara_redondeada(ancho, alto + 12, 12).crop((0, 0, ancho, alto)))
+    return img
+
+
 def estilo_album():
     """«Álbum de primavera» del Cap. 2, en game/ui/album/. Las recetas nuevas
     (U02, U03...) se añaden aquí con guardar(..., "album/<nombre>.png")."""
@@ -1478,6 +1541,9 @@ def estilo_album():
         guardar(album_washi(motivo, COLORES_HERMANAS[k], semilla), "album/washi_" + nombre + ".png")
     guardar(album_obturador_mascara(), "album/obturador_mascara.png")
     guardar(album_obturador_laminas(), "album/obturador_laminas.png")
+    guardar(album_cal_hoja(), "album/cal_hoja.png")
+    guardar(album_cal_base(), "album/cal_base.png")
+    guardar(album_cal_tapa(), "album/cal_tapa.png")
     guardar(album_mj_columna(), "album/mj_columna.png")
     guardar(album_mj_destello(), "album/mj_destello.png")
     guardar(album_mj_cinta(), "album/mj_cinta.png")

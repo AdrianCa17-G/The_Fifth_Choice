@@ -105,6 +105,130 @@ transform pagina(old_widget=None, new_widget=None):
 
 
 ################################################################################
+##  CALENDARIO DE HOJAS (U05) — la cuenta atrás del 5 de mayo
+##
+##  El calendario que lleva Yotsuba: la hoja vieja se arranca y deja ver la nueva.
+##  Es el «Quedan X» del Cap. 2 (en el Cap. 1 iba en la tarjeta del hub y en la cinta).
+##
+##  Uso, DESPUÉS de cambiar tiempo_restante (que ya queda guardado pase lo que pase):
+##      $ tiempo_restante = _("29 días")
+##      call calendario_hoja(30, 29) from _call_calendario_hoja_...
+##
+##  Mismas reglas que «Cita completada» (citac_animar, hub_corcho.rpy): un clic la
+##  corta; saltando, con «Transiciones» apagado o en rollback no sale. Solo con
+##  ui_estilo "album". Sonido: hoja.mp3 al arrancarla.
+##  PNG: ui/album/cal_*.png (`python generar_ui.py album`).
+##  PRUEBA: consola (Shift+O) → jump calendario_hoja_prueba
+################################################################################
+
+define CAL_HOJA = (420, 470)            # = CAL_HOJA de generar_ui.py
+define CAL_TAPA = (460, 100)            # = CAL_TAPA
+define CAL_ARRANCA = 0.55               # segundo en que se arranca la hoja
+define CAL_TOTAL = 1.75                 # antes del fundido de 0,3 s
+
+screen calendario_hoja(antes, ahora):
+    zorder 95
+
+    add Solid("#1B1026") at cal_velo
+
+    fixed:
+        xysize (CAL_TAPA[0], 560)
+        xalign 0.5 ypos 170
+        at cal_entra
+
+        add "ui/album/cal_base.png" pos (-40, -40)
+        use cal_hoja_vista(ahora, mjtr_quieto)
+        use cal_hoja_vista(antes, cal_arranca)
+        add "ui/album/cal_tapa.png"
+        text _("5 DE MAYO"):
+            align (0.5, 0.0) yoffset 30
+            font HUD_FUENTE size 36 kerning 4 color "#FFFFFF"
+
+    text _("Quedan [tiempo_restante!t]"):
+        xalign 0.5 ypos 800
+        font gui.name_text_font size 56 color "#FFF8FC"
+        outlines [(5, "#1B1026", 0, 0)]
+        at cal_texto
+
+    timer CAL_ARRANCA action Play("audio", audio.sfx_hoja)
+
+
+## Una hoja con su número. Va bajo la cabecera, que tapa el borde rasgado.
+screen cal_hoja_vista(numero, t_hoja):
+    fixed:
+        xysize CAL_HOJA
+        pos (20, 70)
+        at t_hoja
+        add "ui/album/cal_hoja.png"
+        text str(numero):
+            align (0.5, 0.5) yoffset 10
+            font gui.libreta_font size 250 color "#3E2E24"
+
+
+transform cal_velo:
+    alpha 0.0
+    linear 0.25 alpha 0.6
+
+transform cal_entra:
+    alpha 0.0 yoffset -40
+    easein 0.28 alpha 1.0 yoffset 0
+
+## Un tironcito y cae girando.
+transform cal_arranca:
+    transform_anchor True anchor (0.0, 0.0) rotate_pad False
+    rotate 0 offset (0, 0) alpha 1.0
+    pause (CAL_ARRANCA - 0.10)
+    easein 0.10 offset (0, 10) rotate 2
+    parallel:
+        easeout 0.50 offset (170, 620) rotate 24
+    parallel:
+        pause 0.25
+        linear 0.25 alpha 0.0
+
+transform cal_texto:
+    alpha 0.0
+    pause (CAL_ARRANCA + 0.25)
+    linear 0.2 alpha 1.0
+
+
+default cal_qm_previo = True
+
+label calendario_hoja(antes, ahora):
+
+    if ui_estilo != "album" or not citac_animar():
+        return
+
+    $ cal_qm_previo = quick_menu
+    $ quick_menu = False
+    window hide
+
+    ## 0,3 s blindados: el clic de la última línea no se la lleva. Después, un clic corta.
+    show screen calendario_hoja(antes, ahora)
+    $ renpy.pause(0.3, hard=True)
+    $ renpy.pause(CAL_TOTAL - 0.3)
+    hide screen calendario_hoja
+    with Dissolve(0.3)
+
+    $ quick_menu = cal_qm_previo
+    window auto
+
+    return
+
+
+label calendario_hoja_prueba:
+    $ ui_estilo = "album"
+    scene bg_departamento
+    with dissolve
+    $ tiempo_restante = _("29 días")
+    call calendario_hoja(30, 29) from _call_calendario_hoja_prueba
+    $ renpy.say(narrador, "Fin: 30 a 29.")
+    $ tiempo_restante = _("11 días")
+    call calendario_hoja(12, 11) from _call_calendario_hoja_prueba_1
+    $ renpy.say(narrador, "Fin: 12 a 11.")
+    return
+
+
+################################################################################
 ##  PRUEBA
 ################################################################################
 
