@@ -19,6 +19,7 @@ no muestra texto en español dentro de ninguna imagen. **Lista de imágenes para
 | Ruta (desde `game/`) | Texto | Decisión |
 |---|---|---|
 | `images/Logo_Menu_v2.png` | «The Fifth Choice», «五等分の花嫁», «QUINTESSENTIAL QUINTUPLETS FAN GAME» | Ya está en inglés y japonés. Sirve para todos los idiomas. |
+| `images/Logo_Menu_cap2.png` (Cap. 2, 19/12/2026) | El mismo texto que el logo del Cap. 1 | Igual: sirve para todos los idiomas. |
 | `images/bg/escuela.webp` | Placas del portón en kanji (ilegibles, decorado) | Ambientación japonesa. No se traduce. |
 | `images/Fondo_Menu.png` | Cartel «自主創造» y la pizarra en kanji | Ambientación japonesa. No se traduce. |
 | `images/bg/entrada_edificio.webp` | «30» en la puerta | Número. No se traduce. |
@@ -26,6 +27,9 @@ no muestra texto en español dentro de ninguna imagen. **Lista de imágenes para
 | `images/cg/examen.webp`, `cg/cap1_mov6/*`, `cg/cap1_final_malo/*` | Garabatos y números en hojas de examen | Sin palabras legibles. No se traduce. |
 | `images/cg/cap1_hubs/nino_*.webp` | Envases y una lista de la compra con pseudo-japonés | Decorado. No se traduce. |
 | `ui/ico_info.png`, `ui/ico_ayuda.png` | «i» y «?» (generados por `herramientas/generar_ui.py`) | Símbolos universales. No se traducen. |
+
+Las demás piezas de U05 (`ui/album/menu2_pagina.png`, `ui/album/cal_*.png`) no llevan texto: los rótulos se
+dibujan con `Text`. El resto de imágenes del Cap. 2 se revisa cuando el arte esté cerrado.
 
 ## Cómo se reemplazaría una imagen si hiciera falta
 

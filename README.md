@@ -84,7 +84,7 @@ The_Fifth_Choice/
     └── game/
         ├── *.rpy          ver la tabla de abajo
         ├── tl/            english/ (Cap. 1 completo); turkish/, russian/, french/ e italian/ (en curso, fuera de la compilación)
-        ├── audio/         bgm/ (13 + bgm_hermanas/ con 5 + cap2/ con 7), sfx/ (efectos y cortinillas), ambientes
+        ├── audio/         bgm/ (13 + bgm_hermanas/ con 5 + cap2/ con 8), sfx/ (efectos y cortinillas), ambientes
         ├── images/        bg/, cg/, sprites/, chibis/, hubs/, menu/
         ├── ui/            PNG de la interfaz, generados por script
         ├── gui/           plantilla del motor, retocada
@@ -116,10 +116,11 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `02_cap1_conexiones.rpy` | Interconexiones entre bloques, reacciones de la hermana visitada y clima del capítulo |
 | `02_cap1_evento6.rpy` | Evento 6: semana de exámenes y cierre del capítulo |
 | `02_cap1_final_malo.rpy` | Despido temprano, variantes A y B |
-| `03_cap2_inicio.rpy` | Entrada del Capítulo 2 (`cap2_inicio`, `cap2_desde_menu`) |
+| `03_cap2_inicio.rpy` | Entrada del Capítulo 2 (`cap2_inicio`, `cap2_desde_menu` y `cap2_desde_v11`, para quien terminó el Cap. 1 en la v1.1) |
 | `03_cap2_*.rpy` | Guion del Capítulo 2: apertura, hubs, las cinco citas y los beats de Yotsuba e Ichika. El beat de Miku, conexiones, víspera, cumpleaños y cierre son esqueletos, aún sin escribir |
 | `05_finales.rpy` | Entrada al final malo del Capítulo 1; aquí irá el resto de finales |
-| `06_main_menu.rpy` | Menú principal |
+| `06_main_menu.rpy` | Menú principal del Cap. 1 y elección entre los dos menús |
+| `06b_menu_cap2.rpy` | Menú principal del Cap. 2 «El álbum abierto», su música, sus easter eggs y la tarjeta «Seguir al Capítulo 2» |
 | `07_ui.rpy`, `07b_collage.rpy` | HUD, cinta del lugar, decisiones con peso; collage del beat casa |
 | `08_extras.rpy` | Galería, Finales y Extras (minijuegos, animaciones, repetir) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de, Ayuda |
@@ -129,11 +130,11 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `11_e6_debug.rpy` | Pruebas del Evento 6 |
 | `12_e6_boletin.rpy` | Boletín de notas |
 | `13_transiciones.rpy` | Cortinillas de capítulo, tarde, examen y finales |
-| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: obturador y paso de página |
+| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: obturador y paso de página; calendario de hojas y tarjeta del capítulo |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar capítulo |
 | `15_chat_grupo.rpy` | Chat de grupo de las quintillizas |
 | `16_creditos.rpy` | Aviso inicial, créditos (fuente única) y «Continuará» |
-| `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`persistent.cap1_estado`), `rama_cap`, `CAP2_DISPONIBLE` |
+| `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`persistent.cap1_estado`) y su reconstrucción desde la v1.1, `rama_cap`, `CAP2_DISPONIBLE` |
 | `showcase_devlog*.rpy` | Solo para grabar los reels; fuera de la compilación |
 | `gui.rpy`, `options.rpy`, `screens.rpy` | Configuración del motor |
 
