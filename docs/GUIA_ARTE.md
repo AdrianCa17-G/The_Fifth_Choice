@@ -729,8 +729,9 @@ El menú del Cap. 2 (`06b_menu_cap2.rpy`) es el álbum abierto, con las cinco de
 foto grande. **Provisional:** salen los `c2_neutral` (el marco de la foto tapa su corte bajo
 la rodilla) y el fondo del parque.
 
-**[NUEVO] A23 (vie 15 ene, por la tarde; prescindible):**
-- **Cinco sprites** en `images/menu/cap2/<h>_menu_c2.png`: 768×1280, cuerpo entero hasta los
+**[NUEVO] A23 (vie 15 ene, por la tarde). Los sprites son obligatorios y de cuerpo completo, igual que
+los del Cap. 1 (decisión de Adrian, 19/12/2026); solo el fondo es prescindible:**
+- **Cinco sprites** en `images/menu/cap2/<h>_menu_c2.png`: 768×1280, cuerpo completo hasta los
   zapatos, la ropa de calle de §2, mismo proceso que los del Cap. 1 (`recortar_menu.py`,
   Yotsuba con `--sin-huecos`). Posan para una foto: mirando a cámara, más alegres que los
   `c2_neutral` y con los brazos cerca del cuerpo (solo hay unos 200 px entre hermanas).

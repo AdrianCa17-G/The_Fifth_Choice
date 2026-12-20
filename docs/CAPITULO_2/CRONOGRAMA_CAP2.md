@@ -14,7 +14,8 @@ el código, manda el código.
 
 **Estado a 19/12/2026 (semana 3).** Guion: la apertura, las cinco citas y los beats de Yotsuba e
 Ichika están pulidos; sigue el beat de Miku (G09). Arte: 25 sprites de calle, 5 CG del acuario y
-5 de la cita de Yotsuba y 5 de la cita de Ichika. Música: las 7 pistas y el tema del menú, en el juego (AU01). Interfaz: calendario de hojas, menú principal y tarjeta del Cap. 2 (U05).
+5 de la cita de Yotsuba y 5 de la cita de Ichika. Música: las 7 pistas y el tema del menú, en el juego (AU01). Interfaz: calendario de hojas, menú principal y tarjeta del Cap. 2 (U05), y la tarjeta para quien viene de la v1.1. **El sábado 19
+queda cerrado.** Del menú faltan los cinco sprites de cuerpo completo (A23, obligatorios).
 **Faltan para el punto de control 1 (dom 20):** A08 y U06. R04 y R05 ya están programados.
 
 **Qué cambió en la v1.4 (12/12/2026)**
@@ -99,7 +100,7 @@ Ichika están pulidos; sigue el beat de Miku (G09). Arte: 25 sprites de calle, 5
 3. **Los puntos de control mandan.** Si uno falla, se tira de la palanca que toque (§7) el mismo día, no la semana siguiente.
 
 **Dónde está lo justo.** Dos sitios:
-- **El arte:** 21 tandas (con A21, las fotos del mapa del hub, y A23, el menú; A23 es prescindible) para 17 días de arte entre el 6 de diciembre y el 17 de enero. Las tardes de los viernes son el desahogo.
+- **El arte:** 21 tandas (con A21, las fotos del mapa del hub, y A23, el menú) para 17 días de arte entre el 6 de diciembre y el 17 de enero. Las tardes de los viernes son el desahogo.
 - **El inglés del 9 al 15 de enero:** seis sesiones de Code seguidas, sin un día de respiro. El ritmo medido en la v1.1 (Prólogo + Cap. 1, ~37.000 palabras y 6.589 entradas, del 24 al 27 de noviembre) es de unas 9-10.000 palabras por sesión; las ~50.000 del Cap. 2 son 5-6. Cuadra, pero si una sesión se cae hay que tirar de palanca el mismo día.
 
 **Por qué el guion no se adelanta.** Lo limita el bucle de corrección (una sección cada día y
@@ -321,8 +322,8 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 | **Mar 12** | **RV5 · Revisión narrativa de Itsuki** (última) · *Code:* **TB-1 · Inglés: citas de Miku y Nino + beat de Miku** | Chat + Code |
 | **Mié 13** | **G16 · Cierre: aplicar los cambios de las seis revisiones, palabras ≤ 50.000 y líneas ≤ 100 caracteres → ESPAÑOL CONGELADO (PC3)** · *Code:* **TB-2 · Inglés: cita de Itsuki + víspera + cumpleaños 1** | Chat + Code |
 | **Jue 14** | A12 · Chibis de Ichika y Miku (10). A13 · Maruo, 2 sprites (PixAI + una edición de cara en ChatGPT), Raiha `emocionada` (1) y su chibi `neutral` (1) + los 4 iconos de objetos de «El juego de las cinco» · *Code:* **TB-3 · Inglés: cumpleaños 2 y 3 + chat** | Manual + Code |
-| **Vie 15** | R07 · **Anuncio de la fecha + tráiler corto**. Por la tarde, A23 · Sprites del menú del Cap. 2 (5) + fondo con cerezos [NUEVO], **prescindible** · *Code:* **TB-4 · Inglés: interconexiones + huérfanas + interfaz y minijuegos nuevos + revisor → INGLÉS COMPLETO** | Chat + Code |
-| **Sáb 16** | A16 · CG del cumpleaños: la mesa + la foto ×3 (misma semilla). A15b · Departamento decorado. **T07 · Pase de lectura del inglés** (no solo el revisor: es la fuente del ruso y del turco) · *Code:* P01 · Checklist de rutas en ES y EN + pruebas automáticas (lint, revisor, saltos de depuración por clima) + integrar A23 en el menú, si está | Manual + Chat + Code |
+| **Vie 15** | R07 · **Anuncio de la fecha + tráiler corto**. Por la tarde, A23 · Sprites del menú del Cap. 2 (5), **de cuerpo completo, obligatorios** + fondo con cerezos [NUEVO] · *Code:* **TB-4 · Inglés: interconexiones + huérfanas + interfaz y minijuegos nuevos + revisor → INGLÉS COMPLETO** | Chat + Code |
+| **Sáb 16** | A16 · CG del cumpleaños: la mesa + la foto ×3 (misma semilla). A15b · Departamento decorado. **T07 · Pase de lectura del inglés** (no solo el revisor: es la fuente del ruso y del turco) · *Code:* P01 · Checklist de rutas en ES y EN + pruebas automáticas (lint, revisor, saltos de depuración por clima) + integrar A23 en el menú | Manual + Chat + Code |
 | **Dom 17** | A20 · CG de la víspera + CG del reencuentro de Maruo e Isanari. A17 · `cg_maruo_reunion` rehecho → **juego completo, 45 CG** · *Code:* **P06 · Build privado de beta + guía de prueba → empieza la beta (17 al 19)** | Manual + Code |
 
 ### S8 · lun 18 – dom 24 ene · semana 7 (~12 h) · pruebas y lanzamiento
@@ -384,8 +385,9 @@ replantean después del lanzamiento.
 **Las palancas, en este orden.** Los tres recortes de la v1.2 del cronograma ya **no están
 planificados**: el capítulo se produce completo y esto solo se toca si un punto de control falla.
 
-**Antes que cualquier palanca caen las tareas prescindibles:** U04c (chibis en el mapa) y A23 (sprites
-y fondo del menú del Cap. 2; sin ella, el menú sale con los `c2_` y el parque, que ya funcionan).
+**Antes que cualquier palanca caen las tareas prescindibles:** U04c (chibis en el mapa) y el fondo con
+cerezos de A23 (sin él, queda el parque). **Los cinco sprites de A23 no se caen:** el menú no se publica
+con los `c2_` cortados; si el viernes 15 no salen, se mueven de día, siempre antes del lanzamiento.
 
 1. **Las mejoras de la §7 bis no entran** (coste 0: solo es no añadir).
 2. **Interconexiones de 7.000 a 4.000 palabras.** Ahorra ~4 h de guion y una media sesión de inglés.
@@ -519,7 +521,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | **RV6** | **Revisión narrativa · MC y secundarios** | F4 | G01–G15 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). Es la que toca todo el capítulo: va primera del bloque B para que ninguna tanda de inglés quede expuesta |
 | C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). **Ya hecho (19/12):** la tarjeta «Seguir al Capítulo 2» para quien terminó el Cap. 1 en la v1.1 (CAP1 §9). Falta probarla con la build v1.1 publicada: terminar allí, instalar la nueva encima y seguir (PC y Android) |
 | A22 | Fondo del restaurante familiar (`bg_restaurante_familiar`) | F3 | G08 | S6 | ⬜ | Sáb 9, con A14b. `images/bg/cap2_beats/restaurante_familiar.webp`; descripción en la cabecera de `03_cap2_beat_Ichika.rpy` |
-| A23 | **Sprites del menú del Cap. 2 (5) + fondo con cerezos** | F3 | U05, A01–A05 | S7 | ⬜ | **[NUEVO] (19/12).** Vie 15, por la tarde. **Prescindible:** sin ella, el menú sale con los `c2_neutral` y el parque. Cinco sprites de cuerpo entero con la ropa de calle, más alegres que los `c2_neutral` (Adrian los ve serios), y un fondo de primavera con cerezos, 1920×1080. Especificación en GUIA_ARTE §10. Se integra en P01 (sáb 16) |
+| A23 | **Sprites del menú del Cap. 2 (5) + fondo con cerezos** | F3 | U05, A01–A05 | S7 | ⬜ | **[NUEVO] (19/12).** Vie 15, por la tarde. **Los sprites son obligatorios y de cuerpo completo, hasta los zapatos** (decisión de Adrian, 19/12): los `c2_neutral` de hoy, cortados bajo la rodilla, son solo provisionales. Cinco sprites con la ropa de calle, más alegres que los `c2_neutral` (Adrian los ve serios), y un fondo de primavera con cerezos, 1920×1080 (solo el fondo es prescindible: queda el parque). Especificación en GUIA_ARTE §10. Se integra en P01 (sáb 16) |
 | A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Sáb 9. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: los fija G09 |
 | RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio. Ampliar su cita de 2.385 a ~2.500 palabras (~115; CAP2_DEFINICION §10) |
 | TA-1 | **Inglés: apertura + cita y beat de Yotsuba** (~8.000) | F4 | RV1, RV6 | S6 | ⬜ | **Nuevo (12/12).** Sáb 9 |
@@ -537,7 +539,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A16 | CG del cumpleaños (mesa + foto ×3) | F3 | G11, G13 | S7 | ⬜ | Sáb 16 |
 | A15 | Fondo del acuario (con A19) + departamento decorado | F3 | G01, G11 | S7 | ⬜ | A15b (departamento) el sáb 16 |
 | T07 | Pase de lectura del inglés | F4 | TB-4 | S7 | ⬜ | Sáb 16. Es la fuente del ruso y del turco |
-| P01 | Checklist de rutas + pruebas automáticas | F5 | C09, TB-4 | S7 | ⬜ | Sáb 16. Incluye integrar A23 en el menú, si está hecha (rutas y medidas de `06b_menu_cap2.rpy`, GUIA_ARTE §10) |
+| P01 | Checklist de rutas + pruebas automáticas | F5 | C09, TB-4 | S7 | ⬜ | Sáb 16. Incluye integrar A23 en el menú y comprobar que se ven los zapatos de las cinco (rutas y medidas de `06b_menu_cap2.rpy`, GUIA_ARTE §10) |
 | A20 | CG de la víspera + CG del reencuentro de Maruo e Isanari | F3 | G10, G13, A13 | S7 | ⬜ | Dom 17 |
 | A17 | `cg_maruo_reunion` rehecho | F5 | A13 | S7 | ⬜ | Dom 17 |
 | P06 | Beta cerrada (build privado + guía de prueba) | F5 | P01, T07, A16, A20 | S7 | ⬜ | Dom 17 → beta del 17 al 19 (§8). **Sale con el juego completo, sin placeholders** |

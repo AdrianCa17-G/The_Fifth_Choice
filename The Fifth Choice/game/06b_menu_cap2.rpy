@@ -20,7 +20,8 @@
 ##  PNG: `python generar_ui.py album` (MENU2_* copiados allí) y
 ##       `python generar_logo.py cap2`.
 ##
-##  [NUEVO] A23: cinco sprites de cuerpo entero con la ropa de calle. Al llegar:
+##  [NUEVO] A23: cinco sprites de CUERPO COMPLETO con la ropa de calle; obligatorios
+##  para publicar (los c2_ van cortados bajo la rodilla). Al llegar:
 ##  rutas en MENU2_SPR, MENU2_CORONILLA y MENU2_PIES = 815 (los pies, dentro de la foto).
 ##  [NUEVO] Fondo con cerezos: ruta en MENU2_FONDO.
 ################################################################################

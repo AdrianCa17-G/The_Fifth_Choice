@@ -850,7 +850,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 |---|---|
 | Set de calle por hermana (`c2_neutral`, `c2_sonriendo`, `c2_sonrojada`, propia, `c2_radiante`). Propias: `c2_guino`, `c2_arreglandose`, `c2_escondida`, `c2_saludando`, `c2_orgullosa` | 25 |
 | Maruo, 2 sprites (con la v1.2, junto al nuevo `cg_maruo_reunion`) | 2 |
-| Menú principal del Cap. 2 [NUEVO]: cuerpo entero con la ropa de calle, exclusivos del menú (A23, vie 15 de enero, prescindible; hoy salen los `c2_neutral`) | 5 |
+| Menú principal del Cap. 2 [NUEVO]: **cuerpo completo, hasta los zapatos, obligatorio**, con la ropa de calle y exclusivos del menú (A23, vie 15 de enero; hoy salen los `c2_neutral`, provisionales) | 5 |
 | Raiha `emocionada`, la usa la apertura (A13, jue 14 de enero; falta el PNG) | 1 |
 
 ### CG
