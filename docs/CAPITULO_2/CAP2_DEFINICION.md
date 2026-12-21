@@ -69,7 +69,8 @@ Isanari (de fotógrafo) y Raiha.
 
 - **Puntos igual que en el Cap. 1.** Cálida `sumar_punto(h, 3)`, tibia
   `sumar_punto(h, 1)`, fría 0 y `desaires_cap2 += 1`. Una cita por hermana y
-  capítulo. Los beats no dan puntos. **No hay despido.**
+  capítulo. Los beats no dan puntos. **No hay despido**, pero sí final malo (ver «Final malo
+  del Cap. 2», más abajo en esta sección).
 - **Consecuencia del sistema que conviene tener presente al escribir:**
   - Con umbral 10 y techo 9, el final romántico de una hermana exige **tres cálidas
     con ella, una por capítulo**.
@@ -80,20 +81,66 @@ Isanari (de fotógrafo) y Raiha.
 
 ### Clima del capítulo: la lista de invitados
 
-`clima_cap2` se calcula una vez, en la víspera, con las mismas reglas que
-`clima_cap1`:
+El final malo se comprueba al terminar la cita 2 (variante A) y la cita 3 (variante B).
+`clima_cap2` se calcula en la víspera, solo para quien llega a ella, con las mismas
+reglas que el clima del Cap. 1:
 
 | Clima | Cuándo | Qué es él en el cumpleaños |
 |---|---|---|
-| `invitado` | 0 frías y al menos 2 cálidas | Lo invitan ellas. Se sienta a la mesa, da sus regalos y sale en medio de la foto |
-| `amigo` | Todo lo demás | Lo invita el grupo (Yotsuba, por el chat). Está, pero en un borde |
-| `tutor` | 2 o más frías | Lo invita Maruo, formal, «por el contrato». Pasa la fiesta en la cocina con Raiha y queda fuera de la foto |
+| `invitado` | 0 frías y al menos 2 cálidas (la «buena» del Cap. 1) | Lo invitan ellas. Se sienta a la mesa, da sus regalos y sale en medio de la foto |
+| `amigo` | Todo lo demás (la «mixta» del Cap. 1) | Lo invita el grupo (Yotsuba, por el chat). Está, pero en un borde |
+| Final malo | 2 o más frías (la «mala» del Cap. 1) | No llega al cumpleaños (ver abajo) |
 
-- Las tres variantes funcionan como final del capítulo.
-- Para contener las palabras, solo cambian **la llegada, la mesa y la foto**.
+- **El clima `tutor` desaparece (21/12/2026).** Con dos frías ya no se llega al
+  cumpleaños, así que se quedaba sin ninguna combinación. Su foto (las cinco sin él)
+  pasa al final malo.
+- Las dos variantes del clima funcionan como final del capítulo. Para contener las
+  palabras, solo cambian **la llegada, la mesa y la foto**.
+- **La foto es el CG por estado**, como la escena de estudio del E6 en el Cap. 1
+  (buena: las cinco estudiando; mixta: repasando; mala: la del prólogo):
+  `invitado`, él en el centro; `amigo`, en un borde; final malo, las cinco con Raiha y
+  sin él. Siguen siendo tres fotos.
 - Además del clima, cada hermana reacciona en el cumpleaños según su rama del Cap. 2.
 - **Eco de la fría:** una sola línea en el beat siguiente a la cita (por ejemplo,
   «Nino ya me lo contó»). No hay reproches recurrentes.
+
+### Final malo del Cap. 2 (decidido el 21/12/2026)
+
+- **Por qué.** Hasta ahora, con 2 o 3 frías se llegaba igual al cumpleaños: el Cap. 2
+  no se podía perder. No es un despido (Maruo no lo echa): sin contrato, la respuesta
+  de la fría a la pregunta del capítulo es «nada». Es un final agridulce: su vida de
+  tutor sigue, pero nunca llega a acercarse a ninguna.
+- **La misma tabla de 27 combinaciones (25 filas) que el Cap. 1:**
+
+  | Variante | Combinaciones | Dónde salta |
+  |---|---|---|
+  | A · «La Golden Week» | FF (la tarde 3 no se juega) | Al terminar la cita 2, en lugar de la interc. 4 |
+  | B · «La invitación» | CFF, FCF, FTF, TFF | Al terminar la cita 3, en lugar de la interc. 6 (no se juegan el beat de Miku ni la víspera) |
+
+- **A (propuesta, se cierra al escribirla):** el horario de Golden Week de las cinco se
+  cuadra sin él, porque él no pidió ninguna tarde. El resto de la primavera se resume
+  en clases.
+- **B:** llega la invitación formal de Maruo, «por el contrato», y él la rechaza: es
+  cosa de familia y él solo es el tutor. La distancia la elige él: ni ellas lo excluyen
+  ni él es cruel (la fría sigue siendo el MC del día 1).
+- **Cierre común:** el 5 de mayo, Isanari va de fotógrafo (lo contrató Maruo) y Raiha
+  va invitada por Yotsuba; él se queda en casa. Isanari vuelve con la foto: las cinco
+  con Raiha, y él no está. El narrador cierra: siguió siendo su tutor, cerca de las
+  cinco, sin llegar a ninguna.
+- **CG:** la variante «final malo» de la foto de Isanari (§11). No suma CG.
+- Sin barra ni «Continuará»: cierra igual que los finales malos del Cap. 1.
+- **Variable:** `final_malo_cap2` (`None` / `"A"` / `"B"`).
+- **Palabras:** ~1.800 (dos entradas cortas + el cierre común).
+- **Finales en Extras: pasan a ser 9** (5 románticos, 3 malos —uno por capítulo— y el
+  secreto polígamo).
+  - La tarjeta del Cap. 1 agrupa sus dos despidos (el temprano y el de la semana de
+    exámenes).
+  - La segunda tarjeta pasa a ser el final malo del Cap. 2 (variantes A y B).
+  - La del Cap. 3 llegará con él. Idea a futuro, sin decidir: un 10.º final por
+    desbloquearlo todo.
+  - **Cuidado:** quien sacó el despido temprano en la v1.1 tiene que seguir viendo
+    desbloqueada la tarjeta del Cap. 1. Los títulos de las tarjetas son texto nuevo
+    para el inglés.
 
 ### La barra al cerrar el Cap. 2
 
@@ -112,6 +159,9 @@ APERTURA → interc. 1 → HUB 1 → cita → interc. 2 → BEAT Yotsuba
 → interc. 5 → HUB 3 → cita → interc. 6 → BEAT Miku
 → VÍSPERA → CUMPLEAÑOS → barra con leyenda → créditos → «Continuará» → cap3_inicio
 ```
+
+Final malo (§2): con 2 frías, la partida sale tras la cita 2 (variante A) o tras la
+cita 3 (variante B) y no llega al cumpleaños.
 
 | Pieza | Qué es |
 |---|---|
@@ -138,6 +188,21 @@ Reglas comunes:
 - Cada beat lee el estado de su hermana: la rama del Cap. 2 si su cita ya ocurrió;
   si no, la rama del Cap. 1 o que no fue visitada.
 - **El beat es la hermana con las demás; la cita es la hermana a solas con él.**
+
+### Premio por los beats (decidido el 21/12/2026)
+
+| Beats cálidos (`yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2`) | Premio |
+|---|---|
+| 0 o 1 | Nada extra (dificultad base difícil, regla A de §9) |
+| 2 | Boost de los minijuegos (dificultad base media, regla A) + **CG 46** |
+| 3 | Lo anterior + **la escena de la madre** y su CG (§9) |
+
+- Los tres beats son fijos, así que el 3 de 3 se puede sacar con cualquier ruta que
+  llegue al cumpleaños.
+- **CG 46 [NUEVO]:** su contenido se define en G12/G13.
+- Eligiendo al azar, el CG 46 lo vería ~26 % y la madre ~4 %. Por eso su hueco en la
+  Galería se ve bloqueado, para que se sepa que existe.
+- Depende de que G09 guarde `miku_beat_cap2` con `calida` / `tibia` / `fria`.
 
 ### Beat 1 · Yotsuba · «La cuenta atrás»
 - Escrito (G07: borrador corregido 15/12/2026, pulido 16/12/2026): ver
@@ -592,15 +657,20 @@ Son color, no tramas (§7.5).
 - **Víspera:** prepara la cámara y le toma el pelo por sus «salidas».
 - **Cumpleaños:** Maruo lo contrata como fotógrafo. Se reencuentran dos excompañeros
   que no se ven desde hace años: el bromista y el formal («Por fin me pagas algo»).
-- **La foto que cierra el capítulo es suya.** Cómo sale el protagonista en ella
-  depende de `clima_cap2`.
+- **La foto que cierra el capítulo es suya.** Cómo sale el protagonista en ella depende
+  de `clima_cap2`; en el final malo, la foto es de las cinco con Raiha y él no está (§2).
+- **Premio de 3 de 3 (§9):** restaura e imprime la foto vieja de la madre que le dio
+  Maruo, y es quien lleva el peso de contarla.
 
 ### Maruo
 - **Cumpleaños:** vuelve a casa. Es el escalón intermedio entre el pasillo del E6 y
   la graduación.
 - **La única decisión con un secundario:** «¿Por qué vino usted?». Las opciones se
   tiñen de `mc_motivo` y la respuesta se guarda para el Cap. 3.
-- En el clima `tutor`, es quien invita al protagonista.
+- En la variante B del final malo, su invitación formal es la que el protagonista
+  rechaza (el clima `tutor` ya no existe, §2).
+- **Escena de la madre (§9):** frío, pero con sentimiento, y con más de una línea. Su
+  punto más cálido sigue siendo la graduación.
 
 ---
 
@@ -611,11 +681,37 @@ Son color, no tramas (§7.5).
 2. La mesa: el plato de Nino, el pastel de Miku y los regalos.
 3. Los momentos de cada hermana, con los minijuegos.
 4. Maruo e Isanari.
-5. La pregunta de Maruo.
-6. La foto (según el clima).
-7. El chat del grupo.
-8. Barra con leyenda.
-9. Créditos, «Continuará» y `cap3_inicio`.
+5. **Solo con 3 de 3 beats cálidos:** la escena de la madre (ver abajo).
+6. La pregunta de Maruo.
+7. La foto (según el clima).
+8. El chat del grupo.
+9. Barra con leyenda.
+10. Créditos, «Continuará» y `cap3_inicio`.
+
+### La madre (premio de 3 de 3, decidido el 21/12/2026)
+
+- **Origen:** jugadores del Cap. 1 preguntaron por qué no se ve a la madre ni hay
+  nada de su historia.
+- **Qué cuenta:** su forma de celebrar el 5 de mayo, que explica por qué cada una hace
+  lo que hace en el Cap. 2: Yotsuba cuenta, Nino cocina, Miku hornea, Ichika da su
+  tiempo e Itsuki lleva las cuentas. Es una historia propia del juego, sin copiar el
+  anime ni contradecirlo.
+- **Quién la cuenta:** Isanari lleva el peso. Maruo es frío, pero con sentimiento, y
+  dice más de una línea.
+- **La foto:** es de Maruo, que se la dio a Isanari para restaurarla e imprimirla de
+  regalo. El peso emocional cae también en las hermanas, al reconocerla y recordar
+  ese día.
+- **Cuándo:** tras el reencuentro de Maruo e Isanari y antes de la foto nueva, que
+  cierra el círculo.
+- **No repetir:** ni los pudines (beat de Yotsuba) ni la receta (cita de Nino). El
+  pastel de Miku no es receta de la madre.
+- **CG `cg_madre_foto` [NUEVO]:** la madre con las cinco de niñas, todavía idénticas.
+  - Son seis figuras y no caben en un solo prompt de PixAI (§5). Se hace con la
+    madre sola y las cinco en grupo, compuestas, o con un encuadre que deje a la
+    madre a medias.
+  - Sin LoRA de la madre, se usa la fórmula de Maruo (§10).
+  - Va en la sección «Capítulo 2» de la Galería, con el hueco visible y bloqueado.
+- **Palabras:** ~1.000 (entre 800 y 1.200).
 
 **Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
 lo que no está escrito ahí queda para G12:
@@ -784,7 +880,8 @@ jugador con cada hermana, con la misma escala que la barra de fin de capítulo.
   `persistent.cap1_estado` y `persistent.prog_ultimo`: nadie empieza en sombra por haber
   jugado la v1.1. Con `persistent.ruta_<h>_completa`, 100.
 - **Sin texto nuevo** (no deja traducciones huérfanas): ni porcentaje escrito ni rótulos.
-  Los finales malo, temprano y secreto no cambian.
+  Los finales malos y el secreto no cambian de tratamiento; sus tarjetas se reorganizan
+  (§2, «Final malo del Cap. 2»).
 
 - **El estilo depende del capítulo:** si se rejuega el Cap. 1 desde Extras, se sigue
   viendo con el estilo del Cap. 1.
@@ -813,7 +910,9 @@ Estimación (palabras de diálogo, todas las ramas):
 | Víspera | 1.400 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
-| **Total** | **~37.000** |
+| Final malo (A + B + cierre común) | 1.800 |
+| Escena de la madre (solo 3 de 3) | 1.000 |
+| **Total** | **~40.000** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -869,10 +968,12 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Apertura: 5 individuales (`cg_<hermana>_acuario`) | 5 |
 | Apertura: `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` (sección «Capítulo 2») | 3 |
 | Cumpleaños: la mesa (grupo) | 1 |
-| Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo`, `tutor`) | 3 |
+| Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo` y final malo: las cinco con Raiha, sin él) | 3 |
 | Víspera (Raiha y los regalos) (A20) | 1 |
 | Reencuentro de Maruo e Isanari (A20) | 1 |
-| **Total del Cap. 2** | **45** |
+| CG 46, premio de 2 de 3 beats (contenido en G12/G13) | 1 |
+| La madre, premio de 3 de 3 (`cg_madre_foto`, compuesto) | 1 |
+| **Total del Cap. 2** | **47** |
 
 CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y
@@ -959,7 +1060,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 |---|---|
 | `<h>_rama_cap2`, `<h>_visitada_cap2` | Cómo terminó cada cita |
 | `hub_visitadas_cap2` | Orden de las citas, para los celos y los ecos |
-| `desaires_cap2`, `clima_cap2` (`invitado` / `amigo` / `tutor`) | Clima del capítulo |
+| `desaires_cap2`, `clima_cap2` (`invitado` / `amigo`) | Clima del capítulo (`tutor` desaparece el 21/12/2026, §2) |
+| `final_malo_cap2` (`None` / `"A"` / `"B"`) | Variante del final malo del Cap. 2 (§2) |
 | `yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2` | Decisión de cada beat (`calida` / `tibia` / `fria`, como `nino_rama_beat`). Las dos primeras tienen `default None` en `00_definiciones.rpy` |
 | `yotsuba_marca_beat`, `ichika_marca_beat` | Rama que marca la llegada del beat: la de la cita del Cap. 2 si ya pasó, si no la del Cap. 1; `None` sin visita. `default` en el archivo de cada beat |
 | `ichika_celos_beat` | Hermana de la cita cálida del hub 2 si saltan los celos de la interc. 4; `None` si no. `default` en `03_cap2_beat_Ichika.rpy` |
@@ -1048,17 +1150,29 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **Mapa del hub (08/12, C03a):** el texto de los cinco planes y el corcho quedaron
   hechos en U04a (16/12) y «Cita completada» en U04b (19/12). Faltan las cinco fotos de
   PixAI del mapa (§11).
-- **Retrato del protagonista en la esquina (A06, idea de Adrian, sin decidir).**
-  - **Qué es:** una *side image* de Ren'Py que solo sale con `mc`. Con `mc_pensamiento` y el
-    narrador se oculta sola. Cara y pelo elegibles con `LayeredImage`.
-  - **Choca con** la regla de base «nunca mostrar su rostro».
-  - **Coste:** por recalcular. Se daba por el arte más difícil del juego porque no tenía LoRA,
-    y sí la tiene (GUIA_ARTE §1).
-  - **Si se hace:**
-    - el color de pelo, fijo en oscuro, por `cg_itsuki_azotea`, el único CG que le enseña el pelo de espaldas;
-    - el retrato, con la ropa de cada capítulo;
-    - en el Cap. 2, en una polaroid con washi, no con el triángulo negro del Cap. 1;
-    - desde A06, ningún CG nuevo le enseña el pelo.
+- **Retrato del protagonista en la esquina: decidido el 21/12/2026, va en la v1.3,
+  versión completa** (CRONOGRAMA §11).
+  - **Qué es:** una *side image* de Ren'Py que solo sale con `mc`; con `mc_pensamiento`
+    y el narrador se oculta sola. Se monta con `LayeredImage`.
+  - **Capas** (con IA no se pueden separar ojos, cejas ni boca):
+    - 12 cabezas: 3 peinados × 4 expresiones, todas en la misma pose;
+    - 24 máscaras de pelo e iris (dos por cabeza); el color se pone con `matrixcolor`,
+      unos 6 de pelo × 5 de ojos;
+    - 2 accesorios como capa;
+    - la ropa como una capa del cuello por capítulo (2).
+    - En total, 40 archivos y 270 combinaciones.
+  - El LoRA de Futaro fuerza pelo negro y ojos amarillos: la base se genera con el pelo
+    claro (bajando el peso del LoRA) para poder teñirla.
+  - Se edita `cg_itsuki_azotea` para que no se le vea el pelo, y así el color queda
+    libre. Desde A06 ningún CG nuevo le enseña el pelo.
+  - El retrato familiar del Cap. 1 se edita una sola vez para que no se le lea la cara.
+    No se le pone una capa de cabeza.
+  - Es una excepción a «nunca mostrar su rostro»: solo el retrato que elige el jugador.
+    Los CG siguen sin enseñarle la cara.
+  - Lleva una pantalla de personalización, con texto nuevo en todos los idiomas, y un
+    paso en la tarjeta «Seguir al Capítulo 2» para quien ya terminó el Cap. 1.
+  - En el Cap. 2 el retrato va en una polaroid con washi, no en el triángulo negro del
+    Cap. 1.
 - **Cita de Ichika (G03), para RV2 (3 ene): decidido el 19/12, no se amplía.** El pulido de G08 señaló
   que podía recuperar ~350 palabras, pero con 2.648 ya pasa de las ~2.500 de la regla de §10.
 - **Cita de Nino, para RV4 (10 ene): DECISIÓN PENDIENTE.** Si se le suman ~55 palabras para llegar a 2.500.
