@@ -439,6 +439,130 @@ screen continuara():
         use cinta_boton(_("Volver al menú"), Return(), "", 380, 64, 28)
 
 
+## «Continuará» del Cap. 2 (U06): el mismo cierre con el vestido del álbum. Lo
+## llama cap2_continuara (03_cap2_cierre.rpy); el del Cap. 1 no cambia.
+## La foto de cierre es la del cumpleaños según clima_cap2. shortcut: vacío hasta
+## que existan los 3 CG de la foto (CAP2_DEFINICION §11); entonces, clima → ruta.
+## Mientras, una polaroid que aún se revela.
+define CONT2_FOTO = {}
+define CONT2_FOTO_W = 520
+define CONT2_FOTO_H = 293              # 16:9, como un CG
+
+transform cont2_revela:
+    alpha 0.75
+    block:
+        linear 1.8 alpha 0.35
+        linear 1.8 alpha 0.75
+        repeat
+
+transform cont2_apagada:
+    matrixcolor SaturationMatrix(0.0)
+    alpha 0.45
+
+## Cinta de capítulo: una tira de washi con el título a mano.
+screen cont2_cinta(texto, h, activa, espera):
+    fixed:
+        xysize (760, 72)
+        at cort_entra(espera, -60)
+        if activa:
+            add Fixed(Frame("ui/album/washi_" + h + ".png", 28, 0, 28, 0, tile=True), xysize=(760, 64)) yalign 0.5
+        else:
+            add Fixed(Frame("ui/album/washi_" + h + ".png", 28, 0, 28, 0, tile=True), xysize=(760, 64)) yalign 0.5 at cont2_apagada
+        text texto:
+            align (0.5, 0.5)
+            font gui.libreta_font
+            size 32
+            color PROG_ALB_TINTA
+
+screen continuara_album():
+
+    $ foto = CONT2_FOTO.get(clima_cap2)
+    $ tinta = PROG_ALB_TINTA
+
+    add Tile("ui/album/papel.png", size=(1920, 1080))
+
+    ## Tres puntos, no «…»: Shippori dibuja la elipsis centrada, a la japonesa.
+    text _("Continuará..."):
+        xalign 0.5
+        ypos 70
+        font gui.name_text_font
+        size 96
+        kerning 2
+        color tinta
+        at cort_aparece(0.0, 0.8)
+
+    ## La foto de cierre, pegada con una washi.
+    fixed:
+        xysize (CONT2_FOTO_W + 2 * POLAROID_BORDE, CONT2_FOTO_H + 2 * POLAROID_BORDE + POLAROID_PIE)
+        pos (180, 380)
+        at cort_aparece(0.4, 0.8)
+        fixed:
+            xysize (CONT2_FOTO_W + 2 * POLAROID_BORDE, CONT2_FOTO_H + 2 * POLAROID_BORDE + POLAROID_PIE)
+            at polaroid_giro(-2.0)
+            if foto and renpy.loadable(foto):
+                add Transform(foto, xysize=(CONT2_FOTO_W, CONT2_FOTO_H)) pos (POLAROID_BORDE, POLAROID_BORDE)
+            else:
+                add Transform("ui/album/polaroid_foto.png", xysize=(CONT2_FOTO_W, CONT2_FOTO_H), matrixcolor=TintMatrix("#E4DACB")) pos (POLAROID_BORDE, POLAROID_BORDE)
+                add Transform("ui/album/polaroid_foto.png", xysize=(CONT2_FOTO_W, CONT2_FOTO_H), matrixcolor=TintMatrix("#6E655A")) pos (POLAROID_BORDE, POLAROID_BORDE) at cont2_revela
+            add Frame("ui/album/polaroid.png", POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE + POLAROID_PIE)
+            add "ui/album/washi_yotsuba.png" at prog_washi((CONT2_FOTO_W // 2 + POLAROID_BORDE, 4), -3)
+
+    ## Los capítulos: el 1 y el 2 pegados; el 3, todavía sin color.
+    vbox:
+        xpos 900
+        ypos 250
+        spacing 20
+
+        use cont2_cinta(_("Capítulo 1 · Un estudiante perfecto"), "ichika", True, 0.5)
+        use cont2_cinta(_("Capítulo 2 · La lista de invitados"), "yotsuba", True, 0.7)
+        use cont2_cinta(_("Capítulo 3 · En desarrollo"), "miku", False, 0.9)
+
+    vbox:
+        xpos 880
+        ypos 560
+        xsize 900
+        spacing 16
+        at cort_aparece(1.4, 0.6)
+
+        text _("The Fifth Choice sigue en desarrollo: falta el Capítulo 3."):
+            xalign 0.5
+            text_align 0.5
+            xsize 900
+            size 30
+            color tinta
+        text _("Si te ha gustado y te apetece, puedes apoyar el desarrollo con una donación voluntaria. No hace falta: no desbloquea ni adelanta nada."):
+            xalign 0.5
+            text_align 0.5
+            xsize 900
+            size 26
+            color ui_mezclar(tinta, "#F7F0E4", 0.25)
+        text _("El juego seguirá siendo gratis y completo para todos."):
+            xalign 0.5
+            text_align 0.5
+            xsize 900
+            size 26
+            color TARJETA_TONO["ichika"]
+
+    hbox:
+        xpos 1330
+        xanchor 0.5
+        ypos 900
+        spacing 40
+        at cort_aparece(1.8, 0.6)
+
+        use cinta_boton(_("Apoyar el desarrollo"), OpenURL(CREDITOS_DONAR), "", 480, 64, 28)
+        use cinta_boton(_("Volver al menú"), Return(), "", 380, 64, 28)
+
+
+## PRUEBA — consola (Shift+O): jump continuara_album_prueba
+label continuara_album_prueba:
+    $ quick_menu = False
+    scene bg_negro
+    call screen continuara_album with Dissolve(0.8)
+    $ quick_menu = True
+    return
+
+
 ## Final del Capítulo 1 fuera de un Replay (evento_6 salta aquí tras end_replay).
 ## persistent.cap1_completado ya lo marca e6_retrato antes de la tarjeta de fin.
 ## Antes del rol guarda la copia del Cap. 1 para el Cap. 2 (17_continuidad.rpy).

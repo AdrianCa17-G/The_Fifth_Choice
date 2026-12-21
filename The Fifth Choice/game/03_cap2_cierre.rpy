@@ -19,8 +19,11 @@ label cap2_creditos:
     jump cap2_continuara
 
 
+## «Continuará» del Cap. 2 en estilo álbum (continuara_album, 16_creditos.rpy).
 label cap2_continuara:
-    narrador "[[CAP2 · pendiente U06] «Continuará»"
+    $ quick_menu = False
+    $ renpy.block_rollback()
+    call screen continuara_album with Dissolve(0.8)
     jump cap3_inicio
 
 

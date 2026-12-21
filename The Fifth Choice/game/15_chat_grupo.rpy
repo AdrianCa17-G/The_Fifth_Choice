@@ -227,6 +227,10 @@ define CHAT_LISTA_W = CHAT_W - 2 * CHAT_BORDE - 28
 define CHAT_LISTA_H = CHAT_H - 2 * CHAT_BORDE - CHAT_CAB - CHAT_BARRA - 20
 define CHAT_GLOBO_W = 340
 define CHAT_NEUTRO = "#D9D2E6"
+## Cap. 2 (ui_estilo "album", U06): el celular es una captura impresa pegada en el
+## álbum. Mismas medidas, ritmos y sonidos; cambian colores y carcasa.
+define CHAT_PAPEL = "#F7F0E4"           # = PAPEL_COLOR de generar_ui.py
+define CHAT_TINTA = "#3E2E24"           # = CORCHO_TINTA
 
 init python:
 
@@ -253,11 +257,11 @@ init python:
         disco = Transform("ui/hub_sello_fondo.png", xysize=(lado, lado))
         return AlphaMask(Fixed(fondo, cara, xysize=(lado, lado)), disco)
 
-    def chat_degradado():
+    def chat_degradado(color=CORT_FONDO):
         """Lo viejo se pierde por arriba: franjas del fondo, de opacas a transparentes."""
         capas = []
         for k in range(10):
-            capas.append(Transform(Solid(CORT_FONDO), xsize=CHAT_LISTA_W, ysize=6, ypos=k * 6, alpha=0.95 - k * 0.095))
+            capas.append(Transform(Solid(color), xsize=CHAT_LISTA_W, ysize=6, ypos=k * 6, alpha=0.95 - k * 0.095))
         return Fixed(*capas, xysize=(CHAT_LISTA_W, 60))
 
 
@@ -339,7 +343,7 @@ screen chat_globo(texto, foto, fondo, tinta, quien):
                 text texto:
                     size 19
                     italic True
-                    color "#B9B0C9"
+                    color tinta
             else:
                 text texto:
                     size 21
@@ -348,6 +352,18 @@ screen chat_globo(texto, foto, fondo, tinta, quien):
 
 screen chat_fila_hermana(quien, mensajes):
     $ color = PETALO_COLOR[quien]
+    ## Cap. 2 (ui_estilo "album"): globos de papel teñido y tinta.
+    $ color_nombre = color
+    $ fondo_globo = ui_mezclar(color, CORT_FONDO, 0.62)
+    $ tinta_globo = "#FFF8FC"
+    $ fondo_borrado = ui_mezclar(color, CORT_FONDO, 0.85)
+    $ tinta_borrado = "#B9B0C9"
+    if ui_estilo == "album":
+        $ color_nombre = TARJETA_TONO[quien]
+        $ fondo_globo = ui_mezclar(color, CHAT_PAPEL, 0.55)
+        $ tinta_globo = CHAT_TINTA
+        $ fondo_borrado = ui_mezclar(color, CHAT_PAPEL, 0.85)
+        $ tinta_borrado = "#8E86A0"
     hbox:
         spacing 10
         use chat_avatar(quien, 46)
@@ -356,14 +372,17 @@ screen chat_fila_hermana(quien, mensajes):
             text chat_nombre(quien):
                 font gui.name_text_font
                 size 18
-                color color
+                color color_nombre
             for texto, foto in mensajes:
                 if foto == "borrado":
-                    use chat_globo(texto, foto, ui_mezclar(color, CORT_FONDO, 0.85), "#B9B0C9", quien)
+                    use chat_globo(texto, foto, fondo_borrado, tinta_borrado, quien)
                 else:
-                    use chat_globo(texto, foto, ui_mezclar(color, CORT_FONDO, 0.62), "#FFF8FC", quien)
+                    use chat_globo(texto, foto, fondo_globo, tinta_globo, quien)
 
 screen chat_fila_mc(mensajes):
+    $ color_nombre = CHAT_NEUTRO
+    if ui_estilo == "album":
+        $ color_nombre = CHAT_TINTA
     hbox:
         xalign 1.0
         spacing 10
@@ -373,7 +392,7 @@ screen chat_fila_mc(mensajes):
                 xalign 1.0
                 font gui.name_text_font
                 size 18
-                color CHAT_NEUTRO
+                color color_nombre
             for texto, foto in mensajes:
                 frame:
                     xalign 1.0
@@ -387,14 +406,19 @@ screen chat_fila_mc(mensajes):
         use chat_avatar("mc")
 
 screen chat_aviso(texto):
+    $ fondo_aviso = ui_mezclar(CORT_FONDO, "#FFFFFF", 0.12)
+    $ tinta_aviso = "#E8DFF5"
+    if ui_estilo == "album":
+        $ fondo_aviso = ui_mezclar(CHAT_PAPEL, CHAT_TINTA, 0.10)
+        $ tinta_aviso = CHAT_TINTA
     frame:
         xalign 0.5
-        background chat_redondo(ui_mezclar(CORT_FONDO, "#FFFFFF", 0.12), 14)
+        background chat_redondo(fondo_aviso, 14)
         padding (16, 6, 16, 6)
         xmaximum 440
         text texto:
             size 17
-            color "#E8DFF5"
+            color tinta_aviso
             text_align 0.5
             xalign 0.5
 
@@ -406,9 +430,26 @@ screen chat_grupo():
     zorder -5
 
     default degradado = chat_degradado()
+    default degradado_album = chat_degradado(CHAT_PAPEL)
 
     $ filas, fuera = chat_filas(chat_lista, chat_n)
     $ miembros = 6 - len(fuera)
+
+    ## Cap. 2 (ui_estilo "album"): captura impresa pegada en el álbum.
+    $ es_album = (ui_estilo == "album")
+    $ cab_fondo = ui_mezclar(CORT_FONDO, "#FFFFFF", 0.07)
+    $ cab_linea = CHAT_NEUTRO
+    $ cab_tinta = "#FFF8FC"
+    $ cab_sub = "#CFC6E0"
+    $ barra_fondo = ui_mezclar(CORT_FONDO, "#FFFFFF", 0.08)
+    $ barra_tinta = "#8E86A0"
+    if es_album:
+        $ cab_fondo = ui_mezclar(CHAT_PAPEL, CHAT_TINTA, 0.07)
+        $ cab_linea = CHAT_TINTA
+        $ cab_tinta = CHAT_TINTA
+        $ cab_sub = ui_mezclar(CHAT_TINTA, CHAT_PAPEL, 0.35)
+        $ barra_fondo = ui_mezclar(CHAT_PAPEL, CHAT_TINTA, 0.08)
+        $ barra_tinta = ui_mezclar(CHAT_TINTA, CHAT_PAPEL, 0.45)
 
     add Solid("#0B0712C8")
 
@@ -417,10 +458,17 @@ screen chat_grupo():
         ypos CHAT_Y
         xysize (CHAT_W, CHAT_H)
 
-        ## Carcasa y pantalla ciruela
-        add chat_redondo("#120A1C", 44) xysize (CHAT_W, CHAT_H)
-        add Frame(Transform("ui/opcion_marco.png", zoom=44 / 28.0, matrixcolor=TintMatrix(CHAT_NEUTRO), alpha=0.35), 44, 44, 44, 44) xysize (CHAT_W, CHAT_H)
-        add chat_redondo(CORT_FONDO, 32) xpos CHAT_BORDE ypos CHAT_BORDE xysize (CHAT_W - 2 * CHAT_BORDE, CHAT_H - 2 * CHAT_BORDE)
+        if es_album:
+            ## Sombra leve, borde blanco de foto y la pantalla de papel.
+            add chat_redondo("#000000", 20, 0.22) xpos 6 ypos 8 xysize (CHAT_W, CHAT_H)
+            add chat_redondo("#FBF8F2", 20) xysize (CHAT_W, CHAT_H)
+            ## Crop: dentro de un fixed, Tile llena todo el padre aunque lleve size.
+            add Crop((0, 0, CHAT_W - 2 * CHAT_BORDE, CHAT_H - 2 * CHAT_BORDE), Tile("ui/album/papel.png")) xpos CHAT_BORDE ypos CHAT_BORDE
+        else:
+            ## Carcasa y pantalla ciruela
+            add chat_redondo("#120A1C", 44) xysize (CHAT_W, CHAT_H)
+            add Frame(Transform("ui/opcion_marco.png", zoom=44 / 28.0, matrixcolor=TintMatrix(CHAT_NEUTRO), alpha=0.35), 44, 44, 44, 44) xysize (CHAT_W, CHAT_H)
+            add chat_redondo(CORT_FONDO, 32) xpos CHAT_BORDE ypos CHAT_BORDE xysize (CHAT_W - 2 * CHAT_BORDE, CHAT_H - 2 * CHAT_BORDE)
 
         ## Flor de agua
         add Transform("ui/flor.png", zoom=6.0, alpha=0.05, matrixcolor=TintMatrix(C_ICHIKA)) xalign 0.5 ypos (CHAT_BORDE + CHAT_CAB + 90)
@@ -431,9 +479,9 @@ screen chat_grupo():
             ypos CHAT_BORDE
             xysize (CHAT_W - 2 * CHAT_BORDE, CHAT_CAB)
 
-            add chat_redondo(ui_mezclar(CORT_FONDO, "#FFFFFF", 0.07), 32) xysize (CHAT_W - 2 * CHAT_BORDE, CHAT_CAB)
-            add Solid(ui_mezclar(CORT_FONDO, "#FFFFFF", 0.07)) ypos (CHAT_CAB - 34) xysize (CHAT_W - 2 * CHAT_BORDE, 34)
-            add Solid(CHAT_NEUTRO, xsize=CHAT_W - 2 * CHAT_BORDE, ysize=1, alpha=0.18) ypos (CHAT_CAB - 1)
+            add chat_redondo(cab_fondo, 32) xysize (CHAT_W - 2 * CHAT_BORDE, CHAT_CAB)
+            add Solid(cab_fondo) ypos (CHAT_CAB - 34) xysize (CHAT_W - 2 * CHAT_BORDE, 34)
+            add Solid(cab_linea, xsize=CHAT_W - 2 * CHAT_BORDE, ysize=1, alpha=0.18) ypos (CHAT_CAB - 1)
 
             fixed:
                 xpos 18
@@ -449,7 +497,7 @@ screen chat_grupo():
                 text _("¡Equipo Quintillizas + Tutor!"):
                     font gui.name_text_font
                     size 24
-                    color "#FFF8FC"
+                    color cab_tinta
                 hbox:
                     spacing 4
                     for h in PETALO_ORDEN:
@@ -462,7 +510,7 @@ screen chat_grupo():
                     text __("{} miembros").format(miembros):
                         yalign 0.5
                         size 16
-                        color "#CFC6E0"
+                        color cab_sub
 
         ## Mensajes: pegados abajo; lo viejo se va por arriba (el viewport recorta)
         viewport:
@@ -494,28 +542,40 @@ screen chat_grupo():
                                 fit_first True
                                 use chat_fila_hermana(fila[0], fila[1])
 
-        add degradado xpos (CHAT_BORDE + 14) ypos (CHAT_BORDE + CHAT_CAB + 10)
+        if es_album:
+            add degradado_album xpos (CHAT_BORDE + 14) ypos (CHAT_BORDE + CHAT_CAB + 10)
+        else:
+            add degradado xpos (CHAT_BORDE + 14) ypos (CHAT_BORDE + CHAT_CAB + 10)
 
         ## Barra de escribir (decorativa)
         fixed:
             xpos (CHAT_BORDE + 14)
             ypos (CHAT_H - CHAT_BORDE - CHAT_BARRA)
             xysize (CHAT_LISTA_W, CHAT_BARRA - 12)
-            add chat_redondo(ui_mezclar(CORT_FONDO, "#FFFFFF", 0.08), 24) xysize (CHAT_LISTA_W - 64, CHAT_BARRA - 12)
+            add chat_redondo(barra_fondo, 24) xysize (CHAT_LISTA_W - 64, CHAT_BARRA - 12)
             text _("Mensaje"):
                 xpos 22
                 yalign 0.5
                 size 19
-                color "#8E86A0"
+                color barra_tinta
             fixed:
                 xalign 1.0
                 xysize (CHAT_BARRA - 12, CHAT_BARRA - 12)
                 add Transform("ui/hub_sello_fondo.png", matrixcolor=TintMatrix(ui_mezclar(C_ICHIKA, CORT_FONDO, 0.35)), xysize=(CHAT_BARRA - 12, CHAT_BARRA - 12))
                 add Transform("ui/flor.png", matrixcolor=TintMatrix("#FFF8FC"), xysize=(30, 30)) align (0.5, 0.5)
 
+        ## Las dos washi que la pegan al álbum (de Yotsuba: el grupo es suyo).
+        if es_album:
+            add "ui/album/washi_yotsuba.png" at prog_washi((40, 22), -38)
+            add "ui/album/washi_yotsuba.png" at prog_washi((CHAT_W - 40, 22), 38)
+
         ## Atenuado: detrás de los diálogos
-        showif chat_atenuado:
-            add chat_redondo("#05030A", 44, 0.62) xysize (CHAT_W, CHAT_H) at chat_velo
+        if es_album:
+            showif chat_atenuado:
+                add chat_redondo("#05030A", 20, 0.62) xysize (CHAT_W, CHAT_H) at chat_velo
+        else:
+            showif chat_atenuado:
+                add chat_redondo("#05030A", 44, 0.62) xysize (CHAT_W, CHAT_H) at chat_velo
 
 
 ## --- Etiquetas -------------------------------------------------------------------------
@@ -588,5 +648,37 @@ label chat_grupo_prueba:
     hide screen chat_grupo
     with dissolve
 
+    $ quick_menu = True
+    return
+
+## PRUEBA — consola (Shift+O): jump chat_album_prueba
+## Variante álbum del Cap. 2 (U06) con chats del Cap. 1 de ejemplo: el chat del
+## Cap. 2 lo escribe G13 y lo integra C07. No lee ni escribe variables de ruta.
+label chat_album_prueba:
+
+    $ chat_prueba_estilo = ui_estilo
+    $ ui_estilo = "album"
+    $ quick_menu = False
+    scene bg_cuarto_mc
+    with fade
+
+    narrador "PRUEBA · chat en estilo álbum · debut."
+    call chat_ver([("aviso", "PRUEBA · estilo álbum")] + CHAT_DEBUT) from _call_chat_ver_album_1
+    narrador "PRUEBA · atenuado detrás del diálogo."
+    hide screen chat_grupo
+    with dissolve
+
+    narrador "PRUEBA · mensaje del MC y uno borrado."
+    call chat_ver(chat_sabado(0, "mixta"), len(CHAT_SEMANA)) from _call_chat_ver_album_3
+    hide screen chat_grupo
+    with dissolve
+
+    narrador "PRUEBA · fotos y Miku cálida."
+    call chat_ver(chat_e6(True), 1) from _call_chat_ver_album_2
+    narrador "Fin de la prueba."
+    hide screen chat_grupo
+    with dissolve
+
+    $ ui_estilo = chat_prueba_estilo
     $ quick_menu = True
     return
