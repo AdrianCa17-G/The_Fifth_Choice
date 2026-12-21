@@ -1,12 +1,16 @@
 ################################################################################
 ##  03_cap2_cierre.rpy — Barra, créditos y «Continuará» del Capítulo 2.
 ##
-##  ESQUELETO (C01): marcadores provisionales; los sustituyen U06 (barra y «Continuará») y C09.
+##  La barra (U06) es la de 14_progreso_chicas.rpy: con ui_estilo "album" sale
+##  «páginas del álbum», con techo del 60 % y la leyenda. Créditos e inicio del
+##  Cap. 3: marcadores de C09.
 ##  Guion: docs/CAPITULO_2/CAP2_DEFINICION.md §2 y §9.
 ################################################################################
 
 label cap2_barra:
-    narrador "[[CAP2 · pendiente U06] Barra «páginas del álbum» con leyenda"
+    ## Solo lee puntos_*. Escribe persistent.prog_mejor (U07): es un máximo, y
+    ## las elecciones quedan fijas (V01), así que volver atrás no lo infla.
+    call progreso_chicas from _call_progreso_chicas_cap2
     jump cap2_creditos
 
 
