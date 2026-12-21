@@ -276,7 +276,7 @@ los hubs**. **T01 queda anulado** (§3 bis).
 | **Jue 17** ✅ | A06 · CG de la cita de Yotsuba (4 + cálido) + fondo del parque. M01a · Diseño de los minijuegos de Yotsuba, Nino e Itsuki + regla de dificultad base (`MJ_<H>_CAP2.md`) · *Code:* M03b · Pulir el de Yotsuba | Manual + Chat + Code |
 | **Vie 18** ✅ | R03 ✅ · Reel + devlog (las cinco con ropa de calle). R04 (25 dic) y R05 (1 ene) programados ✅. G08 ✅ · Pulido. AU01 · Elegir las 6 pistas con licencia (5 citas + cumpleaños), la 7.ª (acuario) y, aparte, el tema del menú del Cap. 2: **pasó al sáb 19** · *Code:* U04b · «Cita completada» (foto pegada con washi): **pasó al sáb 19, hecha** | Chat + Code |
 | Sáb 19 | A07 ✅ · CG de la cita de Ichika (5) + fondo del salón de actos. A21 ✅ · Las 5 fotos del mapa del hub (PixAI, GUIA_ARTE §11) · *Code:* U04b ✅ · «Cita completada» (venía del vie 18). U05 ✅ · Calendario de hojas + menú principal del Cap. 2 con su logo, su tarjeta y su tema (AU01 ✅) | Manual + Code |
-| Dom 20 | A08 ✅ · CG de la cita de Miku (5) + fondo del museo · *Code:* **U06 · Barra «páginas del álbum» con `radiante` al 60 % y la leyenda; chat y «Continuará» en estilo álbum. U07 · Tarjetas de Finales por progreso** (adelantadas al hueco que deja T02) · **Punto de control 1** (§7) | Manual + Code |
+| Dom 20 ✅ | A08 ✅ · CG de la cita de Miku (5) + fondo del museo · *Code:* **U06 ✅ · Barra «páginas del álbum» (40 % `c2_sonriendo`, 60 % `c2_radiante`) y la leyenda; chat y «Continuará» en estilo álbum. U07 ✅ · Tarjetas de Finales por progreso** (adelantadas al hueco que deja T02) · **Punto de control 1 ✅** (§7) | Manual + Code |
 
 ### S4 · lun 21 – dom 27 dic · exámenes (21-23) + Navidad (~14 h)
 

@@ -98,7 +98,8 @@ Isanari (de fotógrafo) y Raiha.
 ### La barra al cerrar el Cap. 2
 
 - Muestra como máximo un 60 % por hermana.
-- Al 60 % entra el sprite `radiante` (ver §10).
+- Hasta el 30 % se ve el sprite del Cap. 1; al 40 % entra `c2_sonriendo` y al 60 % `c2_radiante`
+  (ver §10). Hecho en U06 (20/12).
 - **Leyenda** (una línea): «Para llegar a su final, ella necesita el 90 %».
 
 ---
@@ -750,8 +751,8 @@ lo que no está escrito ahí queda para G12:
 
 #### Tarjetas de Finales que crecen con el progreso (U07)
 
-Hoy (`final_sprite` en `08_extras.rpy`) cada tarjeta de final romántico tiene dos
-estados: silueta oscura o sprite `neutral`. La idea: que cuente lo lejos que ha llegado el
+Hecho el 20/12 (`final_sprite(h, pct)` en `08_extras.rpy`). Antes cada tarjeta de final
+romántico tenía dos estados: silueta oscura o sprite `neutral`. La idea: que cuente lo lejos que ha llegado el
 jugador con cada hermana, con la misma escala que la barra de fin de capítulo.
 
 - **Qué número se enseña:** el mejor % alcanzado con esa hermana en cualquier partida
