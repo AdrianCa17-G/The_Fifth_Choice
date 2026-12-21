@@ -180,13 +180,28 @@ init python:
                 cuenta = cuenta + 1
         return cuenta
 
-    def final_sprite(hermana, logrado):
-        ## Va colocado desde arriba (ypos 16): el adorno extra se compensa subiéndolo.
-        base, extra = sprite_busto("images/sprites/%s_sprites/%s_neutral.png" % (hermana, hermana), hermana + " neutral")
-        sube = -int(round(extra * 0.55))
-        if logrado:
-            return Transform(base, zoom=0.55, yoffset=sube)
-        return Transform(base, zoom=0.55, yoffset=sube, matrixcolor=TintMatrix("#0B0712"), alpha=0.85)
+    def final_sprite(hermana, pct):
+        """Tarjeta de final romántico que crece con el progreso (U07). pct = el mejor %
+        con ella (prog_mejor_pct): 0 silueta (como antes), 10-20 silueta con brillo de
+        su color, 30+ la imagen de la barra (prog_imagen) bajo un velo que baja con
+        cada punto (prog_velo), 100 sin sombra.
+        Va colocado desde arriba (ypos 16): el adorno extra se compensa subiéndolo."""
+        neutral = "images/sprites/%s_sprites/%s_neutral.png" % (hermana, hermana)
+        if pct < 10:
+            base, extra = sprite_busto(neutral, hermana + " neutral")
+            sube = -int(round(extra * 0.55))
+            return Transform(base, zoom=0.55, yoffset=sube, matrixcolor=TintMatrix("#0B0712"), alpha=0.85)
+        if pct < 30:
+            base, extra = sprite_busto(neutral, hermana + " neutral")
+            sombra = Transform(base, zoom=0.55, matrixcolor=TintMatrix("#0B0712"), alpha=0.85)
+            capas = [prog_contorno(neutral, PETALO_COLOR[hermana], 0.55), sombra]
+        else:
+            base, extra = sprite_busto(prog_imagen(hermana, pct))
+            capas = [Transform(base, zoom=0.55)]
+            velo = prog_velo(pct)
+            if velo > 0:
+                capas.append(Transform(base, zoom=0.55, matrixcolor=TintMatrix("#0B0712"), alpha=velo))
+        return Transform(Fixed(*capas, fit_first=True), yoffset=-int(round(extra * 0.55)))
 
     def ui_cinta_menu(color, icono, activa):
         """Fondo de una cinta del menú (reposo o activa). icono=None -> solo borde."""
@@ -610,7 +625,7 @@ screen finales():
 
                     add Transform(Frame("ui/opcion_neutra.png", 40, 40, 40, 40), matrixcolor=TintMatrix(tono_h))
                     add ("ui/deco_final_" + h + ".png") matrixcolor TintMatrix(claro_h)
-                    add final_sprite(h, logrado) xalign 0.5 ypos 16
+                    add final_sprite(h, prog_mejor_pct(h)) xalign 0.5 ypos 16
                     add "ui/final_velo.png"
                     add Transform(Frame("ui/opcion_marco.png", 40, 40, 40, 40), matrixcolor=TintMatrix(borde_h))
 
