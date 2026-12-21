@@ -654,6 +654,7 @@ label chat_grupo_prueba:
 ## PRUEBA — consola (Shift+O): jump chat_album_prueba
 ## Variante álbum del Cap. 2 (U06) con chats del Cap. 1 de ejemplo: el chat del
 ## Cap. 2 lo escribe G13 y lo integra C07. No lee ni escribe variables de ruta.
+## Texto con renpy.say: no genera líneas que traducir.
 label chat_album_prueba:
 
     $ chat_prueba_estilo = ui_estilo
@@ -662,20 +663,20 @@ label chat_album_prueba:
     scene bg_cuarto_mc
     with fade
 
-    narrador "PRUEBA · chat en estilo álbum · debut."
+    $ renpy.say(narrador, "PRUEBA · chat en estilo álbum · debut.")
     call chat_ver([("aviso", "PRUEBA · estilo álbum")] + CHAT_DEBUT) from _call_chat_ver_album_1
-    narrador "PRUEBA · atenuado detrás del diálogo."
+    $ renpy.say(narrador, "PRUEBA · atenuado detrás del diálogo.")
     hide screen chat_grupo
     with dissolve
 
-    narrador "PRUEBA · mensaje del MC y uno borrado."
+    $ renpy.say(narrador, "PRUEBA · mensaje del MC y uno borrado.")
     call chat_ver(chat_sabado(0, "mixta"), len(CHAT_SEMANA)) from _call_chat_ver_album_3
     hide screen chat_grupo
     with dissolve
 
-    narrador "PRUEBA · fotos y Miku cálida."
+    $ renpy.say(narrador, "PRUEBA · fotos y Miku cálida.")
     call chat_ver(chat_e6(True), 1) from _call_chat_ver_album_2
-    narrador "Fin de la prueba."
+    $ renpy.say(narrador, "Fin de la prueba.")
     hide screen chat_grupo
     with dissolve
 
