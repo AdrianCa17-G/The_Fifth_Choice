@@ -23,6 +23,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 19/12/2026 (A07, CG de la cita de Ichika y fondo del salón de actos):** prompts, keepers y lecciones de los 5 CG y del fondo al final de §2bis. Regla nueva: como mucho 3 tandas por CG; si en las 12 imágenes no hay keeper, se adapta el texto a la mejor.
 
+**Revisión del 20/12/2026 (A08, CG de la cita de Miku y fondo del museo):** prompts, keepers y lecciones de los 5 CG y del fondo al final de §2bis. El CG 5 cambió el texto (l. 887-893): el modelo no dibuja un auricular compartido.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -1358,6 +1360,275 @@ Negativo:
 ```
 (waist, belt, hips, pants, jeans:1.15), (male shoulder, navy blue sleeve at the frame edge, person in the foreground, blurred foreground object:1.2), (from behind, back view, back to the viewer, looking back over her shoulder, buttocks focus:1.25), (smile, grin, laughing, teasing smile, smirk, sly grin, winking, one eye closed:1.2), (looking away, looking to the side, eyes looking down, closed eyes:1.15), crying, tears, sad, frowning, sleepy, (open script, reading a book, open pages, two scripts:1.2), dog-eared page, folded page corner, (male face, boy's face, second face, male eyes, ear, cheek at the frame edge, male hair, dark hair at the frame edge, male head:1.3), (full male figure, male torso, male hand, male wrist, wristwatch:1.2), (extra arms, third hand, extra hands:1.2), kiss, hug, (hall lights on, brightly lit auditorium:1.15), (cool blue lighting, blue spotlight, blue color cast over the whole image, monochrome blue tint, colored stage lights, purple light:1.15), dark underlit face, face in shadow, desaturated washed out colors, (full body:1.2), (feet, shoes, sneakers, legs:1.15), (distant shot, wide shot, small figure:1.2), (extreme close-up, face only:1.15), (audience, people in the seats, crowd:1.2), smartphone, energy drink can, door, doorway, elevator, window, reflections on glass, low angle, worm's eye view, from below, hair ribbons, hair bow, twin ribbons, long hair, reddish pink hair, dark rose pink hair, red hair, orange hair, blue jeans, denim blue trousers, blue pants, green skirt, pleated skirt, school uniform, blazer, sailor collar, yellow vest, skinny tight pants, leggings, mustard yellow, orange sweater, sweater tied around the waist, both shoulders bare, off shoulder dress, bare midriff, high heels, boots, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, centered symmetrical composition, 2girls, 3girls, multiple girls, duplicate character, twins, frame, border, decorative frame, multiple views, split panel, watermark, text, signature, speech bubble, letterboxing, dark skin, extra fingers, deformed hands, fused fingers
 ```
+
+### CG de la cita de Miku y fondo del museo (A08, 20/12/2026)
+
+Los números de línea (l.) de esta sección son los de `03_cap2_Miku.rpy` con los cambios de A08
+(l. 887-893 y los comentarios de los assets, sin mover ninguna línea de diálogo).
+
+**Configuración:** la de los CG de A06 y A07.
+- Tsubaki.2 Pro (7.800), con campo negativo.
+- LoRA de personaje `中野三玖 アニメ(サンプル)Tsubaki.2バージョン` a 0.8 + LoRA de serie a 0.3.
+- 1280×720, tandas de 4, y después `escalar_cgs.py`.
+- Pesos `(token:1.2)` entre 1.15 y 1.3.
+
+**Fondo:** sin LoRA de personaje, con la de serie a 0.3. Se hizo antes que los CG.
+
+**Tandas:** fondo 1, CG 1 1, CG 2 3, CG 3 1, CG 4 1 (semilla del CG 3), CG 5 2 (keeper de la
+primera; la segunda no dio nada y se adaptó el texto en vez de gastar la tercera).
+
+**Lecciones nuevas de A08 (valen para los CG de las otras dos citas):**
+- **`second garment over the sweater` en el negativo borra la rebeca** cuando no hay corazón que
+  vigilar (CG 2, tanda 2: 4 de 4 sin rebeca). Fuera del negativo de Miku salvo si vuelve el corazón.
+- **Si el jersey sale celeste, rebeca y jersey se funden en una prenda.** La rebeca vuelve con
+  `(two layered outfit, sky blue cardigan worn open over a pale grey sweater:1.3)` en el positivo y
+  `(light blue sweater, pale blue turtleneck, blue sweater, sweater alone without a cardigan:1.2)`
+  en el negativo. Desde el CG 3 van en todos los prompts de Miku.
+- **De pie y en plano americano, la rebeca sale hasta la cadera** en casi todos los renders (CG 2,
+  3 y 4), aunque lleve los tokens de largo a 1.3. Se acepta si el jersey va metido y se ve la
+  cinturilla: eso es lo que se elige primero. Sentada a la mesa (CG 1) sale a la cintura.
+- **`raised eyebrows` con la boca abierta y el colorete se lee como susto**, no como entusiasmo.
+  Para «hablar con ganas»: `(excited happy expression, talking with a bright open mouth smile:1.2)`
+  + `(relaxed level eyebrows:1.15)`, y `worried eyebrows, flustered, surprised, alarmed` al negativo.
+- **Comprobar que la semilla queda fija** antes de lanzar una tanda «con la semilla del keeper»: en
+  el CG 2 se escapó y la tanda salió con otra composición.
+- **El modelo no dibuja un auricular compartido** (0 de 8): lo convierte en ella con los dos
+  puestos, sujetándose el auricular en su propia mejilla o estirando el brazo como quien se
+  despereza. Con el brazo «saliendo de cuadro por arriba» sale el estiramiento en 4 de 4. Se adaptó
+  el texto a la mejor imagen (ver `cg_miku_banco`).
+- **Desconocidos en cuadro sin que salga otra hermana:** dos señores mayores canosos, con traje
+  gris, desenfocados y cortados por los bordes de abajo (8 de 8 sin segunda chica en los CG 3 y 4).
+  Hombres para que la LoRA no los feminice; canosos para no confundirlos con el protagonista.
+- **En plano medio corto de pareja en un banco, el pelo de él asoma** por la esquina de arriba en
+  1 de 4 con el bloque de protagonista a 1.3. Se descarta por render.
+- **Pareja Grieta/Decisión con la semilla del CG 3:** la composición se mueve (armadura y vitrina
+  cambian de sitio), pero se mantiene lo que sostiene la lectura: los dos señores, ella en el centro
+  y el estandarte a su lado. Se acepta.
+- **Telas y estandartes escritos:** en 1 de cada 4 salen caracteres casi legibles (pseudohiragana,
+  un «?», tres kanji grandes). `hiragana text` y `question mark` al negativo; si se cuela en el
+  keeper, desenfoque gaussiano solo sobre la tela, en el original y antes de escalar.
+- **La lámpara ámbar tiñe de dorado** lo blanco de un cartel (la melena del CG 1). Se acepta si es
+  fondo; si fuera la pieza principal, iluminarla con un foco aparte.
+
+**Bloque de continuidad del museo** (sale del fondo y se copia literal en los CG con la sala detrás;
+el CG 1 es la cafetería de la entrada y el CG 5 el exterior, así que no lo llevan):
+`charcoal grey museum walls, polished warm brown wooden floorboards, a tall glass display case with
+a samurai armor on a stepped wooden plinth, dark lacquered armor laced with red silk cords, kabuto
+helmet with a long flowing white yak hair mane and tall golden horns, a long cream colored war
+banner with a frayed lower edge hanging from a dark wooden pole, columns of faded black brush
+calligraphy, a low black lacquered bench with curved legs, a long low glass case with a katana on
+black stands, warm amber spotlights inside the glass cases`.
+
+---
+
+### bg_museo_sengoku · la sala del Sengoku
+
+**Semilla:** ____ · **Keeper:** render 2 de la primera tanda. **Retoque:** ninguno.
+
+**Configuración:** sin LoRA de personaje y con la de serie a 0.3.
+
+**Contenido:** sostiene casi toda la cita fuera de los CG (Mov. 1 desde la l. 201, Mov. 2, arranque
+del Mov. 3, tarjetas y ramas del Mov. 4, Mov. 5 cálido). `bg_museo_sengoku_cierre` sale de él por
+Transform (−8 % de brillo, saturación 0,9, tinte `#f0dcc4`): Mov. 5 tibio y frío y los tres Mov. 6.
+También es el fondo de la polaroid de Miku en el corcho (U04a).
+
+**Composición:**
+- La armadura de melena blanca, en su vitrina, a la izquierda (≈8-28 %). El comentario del .rpy la
+  ponía «al centro»; «la armadura del centro» (l. 256) se lee como la pieza central de la sala.
+- El estandarte, con asta, en la pared del fondo a la derecha (≈65-77 %), con columnas de
+  caligrafía y el borde deshilachado: el único de la tanda que parece un estandarte de batalla.
+- La vitrina de espadas a la derecha y una banca baja en medio, que tapa el sprite.
+
+**Lo que se acepta:** una vitrina pequeña con media armadura roza la franja central (≈31-45 %) y
+queda en parte tras el brazo de Miku; la caligrafía es falsa, sin letras latinas.
+
+**Descartados:** el 1, con un rollo en el centro y el estandarte en la pared lateral; el 3, con el
+estandarte en la franja central; el 4, con la armadura cortada y un banderín con emblema.
+
+Positivo:
+```
+masterpiece, best quality, absurdres, scenery, indoors, (no humans, empty museum gallery, unoccupied, scenery only:1.2), camera at eye level, horizon line roughly horizontal, (frontal view straight down the middle of the gallery toward the back wall:1.2), medium distance view, (open empty space in the center of the frame:1.25), japanese history museum, warring states period exhibition room, charcoal grey walls, polished dark wooden floor, a low black lacquered wooden bench in the middle of the floor, (a complete suit of samurai armor on a low plinth inside a tall glass display case on the left side of the frame:1.2), empty armor on a wooden display stand, dark lacquered plates laced with deep red silk cords, (kabuto helmet with a long flowing white yak hair mane and golden horns:1.2), (a long faded cloth war banner hanging on the back wall on the right side of the frame:1.2), tall narrow pale beige banner with worn frayed edges, four vertical columns of faded black brush calligraphy, calligraphy too faded and small to read, (a long low glass case with katana swords resting on black stands along the right wall:1.15), small blank exhibit placards, display cases lit from below, warm amber light glowing inside the glass cases, warm ceiling spotlights on each piece, soft pools of golden light on the dark floor, dim warm ambient light, floor and walls clearly readable, matte non reflective museum glass, warm saturated colors, soft shading, detailed background, go-toubun no hanayome style, anime background art
+```
+
+Negativo:
+```
+(1girl, 1boy, people, person, crowd, visitors, character, human figure, silhouette:1.3), girl, boy, child, face, museum guard, (samurai warrior, man wearing armor, person inside the armor, eyes inside the helmet:1.25), statue of a person, painted figures, folding screen painting, battle painting, horse, (armor in the center of the frame, banner in the center of the frame, display case in the center of the frame:1.2), (reflections on glass, reflection of a person in the glass, glossy glass glare:1.2), (large legible text, latin alphabet lettering, signboard text, caption text on the placards, exhibition poster text, logo:1.2), english text, door, doorway, door frame, exit sign, elevator, elevator doors, sliding doors, window, daylight through windows, outdoors, white walls, bright white modern gallery, shrine, temple, torii, (cool blue lighting, blue color cast over the whole image, monochrome blue tint, neon lights, purple light:1.15), pitch black room, dark underlit scene, desaturated washed out colors, dutch angle, tilted camera, rotated composition, diagonal horizon, fisheye, bird's eye view, top down view, aerial view, low angle, worm's eye view, distant view of a huge hall, long corridor, ceiling filling the frame, frame, border, decorative frame, multiple views, split panel, letterboxing, watermark, signature, blurry
+```
+
+Sin `text` suelto ni `kanji text` en el negativo: borrarían la caligrafía del estandarte («cuatro
+líneas escritas», l. 465).
+
+---
+
+### cg_miku_vestibulo · Llegada
+
+**Semilla:** ____ · **Keeper:** render 4 de la primera tanda. **Retoque:** ninguno.
+
+**Líneas:** 15 de tronco común (l. 98-126) y, sobre el mismo CG, las 5 o 6 de la Llegada de cada
+rama (l. 128-199): 20-21 por partida. Por eso no sale nada de una sola rama (ni las latas de la
+cálida, l. 160, ni él ya sentado).
+
+**Protagonista:** fuera de cuadro; la cámara es él, de pie junto a la mesa.
+
+**Encuadre:** plano medio sentada, de la cabeza a la mesa, con un picado leve. Ella en la mitad
+derecha, girada hacia la silla vacía, con la cara levantada hacia la cámara. La silla vacía a la
+izquierda, vista de lado (con el respaldo en primer plano la gira de espaldas, A07).
+
+**Del keeper:** el único de la tanda con la rebeca a la cintura y el jersey metido; las dos entradas
+juntas sobre el borde del mapa; las dos manos sobre el mapa; sin bebidas; sonrisa leve mirando a
+cámara («No te lo voy a decir», l. 120).
+
+**Lo que se acepta:**
+- El cartel: el casco tiene cuernos y visera, sin cara, pero la lámpara dora la melena y se lee más
+  como un penacho. La melena blanca sale en el CG 2; el texto (l. 108) no cambia.
+- Saturación media 168, la más alta de la cita: es la cafetería con lámpara ámbar. No se baja.
+- El colorete.
+
+**Descartados:** el 1, con la rebeca hasta el regazo; el 2, con las entradas fuera del mapa; el 3,
+con una sola entrada y el cartel desvaído.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium shot of her seated at a small cafe table, from her head down to the table top:1.25), small margin above her hair, camera at standing eye level, (slight high angle looking down at her:1.15), her body upright and vertical in the frame, horizon line roughly horizontal, she sits off center toward the right half of the frame, her body turned three quarters toward the left side of the table, (her face turned up toward the viewer, her face clearly visible:1.2), 1girl, solo, only one person in the entire image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, (long straight bangs, both eyes clearly visible:1.25), blue eyes, (blue headphones around her neck, headphones resting on the turtleneck collar:1.25), (calm composed expression, faint dry smile, closed mouth:1.2), relaxed level eyebrows, quiet attentive eyes, (looking up at the viewer:1.15), seated on a simple wooden cafe chair, (both hands resting flat on an open folded museum floor map spread on the table:1.2), (two small paper admission tickets placed neatly side by side on top of the map:1.25), map and ticket printing too small to read, plain light grey ribbed turtleneck sweater, solid light grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, sweater tucked into the skirt waistband, (short open knitted cardigan, waist length cardigan, cardigan hem ending at her waist:1.3), cardigan in medium sky blue, azure blue knit, slim fitted cardigan, cardigan lying close against her sides, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, (sleeves ending at her wrists, both hands fully visible:1.2), navy blue pleated skirt, (an empty wooden chair on the far side of the table at the left of the frame, seen from the side, its seat empty:1.2), small round wooden cafe table, indoors, small quiet museum cafe, warm wooden wall panels, (a large exhibition poster on the wall behind her showing only a samurai helmet with a long flowing white yak hair mane and golden horns, the empty helmet alone on a dark background:1.2), poster lettering too small to read, warm pendant lamps above the table, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, (saturated golden warm key light from the pendant lamp on her face and clothes:1.15), warm rim light along her hair and shoulders, warm saturated colors, the sky blue cardigan clearly lighter than the background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(drink can, soda can, green can, cup, mug, coffee, glass of water, bottle, straw, food, plate, cake:1.25), (chair backrest in the foreground, chair back in front of her, empty chair in the foreground:1.2), (samurai warrior on the poster, portrait of a man, face on the poster, person on the poster:1.25), (large legible text, latin alphabet lettering, kanji text, signboard text, poster title text:1.2), smartphone, audio guide device, earpiece, pen, pencil, open book, (hands under the table, hands in her lap, hands hidden:1.15), (full body:1.2), (legs, knees, shoes, feet:1.15), standing, (distant shot, wide shot, small figure:1.2), (close-up, portrait, face focus, bust shot:1.15), (from behind, back view, back to the viewer:1.25), (broad smile, grin, open mouth smile, laughing, teeth:1.2), sad, melancholy, gloomy, tearful, sleepy, blank expression, closed eyes, (long cardigan, knee length cardigan, cardigan below the waist, cardigan covering the skirt:1.3), (untucked sweater, sweater hem hanging over the skirt, sweater covering the waistband:1.3), oversized baggy cardigan, dropped shoulders, (sleeves past wrists, sleeves past fingers, hands hidden in sleeves:1.25), (hair over one eye, bangs covering her eyes, one eye hidden behind hair:1.3), (headphones on her ears, headphones on top of her head, headphones over her mouth:1.25), pearl necklace, heart, heart shape, heart pattern, heart shaped panel on the chest, printed motif, graphic print, logo on the sweater, two tone sweater, colour blocked top, patterned knit, bandeau, tube top, corset, purple top, lavender top, mauve knit, second garment over the sweater, single merged blue garment, hoodie, hood, zipper, drawstring, hair ribbons, window, glass wall, reflections on glass, door, doorway, elevator, crowd, other customers, waiter, (2girls, multiple girls, duplicate character, twins:1.2), (male hand, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, (cool blue lighting on her face, blue color cast over the whole image, monochrome blue tint:1.15), dark underlit scene, desaturated washed out colors, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, low angle, worm's eye view, centered symmetrical composition, frame, border, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_miku_armadura · la cita
+
+**Semilla:** ____ · **Keeper:** render 2 de la tercera tanda. **Retoque:** desenfoque gaussiano
+fuerte solo sobre la tela del estandarte de la izquierda (≈x 0-115, y 30-590 en 1280×720), en el
+original y antes de escalar: el texto se leía casi como hiragana inventado y acababa en «?».
+
+**Líneas:** 12 de tronco común, de «Frente a la armadura, Miku se olvidó de bajar la voz» (l. 283)
+a «Y siguió. Una vitrina, y otra, y otra más» (l. 305), antes del menú de gesto.
+
+**Protagonista:** fuera de cuadro (la cámara es él, un paso detrás). El comentario del .rpy lo ponía
+de espaldas con la audioguía al cuello; se cambió porque enseñaba su nuca y su pelo (vetados desde A06).
+
+**Encuadre:** plano americano a la altura de los ojos; la vitrina a la izquierda y ella en tres
+cuartos, señalando el casco con el brazo de lado (nunca hacia arriba).
+
+**Del keeper:** el único de la tercera tanda con el jersey metido y la cinturilla a la vista; la
+rebeca celeste abierta, en dos capas; sonríe hablando, con las cejas tranquilas; armadura vacía con
+la melena blanca; sin reflejos en la vitrina.
+
+**Lo que se acepta:** la rebeca hasta la cadera, con bolsillo; la mano que no señala, abierta.
+
+**Tandas:** en la 1.ª solo el render 4 tenía la ropa (rebeca hasta casi el bajo) y la cara se leía
+como susto (`raised eyebrows`); en la 2.ª la cara salió bien y la rebeca desapareció en las cuatro
+(`second garment over the sweater` + jersey celeste, y la semilla no quedó fija). El prompt de abajo
+es el de la 3.ª.
+
+Positivo (el de la tercera tanda):
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, frame cut just below her skirt hem, her figure filling the full height of the frame, small margin above her hair, camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, her body turned three quarters toward the armor display case on the left, (her face in three quarter view toward the viewer, her face clearly visible:1.2), 1girl, solo, only one person in the entire image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, (long straight bangs, both eyes clearly visible:1.25), blue eyes, (blue headphones around her neck, headphones resting on the turtleneck collar:1.25), (excited happy expression, talking with a bright open mouth smile:1.2), sparkling lively eyes, (relaxed level eyebrows:1.15), (eyes looking at the helmet in the display case:1.15), (one arm extended to the side at shoulder height toward the display case, index finger pointing at the helmet:1.2), other arm relaxed at her side, (both hands fully visible, sleeves ending at her wrists:1.2), standing, (two layered outfit, sky blue cardigan worn open over a pale grey sweater:1.3), plain light grey ribbed turtleneck sweater, solid pale grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, (sweater tucked into the skirt waistband, skirt waistband clearly visible:1.3), (short open knitted cardigan, waist length cardigan, cardigan hem ending at her waist:1.3), (skirt fully visible below the cardigan, cardigan hem resting on the skirt waistband:1.25), cardigan in medium sky blue, azure blue knit, slim fitted cardigan, cardigan lying close against her sides, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, dark tights visible below the skirt hem, indoors, (a tall glass display case on the left side of the frame with an empty samurai armor on a stepped wooden plinth:1.2), (kabuto helmet with a long flowing pure snow white yak hair mane and tall golden horns at her eye level:1.2), dark lacquered armor laced with red silk cords, matte non reflective museum glass, charcoal grey museum walls, polished warm brown wooden floorboards, a tall glass display case with a samurai armor on a stepped wooden plinth, dark lacquered armor laced with red silk cords, kabuto helmet with a long flowing white yak hair mane and tall golden horns, a long cream colored war banner with a frayed lower edge hanging from a dark wooden pole, columns of faded black brush calligraphy, a low black lacquered bench with curved legs, a long low glass case with a katana on black stands, warm amber spotlights inside the glass cases, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, (warm amber spotlight from the display case falling on her face:1.15), saturated golden warm key light, warm rim light along her hair and shoulders separating her from the dark wall, warm light on her cheek, warm saturated colors, the sky blue cardigan clearly lighter than the dark background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo (el de la tercera tanda):
+```
+(light blue sweater, pale blue turtleneck, blue sweater, sweater alone without a cardigan:1.2), (reflection of a girl in the glass, reflection on the display case, mirrored figure, glossy glass glare:1.3), (samurai warrior, man wearing armor, person inside the armor, eyes inside the helmet, face inside the helmet:1.25), (golden mane, yellow mane, orange plume:1.15), (looking at viewer, eye contact:1.15), (arm raised above her head, hand cut off by the top edge:1.2), (worried expression, worried eyebrows, flustered, surprised, shocked, alarmed:1.2), (laughing, teeth:1.1), sad, gloomy, tearful, sleepy, closed eyes, blank expression, strict side profile view of the face, (from behind, back view, back to the viewer:1.25), map in her hands, paper in her hands, brochure, smartphone, audio guide device, earpiece, (full body:1.2), (feet, shoes, loafers:1.1), (distant shot, wide shot, small figure in a large room, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.1), (long cardigan, knee length cardigan, cardigan below the waist, cardigan covering the skirt:1.3), (untucked sweater, sweater hem hanging over the skirt, sweater covering the waistband:1.3), oversized baggy cardigan, dropped shoulders, (sleeves past wrists, sleeves past fingers, hands hidden in sleeves:1.25), arms crossed, hands behind back, (hair over one eye, bangs covering her eyes, one eye hidden behind hair:1.3), (headphones on her ears, headphones on top of her head, headphones over her mouth:1.25), pearl necklace, heart, heart shape, heart pattern, heart shaped panel on the chest, printed motif, graphic print, logo on the sweater, two tone sweater, colour blocked top, patterned knit, bandeau, tube top, corset, purple top, lavender top, mauve knit, single merged blue garment, hoodie, hood, zipper, drawstring, brown tights, olive tights, grey tights, knee high socks, bare thighs, long skirt, skirt below the knee, hair ribbons, (large legible text, latin alphabet lettering, kanji text, signboard text, caption text on the placards:1.2), (2girls, multiple girls, duplicate character, twins:1.2), crowd, visitors, museum guard, (male hand, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, door, doorway, elevator, window, (cool blue lighting on her face, blue color cast over the whole image, monochrome blue tint:1.15), dark underlit scene, desaturated washed out colors, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, low angle, worm's eye view, centered symmetrical composition, frame, border, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_miku_estandarte · Grieta y cg_miku_mirada · Decisión
+
+**El CG 4 sale de la semilla del keeper del CG 3**, con el mismo prompt y un solo cambio: cara,
+mirada y agarre.
+
+**Semillas:** CG 3 ____ · CG 4 ____ (la misma).
+**Keepers:** CG 3, render 2 de la primera tanda; CG 4, render 2 de su primera tanda.
+**Retoque:** el CG 3 lleva el mismo desenfoque gaussiano que el CG 2, solo sobre la tela del estandarte (≈x 915-1140, y 0-330 en 1280×720): de cerca se leían un «あ» y un «く». El CG 4 no lleva (su estandarte es pequeño y los trazos no forman letras).
+
+**Líneas:**
+- CG 3: 13, de «Perdona, ¿tú eres la guía?» (l. 492) a «Nadie dijo nada. Ella tampoco» (l. 516),
+  sin música.
+- CG 4: 13, de «Miku no miraba el estandarte ni al grupo. Me buscaba a mí» (l. 542) a «Faltaban
+  una palabra y una fecha. Y yo me sabía las dos» (l. 566); entra el tema de Miku.
+- Los dos son tronco común.
+
+**Protagonista:** fuera de cuadro en los dos; la cámara está entre el grupo, detrás de los dos señores.
+
+**Desconocidos:** dos señores mayores canosos con traje gris, desenfocados y cortados por los bordes
+de abajo. Sin niña (en cuadro sería otra hermana) y sin la libreta en mano (una mano más en primer
+plano son dedos rotos). La niña, la pareja y la libreta las cuenta el narrador (l. 504 y 512).
+
+**Del CG 3:** el único de la tanda con el jersey a la cintura; labios entreabiertos, ojos muy
+abiertos y una mano agarrando un auricular, con los audífonos al cuello (l. 500). Mira a cámara: la
+cámara está entre el grupo, así que se lee como que mira las caras (l. 494).
+
+**Del CG 4:** el único con el jersey a la cintura y la rebeca abierta (en el 1 sale abotonada);
+labios apretados, mirada directa a cámara y dedos apretando el auricular, aún al cuello (l. 564).
+
+**Lo que se acepta:** sale centrada en los dos; la rebeca hasta la cadera; la armadura del fondo,
+pequeña y sin melena a la vista; la composición del CG 4 no es idéntica a la del CG 3.
+
+Positivo del CG 3:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, frame cut just below her skirt hem, her figure filling the full height of the frame, small margin above her hair, camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, (she faces the viewer, her front fully visible, her face clearly visible:1.2), her face turned slightly toward the left side of the frame, 1girl, solo, only one girl in the image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, (long straight bangs, both eyes clearly visible:1.25), blue eyes, (blue headphones around her neck, headphones resting on the turtleneck collar:1.25), (frozen expression, wide startled eyes, lips slightly parted, voice caught in her throat, stage fright:1.2), pale face, stiff shoulders, (eyes fixed on the visitors at the lower left of the frame:1.15), (one hand frozen halfway up toward the headphones around her neck, fingers at chest height almost touching the headphones:1.2), other arm stiff at her side, (both hands fully visible, sleeves ending at her wrists:1.2), standing still, (two layered outfit, sky blue cardigan worn open over a pale grey sweater:1.3), plain light grey ribbed turtleneck sweater, solid pale grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, (sweater tucked into the skirt waistband, skirt waistband clearly visible:1.3), (short open knitted cardigan, waist length cardigan, cardigan hem ending at her waist:1.3), (skirt fully visible below the cardigan, cardigan hem resting on the skirt waistband:1.25), cardigan in medium sky blue, azure blue knit, slim fitted cardigan, cardigan lying close against her sides, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, navy blue pleated skirt, short pleated skirt, skirt hem ending above her knees, opaque black pantyhose, dark tights visible below the skirt hem, (a long cream colored war banner with a frayed lower edge hanging from a dark wooden pole on the wall right behind her:1.2), banner calligraphy too faded and small to read, (out of focus in the lower left corner, the grey haired head and coat shoulder of an elderly man, cut off by the frame edge:1.2), (out of focus at the lower right edge, the shoulder of a grey coat, cut off by the frame edge:1.15), soft blurred foreground, sharp focus on the girl, indoors, charcoal grey museum walls, polished warm brown wooden floorboards, a tall glass display case with a samurai armor on a stepped wooden plinth, dark lacquered armor laced with red silk cords, kabuto helmet with a long flowing white yak hair mane and tall golden horns, a long cream colored war banner with a frayed lower edge hanging from a dark wooden pole, columns of faded black brush calligraphy, a low black lacquered bench with curved legs, a long low glass case with a katana on black stands, warm amber spotlights inside the glass cases, background softly out of focus, only two or three recognizable background elements, (warm amber spotlight from above falling on her face:1.15), the rest of the room slightly dimmer, warm rim light along her hair and shoulders separating her from the dark wall, warm saturated colors, the sky blue cardigan clearly lighter than the dark background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo del CG 3:
+```
+(light blue sweater, pale blue turtleneck, blue sweater, sweater alone without a cardigan:1.2), (child, little girl, young woman, teenage girl, brown haired woman, girl with headphones:1.25), (2girls, multiple girls, duplicate character, twins:1.25), (faces of the visitors, visitor looking at the viewer, male face, second face:1.2), (dark haired young man, navy blue shirt, short sleeved shirt:1.2), (male hand, hand in the foreground, extra hands, extra arms, notebook in the foreground:1.2), crowd filling the frame, (from behind, back view, back to the viewer, looking back over her shoulder:1.25), (looking at viewer, eye contact:1.15), (smile, grin, open mouth smile, laughing:1.2), crying, tears, sweat drops, comic effects, shock lines, screaming, wide open mouth, closed eyes, (headphones on her ears, headphones on top of her head, headphones over her mouth:1.25), (hand over her mouth, hand covering her face:1.15), (reflection of a girl in the glass, glossy glass glare:1.2), (large legible text, latin alphabet lettering, hiragana text, signboard text, question mark:1.2), (full body:1.2), (feet, shoes, loafers:1.1), (distant shot, wide shot, small figure in a large room, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.1), (long cardigan, knee length cardigan, cardigan below the waist, cardigan covering the skirt:1.3), (untucked sweater, sweater hem hanging over the skirt, sweater covering the waistband:1.3), oversized baggy cardigan, dropped shoulders, (sleeves past wrists, sleeves past fingers, hands hidden in sleeves:1.25), arms crossed, hands behind back, (hair over one eye, bangs covering her eyes, one eye hidden behind hair:1.3), pearl necklace, heart, heart shape, heart pattern, heart shaped panel on the chest, printed motif, graphic print, logo on the sweater, two tone sweater, colour blocked top, patterned knit, bandeau, tube top, corset, purple top, lavender top, mauve knit, single merged blue garment, hoodie, hood, zipper, drawstring, brown tights, olive tights, grey tights, knee high socks, bare thighs, long skirt, skirt below the knee, hair ribbons, samurai warrior, person inside the armor, door, doorway, elevator, window, (cool blue lighting on her face, blue color cast over the whole image, monochrome blue tint:1.15), dark underlit scene, desaturated washed out colors, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, low angle, worm's eye view, centered symmetrical composition, frame, border, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+Cambios del CG 4 sobre el prompt del CG 3 (misma semilla):
+- Positivo: `her face turned slightly toward the left side of the frame` → `her face turned toward the viewer`.
+- Positivo: el bloque desde `(frozen expression, ...` hasta `other arm stiff at her side,` →
+  `(quiet pleading expression, anxious searching eyes, lips pressed together:1.2), stiff shoulders, (looking straight at the viewer over the shoulders of the visitors:1.25), (one hand tightly gripping the edge of the headphones around her neck, fingers squeezing the ear cup:1.2), other arm stiff at her side,`
+- Negativo: `(looking at viewer, eye contact:1.15),` →
+  `(looking away, looking to the side, eyes looking down, closed eyes:1.15), (headphones lifted toward her ears, headphones half on:1.2),`
+
+---
+
+### cg_miku_banco · momento cálido
+
+**Semilla:** ____ · **Keeper:** render 3 de la primera tanda. **Retoque:** ninguno.
+
+**Líneas:** 21, de «Se quitó los audífonos del cuello y se los puso» (l. 887) a «Era la de no
+querer que se acabara» (l. 933); 23 con el gesto «foto» (l. 923-925). Solo en la cálida. Las
+l. 927-931 (se levanta y se despide) se narran sobre la imagen.
+
+**El texto se adaptó a la imagen** (l. 887-893). En dos tandas el modelo no dibujó el auricular
+compartido (lecciones de arriba). En el keeper ella lleva los audífonos puestos y la cabeza en el
+hombro de él; ahora el auricular de su lado queda apretado contra el hombro y la música le llega a
+él bajito, a través de la tela. Sigue siendo un gesto físico de ella y sigue «prestándole» la
+música (l. 907).
+
+**Protagonista:** solo su hombro y el brazo, con la manga corta azul marino, en el borde izquierdo,
+cortados y sin pelo. Sin muñeca: el reloj no importa.
+
+**Encuadre:** plano medio corto, de la cabeza al regazo, a la altura de los ojos de ella, sentada;
+el museo (tejado de teja oscura) y árboles de primavera desenfocados, al atardecer.
+
+**Del keeper:** la cabeza apoyada en su hombro; ojos cerrados, colorete y sonrisa quieta
+(«Inmóviles, como la montaña», l. 917); la rebeca y el jersey en dos capas.
+
+**Lo que se acepta:** la mano cerca de la mejilla; los ojos cerrados en vez de entornados.
+
+**Descartados:** el 1, con pelo oscuro de él en la esquina; el 2 y el 4, sin la cabeza apoyada y
+sujetándose ella el auricular (el 4 mira a cámara). La tanda 2 (banda saliendo de cuadro y brazo
+en alto) dio cuatro estiramientos y no se usa.
+
+Positivo (el de la primera tanda):
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium close shot of her seated on an outdoor bench, from her head down to her lap:1.25), small margin above her hair, camera at her seated eye level, horizon line roughly horizontal, her body on the right half of the frame, (her head tilted and resting on the shoulder of someone sitting beside her at the left of the frame:1.25), (her face in three quarter view toward the viewer, her face clearly visible:1.2), 1girl, solo, only one girl in the image, only one face in the image, nakano miku, medium length brown hair, chestnut brown hair, (long straight bangs, both eyes clearly visible:1.25), blue eyes, (eyes half closed, soft peaceful expression, gentle content smile, closed mouth:1.2), (deep blush across her cheeks:1.2), (blue over ear headphones shared between two people, one blue ear cup on her own ear, the headband stretched tight toward the upper left out of the frame:1.25), (one hand raised toward the upper left edge of the frame, holding the other ear cup out of the frame:1.2), other hand resting on her lap, sleeves ending at her wrists, (on the far left edge of the frame a blurred male shoulder and upper arm, short sleeved navy blue shirt sleeve on his upper arm, the rest of him cut off by the left frame edge and the top frame edge, out of focus:1.25), sharp focus on the girl, (two layered outfit, sky blue cardigan worn open over a pale grey sweater:1.3), plain light grey ribbed turtleneck sweater, solid pale grey knit, one uniform colour across the whole sweater, simple vertical ribbed texture, neat regular fit, sweater tucked into the skirt waistband, (short open knitted cardigan, waist length cardigan, cardigan hem ending at her waist:1.3), cardigan in medium sky blue, azure blue knit, slim fitted cardigan, smooth thin knit, natural shoulder seams, close fitting narrow sleeves, navy blue pleated skirt, outdoors, simple wooden park bench, a traditional stone museum building with a dark tiled roof softly out of focus behind them, trees with fresh green spring leaves, (warm orange sunset sky:1.15), background softly out of focus, only two or three recognizable background elements, (saturated golden orange sunset light on her face and hair:1.2), warm rim light along her hair and shoulders, long warm shadows, romantic atmosphere, quiet intimate moment, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo (el de la primera tanda):
+```
+(male face, boy's face, second face, male eyes, ear, cheek at the frame edge, male hair, dark hair at the frame edge, male head:1.3), (full male figure, male torso, male chest, male hand, male wrist, wristwatch, man sitting in the frame:1.2), (both ear cups on her ears, headphones worn normally, headphones around her neck:1.2), (earbuds, wired earphones, earphone cable, cord:1.15), (looking at viewer, eye contact, eyes wide open:1.2), (kiss, hug, arms around her, holding hands:1.2), (broad smile, grin, open mouth smile, laughing, teeth:1.15), crying, tears, sad, gloomy, sleeping with mouth open, (light blue sweater, pale blue turtleneck, blue sweater, sweater alone without a cardigan:1.2), (long cardigan, knee length cardigan, cardigan below the waist, cardigan covering the skirt:1.3), (untucked sweater, sweater hem hanging over the skirt:1.25), oversized baggy cardigan, dropped shoulders, (sleeves past wrists, sleeves past fingers, hands hidden in sleeves:1.25), (hair over one eye, bangs covering her eyes, one eye hidden behind hair:1.3), pearl necklace, heart, heart shape, heart pattern, floating hearts, sparkles, comic effects, printed motif, graphic print, logo on the sweater, two tone sweater, colour blocked top, patterned knit, purple top, lavender top, mauve knit, single merged blue garment, hoodie, hood, zipper, drawstring, hair ribbons, (2girls, multiple girls, duplicate character, twins:1.25), crowd, passersby, (full body:1.2), (legs, knees, feet, shoes:1.15), standing, (distant shot, wide shot, small figures:1.2), (extreme close-up, face only:1.15), (from behind, back view, back to the viewer:1.25), door, doorway, door frame, gate, elevator, large legible text, signboard text, latin alphabet lettering, kanji text, daytime blue sky, midday light, night, dark scene, (cool blue lighting, blue color cast over the whole image, monochrome blue tint:1.15), desaturated washed out colors, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, low angle, worm's eye view, frame, border, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+El prompt pedía el auricular compartido y el keeper salió con los dos puestos; se queda tal cual
+para poder regenerarlo con su semilla.
 
 ---
 

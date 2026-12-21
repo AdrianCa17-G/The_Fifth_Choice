@@ -25,9 +25,9 @@
 
 ## --- [NUEVO] Assets de la cita (rutas propuestas; Code las confirma) ----------
 
-## Fondo: la sala del Sengoku del museo de historia. Penumbra, vitrinas iluminadas
-## desde abajo, una armadura completa al centro y un estandarte largo colgado al
-## fondo. Una banca baja en medio de la sala. Sirve para toda la cita.
+## Fondo: la sala del Sengoku. Penumbra cálida: armadura de melena blanca en su
+## vitrina a la izquierda (la «del centro» de la sala), estandarte con asta al fondo
+## a la derecha, vitrina de espadas a la derecha y banca baja en medio. Toda la cita.
 image bg_museo_sengoku = "images/bg/cap2_citas/museo_sengoku.webp"
 
 ## La misma sala a la hora de cerrar (Mov. 5 y 6): luz más baja y más cálida.
@@ -36,38 +36,38 @@ image bg_museo_sengoku_cierre = Transform(
     matrixcolor = BrightnessMatrix(-0.08) * SaturationMatrix(0.9) * TintMatrix("#f0dcc4")
 )
 
-## CG 1 · Llegada (sección de Miku en la Galería). Plano POV, de pie junto a la
-## mesa, sin el MC. Miku sentada en una mesa de la cafetería de la entrada, con el
-## mapa del museo abierto y las dos entradas encima, alineadas. Audífonos al
-## cuello. Enfrente, una silla vacía. En la pared, el cartel de la exposición: un
-## casco de samurái con melena blanca.
+## CG 1 · Llegada (sección de Miku en la Galería). POV de pie, sin el MC. Miku
+## sentada en una mesa de la cafetería de la entrada, con las manos sobre el mapa
+## y las dos entradas en su borde. Audífonos al cuello. A la izquierda, la silla
+## vacía, vista de lado. En la pared, el cartel de la exposición: un casco de
+## samurái.
 image cg_miku_vestibulo = "images/cg/cap2_citas/miku_vestibulo.webp"
 
 ## CG 2 · La cita (sección de Miku). Frente a la armadura de Takeda, en su vitrina:
-## Miku de perfil, señalando el casco de melena blanca con la mano levantada,
-## hablando con ganas. El MC de espaldas en primer plano, desenfocado, con el
-## auricular de la audioguía colgando del cuello.
+## Miku de tres cuartos, señalando el casco de melena blanca con el brazo de lado
+## y hablando con ganas. El MC fuera de cuadro: la cámara es él, un paso detrás,
+## sin nuca ni pelo en primer plano.
 image cg_miku_armadura = "images/cg/cap2_citas/miku_armadura.webp"
 
-## CG 3 · La Grieta (sección de Miku). Plano POV desde un lado, sin el MC. Miku de
-## espaldas al estandarte (tela larga con cuatro filas de caracteres), girada hacia
-## un grupo de desconocidos que se ven de espaldas o cortados por el borde. Los ojos
-## muy abiertos, la boca entreabierta y una mano a medio subir hacia los audífonos
-## del cuello.
+## CG 3 · La Grieta (sección de Miku). POV entre el grupo, sin el MC. Dos señores
+## canosos de traje gris, desenfocados en los bordes. Miku de frente, junto al
+## estandarte: labios entreabiertos y una mano en un auricular, con los
+## audífonos al cuello.
+##
 image cg_miku_estandarte = "images/cg/cap2_citas/miku_estandarte.webp"
 
-## CG 4 · La Decisión (sección de Miku). Plano POV, sin el MC. Miku mira de frente
-## a quien tiene delante, por encima de los hombros desenfocados del grupo. Los
-## dedos aprietan el borde de los audífonos, todavía sin subirlos. El estandarte
-## al fondo, fuera de foco.
+## CG 4 · La Decisión (sección de Miku). Misma semilla que el CG 3. Mira a cámara
+## por encima de los señores, con los labios apretados y los dedos apretando el
+## auricular, aún al cuello. El estandarte a su derecha y la vitrina de espadas
+## más allá.
 image cg_miku_mirada = "images/cg/cap2_citas/miku_mirada.webp"
 
 ## CG 5 · Momento cálido (sección de Miku). Solo en la rama cálida. Tono romántico.
-## Un banco frente a la entrada del museo, al atardecer. Miku sentada, con la
-## cabeza apoyada en el hombro del MC: lleva un lado de los audífonos puesto y con
-## la mano sostiene el otro contra la oreja de él; la banda estirada entre los dos.
-## Ojos entrecerrados, mejillas rojas. Del MC solo se ven la nuca y el hombro, de
-## espaldas y cortados por el borde del cuadro.
+## Un banco frente al museo, al atardecer. Miku con los audífonos puestos y la
+## cabeza en el hombro del MC; el auricular de su lado queda contra él. Ojos
+## cerrados, mejillas rojas. Del MC solo se ve la manga corta azul marino, en el
+## borde izquierdo, cortada por el borde del cuadro y sin pelo ni muñeca.
+##
 image cg_miku_banco = "images/cg/cap2_citas/miku_banco.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
@@ -859,9 +859,9 @@ label cap2_miku_m6:
     ############################################################################
     ##  MOVIMIENTO 6 · Despedida
     ##  Cálida: el banco de la salida, al atardecer (CG 5, tono romántico). El
-    ##          gesto físico es de ella: se quita los audífonos, le pone un lado en
-    ##          la oreja y se lo sostiene; la banda es corta y tiene que apoyarse en
-    ##          su hombro. Suena el tema de un drama de samuráis: lo que escucha
+    ##          gesto físico es de ella: se pone los audífonos y apoya la cabeza en
+    ##          su hombro; el auricular de su lado queda contra él y la música le
+    ##          llega bajito. Suena el tema de un drama de samuráis: lo que escucha
     ##          cuando no quiere que nadie le hable. Él sabe lo que ella siente, en
     ##          un pensamiento; nadie lo dice en voz alta.
     ##          Siembra de los celos (§7): ella le pide la foto que él le sacó en
@@ -884,13 +884,13 @@ label cap2_miku_m6:
         scene cg_miku_banco
         with dissolve
 
-        narrador "Se quitó los audífonos del cuello. Se puso un lado y me acercó el otro."
+        narrador "Se quitó los audífonos del cuello y se los puso. Después se apoyó en mi hombro."
 
-        miku_c2 "La banda es corta. Acércate."
+        miku_c2 "No te muevas. Así se oye."
 
-        narrador "Me acerqué. Me sostuvo el auricular contra la oreja con la mano."
+        narrador "El auricular de mi lado quedó apretado entre su oreja y mi hombro."
 
-        narrador "Para que llegara, tuvo que apoyar la cabeza en mi hombro."
+        narrador "La música me llegaba bajito, a través de la tela."
 
         narrador "Sonaban tambores. Y después, una orquesta entera."
 

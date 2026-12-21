@@ -383,8 +383,10 @@ corta.
   ella se queda sin terminar.
 - **Fría:** «Terminar yo la explicación. Me sé la fecha.» Resuelve el momento, pero
   le quita la voz.
-- **Momento cálido (CG 5):** en un banco a la salida del museo, le pasa un auricular
-  de sus audífonos: suena la música de una serie de samuráis.
+- **Momento cálido (CG 5):** en un banco a la salida del museo, al atardecer, se pone sus
+  audífonos y apoya la cabeza en el hombro de él; el auricular de su lado queda apretado contra su
+  hombro y la música le llega bajito: la de una serie de samuráis. **Cambió en A08 (20/12):** antes
+  le pasaba un auricular, y el modelo no sabe dibujarlo (l. 887-893).
 - **Regla:** en su cita no hay cocina. La cita va de lo que ama, no de lo que hace.
 
 ### Yotsuba · «Un día sin cuenta» · parque de diversiones
@@ -877,6 +879,8 @@ CG de la cita de Ichika (G03): `cg_ichika_guiones` (Llegada), `cg_ichika_escena`
 
 CG de la cita de Miku (G04): `cg_miku_vestibulo` (Llegada), `cg_miku_armadura` (la cita),
 `cg_miku_estandarte` (Grieta), `cg_miku_mirada` (Decisión) y `cg_miku_banco` (cálida).
+Hechos en A08 (20/12/2026): los cinco CG y el fondo, en `images/cg/cap2_citas/` y
+`images/bg/cap2_citas/museo_sengoku.webp`. Prompts y keepers en FICHAS_VESTUARIO_CAP2 §2bis.
 
 CG de la cita de Itsuki (G06): `cg_itsuki_libreta` (Llegada), `cg_itsuki_puestos` (la cita),
 `cg_itsuki_tachado` (Grieta), `cg_itsuki_taburete` (Decisión) y `cg_itsuki_pincho` (cálida).
@@ -898,7 +902,7 @@ desenfocado o cortado).
 | Acuario | Apertura |
 | Salón de actos (`bg_salon_actos` + versión de solo foco, `bg_salon_actos_una_luz`, por Transform) | Cita de Ichika |
 | Calle comercial de barrio (`bg_calle_comercial` + versión de tarde, `bg_calle_comercial_tarde`, por Transform) | Cita de Nino |
-| Museo de historia, sala del Sengoku | Cita de Miku |
+| Museo de historia, sala del Sengoku (`bg_museo_sengoku` + versión de cierre, `bg_museo_sengoku_cierre`, por Transform) | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`, por Transform) | Cita de Itsuki |
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
@@ -1068,3 +1072,10 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **Repo nuevo:** el Cap. 2 se desarrolla en un repo limpio. El del Cap. 1 queda
   archivado como `The_Fifth_Choice_Cap1`. Hay que cambiar a mano la fuente
   sincronizada del Proyecto en claude.ai.
+- **Transform `_cierre` del museo (A08):** revisarlo en el juego (Mov. 5 tibio y frío, los tres
+  Mov. 6). Si queda empastado, se ajusta la matriz, sin regenerar.
+- **Cita de Miku, para RV3 (9 ene):** el fondo del Sengoku sigue saliendo cuando el texto dice
+  «la sala de al lado era de cerámica» (l. 783, tibia) y «en la puerta» (l. 945 tibia y l. 975
+  fría). Decidir en RV3 si se cambia el texto o se acepta.
+- **Cartel del CG 1 de Miku (opcional):** la lámpara dora la melena del casco. Si molesta, se
+  desatura a mano solo esa zona.
