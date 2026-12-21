@@ -744,9 +744,9 @@ lo que no está escrito ahí queda para G12:
 | «Cita completada» | La foto se pega en el álbum con cinta washi del color de la hermana: **hecha (U04b)**, una página con un sitio por tarde y el sello «TARDE n» según la rama (GUIA_UI §4) |
 | Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha: **hecho (M02)**, con entrada y salida de paso de página (MARCO_COMUN §8 ter) |
 | Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan: **hecho (U05)**, `call calendario_hoja(30, 29)` (GUIA_UI §4) |
-| Barra de progreso | Las páginas del álbum |
-| Chat y «Continuará» | Mismo lenguaje de álbum y fotos |
-| Tarjetas de Finales (Extras) | La silueta se va aclarando con el progreso hasta el sprite de boda (U07, ver abajo) |
+| Barra de progreso | Las páginas del álbum: cinco polaroids con la barra de washi de cada una, flores a lápiz en 30/60/90/100 y la leyenda «Para llegar a su final, ella necesita el 90 %». Techo del 60 % en el Cap. 2 (U06 ✅, 20/12; GUIA_UI §4) |
+| Chat y «Continuará» | El chat es una captura impresa pegada con washi (papel, tinta, globos de papel teñido); el «Continuará» es una página con la polaroid de cierre y los capítulos en washi, el 3 sin color (U06 ✅, 20/12). El chat del Cap. 2 aún no está escrito (G13/C07) |
+| Tarjetas de Finales (Extras) | La silueta se va aclarando con el progreso hasta el sprite de boda (U07 ✅, 20/12, ver abajo) |
 
 #### Tarjetas de Finales que crecen con el progreso (U07)
 
@@ -759,26 +759,29 @@ jugador con cada hermana, con la misma escala que la barra de fin de capítulo.
   (`persistent.ruta_<h>_completa`). Con el techo de 9 puntos, por puntos no se pasa de
   90: el 100 es solo el final.
 - **Imágenes:** las de la barra, sin copiarlas: `prog_imagen(h, pct)` y `PROG_IMAGEN`
-  (0 `neutral`, 30 el más feliz del Cap. 1 de cada una, 60 `radiante`, 90 `boda`, 100
-  `boda_ramo`). Si falta un archivo usa el umbral anterior: hasta que existan los de boda,
-  el 90 enseña `radiante`.
+  (0 `neutral`, 30 el más feliz del Cap. 1 de cada una, 40 `c2_sonriendo`, 60
+  `c2_radiante`, 90 `boda`, 100 `boda_ramo`). Hasta el 30 se ve el sprite del Cap. 1 y
+  del 40 al 60 el del Cap. 2 (decisión de Adrian, 20/12). Si falta un archivo usa el
+  umbral anterior: hasta que existan los de boda, el 90 enseña `c2_radiante`.
 - **Sombra:**
 
 | % | Cómo se llega | Imagen | Tratamiento |
 |---|---|---|---|
 | 0 | Fría o no visitada en el Cap. 1 | `neutral` | Silueta negra (como hoy) |
 | 10–20 | Tibias | `neutral` | Silueta con brillo teñido de su color (como la barra en 10–29) |
-| 30–50 | Una cálida (o tibias sueltas) | Umbral 30 | Sprite visible bajo un velo oscuro del ~60 % (30) al ~43 % (50) |
-| 60–80 | Dos cálidas: el máximo del Cap. 2 | `radiante` | Velo del ~34 % (60) al ~17 % (80) |
+| 30 | Una cálida (o tibias sueltas) | Umbral 30 (Cap. 1) | Sprite visible bajo un velo oscuro del ~60 % |
+| 40–50 | Más de 3 puntos | `c2_sonriendo` | Velo del ~51 % (40) al ~43 % (50) |
+| 60–80 | Dos cálidas: el máximo del Cap. 2 | `c2_radiante` | Velo del ~34 % (60) al ~17 % (80) |
 | 90 | Tres cálidas (Cap. 3) | `boda` | Velo al ~9 % |
 | 100 | Final conseguido | `boda_ramo` | Sin sombra |
 
   Velo = 0,85 × (1 − pct / 100), así baja solo con cada punto sin tocar tablas.
-- **Dónde se guarda:** `persistent` con el máximo por hermana, escrito al cerrar cada
-  capítulo junto a `progreso_chicas`, cuando ya no se puede volver atrás (GUIA_RENPY §3).
-  Como es un máximo, rejugar peor no lo baja. Las partidas que ya terminaron el Cap. 1
-  parten de `persistent.cap1_estado`, que guarda los `puntos_*`: nadie empieza en sombra
-  por haber jugado la v1.1.
+- **Dónde se guarda:** `persistent.prog_mejor` (`{h: pct}`), el máximo por hermana, lo
+  escribe `progreso_chicas` al cerrar cada capítulo (no en un Replay). Las elecciones
+  quedan fijas (V01) y es un máximo, así que volver atrás no lo infla y rejugar peor no lo
+  baja. Al leerlo (`prog_mejor_pct`) se toma el mayor de `prog_mejor`, los `puntos_*` de
+  `persistent.cap1_estado` y `persistent.prog_ultimo`: nadie empieza en sombra por haber
+  jugado la v1.1. Con `persistent.ruta_<h>_completa`, 100.
 - **Sin texto nuevo** (no deja traducciones huérfanas): ni porcentaje escrito ni rótulos.
   Los finales malo, temprano y secreto no cambian.
 
@@ -964,6 +967,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |
+| `persistent.prog_mejor` (dict `{h: pct}`, `default {}`) | Mejor % por hermana para las tarjetas de Finales (U07). Lo escribe `progreso_chicas` (`14_progreso_chicas.rpy`) al cerrar cada capítulo; solo sube |
 | `atuendo_cap2` (dict, `default {}`; `detalle` / `bonito` / `practico`) | Menús de atuendo de la apertura; eco en el cumpleaños (G12) |
 | `gesto_cap2` (dict, `default {}`) | Menú de gesto de cada cita; eco en el cumpleaños (G12) |
 | `itsuki_disculpa_cap2` (`saldada` / `pendiente` / `tachada`; `None` sin cita) | Cómo quedó la disculpa del día 1 en «La deuda», para el Cap. 3 (G06) |
