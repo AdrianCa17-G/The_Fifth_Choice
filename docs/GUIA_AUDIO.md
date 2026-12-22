@@ -543,6 +543,8 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Mov. 5 y momento cálido, rama cálida | Sigue la pista de la cita |
 | Mov. 5, ramas tibia y fría | La pista se corta al empezar; la tibia la retoma cuando ella vuelve |
 | Cualquier cita | `descubrimiento` no suena |
+| Beat de Yotsuba (C05, 22/12) | `cotidiano`; en la Grieta solo `amb_reloj`; `yotsuba_tema` desde la Decisión hasta el fundido a negro (en la cálida, `descubrimiento` cuando habla Ichika); `cotidiano` al día siguiente |
+| Beat de Ichika (C05, 22/12) | `cotidiano`; `descubrimiento` a 0.6 en la Grieta; `ichika_tema` desde la Decisión hasta «11 días» |
 | Apertura en el acuario | `acuario` (hoy suenan `main_theme` y los temas de hermana, provisionales) |
 | Cumpleaños | `cumpleanos` |
 | Menú principal del Cap. 2 | `menu_cap2` (cover de «Day 1»); lo elige `menu_elegir_musica`. Suena sin cortes en los submenús y para con la tarjeta del capítulo |

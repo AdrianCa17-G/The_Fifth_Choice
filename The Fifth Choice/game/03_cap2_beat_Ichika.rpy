@@ -426,7 +426,7 @@ label cap2_beat_ichika_m2:
     ##  confiesa nada del pasado: la pilla una cuenta, y la cuenta es sobre ella.
     ############################################################################
 
-    stop music fadeout 2.0
+    play music descubrimiento fadeout 2.0 fadein 3.0 volume 0.6
 
     scene bg_restaurante_familiar
     with dissolve
@@ -556,7 +556,7 @@ label cap2_beat_ichika_m3:
     ##          cinco copias, con su «Ensayo (sola)» escrito cinco veces de su puño.
     ############################################################################
 
-    play music ichika fadein 2.0
+    play music ichika fadeout 1.5 fadein 2.0
 
     narrador "Yotsuba ya volvía de la barra con una bandeja llena de vasos."
 
@@ -868,13 +868,13 @@ label cap2_beat_ichika_m4:
     hide ichika
     with dissolve
 
-    stop music fadeout 2.0
-
     mc_pensamiento "11 días. Y Ichika ya los tenía repartidos todos."
 
     if ichika_beat_cap2 == "calida":
 
         mc_pensamiento "Todos menos una tarde."
+
+    stop music fadeout 2.0
 
     ## El reloj del capítulo (CAP2_DEFINICION §1). La UI lo enseña («Quedan 11 días»).
     $ tiempo_restante = _("11 días")

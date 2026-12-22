@@ -299,6 +299,7 @@ label cap2_beat_yotsuba_m2:
     ############################################################################
 
     stop music fadeout 2.0
+    play ambiente amb_reloj fadein 2.0 volume 0.4
 
     scene bg_departamento
     with dissolve
@@ -334,8 +335,6 @@ label cap2_beat_yotsuba_m2:
 
     hide yotsuba
     with dissolve
-
-    play ambiente amb_reloj fadein 2.0 volume 0.4
 
     scene cg_yotsuba_lista
     with dissolve
@@ -380,8 +379,6 @@ label cap2_beat_yotsuba_m2:
 
     yotsuba "Y si voy en la lista... ¿quién cuenta?"
 
-    stop ambiente fadeout 2.0
-
     scene bg_departamento
     with dissolve
 
@@ -417,6 +414,7 @@ label cap2_beat_yotsuba_m3:
     ##          redondas porque son cuatro. Ella lo llama «tutor».
     ############################################################################
 
+    stop ambiente fadeout 2.0
     play music yotsuba fadein 2.0
 
     narrador "Volvió a destapar el rotulador y anotó: globos, platos, velas."
@@ -592,8 +590,6 @@ label cap2_beat_yotsuba_m4:
     ##  Común: «Faltaban 29.» A partir de aquí, el reloj del capítulo tiene voz.
     ############################################################################
 
-    stop music fadeout 2.0
-
     scene bg_departamento_anochecer
     with dissolve
 
@@ -604,6 +600,8 @@ label cap2_beat_yotsuba_m4:
         narrador "Yotsuba se fue a la cocina con Nino. Antes de salir de la sala se dio la vuelta dos veces."
 
         narrador "Para llegar a la puerta había que pasar junto al sofá."
+
+        play music descubrimiento fadeout 1.5 fadein 2.0
 
         ichika "Esa noche yo tampoco estaba dormida."
 
@@ -672,6 +670,8 @@ label cap2_beat_yotsuba_m4:
     with dissolve
 
     ## --- Al día siguiente: el 29 ------------------------------------------------
+
+    stop music fadeout 2.0
 
     scene bg_negro
     with pagina
