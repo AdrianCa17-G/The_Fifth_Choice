@@ -116,12 +116,12 @@ define vendedor  = ui_personaje(_("Vendedor"),  "#8E8A7A")
 define puestera  = ui_personaje(_("Puestera"),  "#A08C7A")
 
 ## --- Miku en el Cap. 2 -----------------------------------------------------
-## Sus líneas van sin «...» y se lo añade al decirlas si su rama del Cap. 1 no
-## fue cálida (misma regla que los chats).
+## Sus líneas van sin «...» y se lo añade al decirlas si su última rama no es
+## cálida: la de la cita del Cap. 2 si ya pasó; si no, la del Cap. 1.
 init python:
     class HablanteMikuC2(ADVCharacter):
         def __call__(self, what, *args, **kwargs):
-            if rama_de("miku") != "calida":
+            if marca_beat("miku") != "calida":
                 what = "..." + what
             return ADVCharacter.__call__(self, what, *args, **kwargs)
 

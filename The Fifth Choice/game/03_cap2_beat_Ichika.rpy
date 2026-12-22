@@ -182,7 +182,7 @@ label cap2_beat_ichika:
     show miku c2_escondida at pj_habla(0.70)
     with disolucion_lenta
 
-    miku_c2 "...Para nada. Déjalo."
+    miku_c2 "Para nada. Déjalo."
 
     hide miku
     hide nino
@@ -560,8 +560,8 @@ label cap2_beat_ichika_m3:
     ############################################################################
     ##  MOVIMIENTO 3 · Decisión
     ##  Sin puntos y sin «Hora de decidir», como los otros beats.
-    ##  Orden en pantalla: tibia, cálida, fría (la cálida va 2.ª: en el beat de
-    ##  Yotsuba iba 3.ª y en el de Nino del Cap. 1, 1.ª).
+    ##  Orden en pantalla: tibia, fría, cálida (la cálida va 3.ª: en el beat de
+    ##  Yotsuba va 2.ª, en el de Miku 1.ª y en el de Nino del Cap. 1, 1.ª).
     ##  Cálida: tacha «Ensayo (sola)» y no escribe nada encima. Se le QUITA algo:
     ##          el hueco existe y se ve. Si las demás preguntan, contesta él. Le
     ##          pide el bolígrafo a ella, que es el suyo.
@@ -584,11 +584,11 @@ label cap2_beat_ichika_m3:
         "Hacer yo una de sus tareas, para quitarle trabajo.":
             jump cap2_beat_ichika_m3b
 
-        "Tachar ese ensayo y dejarle la tarde libre.":
-            jump cap2_beat_ichika_m3a
-
         "Su horario funciona. Repartirlo para que lo tengan todas.":
             jump cap2_beat_ichika_m3c
+
+        "Tachar ese ensayo y dejarle la tarde libre.":
+            jump cap2_beat_ichika_m3a
 
 
 ## ---------------------------------------------------------------

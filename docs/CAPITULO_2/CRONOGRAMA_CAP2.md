@@ -12,8 +12,8 @@ de `docs/`, `docs/MINIJUEGOS/` y `docs/PLAN_TRADUCCION_Y_ENCUESTA.md` (ritmos me
 la v1.1). Si este cronograma choca con CAP2_DEFINICION, manda la definición; si choca con
 el código, manda el código.
 
-**Estado a 21/12/2026 (semana 4).** Guion: la apertura, las cinco citas y los beats de Yotsuba e
-Ichika están pulidos; sigue el beat de Miku (G09). Arte: 25 sprites de calle, 5 CG del acuario y
+**Estado a 22/12/2026 (semana 4).** Guion: la apertura, las cinco citas y los tres beats están
+escritos y pulidos. Arte: 25 sprites de calle, 5 CG del acuario y
 5 de la cita de Yotsuba, 5 de la cita de Ichika y 5 de la cita de Miku. Música: las 7 pistas y el tema del menú, en el juego (AU01). Interfaz: calendario de hojas, menú principal y tarjeta del Cap. 2 (U05), la tarjeta para quien viene de la v1.1, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum (U06) las tarjetas de Finales que crecen con el progreso (U07) y los puntos de control con «Continuar» (U11). **Punto de control 1 (dom 20) cumplido**, comprobado contra el repo:
 las cinco citas están en los hubs y se juegan enteras con `jump cap2_citas_prueba`. Del menú faltan los cinco sprites de cuerpo completo (A23, obligatorios).
 R04 y R05 ya están programados.
@@ -149,6 +149,15 @@ los días.
 3. **Mismo chat (normalmente al día siguiente):** Claude pule. Comprueba que ninguna línea pase de ~100 caracteres, que las líneas importantes funcionen sin el nombre del MC (doblaje), que la cálida no siempre ocupe la misma posición del menú y que los assets nuevos estén marcados con `[NUEVO]`.
 4. **Code:** integra la sección en su `.rpy`, hace el lint y el commit.
 5. Los assets `[NUEVO]` de la sección pasan a la lista de arte del jueves o del fin de semana siguiente.
+
+**Lecciones de G09**
+- Antes de proponer una escena, listar los recursos que ya usaron las demás (objetos, giros, tipo de Grieta) para no repetirlos.
+- Las opciones funcionan mejor como gestos que como posturas: «decir la verdad», «mentir» y «rehacerlo» se delataban.
+- La posición de la cálida se decide mirando todos los menús juntos: iba 3.ª-2.ª-1.ª y se notaba la escalera.
+- La motivación de un personaje se dice clara. Si al leerla hay que interpretarla, se reescribe.
+- Las líneas con `miku_c2` nunca llevan «...» escrito.
+- Antes de poner «ayer» o «anoche», comprobar el horario de Golden Week del beat de Ichika.
+- Los jugadores echan de menos la música en los silencios: en escenas nuevas, cambiar de pista en vez de cortarla.
 
 **Ritmo:** cada día de guion se pule la sección de ayer y se escribe y corrige la siguiente.
 En vacaciones, con 4 h, entran dos pasos por día.
@@ -308,8 +317,8 @@ sábado 26). Claude Code trabaja solo y Adrian revisa capturas.
 
 | Día | Tarea | Herramienta |
 |---|---|---|
-| Mar 22 | G09 · Beat de Miku «El pastel»: borrador → corrección · *Code:* **C05 · Integrar los beats de Yotsuba e Ichika + música + créditos** (primero: C06 depende de ella). M04a · Minijuego de Itsuki (memoria) | Chat + Code |
-| Mié 23 | G09 · Pulido. M01b · Diseño de los minijuegos de Ichika y Miku · *Code:* M04b · Pulir el de Itsuki. **U12 · El cuarto del MC de día** [NUEVO] (si la imagen de Adrian ya está; si no, el dom 27). **U04c · Chibis en el mapa** (detrás, si queda sesión) | Chat + Code |
+| Mar 22 | G09 ✅ · Beat de Miku «El pastel»: borrador → corrección → pulido · *Code:* **C05 · Integrar los beats de Yotsuba e Ichika + música + créditos** (primero: C06 depende de ella). M04a · Minijuego de Itsuki (memoria) | Chat + Code |
+| Mié 23 | G09 · Pulido ✅ (adelantado al mar 22). M01b · Diseño de los minijuegos de Ichika y Miku · *Code:* M04b · Pulir el de Itsuki. **U12 · El cuarto del MC de día** [NUEVO] (si la imagen de Adrian ya está; si no, el dom 27). **U04c · Chibis en el mapa** (detrás, si queda sesión) | Chat + Code |
 | Jue 24 – Vie 25 | **Familia (Nochebuena y Navidad).** R04 · Post programado | — |
 | Sáb 26 | A09 · CG de la cita de Nino (5) + fondo de la calle comercial · *Code:* M05a · Minijuego de Nino (secuencia) | Manual + Code |
 | Dom 27 | A10 · CG de la cita de Itsuki (5) + fondo de la calle de puestos → **los 25 CG de citas cerrados** · *Code:* M05b · Pulir el de Nino. **U09 · Historial del chat con scroll** [NUEVO] (antes de C07, para que el chat del Cap. 2 nazca con él) + casos de prueba en Android real | Manual + Code |
@@ -535,7 +544,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | U09 | **Historial del chat de grupo con scroll** | F1 | U06 | S4 | ⬜ | **[NUEVO] (20/12), idea de Adrian.** Dom 27, antes de C07. En todo el juego (Cap. 1 y 2), estilo WhatsApp: el viewport del celular (`chat_grupo`, `15_chat_grupo.rpy`) se puede subir para releer lo anterior; al abrirse queda abajo, en lo último. **Sin fechas:** un separador por capítulo con las cadenas que ya existen («Capítulo 1», «Capítulo 2»), así no hay texto nuevo para T-UI. **El historial se reconstruye** con lo ya visto (debut, semana, sábado según `clima_cap1`, Evento 6 según Miku) en vez de guardarse en una variable nueva: las partidas de la v1.1 lo ven entero sin rejugar. **Cuidado:** la rueda del ratón hacia arriba es rollback en Ren'Py; el scroll solo con el chat delante (no atenuado), y en Android arrastrar no debe contar como el clic de continuar. Una barrita fina a un lado avisa que hay más, sin texto. El Cap. 1 cambia solo en la interfaz (ninguna línea hablada). **Ese mismo día, casos de prueba en Android real** (decisión de Adrian, 20/12): APK de prueba y en el teléfono subir y bajar el historial con el dedo, tocar para continuar sin que se mueva, chat atenuado que no se desplaza, guardar y cargar con el historial abierto y partida de la v1.1 |
 | U10 | **Fotos de perfil del chat con los chibis del Cap. 2** | F1 | A11, A12 | S7 | ⬜ | **[NUEVO] (20/12), idea de Adrian.** Sáb 16, junto a integrar A23. Solo en el Cap. 2 (`ui_estilo` «album»): `chat_foto_perfil` usa el chibi de calle si existe y, si no, el del Cap. 1, hermana por hermana. Como en WhatsApp, la foto nueva sale también en los mensajes viejos del historial (U09). Hay que medir otra vez el centro de cada cara (`CHAT_PERFIL`) con los chibis nuevos. Sin texto nuevo. **Ese mismo día, casos de prueba en Android real** (decisión de Adrian, 20/12): las cinco fotos en el teléfono, nitidez del recorte en tamaño pequeño y el chat del Cap. 1 con sus fotos de siempre |
 | C05 | Integrar beats de Yotsuba e Ichika + música + créditos | F3 | C04, G07, G08, AU01 | S4 | ⬜ | **Mar 22**, antes de M04a (no tenía día; C06, del lun 28, depende de ella). Mover `marca_beat()` de `03_cap2_beat_Ichika.rpy` a `17_continuidad.rpy`, junto a `rama_cap()`, y borrar el `init python` de ese archivo |
-| G09 | Beat de Miku | F2 | G08 | S4 | ⬜ | Si los exámenes lo permiten; si no, sábado 26 |
+| G09 | Beat de Miku | F2 | G08 | S4 | ✅ | Borrador, corrección y pulido el mar 22 (1.949 palabras) |
 | M01b | Diseño de los minijuegos de Ichika y Miku | F3 | G08, G09 | S4 | ⬜ | |
 | M04 | Minijuego de Itsuki | F3 | M01a, M02 | S4 | ⬜ | Diseño cerrado en M01a: `MJ_ITSUKI_CAP2.md` (It2 · «La ruta de los puestos», `it2`). Nace con la regla A y con la pestaña del Cap. 2 de Extras (las dejó hechas M03b: solo hay que añadir `"itsuki": "it2"` a `CUMPLE_MJ_JUEGO`). Líneas de fallo propias del Cap. 2 (las escribe G12) |
 | A09 | CG de la cita de Nino + calle comercial | F3 | G05 | S4 | ⬜ | 5 CG: `cg_nino_bolsas`, `cg_nino_regateo`, `cg_nino_mancha`, `cg_nino_toldo` y `cg_nino_cuello`. Fondo: `bg_calle_comercial` (la versión de tarde sale por Transform) |
@@ -561,7 +570,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). **Ya hecho (19/12):** la tarjeta «Seguir al Capítulo 2» para quien terminó el Cap. 1 en la v1.1 (CAP1 §9). Falta probarla con la build v1.1 publicada: terminar allí, instalar la nueva encima y seguir (PC y Android) |
 | A22 | Fondo del restaurante familiar (`bg_restaurante_familiar`) | F3 | G08 | S6 | ⬜ | Sáb 9, con A14b. `images/bg/cap2_beats/restaurante_familiar.webp`; descripción en la cabecera de `03_cap2_beat_Ichika.rpy` |
 | A23 | **Sprites del menú del Cap. 2 (5) + fondo con cerezos** | F3 | U05, A01–A05 | S7 | ⬜ | **[NUEVO] (19/12).** Vie 15, por la tarde. **Los sprites son obligatorios y de cuerpo completo, hasta los zapatos** (decisión de Adrian, 19/12): los `c2_neutral` de hoy, cortados bajo la rodilla, son solo provisionales. Cinco sprites con la ropa de calle, más alegres que los `c2_neutral` (Adrian los ve serios), y un fondo de primavera con cerezos, 1920×1080 (solo el fondo es prescindible: queda el parque). Especificación en GUIA_ARTE §10. Se integra en P01 (sáb 16) |
-| A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Sáb 9. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: los fija G09 |
+| A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Sáb 9. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: `cg_miku_quemado` (Llegada) y `cg_miku_tenedor` (Grieta), en `images/cg/cap2_beats/` |
 | RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio. Ampliar su cita de 2.385 a ~2.500 palabras (~115; CAP2_DEFINICION §10) |
 | TA-1 | **Inglés: apertura + cita y beat de Yotsuba** (~8.000) | F4 | RV1, RV6 | S6 | ⬜ | **Nuevo (12/12).** Sáb 9 |
 | A11 | Chibis de Yotsuba, Itsuki y Nino (15) | F1 | A01, A04, A05 | S6 | ⬜ | Dom 10. 5 expresiones: ya no se recorta a 3 |

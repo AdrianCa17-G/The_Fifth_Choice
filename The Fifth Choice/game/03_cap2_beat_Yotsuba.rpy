@@ -21,7 +21,7 @@
 ##           la UI del Cap. 2 (sesión de interfaz); aquí solo se guarda el valor.
 ##  Siembra: la decisión (cumpleaños, G12), el llavero de Raiha (Mov. 3A), la lista de
 ##           regalos (víspera y mesa del cumpleaños) y «la ropa la elijo yo» (Nino, Cap. 3).
-##  Menú:    ligero, sin tarjetas. La cálida va en 3.er lugar (en el beat de Nino del
+##  Menú:    ligero, sin tarjetas. La cálida va en 2.º lugar (en el beat de Nino del
 ##           Cap. 1 iba 1.ª): la posición se varía a mano en cada beat.
 ##  Guion:   docs/CAPITULO_2/CAP2_DEFINICION.md §4 (ángulo nuevo: ver nota del G07).
 ################################################################################
@@ -407,7 +407,7 @@ label cap2_beat_yotsuba_m3:
     ############################################################################
     ##  MOVIMIENTO 3 · Decisión
     ##  Sin puntos y sin «Hora de decidir», como los beats del Cap. 1.
-    ##  Orden en pantalla: fría, tibia, cálida (ver cabecera).
+    ##  Orden en pantalla: fría, cálida, tibia (ver cabecera).
     ##  Cálida: «Este año la cuenta la llevo yo». Le quita el rotulador y le pone
     ##          un quinto renglón, en blanco, que llenarán sus hermanas (sin contarles
     ##          lo de los pudines). Ella pasa de reloj a invitada.
@@ -432,11 +432,11 @@ label cap2_beat_yotsuba_m3:
         "Respetar su sistema. Ayudarla con el resto del plan.":
             jump cap2_beat_yotsuba_m3c
 
-        "Pedirle el rotulador. Llevar la cuenta entre los dos.":
-            jump cap2_beat_yotsuba_m3b
-
         "Decirle que este año la cuenta la llevo yo.":
             jump cap2_beat_yotsuba_m3a
+
+        "Pedirle el rotulador. Llevar la cuenta entre los dos.":
+            jump cap2_beat_yotsuba_m3b
 
 
 ## ---------------------------------------------------------------

@@ -42,7 +42,7 @@ Cada hermana la responde según su rama del capítulo:
 | Hub 2 | Primeras semanas del curso |
 | Beat de Ichika | Justo antes de la Golden Week |
 | Hub 3 | Golden Week |
-| Beat de Miku | 3 o 4 de mayo |
+| Beat de Miku | 3 de mayo |
 | Víspera | Noche del 4 de mayo |
 | Cumpleaños | 5 de mayo |
 
@@ -202,7 +202,7 @@ Reglas comunes:
 - **CG 46 [NUEVO]:** su contenido se define en G12/G13.
 - Eligiendo al azar, el CG 46 lo vería ~26 % y la madre ~4 %. Por eso su hueco en la
   Galería se ve bloqueado, para que se sepa que existe.
-- Depende de que G09 guarde `miku_beat_cap2` con `calida` / `tibia` / `fria`.
+- Hecho (G09, 22/12/2026): `miku_beat_cap2` se guarda con `calida` / `tibia` / `fria`.
 
 ### Beat 1 · Yotsuba · «La cuenta atrás»
 - Escrito (G07: borrador corregido 15/12/2026, pulido 16/12/2026): ver
@@ -217,7 +217,7 @@ Reglas comunes:
   última hora con cinco pudines y las demás creen que lo planeó. Desde entonces
   cuenta desde 30. De la madre, solo ese recuerdo, sin objetos.
 - **Decisión** (`yotsuba_beat_cap2` = calida/tibia/fria, sin puntos; en pantalla: fría,
-  tibia, cálida):
+  cálida, tibia):
   - Cálida, «este año la cuenta la llevo yo»: le quita el rotulador y escribe un
     quinto renglón con su nombre, vacío, para que lo llenen sus hermanas (sin
     contarles lo de los pudines). Al día siguiente él escribe el 29.
@@ -264,7 +264,7 @@ Reglas comunes:
   «Dormí siete. Siete y media», el único número que corrige. No confiesa nada del pasado:
   la pilla una cuenta.
 - **Decisión** (`ichika_beat_cap2` = calida/tibia/fria, sin puntos; en pantalla: tibia,
-  cálida, fría):
+  fría, cálida):
   - Cálida, tachar ese ensayo y dejarle la tarde libre: el hueco existe y se ve; si
     preguntan, contesta él. En el cierre Nino ve el tachón, empiezan las preguntas y
     él dice que esa tarde es de Ichika. Ella se ríe sin ensayarlo, se guarda el mantel
@@ -291,13 +291,19 @@ Reglas comunes:
   está puesta en la interc. 4.
 
 ### Beat 3 · Miku · «El pastel»
-- Miku hace a escondidas el pastel de cumpleaños de las cinco. Le sale mal, como en
-  el canon, y le pide a él que lo pruebe antes que nadie.
-- Es su arco del Cap. 2: «lo ofrece».
-- Nino aparece en segundo plano, con una línea.
-- **Decisión:** decirle la verdad, mentirle por amabilidad o ayudarla a rehacerlo.
-  Según la elección, el pastel llega a la mesa del cumpleaños en un estado distinto.
-- Celos de Miku en la interc. 6: son el motivo por el que se lanza a hacerlo (§7).
+- Escrito y pulido (G09, 22/12/2026; 1.949 palabras): ver 03_cap2_beat_Miku.rpy. Cocina del departamento, la mañana del 3 de mayo (festivo); faltan 2 días. Están solos hasta las 12:30: Nino, de compras; Yotsuba, entrenando; Ichika se lleva a Itsuki a desayunar y la cubre. Se llega desde la interc. 6 y se sale a la víspera.
+- Es su arco del Cap. 2, «lo ofrece»: siempre explica cosas que hizo otra gente; el pastel es lo primero que da hecho por ella.
+- Marca al llegar (miku_marca_beat = marca_beat("miku")): por qué lo eligió a él. Cálida, «Quería que fueras tú»; tibia, «Necesito una opinión»; fría, «Tú corriges. Corrige esto»; sin visita, «Eras el único libre».
+- El pastel es una castella (portugueses, época de Takeda). Le dijo a Yotsuba que se encargaba ella y todas creen que va a comprarlo. Sale quemado, crudo y hundido (horno a 230 en vez de 160) y salado: Nino tiene dos frascos blancos sin etiqueta y Miku usó el que no era.
+- Grieta: hay dos tenedores y el suyo sigue limpio. «Mientras no lo pruebe, todavía puede estar bueno.» No se deja fuera de nada: esa Grieta ya es la de Yotsuba e Ichika.
+- Decisión (miku_beat_cap2 = calida/tibia/fria, sin puntos; en pantalla: cálida, tibia, fría):
+  - Cálida, «Cortar otro trozo y ponérselo delante.»: lo prueba, dice ella misma que está malísimo, descubre la sal y se ríe. Hace otro; esta vez, «Primero yo». Está bueno y el primer trozo que da es para él. Gesto: le quita una miga y le deja harina en la cara.
+  - Tibia, «Comerme mi trozo entero, sin dejar nada.»: ella cree que le gustó y tapa lo negro con azúcar. Sigue sin probarlo.
+  - Fría, «Decirle qué falló y cómo se arregla.»: el segundo sale perfecto, pero ella no lo prueba. «Quedó mejor que el mío.»
+- Nino, una sola línea, al volver: «Faltan once huevos. No quiero saber nada.» En la tibia son seis (no hay segundo pastel): dos tomas para el fandub.
+- Cierre: el pastel reposa en el cuarto de Miku, entre los libros. «No se lo digas a nadie»; en la cálida añade que quiere decirlo ella. tiempo_restante = "2 días".
+- CG: cg_miku_quemado (Llegada) y cg_miku_tenedor (Grieta), individuales. Fondo: bg_cocina, sin arte nuevo.
+- Celos (interc. 6): ver §7.
 
 ---
 
@@ -616,6 +622,14 @@ ningún texto, así que no afecta a la traducción.** Cada variable tiene
   hermanas reaccionan. Esta foto activa los celos solo si la cita fue en el hub 1 o
   el 2 (Yotsuba o Ichika); en el hub 3 no, porque los celos de la interc. 6 son de la
   propia Miku.
+- **Nota para G15 (G09, 22/12/2026):** los celos de la interc. 6 se activan si la cita del
+  hub 3 (`hub_visitadas_cap2[2]`) fue cálida con otra hermana y `marca_beat("miku")` no es
+  `"fria"`. Hay que usar la misma condición porque `miku_celos_beat` aún no está puesta en
+  la interc. 6. En el beat se ven en la hora del mensaje: con celos, Miku escribe a las 11
+  de la noche del día de esa cita; sin ellos, había escrito el sábado del restaurante. El
+  pastel ya lo tenía pensado (pidió la cocina en el beat de Ichika): los celos no la hacen
+  cocinar, la hacen escribir esa noche. No decir «anoche»: el 2 de mayo es el torneo de
+  Yotsuba y dura todo el día.
 
 ---
 
@@ -724,6 +738,9 @@ lo que no está escrito ahí queda para G12:
 | `ichika_beat_cap2` | calida | Momento de Ichika: se duerme en el sofá a media fiesta y sus hermanas la tapan |
 | | tibia | Tiene libre lo que él le cubrió y lo llena con otra cosa |
 | | fria | Pasa la fiesta de pie, repartiendo, y sale en la foto con un plato |
+| `miku_beat_cap2` | calida | El segundo pastel, torcido y bueno; ella dice que lo hizo |
+| | tibia | El primero, quemado, crudo y salado bajo el azúcar; nadie lo sabe |
+| | fria | Perfecto, parece comprado y ella no los corrige |
 
 **Minijuegos: cinco, uno por hermana, con la misma fórmula que el E6.**
 - Cada hermana tiene su momento en la fiesta. **Su minijuego solo se activa si su
@@ -760,7 +777,7 @@ lo que no está escrito ahí queda para G12:
   En el Cap. 1 dependía del beat de Nino; en el Cap. 2 cuentan los tres beats.
   - **Base:** beats cálidos del Cap. 2 (`yotsuba_beat_cap2`, `ichika_beat_cap2`,
     `miku_beat_cap2`). 2 o 3 → media; 0 o 1 → difícil. Igual para los cinco minijuegos.
-    Asistida nunca es base. Depende de que G09 guarde `miku_beat_cap2` con los mismos valores.
+    Asistida nunca es base. Hecho (G09): `miku_beat_cap2` usa los mismos valores.
   - **Tras un fallo:** de la base hacia asistida (2 fallos, medio camino; 4, asistida; 6,
     «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
     asistida; el Cap. 1 no cambia.
@@ -815,6 +832,7 @@ lo que no está escrito ahí queda para G12:
   cálido; en la tibia y la fría se corta al empezar el Mov. 5 (la tibia lo retoma cuando
   ella vuelve).
   `descubrimiento` no suena en las citas del Cap. 2.
+- En los tres beats, el tema de la hermana entra en la Decisión.
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
 - **AU01 (19/12/2026):** la pista del acuario es la 7.ª (`audio.acuario`, Aqua Blue) y el
   cumpleaños tiene la suya (`audio.cumpleanos`). Hoy siguen sonando `main_theme` y los
@@ -905,14 +923,14 @@ Estimación (palabras de diálogo, todas las ramas):
 |---|---|
 | Apertura | 2.500 |
 | 5 citas (~2.500 cada una) | 12.700 |
-| 3 beats | 4.800 |
+| 3 beats (medido: Yotsuba 1.554, Ichika 2.001, Miku 1.949) | 5.504 |
 | 6 interconexiones | 7.000 |
 | Víspera | 1.400 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
 | Final malo (A + B + cierre común) | 1.800 |
 | Escena de la madre (solo 3 de 3) | 1.000 |
-| **Total** | **~40.000** |
+| **Total** | **~40.500** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -995,7 +1013,8 @@ CG de la cita de Nino (G05): `cg_nino_bolsas` (Llegada), `cg_nino_regateo` (la c
 
 CG de los beats: Yotsuba (G07) `cg_yotsuba_calendario` (Llegada) y `cg_yotsuba_lista` (Grieta);
 Ichika (G08) `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta). Todos en
-`images/cg/cap2_beats/` (A14a, A14b).
+`images/cg/cap2_beats/` (A14a, A14b);
+Miku (G09) `cg_miku_quemado` (Llegada) y `cg_miku_tenedor` (Grieta).
 
 Todos los CG respetan la regla del protagonista: nunca se le ve la cara (de espaldas,
 desenfocado o cortado).
@@ -1015,7 +1034,7 @@ desenfocado o cortado).
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
 | Fondo de primavera con cerezos para la foto del menú [NUEVO] (A23; hoy, el parque) | Menú principal del Cap. 2 |
 
-Se reutilizan el departamento, la cocina (`bg/cap1_beats`), la casa de los Uesugi
+Se reutilizan el departamento, la cocina (`bg_cocina`, `bg/cap1_beats`; también en el beat de Miku), la casa de los Uesugi
 (`comedor`, `cuarto_mc`) y los fondos del Cap. 1 para la variante `promesa` de la
 apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nino.
 
@@ -1062,11 +1081,12 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | `hub_visitadas_cap2` | Orden de las citas, para los celos y los ecos |
 | `desaires_cap2`, `clima_cap2` (`invitado` / `amigo`) | Clima del capítulo (`tutor` desaparece el 21/12/2026, §2) |
 | `final_malo_cap2` (`None` / `"A"` / `"B"`) | Variante del final malo del Cap. 2 (§2) |
-| `yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2` | Decisión de cada beat (`calida` / `tibia` / `fria`, como `nino_rama_beat`). Las dos primeras tienen `default None` en `00_definiciones.rpy` |
+| `yotsuba_beat_cap2`, `ichika_beat_cap2`, `miku_beat_cap2` | Decisión de cada beat (`calida` / `tibia` / `fria`, como `nino_rama_beat`). Las tres tienen `default None` en `00_definiciones.rpy` |
 | `yotsuba_marca_beat`, `ichika_marca_beat` | Rama que marca la llegada del beat: la de la cita del Cap. 2 si ya pasó, si no la del Cap. 1; `None` sin visita. `default` en el archivo de cada beat |
+| `miku_marca_beat`, `miku_celos_beat` | Lo mismo en el beat de Miku: su marca de llegada y la hermana de la cita cálida del hub 3 si saltan los celos de la interc. 6. `default` en `03_cap2_beat_Miku.rpy` |
 | `ichika_celos_beat` | Hermana de la cita cálida del hub 2 si saltan los celos de la interc. 4; `None` si no. `default` en `03_cap2_beat_Ichika.rpy` |
-| `nombre_celos` | Nombre de esa hermana para la línea del narrador. `default ""` en `03_cap2_beat_Ichika.rpy` |
-| `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días» y el de Ichika en «11 días» |
+| `nombre_celos` | Nombre de esa hermana para la línea del narrador. `default ""` en `03_cap2_beat_Ichika.rpy`; el beat de Miku también la usa |
+| `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días», el de Ichika en «11 días» y el de Miku en «2 días» |
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |
@@ -1081,7 +1101,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   `rama_cap(h, cap)` y `contar_ramas_cap(tipo, cap)`, en `17_continuidad.rpy` (C01).
 - Ningún cambio toca `sumar_punto` ni las reglas del final.
 - **Código de la apertura (G01):**
-  - Hablante nuevo `miku_c2` (añade «...» si la rama de Miku no fue cálida).
+  - Hablante nuevo `miku_c2` (añade «...» si `marca_beat("miku")` no es `"calida"`: la
+    rama de su cita del Cap. 2 si ya pasó; si no, la del Cap. 1. Cambiado en G09).
   - Sprite nuevo `raiha emocionada`.
   - Sprites de calle con prefijo `c2_` (`yotsuba c2_neutral`…).
   - Escenas con las seis: Raiha en 0.10 y las cinco de 0.40 a 0.88.
