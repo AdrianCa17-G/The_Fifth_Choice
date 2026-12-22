@@ -1376,4 +1376,7 @@ label prologo:
     ## Extras → Repetir → Prólogo acaba aquí y vuelve al menú (fuera de un Replay no hace nada).
     $ renpy.end_replay()
 
+    ## U11: punto de control (fin del prólogo). Ver 18_puntos_control.rpy.
+    $ punto_control()
+
     jump cap1_apertura

@@ -250,7 +250,11 @@ screen menu_cap1():
         spacing 25
 
         use boton_menu(_("Comenzar"), Start(), "ichika")
-        use boton_menu(_("Cargar"), ShowMenu("load"), "nino")
+        ## U11: con alguna partida, «Continuar» (18_puntos_control.rpy).
+        if menu_continuar_visible():
+            use boton_menu(_("Continuar"), Show("continuar_elegir"), "nino")
+        else:
+            use boton_menu(_("Cargar"), ShowMenu("load"), "nino")
         use boton_menu(_("Galería"), ShowMenu("galeria"), "miku")
         use boton_menu(_("Finales"), ShowMenu("finales"), "yotsuba")
         use boton_menu(_("Opciones"), ShowMenu("preferences"), "itsuki")

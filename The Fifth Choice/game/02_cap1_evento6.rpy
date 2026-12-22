@@ -146,6 +146,8 @@ label e6_foco(quien="", expr=""):
 label evento_6:
 
     $ e6_iniciar()
+    ## U11: punto de control (inicio de la semana de exámenes). Ver 18_puntos_control.rpy.
+    $ punto_control()
 
     call e6_lunes from _call_e6_lunes
     call e6_bloque("yotsuba") from _call_e6_bloque

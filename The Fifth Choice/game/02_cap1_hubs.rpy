@@ -39,6 +39,8 @@ label hub_1:
     $ ui_escena("normal")
     $ hub_visitadas.append(destino)
     call hub_completado(destino, 1) from _call_hub_completado
+    ## U11: punto de control (tras la tarde 1). Ver 18_puntos_control.rpy.
+    $ punto_control()
 
     stop music fadeout 1.0
 
@@ -68,6 +70,8 @@ label hub_2:
     $ ui_escena("normal")
     $ hub_visitadas.append(destino)
     call hub_completado(destino, 2) from _call_hub_completado_1
+    ## U11: punto de control (tras la tarde 2). Ver 18_puntos_control.rpy.
+    $ punto_control()
 
     stop music fadeout 1.0
 
@@ -97,6 +101,8 @@ label hub_3:
     $ ui_escena("normal")
     $ hub_visitadas.append(destino)
     call hub_completado(destino, 3) from _call_hub_completado_2
+    ## U11: punto de control (tras la tarde 3). Ver 18_puntos_control.rpy.
+    $ punto_control()
 
     stop music fadeout 1.0
 

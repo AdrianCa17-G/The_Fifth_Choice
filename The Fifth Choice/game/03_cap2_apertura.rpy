@@ -187,6 +187,9 @@ label cap2_apertura:
     ## A6 · La foto y el cierre.
     call cap2_ap_foto from _call_cap2_ap_foto
 
+    ## U11: punto de control (fin de la apertura del Cap. 2). Ver 18_puntos_control.rpy.
+    $ punto_control()
+
     jump cap2_interconexion_1
 
 

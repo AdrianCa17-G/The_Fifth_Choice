@@ -6,5 +6,6 @@
 ################################################################################
 
 label cap2_cumpleanos:
+    ## U11: punto_control()  ← inicio del cumpleaños; C07 lo engancha con `$ punto_control()`.
     narrador "[[CAP2 · pendiente G11–G13] Cumpleaños y chat"
     jump cap2_barra

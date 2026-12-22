@@ -574,6 +574,9 @@ label cap1_continuara:
     if not _in_replay:
         $ guardar_estado_cap1()
 
+    ## U11: punto de control (cierre del Cap. 1, antes del rol). Ver 18_puntos_control.rpy.
+    $ punto_control()
+
     call creditos_rol from _call_creditos_rol_1
 
     $ renpy.block_rollback()

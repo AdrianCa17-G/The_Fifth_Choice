@@ -183,7 +183,11 @@ screen menu_cap2():
     ## --- LA LISTA ---
     use menu2_renglon(0, _("Empezar el Capítulo 2"), Start("cap2_desde_menu"), "")
     use menu2_renglon(1, _("Capítulo 1"), Start(), "ichika")
-    use menu2_renglon(2, _("Cargar"), ShowMenu("load"), "nino")
+    ## U11: con alguna partida, «Continuar» (18_puntos_control.rpy).
+    if menu_continuar_visible():
+        use menu2_renglon(2, _("Continuar"), Show("continuar_elegir"), "nino")
+    else:
+        use menu2_renglon(2, _("Cargar"), ShowMenu("load"), "nino")
     use menu2_renglon(3, _("Galería"), ShowMenu("galeria"), "miku")
     use menu2_renglon(4, _("Finales"), ShowMenu("finales"), "yotsuba")
     use menu2_renglon(5, _("Opciones"), ShowMenu("preferences"), "itsuki")

@@ -45,6 +45,10 @@ label cap2_hub(n=1):
     $ ui_escena("normal")
     $ hub_visitadas_cap2.append(destino)
     call cita_completada from _call_cita_completada
+    ## U11: punto de control tras cada cita (una línea cubre las tres). Va antes de la
+    ## comprobación del final malo (C10, en cap2_hub_2 y cap2_hub_3): quien cargue
+    ## tras la cita 2 con dos frías entra en la variante A, como en el Cap. 1.
+    $ punto_control()
     return
 
 

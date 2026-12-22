@@ -15,6 +15,8 @@ label cap2_barra:
 
 
 label cap2_creditos:
+    ## U11: punto_control()  ← cierre del Cap. 2, antes de créditos y «Continuará» (como
+    ## cap1_continuara); C08 lo engancha con `$ punto_control()`.
     narrador "[[CAP2 · pendiente C09] Créditos del Capítulo 2"
     jump cap2_continuara
 

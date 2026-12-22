@@ -916,4 +916,7 @@ label cap1_apertura:
 
     narrador "Treinta días."
 
+    ## U11: punto de control (fin de la apertura del Cap. 1). Ver 18_puntos_control.rpy.
+    $ punto_control()
+
     jump cap1_interconexion_1

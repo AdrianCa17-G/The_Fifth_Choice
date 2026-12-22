@@ -326,6 +326,65 @@ activa, y al avanzar sigue la misma rama.
   no se debe escribir en `persistent` nada que dependa de una rama si el jugador aún
   puede retroceder hasta antes de ella sin elección de por medio.
 
+### Puntos de control (U11)
+
+`$ punto_control()` (`18_puntos_control.rpy`) guarda en la página «Auto» y avisa
+«Punto de control guardado» en una esquina. Sin pregunta y sin pausa.
+
+- **Configuración:** la de serie de Ren'Py, sin tocar nada: `config.has_autosave = True`
+  y `config.autosave_slots = 10` (las ranuras `auto-1`… rotan; nunca toca las del
+  jugador). Ren'Py además guarda solo al elegir en un menú (`autosave_on_choice`) y al
+  salir o volver al menú (`autosave_on_quit`): por eso «Continuar» retoma también donde
+  el jugador cerró.
+- **Al cargar se sigue justo después del punto**, nunca antes de la última decisión.
+  Al cargar, Ren'Py vuelve al último checkpoint del registro, y uno blando cuenta
+  (`rollback_core(on_load=True)`). Sin él, la carga volvía a la última interacción:
+  si era un menú, el jugador lo veía otra vez y libre. Por eso `punto_control`
+  hace `renpy.checkpoint(data="u11", hard=False)` antes de guardar:
+  - **blando**, para que «Atrás» no se pare en él (no hay línea que releer);
+  - **con datos**, para que al rehacer tras «Atrás» (rollback fijo) cuente como
+    rollback y no se guarde ni avise otra vez. Se llama también al rehacer: así
+    consume su entrada y `renpy.in_rollback()` no se queda encendido.
+- **No guarda** en un Replay ni desde Extras (`_in_replay`), en el menú principal, al
+  cargar ni al rehacer (`renpy.in_rollback()` o `renpy.game.after_rollback`). Saltando
+  guarda, pero sin aviso. Con Transiciones apagado el aviso sale fijo.
+- **Guarda con `_greedy_rollback = False`** (y lo devuelve a `True` justo después). Al
+  cargar, Ren'Py retrocede «greedy» hasta la última línea de diálogo (checkpoint duro;
+  el blando no lo frena) y repite lo de en medio: la cortinilla del prólogo o el sello
+  de la tarde. Esa animación es una interacción, apaga `after_rollback`, y el punto
+  guardaba y avisaba otra vez. Ren'Py lee `_greedy_rollback` del store **guardado** al
+  cargar (`unfreeze_core`): así vuelve solo al inicio de la sentencia del punto, sin
+  ninguna interacción antes, con `after_rollback` aún encendido. El rollback de la
+  carga deja la variable como estaba. Lleva `default _greedy_rollback = True`: Ren'Py solo
+  mete en la partida las variables que ya cambiaron entre sentencias (`ever_been_changed`);
+  sin el `default`, una que aparece y se restaura dentro de la misma sentencia no se
+  guardaba y la carga seguía siendo greedy. Las partidas a mano y los autoguardados de Ren'Py
+  no cambian. (Una marca en `after_load_callbacks` no sirvió: la primera línea que se
+  repetía ya la borraba.)
+- Guarda con `renpy.force_autosave(take_screenshot=True, block=True)`: en bloque,
+  porque un guardado en hilo a mitad de una sentencia podría pillar el store a medio
+  cambiar. Si Ren'Py está terminando su propio autoguardado, espera (hasta 5 s) a
+  que acabe: si no, `force_autosave` no haría nada y el aviso mentiría.
+- **Dónde va** (solo líneas de código, ninguna de diálogo): fin del prólogo, fin de
+  la apertura del Cap. 1, tras cada tarde (después de `hub_completado`), inicio del
+  Evento 6 (tras `e6_iniciar`), cierre del Cap. 1 (`cap1_continuara`, antes del rol),
+  fin de la apertura del Cap. 2 y tras cada cita (`cap2_hub`, después de
+  `cita_completada`, antes de la comprobación del final malo). El inicio del
+  cumpleaños y el cierre del Cap. 2 tienen `## U11: punto_control()` para C07 y C08.
+  Nunca dentro de un final malo, un minijuego o una animación.
+- **El punto del cierre del Cap. 1, al cargarlo, va directo a «Continuará»:** después
+  de cargar, Ren'Py no repite las pausas con tiempo (`config.pause_after_rollback`), y el
+  rol es una. No se toca: quien cerró en mitad del rol no lo necesita otra vez.
+- **«Continuar»:** con alguna partida (`menu_continuar_visible()`, la misma regla que
+  `Continue()`: cualquier ranura salvo las internas, con «_»), el renglón «Cargar» de
+  los dos menús pasa a «Continuar» y abre `continuar_elegir` (GUIA_UI §4).
+- **Pruebas** (testcases, 21/12): ver las trampas de los testcases más arriba, y además:
+  `config.auto_choice_delay` elige sin pasar por el botón del juego, así que no
+  llama a `renpy.fix_rollback()`: para probar el rollback fijo, ponerlo en la opción.
+  Ren'Py también guarda en `game/saves` de la copia, aunque se use `--savedir`: vaciarla
+  antes de cada tanda. Para cargar justo el guardado del punto, `config.autosave_on_quit
+  = False` en el arnés (si no, `auto-1` es el que se hace al volver al menú).
+
 ### Partidas viejas: `old-game/`
 
 Las partidas guardan el nombre interno de la sentencia en la que están, y ese
