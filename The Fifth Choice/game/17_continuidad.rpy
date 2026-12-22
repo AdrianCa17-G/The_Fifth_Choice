@@ -127,6 +127,15 @@ init python:
         """Rama de una hermana en el capítulo `cap` (1 o 2). rama_de() sigue leyendo solo el Cap. 1."""
         return getattr(store, hermana + "_rama_cap" + str(cap), None)
 
+    def marca_beat(hermana):
+        """Rama que marca la llegada de un beat (también la usan miku_c2 y los celos de G15):
+        la del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; None si nunca la visitó."""
+        if getattr(store, hermana + "_visitada_cap2", False):
+            return rama_cap(hermana, 2)
+        if getattr(store, hermana + "_visitada_cap1", False):
+            return rama_de(hermana)
+        return None
+
     def contar_ramas_cap(tipo, cap):
         """Cuántas hermanas tienen la rama `tipo` en el capítulo `cap`. contar_ramas() sigue leyendo solo el Cap. 1."""
         total = 0

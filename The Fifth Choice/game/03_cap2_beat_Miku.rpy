@@ -11,7 +11,7 @@
 ##  Lugar: la cocina del departamento, la mañana del 3 de mayo (festivo).
 ##  Faltan 2 días para el 5 de mayo. Están solos hasta las 12:30.
 ##
-##  Lee:     marca_beat("miku") (vive en 03_cap2_beat_Ichika.rpy hasta C05),
+##  Lee:     marca_beat("miku") (17_continuidad.rpy),
 ##           hub_visitadas_cap2 + rama_cap() (celos de la interc. 6),
 ##           miku_visitada_cap2 (el guiño al estandarte de su cita),
 ##           miku_visitada_cap1 (la sal de Takeda, Mov. 2).

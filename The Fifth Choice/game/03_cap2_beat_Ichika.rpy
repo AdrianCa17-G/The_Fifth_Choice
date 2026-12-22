@@ -23,25 +23,10 @@
 ##           «lo repartiste entero y no te dejaste nada» (cita de Ichika, Mov. 2).
 ##  Guion:   docs/CAPITULO_2/CAP2_DEFINICION.md §4 (Beat 2) y §7 (celos de la interc. 4).
 ##
-##  NOTA PARA C05: marca_beat() vive aquí de momento porque la interc. 4 (G15) la
-##  necesita ANTES de entrar a este label. Al integrar, muévela a 17_continuidad.rpy
-##  junto a rama_cap() y contar_ramas_cap(), y borra el init python de este archivo.
+##  NOTA (C05, 22/12/2026): marca_beat() ya vive en 17_continuidad.rpy, junto a
+##  rama_cap(). La interc. 4 (G15) la llama con "ichika" para decidir los celos (§7),
+##  porque ichika_marca_beat todavía no existe cuando ella corre.
 ################################################################################
-
-## --- Rama que marca la llegada de un beat (compartida con G15) ----------------
-## La del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; None si nunca la visitó.
-## La interc. 4 tiene que llamarla con "ichika" para decidir los celos (§7), porque
-## ichika_marca_beat todavía no existe cuando ella corre.
-
-init python:
-
-    def marca_beat(hermana):
-        if getattr(store, hermana + "_visitada_cap2", False):
-            return rama_cap(hermana, 2)
-        if getattr(store, hermana + "_visitada_cap1", False):
-            return rama_de(hermana)
-        return None
-
 
 ## --- [NUEVO] Assets del beat (rutas propuestas; Code las confirma) -----------
 
@@ -69,7 +54,7 @@ image cg_ichika_mantel = "images/cg/cap2_beats/ichika_mantel.webp"
 ## Sonríe con la boca; los ojos no acompañan. Al fondo, desenfocada, la barra de bebidas.
 image cg_ichika_cuadro = "images/cg/cap2_beats/ichika_cuadro.webp"
 
-## Rama de Ichika que marca este beat (ver marca_beat, arriba).
+## Rama de Ichika que marca este beat (ver marca_beat, 17_continuidad.rpy).
 default ichika_marca_beat = None
 
 ## Hermana de la cita cálida del hub 2 si se activaron los celos de la interc. 4

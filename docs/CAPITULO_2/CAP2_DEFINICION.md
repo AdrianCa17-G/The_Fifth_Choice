@@ -1154,8 +1154,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   hub 3 (Golden Week) enseñaría «11 días» cuando faltan 6 o menos. Si G14/G15 o C06 cambian
   `tiempo_restante`, basta con otra llamada; con un solo día hará falta «Queda 1 día».
 - **G08 (18/12/2026):** `marca_beat(hermana)` devuelve la rama que marca la llegada de un beat
-  (la del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; `None` sin visita). Vive en
-  `03_cap2_beat_Ichika.rpy`; C05 la mueve a `17_continuidad.rpy`, junto a `rama_cap()`.
+  (la del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; `None` sin visita). Desde C05
+  (22/12/2026) vive en `17_continuidad.rpy`, junto a `rama_cap()`.
 
 ---
 
