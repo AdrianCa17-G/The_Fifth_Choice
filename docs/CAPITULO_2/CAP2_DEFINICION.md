@@ -209,6 +209,8 @@ Reglas comunes:
   03_cap2_beat_Yotsuba.rpy. Sala del departamento, último día de vacaciones; faltan
   30 días. Yotsuba escribe «30» en el calendario y hace la lista de regalos de las
   cuatro. Se llega desde la interc. 2 y se sale a la interc. 3.
+- Integrado (C05, 22/12/2026). Música: `cotidiano`; en la Grieta solo el reloj; su tema
+  desde la Decisión hasta el fundido a negro (GUIA_AUDIO, tabla del Cap. 2).
 - Marca al llegar (`yotsuba_marca_beat`: rama de su cita si ya pasó; si no, la del
   Cap. 1): cálida, le mira primero la muñeca; tibia, se le arrima en la mesa durante
   la clase; fría, «¡Gracias por la clase, tutor!». Sin marca si no la visitó nunca.
@@ -241,6 +243,8 @@ Reglas comunes:
   03_cap2_beat_Ichika.rpy. Restaurante familiar de la estación, el sábado antes de la
   Golden Week; faltan 11 días. Las cinco y él; Ichika llega tarde del ensayo. Se llega
   desde la interc. 4 y se sale a la interc. 5.
+- Integrado (C05, 22/12/2026). Música: `cotidiano`; `descubrimiento` suave en la Grieta;
+  su tema desde la Decisión hasta «11 días» (GUIA_AUDIO, tabla del Cap. 2).
 - Abre con el número del día: si el beat de Yotsuba fue frío lo dice ella («¡Faltan
   11!»); si no, lo dice él.
 - Hay que cuadrar la Golden Week: seis días, el club y el torneo de Yotsuba, la cocina
@@ -836,7 +840,7 @@ lo que no está escrito ahí queda para G12:
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
 - **AU01 (19/12/2026):** la pista del acuario es la 7.ª (`audio.acuario`, Aqua Blue) y el
   cumpleaños tiene la suya (`audio.cumpleanos`). Hoy siguen sonando `main_theme` y los
-  temas de cada hermana en el acuario hasta C05/C06. Fuentes y bucles: GUIA_AUDIO §3.
+  temas de cada hermana en el acuario hasta C06. Fuentes y bucles: GUIA_AUDIO §3.
 
 ### Interfaz y estilo: «Álbum de primavera»
 - **Se mantiene la identidad transversal** (GUIA_UI §1): los cinco motivos, el color

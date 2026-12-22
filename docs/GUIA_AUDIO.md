@@ -182,6 +182,9 @@ ver de esa hermana)**. Sigue durante el menú y la rama, y sale en el
 cierre del evento con stop music fadeout 1.5. Antes de ese punto suena
 el tema de la hermana, y descubrimiento lo reemplaza.
 
+En el Capítulo 2 no suena en las citas, pero sí en dos beats (C05): la Grieta
+de Ichika y, en la rama cálida de Yotsuba, desde que habla Ichika.
+
 **`hogar` suena exactamente dos veces en todo el prólogo**: bajo el retrato
 familiar y en «Bien. Que sea difícil». Es el tema de Futaro. Si sonara también
 durante la cena dejaría de ser un tema y sería fondo — por eso existe `cena`.
@@ -533,7 +536,7 @@ Una pista de 60-75 s (`cena`, `cotidiano`, `hub`, `ichika_tema`, el viento) no d
 dar más de unas tres vueltas seguidas, a 4 s por línea de diálogo. Quedan apenas por
 encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 
-### Capítulo 2 (regla de CAP2_DEFINICION, «Música»; integración en C05/C06)
+### Capítulo 2 (regla de CAP2_DEFINICION, «Música»; beats de Yotsuba e Ichika integrados en C05, el resto en C06)
 
 | Situación | Música |
 |---|---|
