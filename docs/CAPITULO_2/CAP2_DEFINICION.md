@@ -833,7 +833,7 @@ lo que no está escrito ahí queda para G12:
 | Logo del menú | **Hecho (U05)**, solo en el menú del Cap. 2: misma composición con los sprites de calle `c2_`, cantoneras y washi (`generar_logo.py cap2`). El del Cap. 1 se queda en su menú |
 | Tema del menú | **Hecho (AU01, 19/12):** cover de piano de «Day 1» (Red Velvet, canal Marco D. Piano Tutorial), con permiso de su autor. `menu_elegir_musica` (`config.start_callbacks`) lo elige antes de que suene el menú (GUIA_RENPY §3). El cover de «Hatsukoi» (canal ESUG) se reserva para el Cap. 3 |
 | Tarjeta de capítulo | `cortinilla_cap2_inicio`: «La lista de invitados», cinta «Primavera». **Hecha (U05)** (GUIA_UI §4) |
-| Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4); faltan las cinco fotos de PixAI (§11) |
+| Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4), con las cinco fotos de PixAI (A21) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
 | Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel teñido de su color, washi en dos esquinas), como las polaroids: **hecha (U03)**. Las cajas de diálogo se quedan como en el Cap. 1 |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
@@ -1140,16 +1140,12 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 
 ## 13. Pendientes que salieron en la sesión
 
-- **Instrucciones del proyecto frente a GUIA_ARTE §2:** las instrucciones dicen
-  Ichika «blazer azul marino» y Nino «blazer negro»; la guía dice Ichika sin blazer y
-  Nino con blazer azul marino. Mandan los sprites; hay que corregir el texto que no
-  coincida antes de pedir arte nuevo.
 - **`00_definiciones.rpy`, §8 (comentario):** dice que «el jugador no ve ningún
   número». La barra ya muestra los puntos. Solo es documentación.
 - **Calendario:** comprobar la primavera del Cap. 2 contra el viaje escolar del Cap. 3.
 - **Mapa del hub (08/12, C03a):** el texto de los cinco planes y el corcho quedaron
-  hechos en U04a (16/12) y «Cita completada» en U04b (19/12). Faltan las cinco fotos de
-  PixAI del mapa (§11).
+  hechos en U04a (16/12) y «Cita completada» en U04b (19/12). Las cinco fotos de
+  PixAI del mapa, en A21 (19/12).
 - **Retrato del protagonista en la esquina: decidido el 21/12/2026, va en la v1.3,
   versión completa** (CRONOGRAMA §11).
   - **Qué es:** una *side image* de Ren'Py que solo sale con `mc`; con `mc_pensamiento`

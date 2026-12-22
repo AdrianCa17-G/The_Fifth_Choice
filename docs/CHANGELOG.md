@@ -9,6 +9,8 @@
 - Menú principal propio del Capítulo 2 (un álbum abierto), con su logo, su tema y «Empezar el Capítulo 2». Aparece al terminar el Capítulo 1; oculto hasta que el Capítulo 2 exista.
 - Botón «Atrás» en el menú rápido (también el botón atrás de Android, la rueda y Re Pág): se puede volver a leer, pero las decisiones ya tomadas no se pueden cambiar.
 - Al volver atrás a una decisión con tarjetas, las que no se eligieron salen apagadas.
+- Puntos de control automáticos: el juego guarda solo en momentos clave y lo avisa en una esquina.
+- «Continuar» en el menú principal cuando hay alguna partida: sigue desde la más reciente o abre «Cargar».
 
 ### Partidas
 - Las partidas de la v1.1 siguen cargando: el proyecto guarda los `.rpyc` de la versión publicada en `old-game/`.

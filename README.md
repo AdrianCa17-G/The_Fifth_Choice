@@ -8,7 +8,7 @@ cinco quintillizas termina.
 **Motor:** Ren'Py 8.5.3 · **Desarrollo:** Adrian (AdrianKiller17) · **Versión:** 1.1 (Prólogo + Capítulo 1)
 
 **Descarga oficial (la única):** [adriankiller17.itch.io/the-fifth-choice](https://adriankiller17.itch.io/the-fifth-choice)
-· Windows, Android y Linux · Español e inglés
+· Windows, Android, Linux y Mac (sin firmar) · Español e inglés
 
 Fangame **no oficial y gratuito**. Es y será completo para todos; se aceptan
 donaciones voluntarias en itch.io, pero ningún contenido depende de donar.
@@ -29,9 +29,9 @@ Faltan dos capítulos y los finales. El Capítulo 2 está en producción: el dí
 | Capítulo 1 | `02_cap1_*.rpy` | ✅ Lanzado — apertura, 3 hubs, 5 eventos de hermana, 3 beats, Evento 6 y final malo (variantes A y B) |
 | Minijuegos | `10_*.rpy` | ✅ Lanzado — uno por hermana, en el Evento 6 |
 | Interfaz | `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy`, `09_menus_sistema.rpy`, `hub_mapa.rpy`, `12`–`16` | ✅ Lanzado |
-| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar (20/12/2026). Hecho: apertura, hubs con el mapa de corcho y «Cita completada», las cinco citas, los beats de Yotsuba e Ichika (escritos, sin integrar), el minijuego de Yotsuba, los CG de las citas de Yotsuba, Ichika y Miku, los 25 sprites de calle, 7 pistas de música, el menú principal con su tema, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum, las tarjetas de Finales que crecen con el progreso y la continuidad para quien terminó el Cap. 1 en la v1.1. Falta: los sprites de cuerpo completo del menú, el beat de Miku, interconexiones, víspera, cumpleaños, cierre, cuatro minijuegos y el resto de los CG y fondos |
+| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar (21/12/2026). Hecho: apertura, hubs con el mapa de corcho y «Cita completada», las cinco citas, los beats de Yotsuba e Ichika (escritos, sin integrar), el minijuego de Yotsuba, los CG de las citas de Yotsuba, Ichika y Miku, los 25 sprites de calle, 7 pistas de música, el menú principal con su tema, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum, las tarjetas de Finales que crecen con el progreso la continuidad para quien terminó el Cap. 1 en la v1.1 y los puntos de control automáticos con «Continuar» en el menú. Falta: el final malo del Cap. 2, los sprites de cuerpo completo del menú, el beat de Miku, interconexiones, víspera, cumpleaños, cierre, cuatro minijuegos y el resto de los CG y fondos |
 | Capítulo 3 | `04_capitulo3.rpy` | ⬜ Pendiente |
-| Finales | `05_finales.rpy` | 🟨 Solo el final malo del Capítulo 1; faltan el cálculo final, los cinco románticos, el final malo del Capítulo 3 y el secreto |
+| Finales | `05_finales.rpy` | 🟨 Solo el final malo del Capítulo 1; faltan el cálculo final, los cinco románticos, los finales malos de los Capítulos 2 y 3 y el secreto |
 
 ---
 
@@ -134,6 +134,7 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar capítulo (la del Cap. 2, en estilo álbum) |
 | `15_chat_grupo.rpy` | Chat de grupo de las quintillizas |
 | `16_creditos.rpy` | Aviso inicial, créditos (fuente única) y «Continuará» |
+| `18_puntos_control.rpy` | Puntos de control automáticos y «Continuar» |
 | `17_continuidad.rpy` | Copia del estado del Cap. 1 para el Cap. 2 (`persistent.cap1_estado`) y su reconstrucción desde la v1.1, `rama_cap`, `CAP2_DISPONIBLE` |
 | `showcase_devlog*.rpy` | Solo para grabar los reels; fuera de la compilación |
 | `gui.rpy`, `options.rpy`, `screens.rpy` | Configuración del motor |
@@ -225,12 +226,13 @@ El prólogo no da puntos: sus menús son cosméticos y reconvergen.
 
 ## Finales
 
-Ocho: cinco románticos, dos malos y uno secreto.
+Nueve: cinco románticos, tres malos (uno por capítulo) y uno secreto.
 
 | Final | Condición | Estado |
 |---|---|---|
 | Ichika / Nino / Miku / Yotsuba / Itsuki | La elegida llega a 10 | ⬜ |
 | Despido temprano | Dos ramas frías en el Capítulo 1 | ✅ |
+| Final malo del Cap. 2 | Dos ramas frías en el Capítulo 2 (decidido, sin escribir) | ⬜ |
 | Despedida | Ninguna alcanza 10 al cerrar el Capítulo 3 | ⬜ |
 | Final secreto | Completar las cinco rutas románticas | ⬜ |
 
@@ -245,7 +247,13 @@ Dos frías en el Capítulo 1 bastan. Lo que cambia es **cuándo**:
 
 Con una sola fría, el capítulo sigue. Si llegó antes del beat, el Evento 6 empieza
 en el estado «superado» (sobrevivió al ultimátum); si no, en «bueno» o «mixto»
-según el clima del capítulo. No hay cortes en el Capítulo 2.
+según el clima del capítulo.
+
+### Final malo del Capítulo 2
+
+No es un despido: sin contrato, con dos frías él nunca llega a acercarse a ninguna. La
+variante A sale tras la cita 2 y la B, tras la cita 3. Detalle en
+[`CAP2_DEFINICION.md`](docs/CAPITULO_2/CAP2_DEFINICION.md) §2.
 
 El temprano es un portazo: despedido por decir que no cada vez que pudo decir que
 sí. La despedida del Capítulo 3 es otra cosa: llegó al final, estuvo cerca de todas
@@ -293,7 +301,7 @@ Detalle en [`docs/CAPITULO_1/CAP1.md`](docs/CAPITULO_1/CAP1.md).
 | Imágenes | PixAI (modelo base Tsubaki.2) con LoRAs de la comunidad |
 | Posproducción | Scripts propios en Python (Pillow, NumPy, SciPy) y GIMP |
 | Interfaz y logo | Scripts propios con Pillow |
-| Música | 魔王魂, DOVA-SYNDROME (OpenTracks) y un cover de piano de TheChiporpoise, con permiso |
+| Música | 魔王魂, DOVA-SYNDROME, OpenTracks y dos covers de piano (TheChiporpoise y Marco D. Piano Tutorial), con permiso |
 | Efectos | 効果音ラボ, Freesound (CC0), Springin' Sound Stock y síntesis propia |
 | Edición de audio | Audacity |
 | Tipografías | M PLUS Rounded 1c, Shippori Mincho B1, Klee One y Noto Sans JP (SIL OFL 1.1) |
