@@ -24,7 +24,7 @@
 ##      (Y3_CG, A06); si algún día hay icono, manda el icono.
 ##    · chibi de Raiha (A13): images/chibis/raiha_neutral.png. Hoy no tiene
 ##      ninguno; mientras falte, su tarjeta enseña una «R».
-##    · fondo del cumpleaños (departamento decorado): hoy bg_departamento.
+##    · fondo: bg_parque_diversiones_atardecer, el de su cita (23/12/2026).
 ################################################################################
 
 define Y3_FOTO = 380            ## lado del hueco de la foto grande
@@ -440,7 +440,7 @@ screen mj_y3(hermana, params, inicio, intento, fallos, nivel, titulo):
     $ pol_h = Y3_FOTO + 2 * POLAROID_BORDE + POLAROID_PIE
     $ hueco_t = Y3_TARJETA_H - 2 * POLAROID_BORDE - POLAROID_PIE
 
-    add "bg_departamento" fit "cover"
+    add "bg_parque_diversiones_atardecer" fit "cover"
 
     use mj_marco(hermana, titulo, intento, fallos, nivel, vivo.progreso(), vivo.n, None, None, _("FOTOS"), vidas=vivo.oport, vidas_max=int(params["oportunidades"]), vidas_txt=_("OPORTUNIDADES"), chibi=vivo.expresion(), globo=vivo.globo, anim=vivo.anim, aviso=aviso, aviso_tipo=vivo.aviso_tipo):
 

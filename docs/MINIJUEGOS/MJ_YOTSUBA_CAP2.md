@@ -11,8 +11,8 @@ Yotsuba enseña una foto de cerca y el jugador toca de quién es. **Verbo: obser
 ## 2. Dónde va
 
 - En el momento de Yotsuba en el cumpleaños (G12), **solo si su cita del Cap. 2 fue cálida**.
-- `call mj_ejecutar("y3", "yotsuba")`. Fondo: `bg_departamento` hasta que exista el
-  departamento decorado.
+- `call mj_ejecutar("y3", "yotsuba")`. Fondo: `bg_parque_diversiones_atardecer`,
+  el de su cita (23/12/2026; antes, `bg_departamento`).
 
 ## 3. Qué ve el jugador
 
@@ -122,7 +122,6 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
   icono: salen de los CG de A06.
 - Chibi de Raiha (`images/chibis/raiha_neutral.png`, A13). Mientras falte, una «R».
 - Chibis de calle de las cinco (A11–A12). Hoy salen las del Cap. 1.
-- Fondo del departamento decorado.
 
 ## 12. Ecos y texto que necesita G12
 
