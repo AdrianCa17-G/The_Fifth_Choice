@@ -100,7 +100,7 @@ Gancho: «5 sisters, 5 dates. Who's your first?»
 **Instagram**
 5 sisters. 5 dates. Who's your first? 💕
 
-In Chapter 2, you get to go on dates with the quintuplets, and you choose who to go with. All five dates are already in the game.
+In Chapter 2, you get to go on dates with the quintuplets, and you choose who to go with. Chapter 2 is still in the works, but all five dates are already written.
 
 Tag the friend who'd pick the same sister as you 👀
 
