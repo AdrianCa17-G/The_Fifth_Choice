@@ -497,7 +497,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 
 | ID | Tarea | Fase | Depende de | Semana | Estado | Notas |
 |---|---|---|---|---|---|---|
-| V02 | Arreglo de Android (segundo plano y volumen) | F1 | — | v1.3 | ⬜ | Constaba como hecho, pero el arreglo no está en `game/` (revisado el 22/12). Va a la v1.3 (§11) |
+| V02 | Arreglo de Android (segundo plano y volumen) | F1 | — | — | ✅ | Hecho antes de empezar el Cap. 2 (confirmado por Adrian el 22/12) |
 | P00 | Keystores fuera del repo y `.gitignore` | F0 | — | S1 | ✅ | |
 | D01 | Subir cronograma + CAP2_DEFINICION (chibis 25) | F0 | — | S1 | ✅ | |
 | C01 | Estructura del Cap. 2 en código | F0 | — | S1 | ✅ | |
@@ -633,7 +633,7 @@ sistema nuevo.
 | 3 | Avatar del MC, versión completa | CAP2_DEFINICION §13: 40 archivos; editar `cg_itsuki_azotea` y el retrato familiar; pantalla de personalización traducida; paso en «Seguir al Capítulo 2» |
 | 4 | Correcciones de bugs | De la encuesta del Cap. 2 (P05) y del Discord |
 | 5 | Lo que no entre en la v1.2 | Las mejoras de la §7 bis, si no entran el 3 ene; lo prescindible que se caiga (U04c, el fondo con cerezos de A23) |
-| 6 | Pruebas en Android real | Todo lo que siga «sin comprobar», y la música al volver de segundo plano (V02) |
+| 6 | Pruebas en Android real | Todo lo que siga «sin comprobar» |
 | 7 | Pase de efectos de sonido (idea de Adrian, 21/12) | Prólogo, Cap. 1 y Cap. 2: poner los SFX que ya existen (62 en `audio/sfx`) donde falten y crear los nuevos que haga falta, eligiendo con earshot (`rank` → `find` → `describe`; nuevos con `make`). Parte de las listas de las revisiones narrativas. Va con las voces del Cap. 2 para mezclar voces y SFX en un solo pase. Solo líneas `play`/`queue`: el texto congelado del fandub no se toca |
 | 8 | Sonidos de las cajas de diálogo (idea de Adrian, 21/12) | **Suena solo cuando cambia quien habla**, no en cada caja. Un sonido por hermana (5), uno por secundario (3: Raiha, Isanari, Maruo) y el del protagonista. **Recomendado (se decide en la sesión):** MC, pensamiento y narrador cuentan como un solo hablante con un sonido suave, porque se alternan casi en cada línea; entre ellos no suena. Canal propio con su volumen y opción en Opciones para apagarlo (cadena nueva: entra en la tanda de inglés que toque). No suena en las líneas con voz del fandub: se decide con las voces delante. Los sonidos, una sola familia hecha con earshot (`make_set`). **«Línea clave»** (como el aviso de Danganronpa): `$ linea_clave()` antes de la línea, nunca una etiqueta dentro del texto (cambiaría los identificadores de traducción y del fandub); las líneas salen de la lista de las revisiones narrativas |
 | 9 | El Cap. 2 en Extras → Repetir y Animaciones (visto el 22/12) | Hoy las dos secciones solo tienen el Prólogo y el Cap. 1. Repetir: un tramo del Cap. 2. Animaciones: las del álbum (obturador, página, «Cita completada», calendario, mapa y barra). Aceptado por Adrian el 22/12 |
