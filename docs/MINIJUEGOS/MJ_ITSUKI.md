@@ -38,6 +38,10 @@ Después, el marco dibuja la chibi, el globo y el aviso.
 | `it1_tinta_nota` | 20 | `#2F2A4499` (lápiz) | «Tu hoja…», «arrastrado», «(¿raro?)», nota de la calculadora (en `#FFE3A0` con contorno, fuera del papel) |
 | `it1_rotulo` | 22, kerning 3 | `#B94A4A` (rojo) | «CUADERNO DE CIENCIAS · …», «PASO n DE N», «REVISIÓN», «← mira aquí», «(¡ojo!)» |
 
+En ruso y en turco, Klee One se cambia por M PLUS Rounded (GUIA_RENPY §3).
+
+**Pendiente (visto el 23/12):** «arrastrado» no lleva `_()` y sale en español en todos los idiomas (T-UI del cronograma). Los traductores tienen poco sitio en la nota de la calculadora (5 líneas) y en el título de la página izquierda: en ruso los dos se salían.
+
 Fuera del cuaderno se usan los estilos `mj_*`: el título, el texto y las reglas de la intro.
 
 ## Decisiones

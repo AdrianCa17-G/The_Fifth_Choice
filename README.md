@@ -83,7 +83,7 @@ The_Fifth_Choice/
     ├── old-game/          .rpyc de la v1.1 publicada (ver GUIA_RENPY.md, «old-game»)
     └── game/
         ├── *.rpy          ver la tabla de abajo
-        ├── tl/            english/ (Cap. 1 completo); turkish/, russian/, french/ e italian/ (en curso, fuera de la compilación)
+        ├── tl/            english/ (Cap. 1 completo); russian/ (Cap. 1 integrado, en revisión), turkish/, french/ e italian/ (en curso); solo el inglés entra en la compilación
         ├── audio/         bgm/ (13 + bgm_hermanas/ con 5 + cap2/ con 8), sfx/ (efectos y cortinillas), ambientes
         ├── images/        bg/, cg/, sprites/, chibis/, hubs/, menu/
         ├── ui/            PNG de la interfaz, generados por script
@@ -304,7 +304,7 @@ Detalle en [`docs/CAPITULO_1/CAP1.md`](docs/CAPITULO_1/CAP1.md).
 | Música | 魔王魂, DOVA-SYNDROME, OpenTracks y dos covers de piano (TheChiporpoise y Marco D. Piano Tutorial), con permiso |
 | Efectos | 効果音ラボ, Freesound (CC0), Springin' Sound Stock y síntesis propia |
 | Edición de audio | Audacity |
-| Tipografías | M PLUS Rounded 1c, Shippori Mincho B1, Klee One y Noto Sans JP (SIL OFL 1.1) |
+| Tipografías | M PLUS Rounded 1c, Shippori Mincho B1, Klee One, Noto Sans JP y Noto Serif (SIL OFL 1.1) |
 | Asistencia de código y guion | Claude |
 
 ---

@@ -37,6 +37,10 @@ translate russian prologo_13fe8e7a:
     narrador "В этом мире есть два типа людей."
 ```
 
+**Always translate the `# english:` line, not the Spanish one.** Spanish usually leaves out the pronoun
+("Se levantó"), so it does not tell you if it is he or she. The English line does ("She stood up" → «Она встала»).
+The five sisters and Raiha are always **она**; Futaro speaks about himself as a man (я сделал).
+
 Keep the word before the quotes (`narrador`, `mc`, `nino`…) exactly as it is: it is the speaker.
 
 Interface texts (buttons, name tags, menu choices) are at the end of most files. Change **only the `new` line**:
@@ -50,9 +54,9 @@ Interface texts (buttons, name tags, menu choices) are at the end of most files.
 ## Rules
 
 1. **`[mc]` and every tag in curly braces `{…}` stay exactly the same**: same spelling, same order.
-   `[mc]` is the player's name: never write "Futaro" yourself. Translate only the words around the tags.
+   `[mc]` is the player's name: never write "Futaro" yourself, and never replace it with another word (братишка…). Translate only the words around the tags.
 2. **About 100 characters per line at most** (two lines of the text box). Russian runs longer than English,
-   so split long ideas or say them shorter.
+   so split long ideas or say them shorter. A third line does not fit in the box.
 3. **Menu choices must fit their button.** Keep them about as long as the English. If one cannot be shorter,
    tell me and I will check it on screen.
 4. **Do not touch** the `translate russian …` lines, the `old` lines, the comments (`#` lines), the

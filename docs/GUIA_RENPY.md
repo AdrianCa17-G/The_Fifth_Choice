@@ -219,7 +219,17 @@ en turco la i mayúscula lleva punto (İ) y Python no lo sabe.
 `translate <idioma> python` de `09_menus_sistema.rpy` con `fuentes_idioma({...})`
 (`config.font_replacement_map`), que alcanza también a las rutas guardadas en
 constantes y `Character`. Cada idioma rehace el mapa: uno nuevo necesita su bloque,
-aunque sea `fuentes_idioma({})`.
+aunque sea `fuentes_idioma({})`. **Que tenga las letras no basta:** Klee One tiene
+cirílico, pero lo dibuja a ancho completo («Я  у ч у с ь») y en ruso 345 líneas
+de pensamiento no cabían en la caja. En ruso y en turco se cambia por M PLUS Rounded.
+
+**Medir si un texto cabe:** contar caracteres solo orienta. En una copia del
+proyecto: `w = Text(texto, style=…, substitute=False)`,
+`renpy.render(w, ancho, 2000, 0, 0)` y `len(w.get_layout().lines)`, con `ancho`
+igual al `xmaximum` (o `xsize`) del estilo. Con otro ancho, la medida es falsa.
+
+**Ren'Py no corta la línea antes de «...»:** en «Импровизирую! ...Само» las dos
+palabras van pegadas y se salen de un globo estrecho.
 
 **`hovered` / `unhovered` con una variable se quedan «pegados»** si la pantalla
 cambia con el ratón encima. Usar `tooltip` y `GetTooltip()`, que se limpian solos.

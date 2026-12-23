@@ -41,6 +41,9 @@ First name + family name (Western order). Almost everyone uses first names only.
 **Russian spelling of the names is your choice** (Polivanov system or the spelling Russian fans use). Pick one
 spelling per name, send me the list with the translation, and keep it everywhere, including the name tags.
 
+**Spelling used in Chapter 1 (keep it):** Ичика · Нино · Мику · Ёцуба · Ицуки · Накано · Райха · Исанари · Маруо ·
+Учитель (Teacher) · Новая ученица (New Student) · Пятерняшки (The Quintuplets) · Асаба (the school).
+
 | Name | Notes |
 |---|---|
 | **Futaro Uesugi** | The main character. Always `[mc]` in the text, never written out. |
@@ -62,7 +65,7 @@ and "[mc]-kun" would look strange with many of them.
 
 | Term | Who says it | How |
 |---|---|---|
-| `[mc]` / **big brother** | Raiha | `[mc]` when she calls him or gives orders ("[mc]! Dinner!"); "big brother" when she is tender, worried or teasing. Never "Onii-chan". |
+| `[mc]` / **big brother** | Raiha | `[mc]` when she calls him or gives orders ("[mc]! Dinner!"); "big brother" when she is tender, worried or teasing (Futaro is the **older** brother: "братик" works, never маленький / младший брат). Never "Onii-chan". |
 | **tutor** | Nino, Yotsuba, Itsuki | How the sisters address Futaro ("Thirty days, tutor."). |
 | **sir** | Futaro, the students | To the teacher and to Maruo. |
 | **Dad / my father** | Several | "Dad" when talking to or about one's own father casually; "my father" when formal. |
@@ -81,6 +84,9 @@ Five subjects, one per sister (exam week, Monday to Friday):
 
 Other terms: subject · syllabus / the material · practice exam · finals / the exams · pass / fail ·
 grade / score · top of the class · **report card** (the sheet with the grades; its header is **THE TALLY**).
+
+Easy to get wrong: **passed** (an exam) = сдали, not одобрили · **grade** = оценка, not заметка · **sheet / paper** = лист,
+not газета · **sentence** = фраза, not молитва · **pop quiz** = внезапная контрольная · **subject** (school) = предмет, not тема.
 
 ### 2.5 Recurring terms
 
