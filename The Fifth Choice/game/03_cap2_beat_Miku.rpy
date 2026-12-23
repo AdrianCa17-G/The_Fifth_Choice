@@ -5,7 +5,7 @@
 ##  MOV. 2 · Grieta         Dos tenedores: el de ella sigue limpio (CG 2).
 ##  MOV. 3 · Decisión       Sin puntos; escribe miku_beat_cap2.
 ##  MOV. 4 · Cierre         Vuelve Nino. Cómo queda el pastel para el día 5.
-##  Pulido final G09 (22/12/2026).
+##  Pulido final G09 (23/12/2026).
 ##
 ##  Se llega desde cap2_interconexion_6 y se sale a cap2_vispera.
 ##  Lugar: la cocina del departamento, la mañana del 3 de mayo (festivo).
@@ -20,12 +20,14 @@
 ##           tiempo_restante = "2 días" (Mov. 4).
 ##  Siembra: los dos frascos blancos sin etiqueta (se cobran al probar), los 230
 ##           grados (minijuego de Miku, M01b) y «cree que voy a comprarlo»
-##           (cumpleaños, G12). «Nadie me iba a decir nada a mí» (Mov. 2) se cobra
+##           (cumpleaños, G12). «Ni que está malo, ni que está rico» (Mov. 2) se cobra
 ##           en la tibia y en la fría.
 ##  Cumpleaños (G12), cómo llega el pastel:
-##           cálida, el segundo: torcido y bueno; ella dice que lo hizo ella.
+##           cálida, el segundo: torcido y bueno; ella dice que lo hizo ella. Le faltan
+##                   dos trozos (el de Miku y el del MC).
 ##           tibia, el primero: quemado, crudo y salado bajo el azúcar; nadie lo sabe.
-##           fría, el segundo: perfecto; parece comprado y ella no los corrige.
+##           fría, el segundo: perfecto y entero (él solo probó un borde); parece
+##                 comprado y ella no los corrige.
 ##  Música:  cotidiano → caos (desde el humo hasta probarlo) → tregua (CG 2) → tema
 ##           de Miku (Mov. 3) → cotidiano (llega Nino). Sin silencios. Provisional
 ##           hasta la sesión de audio con Code.
@@ -44,7 +46,7 @@
 image cg_miku_quemado = "images/cg/cap2_beats/miku_quemado.webp"
 
 ## CG 2 · Grieta (sección de Miku). CG individual, plano POV desde el otro lado de la
-## mesa, sin el MC. Sostiene ~18 líneas. Miku sentada enfrente, con las manos juntas
+## mesa, sin el MC. Sostiene ~22 líneas. Miku sentada enfrente, con las manos juntas
 ## al borde de la mesa y un poco de harina en los dedos. En medio, el pastel quemado,
 ## ya cortado, en su molde. Delante de ella, un tenedor limpio y brillante, muy recto.
 ## Mira a cámara: tranquila, pero atenta. Luz de mañana por la ventana abierta.
@@ -95,13 +97,13 @@ label cap2_beat_miku:
 
         narrador "Me llegó a las 11 de la noche, el mismo día que salí con [nombre_celos!t]."
 
-        mc_pensamiento "Todavía no me había quitado los zapatos. Ni que me hubiera oído llegar."
+        mc_pensamiento "Miku nunca escribía a esas horas."
 
     else:
 
         narrador "Me llegó el sábado del restaurante, una hora después de que Ichika le diera la cocina."
 
-        mc_pensamiento "Llevaba más de una semana planeando esta mañana."
+        mc_pensamiento "Miku llevaba más de una semana planeando esta mañana."
 
     play sound audio.sfx_puerta_abre volume 1.0
 
@@ -112,7 +114,7 @@ label cap2_beat_miku:
     scene bg_departamento
     with obturador
 
-    show miku c2_neutral at pj(0.5)
+    show miku c2_neutral at pj_habla(0.5)
     with dissolve
 
     if miku_marca_beat == "calida":
@@ -133,7 +135,7 @@ label cap2_beat_miku:
 
         miku_c2 "Tú corriges. Corrige esto."
 
-        narrador "Busqué el cuaderno en sus manos. No traía ninguno. Solo olor a humo."
+        narrador "Miré si traía un cuaderno. Solo traía olor a quemado."
 
     else:
 
@@ -143,6 +145,8 @@ label cap2_beat_miku:
 
         miku_c2 "Ellas no pueden. Es para ellas."
 
+    show miku c2_neutral at pj_calla(0.5)
+    with disolucion_lenta
 
     narrador "El departamento estaba en silencio. En esa casa, eso no pasaba nunca."
 
@@ -178,14 +182,14 @@ label cap2_beat_miku:
 
     miku_c2 "Le dije a Yotsuba que del pastel me encargaba yo. Cree que voy a comprarlo."
 
-    mc "¿Y no le dijiste que ibas a hacerlo tú?"
+    mc "¿Y no se lo aclaraste?"
 
     miku_c2 "No preguntó."
 
     show miku c2_sonriendo at pj_habla(0.5)
     with disolucion_lenta
 
-    miku_c2 "Es una castella. La trajeron los portugueses en barco, hace más de cuatrocientos años."
+    miku_c2 "Es una castella. La trajeron los portugueses en barco, hace más de 400 años."
 
     miku_c2 "En la época de Takeda. Mientras él peleaba en las montañas, en la costa ya olía a esto."
 
@@ -266,7 +270,7 @@ label cap2_beat_miku:
 
     narrador "Abrimos la ventana. Miku esperó a que dejara de humear y tomó el cuchillo."
 
-    narrador "Sonó a pan tostado. Después, a nada."
+    narrador "Al cortar, sonó a pan tostado. Después, a nada."
 
     play sound audio.sfx_taza_mesa volume 1.0
 
@@ -277,7 +281,7 @@ label cap2_beat_miku:
 
     play sound audio.sfx_silla volume 1.0
 
-    narrador "Se sentó enfrente y empujó el plato hacia mi lado de la mesa."
+    narrador "Se sentó enfrente y me acercó el plato."
 
     miku_c2 "Pruébalo tú."
 
@@ -342,11 +346,11 @@ label cap2_beat_miku_m2:
     show miku c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
 
-    narrador "Asintió, muy seria. Me pareció que lo estaba apuntando de memoria."
+    narrador "Asintió, como si lo estuviera apuntando todo en la cabeza."
 
-    mc_pensamiento "Me preguntó por los bordes, por dentro y por la foto. Por el sabor, no."
+    mc_pensamiento "Me preguntó por los bordes, por el centro y por la foto. Por el sabor, no."
 
-    narrador "Fui a cortar otro pedazo para ganar tiempo. Y entonces vi su tenedor."
+    narrador "Fui a pinchar otro pedazo para ganar tiempo. Y entonces vi su tenedor."
 
     hide miku
     with dissolve
@@ -374,27 +378,33 @@ label cap2_beat_miku_m2:
 
     miku_c2 "Mientras no lo pruebe, todavía puede estar bueno."
 
-    narrador "Lo dijo tranquila, como si fuera lo más lógico del mundo."
+    narrador "Lo dijo tranquila, como si fuera un dato de historia."
+
+    mc "Yo ya lo probé."
+
+    miku_c2 "Ya. Pusiste una cara rara."
+
+    mc "¿Rara buena o rara mala?"
+
+    miku_c2 "No quise preguntarte."
 
     mc "Podías comprar uno. Nadie te iba a decir nada."
 
-    miku_c2 "Ya. Nadie me iba a decir nada a mí."
-
-    mc_pensamiento "Había dicho casi lo mismo que yo. Y no era lo mismo."
+    miku_c2 "Ya. Ni que está malo, ni que está rico."
 
     miku_c2 "Siempre explico cosas que hizo otra gente. Libros, cascos, castillos."
 
-    miku_c2 "Si a alguien no le gustan, no me duele. No los hice yo."
+    miku_c2 "Si a alguien no le gustan, no es culpa mía. No los hice yo."
 
     narrador "Se miró las manos. Tenía harina seca entre los dedos."
 
     miku_c2 "El pastel sí lo hice yo. Es lo primero que les voy a dar hecho por mí."
 
+    mc "¿Y por qué un pastel?"
+
+    miku_c2 "En casa, mis libros solo me gustan a mí. El pastel es para las cinco."
+
     miku_c2 "Y quiero que les guste."
-
-    mc_pensamiento "Llevaba toda la mañana hablándome de portugueses, de barcos y de Takeda."
-
-    mc_pensamiento "Y al final, en esa mesa, solo estaba ella."
 
     ## --- Vuelta a la cocina --------------------------------------------------------
 
@@ -406,9 +416,7 @@ label cap2_beat_miku_m2:
 
     narrador "Escondió las manos debajo de la mesa y esperó."
 
-    mc_pensamiento "No me pidió que le dijera que estaba rico. Tampoco me pidió la verdad."
-
-    mc_pensamiento "Me dio el primer trozo. Todavía me sabía la boca a sal."
+    mc_pensamiento "No me preguntó nada más. Y a mí todavía me sabía la boca a sal."
 
     jump cap2_beat_miku_m3
 
@@ -433,11 +441,11 @@ label cap2_beat_miku_m3:
 
     narrador "En el molde quedaba pastel para diez personas. O para ninguna."
 
-    mc_pensamiento "Había dos tenedores en la mesa. Solo el mío estaba sucio."
+    narrador "Miku no dejaba de mirarme la cara. Intenté no poner ninguna."
 
     menu:
 
-        mc_pensamiento "Me queda medio trozo en el plato. Y a ella, todo el pastel."
+        mc_pensamiento "Me queda casi todo el trozo en el plato. Y Miku está esperando."
 
         "Cortar otro trozo y ponérselo delante.":
             jump cap2_beat_miku_m3a
@@ -466,21 +474,21 @@ label cap2_beat_miku_m3a:
     show miku c2_neutral at pj_habla(0.5)
     with disolucion_lenta
 
-    miku_c2 "¿Qué haces?"
+    miku_c2 "Ese trozo es más grande que el tuyo."
 
-    mc "Servirte. Es tu pastel."
+    mc "Es tu pastel."
 
     miku_c2 "Dime tú cómo está."
 
     mc "Si te lo digo yo, vas a saber lo que pienso yo. Nada más."
 
-    narrador "Lo pensó un momento. Tomó el tenedor con las dos manos, como si fuera una espada."
+    narrador "Lo pensó un momento. Tomó el tenedor con las dos manos, como una espada."
 
     miku_c2 "Si me desmayo, sigo queriendo el libro de los estandartes."
 
     mc "Le aviso a Yotsuba."
 
-    narrador "Cerró los ojos y se comió su propia creación."
+    narrador "Cerró los ojos y se lo comió."
 
     show miku c2_neutral at pj_calla(0.5)
     with disolucion_lenta
@@ -508,12 +516,12 @@ label cap2_beat_miku_m3a:
 
     miku_c2 "Me sé de memoria por dónde le llegaba la sal a Takeda. Y la tenía delante."
 
-    narrador "Le tembló el cuerpo. Por un segundo pensé que iba a llorar."
+    narrador "Agachó la cabeza y se quedó callada. Pensé lo peor."
 
     show miku c2_radiante at pj_habla(0.5)
     with disolucion_lenta
 
-    narrador "Se echó a reír. Con la boca llena y los dientes negros de carbón."
+    narrador "Se echó a reír. Con los dientes negros de carbón."
 
     mc_pensamiento "En el acuario se tapó la boca para reírse. Hoy se le olvidó."
 
@@ -521,7 +529,7 @@ label cap2_beat_miku_m3a:
 
     mc "Yo llevo un buen rato con ese sabor en la boca."
 
-    miku_c2 "¿Y por qué no me dijiste nada?"
+    miku_c2 "¿Y te lo comiste sin decir nada?"
 
     mc "No preguntaste."
 
@@ -551,9 +559,9 @@ label cap2_beat_miku_m3a:
 
     miku_c2 "No. Por eso tiene que estar rico de verdad."
 
-    mc_pensamiento "Lo dijo con carbón en los dientes. Y fue lo más bonito que oí esa mañana."
+    mc_pensamiento "Lo dijo con carbón en los dientes. Y yo no supe qué contestarle."
 
-    narrador "Se levantó de golpe, abrió la nevera y contó con el dedo."
+    narrador "Se levantó de golpe, abrió el refrigerador y contó con el dedo."
 
     show miku c2_neutral at pj_habla(0.5)
     with disolucion_lenta
@@ -568,12 +576,14 @@ label cap2_beat_miku_m3a:
 
     miku_c2 "Este no. Este."
 
+    mc "¿Te ayudo?"
+
+    miku_c2 "Con el horno. No me dejes ponerlo a 230."
+
     show miku c2_neutral at pj_calla(0.5)
     with disolucion_lenta
 
-    mc_pensamiento "Yo no le dije si estaba bueno o malo. Se lo dijo ella."
-
-    mc_pensamiento "Y en cuanto lo supo, se le quitó el miedo y se puso a batir huevos."
+    narrador "Se remangó y empezó a batir los huevos. No me preguntó si lo hacía bien."
 
     jump cap2_beat_miku_m4
 
@@ -605,6 +615,8 @@ label cap2_beat_miku_m3b:
 
     mc "Estoy lleno."
 
+    miku_c2 "Itsuki nunca dice eso."
+
     show miku c2_sonriendo at pj_habla(0.5)
     with disolucion_lenta
 
@@ -619,9 +631,7 @@ label cap2_beat_miku_m3b:
     show miku c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
 
-    mc_pensamiento "No le mentí. Me lo comí todo, y ella estaba contenta."
-
-    mc_pensamiento "Pero seguía sin saber a qué sabía su pastel. Y el que lo sabía era yo."
+    mc_pensamiento "Estaba contenta. Y yo no le había dicho lo de la sal."
 
     jump cap2_beat_miku_m4
 
@@ -634,16 +644,16 @@ label cap2_beat_miku_m3c:
 
     $ miku_beat_cap2 = "fria"
 
-    mc "El horno, a 160. Por eso se quemó por fuera y quedó crudo por dentro."
+    mc "Tiene arreglo. El horno, a 160. Con 230 se quema por fuera y queda crudo por dentro."
 
-    mc "Los huevos, más tiempo batidos. Y eso no es azúcar. Es sal."
+    mc "Los huevos, batirlos más. Y el frasco que usaste no es de azúcar. Es de sal."
 
     show miku c2_neutral at pj_habla(0.5)
     with disolucion_lenta
 
     miku_c2 "Sal."
 
-    mc "El azúcar es el otro. Quedan huevos y hay tiempo. Con eso te sale bien."
+    mc "El azúcar es el otro. Si quedan huevos, da tiempo a hacer otro. Te va a salir bien."
 
     narrador "Asintió. Llevó los dos tenedores al fregadero. El suyo seguía limpio."
 
@@ -662,8 +672,6 @@ label cap2_beat_miku_m3c:
 
     narrador "No volvió a hablar de los barcos."
 
-    mc_pensamiento "Los tres fallos estaban corregidos. Este iba a salir bien."
-
     mc_pensamiento "Me dio su pastel para que lo probara. Y yo se lo devolví con correcciones."
 
     jump cap2_beat_miku_m4
@@ -679,7 +687,8 @@ label cap2_beat_miku_m4:
     ##  Tibia:  tapa lo negro con azúcar. Por fuera, precioso.
     ##  Fría:   sale perfecto y ella no lo prueba. «Quedó mejor que el mío.»
     ##  Nino:   su única línea. Once huevos (seis en la tibia, sin segundo pastel):
-    ##          son dos tomas para el fandub.
+    ##          son dos tomas para el fandub. En la cálida y la fría, el pastel
+    ##          quemado está en la basura y ella lo ve.
     ##  Común:  el pastel reposa en el cuarto de Miku. Vuelve la frase del mensaje,
     ##          «No se lo digas a nadie»; en la cálida, porque quiere decirlo ella.
     ############################################################################
@@ -704,7 +713,7 @@ label cap2_beat_miku_m4:
 
         if miku_visitada_cap2:
 
-            mc_pensamiento "Inmóvil como la montaña. Esta vez le tocaba cumplirlo a ella."
+            mc_pensamiento "Inmóvil como la montaña. Aguantó cuatro minutos."
 
         narrador "Lo sacó a las 11:20. Torcido y con el centro algo hundido. Pero dorado."
 
@@ -727,7 +736,7 @@ label cap2_beat_miku_m4:
 
         narrador "Cortó otro trozo, el doble de grande, y me lo puso delante."
 
-        miku_c2 "El primero que doy es para ti. Después, ellas."
+        miku_c2 "El primer trozo bueno que doy es para ti. Después, ellas."
 
         narrador "Era dulce y esponjoso. Comparado con el anterior, se me salían las lágrimas."
 
@@ -746,7 +755,7 @@ label cap2_beat_miku_m4:
 
         if miku_celos_beat is not None:
 
-            mc_pensamiento "Me acordé de la hora de su mensaje. Las 11 de la noche, justo ese día."
+            mc_pensamiento "Me acordé de su mensaje. A las 11 de la noche, el día que salí con [nombre_celos!t]."
 
             mc_pensamiento "No fue casualidad. Y no se lo pregunté."
 
@@ -755,7 +764,7 @@ label cap2_beat_miku_m4:
 
     elif miku_beat_cap2 == "tibia":
 
-        narrador "Miku echó azúcar por encima hasta que no quedó nada negro a la vista."
+        narrador "Miku lo dejó enfriar y lo cubrió de azúcar hasta que no quedó nada negro a la vista."
 
         show miku c2_sonriendo at pj_habla(0.5)
         with dissolve
@@ -782,7 +791,7 @@ label cap2_beat_miku_m4:
 
         miku_c2 "No hace falta. Si tú dices que está bien, está bien."
 
-        narrador "Lo probé yo. Estaba bien."
+        narrador "Probé un borde. Estaba bien."
 
         miku_c2 "Quedó mejor que el mío."
 
@@ -811,11 +820,15 @@ label cap2_beat_miku_m4:
     show nino c2_neutral at pj_calla(0.5)
     with dissolve
 
-    narrador "Nino soltó las bolsas, olió el aire y abrió la nevera. Después miró los dos frascos."
+    narrador "Nino soltó las bolsas, olió el aire y abrió el refrigerador. Después miró los dos frascos."
+
+    if miku_beat_cap2 != "tibia":
+
+        narrador "Luego, la basura. Asomaba un trozo de pastel negro."
 
     if miku_beat_cap2 == "calida":
 
-        narrador "Y después, la harina de mi cara."
+        narrador "Y por último, la harina de mi cara."
 
     show nino c2_neutral at pj_habla(0.5)
     with disolucion_lenta
@@ -853,7 +866,7 @@ label cap2_beat_miku_m4:
         show miku c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
 
-        miku_c2 "No se lo digas a nadie. Quiero decírselos yo."
+        miku_c2 "No se lo digas a nadie. Quiero decírselo yo."
 
         show miku c2_sonriendo at pj_calla(0.5)
         with disolucion_lenta
@@ -865,7 +878,7 @@ label cap2_beat_miku_m4:
         show miku c2_neutral at pj_calla(0.5)
         with disolucion_lenta
 
-    mc_pensamiento "Faltaban 2 días. Y el pastel estaría durmiendo al lado de Takeda."
+    mc_pensamiento "Faltaban 2 días. El pastel los iba a pasar durmiendo al lado de Takeda."
 
     hide miku
     with dissolve

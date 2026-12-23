@@ -322,7 +322,7 @@ Reglas comunes:
   está puesta en la interc. 4.
 
 ### Beat 3 · Miku · «El pastel»
-- Escrito y pulido (G09, 22/12/2026; 1.949 palabras): ver 03_cap2_beat_Miku.rpy. Cocina del departamento, la mañana del 3 de mayo (festivo); faltan 2 días. Están solos hasta las 12:30: Nino, de compras; Yotsuba, entrenando; Ichika se lleva a Itsuki a desayunar y la cubre. Se llega desde la interc. 6 y se sale a la víspera.
+- Escrito y pulido (G09, 23/12/2026; 1.918 palabras): ver 03_cap2_beat_Miku.rpy. Cocina del departamento, la mañana del 3 de mayo (festivo); faltan 2 días. Están solos hasta las 12:30: Nino, de compras; Yotsuba, entrenando; Ichika se lleva a Itsuki a desayunar y la cubre. Se llega desde la interc. 6 y se sale a la víspera.
 - Es su arco del Cap. 2, «lo ofrece»: siempre explica cosas que hizo otra gente; el pastel es lo primero que da hecho por ella.
 - Marca al llegar (miku_marca_beat = marca_beat("miku")): por qué lo eligió a él. Cálida, «Quería que fueras tú»; tibia, «Necesito una opinión»; fría, «Tú corriges. Corrige esto»; sin visita, «Eras el único libre».
 - El pastel es una castella (portugueses, época de Takeda). Le dijo a Yotsuba que se encargaba ella y todas creen que va a comprarlo. Sale quemado, crudo y hundido (horno a 230 en vez de 160) y salado: Nino tiene dos frascos blancos sin etiqueta y Miku usó el que no era.
@@ -331,8 +331,8 @@ Reglas comunes:
   - Cálida, «Cortar otro trozo y ponérselo delante.»: lo prueba, dice ella misma que está malísimo, descubre la sal y se ríe. Hace otro; esta vez, «Primero yo». Está bueno y el primer trozo que da es para él. Gesto: le quita una miga y le deja harina en la cara.
   - Tibia, «Comerme mi trozo entero, sin dejar nada.»: ella cree que le gustó y tapa lo negro con azúcar. Sigue sin probarlo.
   - Fría, «Decirle qué falló y cómo se arregla.»: el segundo sale perfecto, pero ella no lo prueba. «Quedó mejor que el mío.»
-- Nino, una sola línea, al volver: «Faltan once huevos. No quiero saber nada.» En la tibia son seis (no hay segundo pastel): dos tomas para el fandub.
-- Cierre: el pastel reposa en el cuarto de Miku, entre los libros. «No se lo digas a nadie»; en la cálida añade que quiere decirlo ella. tiempo_restante = "2 días".
+- Nino, una sola línea, al volver: «Faltan once huevos. No quiero saber nada.» En la tibia son seis (no hay segundo pastel): dos tomas para el fandub. En la cálida y la fría ve también el pastel quemado en la basura.
+- Cierre: el pastel reposa en el cuarto de Miku, entre los libros. «No se lo digas a nadie»; en la cálida añade que quiere decirlo ella. tiempo_restante = "2 días". Para G12: al pastel de la cálida le faltan dos trozos (el de Miku y el del MC); el de la fría llega entero (él solo probó un borde).
 - CG: cg_miku_quemado (Llegada) y cg_miku_tenedor (Grieta), individuales. Fondo: bg_cocina, sin arte nuevo.
 - Celos (interc. 6): ver §7.
 
@@ -956,7 +956,7 @@ Estimación (palabras de diálogo, todas las ramas):
 |---|---|
 | Apertura | 2.500 |
 | 5 citas (~2.500 cada una) | 12.700 |
-| 3 beats (medido: Yotsuba 1.554, Ichika 2.001, Miku 1.949) | 5.504 |
+| 3 beats (medido: Yotsuba 1.554, Ichika 2.001, Miku 1.918) | 5.473 |
 | 6 interconexiones | 7.000 |
 | Víspera (con los collages, ~400) | 1.800 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
