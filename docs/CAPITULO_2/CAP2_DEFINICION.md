@@ -1197,6 +1197,15 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **`00_definiciones.rpy`, §8 (comentario):** dice que «el jugador no ve ningún
   número». La barra ya muestra los puntos. Solo es documentación.
 - **Calendario:** comprobar la primavera del Cap. 2 contra el viaje escolar del Cap. 3.
+- **Idea para el Cap. 3, sin decidir (22/12/2026): una rival para las cinco.** La sugirió
+  un jugador en Discord. No entra en el Cap. 2. Se valora al definir el Cap. 3:
+  - Secundaria, no una sexta ruta: una o dos escenas y una reacción corta de cada
+    hermana, sin puntos ni final propio. Simpática, no la mala.
+  - Encaja con los celos con decisión y los de Nino, ya reservados para el Cap. 3 (§7):
+    al ser de fuera, los celos siguen sin ir contra una hermana.
+  - Candidata: Takebayashi, la amiga de primaria de Fuutarou en el manga (repasar su
+    parte antes de usarla).
+  - Coste: un juego de sprites, una voz del fandub, uno o dos CG y la traducción.
 - **Mapa del hub (08/12, C03a):** el texto de los cinco planes y el corcho quedaron
   hechos en U04a (16/12) y «Cita completada» en U04b (19/12). Las cinco fotos de
   PixAI del mapa, en A21 (19/12).
