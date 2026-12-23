@@ -277,6 +277,15 @@ sound en medio lo corta.
 **Pantalla + `renpy.pause` nunca con `modal True`**: la pausa no termina y el
 juego se cuelga sin error. Ver `GUIA_UI.md` §5.
 
+**Ver en pantalla un archivo de `tl/` entero, sin testcases** (T2c, 23/12). En una copia del proyecto:
+`config.language` en un `init` temprano y `config.label_overrides` para mandar `splashscreen` a un label
+propio y cambiar los hubs y los beats por atajos que solo fijan hermana y rama. Se envuelve
+`renpy.character.ADVCharacter.__call__`: el original con `interact=False`, una pausa corta con `hard=True`, medir con
+`renpy.get_displayable("say", "what").get_layout().lines` y guardar `renpy.screenshot_to_bytes((1280, 720))`.
+`renpy.game.context().translate_identifier` dice qué bloque es, así que se puede contar cuáles no han salido.
+Tres procesos a la vez, cada uno con su `--savedir`: con cinco o seis se frenan entre ellos. Desde
+`splashscreen`, la cinta del lugar necesita `suppress_overlay = False` y `quick_menu = True`.
+
 **Testcases: el juego no se cierra solo al acabar la suite.** Si el último caso se
 queda en una pantalla que espera una elección (un mapa, un menú), la ventana sigue
 abierta y parece colgada hasta que salta el `timeout`. Terminar la suite con

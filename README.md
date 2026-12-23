@@ -83,7 +83,7 @@ The_Fifth_Choice/
     ├── old-game/          .rpyc de la v1.1 publicada (ver GUIA_RENPY.md, «old-game»)
     └── game/
         ├── *.rpy          ver la tabla de abajo
-        ├── tl/            english/ (Cap. 1 completo); russian/ (Cap. 1 integrado, en revisión), turkish/, french/ e italian/ (en curso); solo el inglés entra en la compilación
+        ├── tl/            english/ (Cap. 1 completo); russian/ (Cap. 1 integrado, en revisión), turkish/ (en curso: prólogo, apertura y conexiones revisados), french/ e italian/ (en curso); solo el inglés entra en la compilación
         ├── audio/         bgm/ (13 + bgm_hermanas/ con 5 + cap2/ con 8), sfx/ (efectos y cortinillas), ambientes
         ├── images/        bg/, cg/, sprites/, chibis/, hubs/, menu/
         ├── ui/            PNG de la interfaz, generados por script

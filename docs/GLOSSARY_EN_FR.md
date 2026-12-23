@@ -13,7 +13,7 @@ Copy these exactly. Translate only the words around them.
 |---|---|
 | `[mc]` | The player's name (Futaro by default; players can change it). Never write "Futaro" yourself. |
 | `[nombre_jugador]` | Also the player's name, used on places and labels ("[nombre_jugador]'s Room"). |
-| `[tiempo_restante!t]`, `[nombre_h!t]`, `[e6_p1!t]`, `[e6_p2!t]` | A value that is translated in its own string. Keep the `!t`. |
+| `[tiempo_restante!t]`, `[nombre_h!t]`, `[e6_p1!t]`, `[e6_p2!t]` | A value that is translated in its own string. Keep the `!t`. `[nombre_h!t]` can be any of the five sisters: avoid "de" or "que" right before it ("de Nino", but "d'Ichika"). |
 | `[n]`, `[config.version!t]` and any other `[…]` | Values filled in by the game. |
 | `{}` in an interface string | A slot the game fills in (`"Ending: {}"`). Keep the same number of `{}`. They may move inside the sentence. |
 | `{i}…{/i}`, `{b}…{/b}` | Italic, bold. Keep both the opening and the closing tag. |

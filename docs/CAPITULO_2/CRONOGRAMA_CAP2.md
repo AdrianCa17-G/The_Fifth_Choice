@@ -476,7 +476,7 @@ ruso, turco y guion de fandub); un 6.º minijuego; empezar el Cap. 3.
 
 ## 8. Colaboradores y beta
 
-- **Corte: viernes 8 de enero.** Lo que haya llegado para el Cap. 1 (ruso, turco y voces del fandub) entra en la v1.2. Lo que llegue después, en la v1.3. Avisados el 4 de diciembre (X01). **Ruso (23/12):** entrega completa recibida e integrada, oculta; no se publica hasta que el traductor corrija el diálogo (PLAN_TRADUCCION, R4). Entra en la v1.2 solo si la segunda entrega llega antes del corte. A los traductores y al fandub se les integra en el Discord, con crédito, solo si cumplen el corte.
+- **Corte: viernes 8 de enero.** Lo que haya llegado para el Cap. 1 (ruso, turco y voces del fandub) entra en la v1.2. Lo que llegue después, en la v1.3. Avisados el 4 de diciembre (X01). **Ruso (23/12):** entrega completa recibida e integrada, oculta; no se publica hasta que el traductor corrija el diálogo (PLAN_TRADUCCION, R4). Entra en la v1.2 solo si la segunda entrega llega antes del corte. **Turco (23/12):** Yekta entrega por archivos; revisados el prólogo, la apertura y las conexiones (T2c, a falta de su corrección). Quedan unas 30.500 palabras de diálogo (13.000 del Evento 6) más la interfaz; las 8.800 de conexiones llevaron unas tres semanas, así que a ese ritmo va a la v1.3. A los traductores y al fandub se les integra en el Discord, con crédito, solo si cumplen el corte.
 - **Beta cerrada (P06), del 17 al 19 de enero.** Con los traductores (Yekta e Invogram) y el fandub: ya leen el guion completo, así que no hay spoiler nuevo, y uno de ellos lee el inglés. Build privado, no público, **con el juego completo: 47 CG y el inglés cerrado el día 15**.
   - Qué se les pide: los dos climas del cumpleaños (`invitado` / `amigo`), el final malo (variantes A y B), los 5 minijuegos, una partida cargada de la v1.1 (old-game) y una en inglés.
   - Los reportes se aplican el 19 y el 20, su inglés incluido.
@@ -615,7 +615,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A17 | `cg_maruo_reunion` rehecho | F5 | A13 | S7 | ⬜ | Dom 17 |
 | P06 | Beta cerrada (build privado + guía de prueba) | F5 | P01, T07, A16, A20 | S7 | ⬜ | Dom 17 → beta del 17 al 19 (§8). **Sale con el juego completo, sin placeholders** |
 | P02 | Reportes de la beta + checklist jugada | F5 | P06 | S8 | ⬜ | 19 y 20 de enero, con su inglés |
-| X02 | Integrar ruso, turco y voces del Cap. 1 recibidos | F5 | Corte 08/01 | S8 | ⬜ | **Movido al mar 19** (antes sáb 16). **Ruso:** primera pasada adelantada al 23/12; queda la segunda entrega y la build privada (PLAN_TRADUCCION, R4) |
+| X02 | Integrar ruso, turco y voces del Cap. 1 recibidos | F5 | Corte 08/01 | S8 | ⬜ | **Movido al mar 19** (antes sáb 16). **Ruso:** primera pasada adelantada al 23/12; queda la segunda entrega y la build privada (PLAN_TRADUCCION, R4). **Turco:** 3 archivos ya integrados según llegan (T2, T2b, T2c); faltan los demás |
 | D03 | CHANGELOG v1.2 + GUIA_UI + MARCO_COMUN + CAP2_DEFINICION | F6 | P02 | S8 | ⬜ | |
 | P05 | Encuesta del Cap. 2 en ES y EN | F6 | — | S8 | ⬜ | |
 | P03 | Builds + prueba en Android real | F6 | P02, X02 | S8 | ⬜ | |

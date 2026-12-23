@@ -87,6 +87,8 @@ translate turkish strings:
   English. Translate them too.
 - Dates on save slots: keep `{#file_time}` and the `%` codes (`%d/%m/%Y`, `%A`, `%B`, `%H:%M`). You may reorder them.
 - Labels ending in `_prueba` are developer test scenes. They never appear to players, so you can skip them.
+- Every text needs its closing quote `"`, and it stays on one single line. One missing quote stops the game from starting.
+- English "you" can be one sister or all five. Check who Futaro is talking to and use the plural when it is all of them.
 - You may delete the `# english:` lines when you finish a block, or leave them. Both are fine.
 
 ---
@@ -109,6 +111,10 @@ Copy these exactly. Translate only the words around them.
 | `{{` and `[[` | A literal `{` or `[` on screen. Keep them doubled. |
 | `—` | A cut-off line ("I didn't mean—"). Keep the dash. |
 
+**No suffix on a variable.** The name inside `[nombre_h!t]` (any of the five sisters), `[mc]` and `[nombre_jugador]`
+changes, so a suffix that fits one name is wrong for another ("Ichika'te", "Nino'e"). Phrase the line so the name takes
+no suffix: `[nombre_h!t] ile...`.
+
 **Turkish capitals.** Write the dotted capital **İ** yourself wherever it belongs (`İYİ`, `İki`). In English
 the value `[tiempo_restante!tc]` uses `!tc` to capitalize its first letter; in Turkish use **`!t`** and write the
 capital yourself, or phrase the line so the value does not open the sentence. Some short labels (place names,
@@ -118,16 +124,18 @@ section titles, school subjects) are shown in capitals by the game itself: write
 
 ## 4. Where to start
 
-**From now on, one single delivery:** the rest of the Prologue + Chapter 1, all files at once, with no partial
-deliveries. When everything is done, send it to me; I check it automatically when I add it to the game and tell
-you if anything needs fixing. (The Prologue and `02_cap1_apertura` are already reviewed.)
+Send the files one by one, as you finish them. I check each one when I add it to the game and tell you if anything
+needs fixing. If I send a file back to you, keep working on that copy, so the line numbers match.
+
+Already reviewed: `01_prologo`, `02_cap1_apertura` and `02_cap1_conexiones` (with a list of fixes). Next:
+`02_cap1_evento6`. It is the longest one, so you can send it in two halves: everything before `e6_despues`, then the rest.
 
 Rough sizes in words, largest first: `02_cap1_evento6` (13,000), `02_cap1_conexiones` (8,800),
 `02_cap1_beat_casa` (3,900), `01_prologo` (3,800), `02_cap1_final_malo` (3,200), `02_cap1_apertura` (2,200),
 the five `02_cap1_<name>` events (about 1,500 each), `02_cap1_beat_Nino` (1,700), `02_cap1_beat_Itsuki` (1,000).
 The other files are mostly short interface strings.
 
-When you send files back, send the whole `tl/turkish/` folder as a zip.
+Send each file with its original name.
 
 ---
 
@@ -200,6 +208,7 @@ Use one translation for each of these and keep it everywhere.
 | **warm / lukewarm / cold** | The three ways each sister's event can go (Extras menu). |
 | **Rehearsal Room** · **Shopping Mall** · **Library** · **Track** · **Empty Classroom** · **Rooftop** | The five afternoon locations and the rooftop. |
 | **Apartment** / **Nakano Apartment** · **The Nakanos' Building** · **Uesugi House** · **[nombre_jugador]'s Room** / **[nombre_jugador]'s House** | Places. Never write "Futaro's House": the player's name can change. |
+| **conversion** (Itsuki's science exercise) · **the salt page** (Miku's book) | A unit conversion, and a page about salt in history. Both come back later. |
 | curry · aquarium · matcha soda · headphones (Miku) · stopwatch (Yotsuba) | |
 | **"hahaha"** | Laughter in the chat. Adapt it to who writes it (dry "haha", or "HAHAHA" when Yotsuba is excited). |
 | **Perfect / Good / Early / Late / Miss** | Hit ratings in Miku's rhythm minigame. |
