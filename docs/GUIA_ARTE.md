@@ -782,7 +782,8 @@ pone de repuesto la flor de su color con la inicial.
   las corredoras del relevo de Yotsuba.
 - **Raiha (Cap. 2, A13):** un solo chibi, `raiha_neutral.png`, con el mismo formato
   (512×512, pies en la fila ~496). Hoy no tiene ninguno. Sale pequeño (zoom 0.27) en su
-  tarjeta de señuelo de «El juego de las cinco»; mientras falte, la tarjeta enseña una «R».
+  tarjeta de señuelo de «El juego de las cinco» y (zoom 0.26) en su ficha de «La ruta de los
+  puestos»; mientras falte, las dos enseñan una «R».
 - **Iconos de objetos de «El juego de las cinco»** (Cap. 2, A13): `game/images/mj_y3/<clave>.png`,
   512×512 con fondo transparente, el objeto solo y centrado: `guion`, `receta`, `entrada` y
   `libreta`. En difícil se ven en blanco y negro: que se reconozcan por la forma. El corazón

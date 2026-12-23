@@ -771,7 +771,7 @@ lo que no está escrito ahí queda para G12:
   como está construido), `MJ_NINO_CAP2.md` (N2 · «Los pasos de la receta»: la receta que
   reescribió en la cálida, por turnos con dos fuegos, en `bg_cocina`) y `MJ_ITSUKI_CAP2.md`
   (It2 · «La ruta de los puestos»: repasa la ruta, cierra la libreta y se arma el encargo de
-  memoria). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
+  memoria; lógica hecha en M04a, 22/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
   (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
 - El pastel de Miku llega a la mesa según la decisión de su beat; su minijuego, si
   se activa, es arreglarlo a tiempo.
@@ -786,12 +786,13 @@ lo que no está escrito ahí queda para G12:
     «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
     asistida; el Cap. 1 no cambia.
   - **Extras:** pestaña «Capítulo 2» en Minijuegos con el selector siempre visible (empieza en media).
-  - Se aplica en M03b (Yotsuba) y nace así en M04 y M05.
+  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki); M05 nace así.
 - **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
   la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el
   llavero si se tocó a Raiha; Nino, quién se come la última y «la primera hamburguesa es
   tuya»; Itsuki, la «segunda ronda» que la lleva a los puestos (propuesta), la línea de
-  `libreta` y **tres líneas de fallo nuevas** (las de `MJ_FALLOS` son del examen).
+  `libreta` y **tres líneas de fallo nuevas** (las de `MJ_FALLOS` son del examen;
+  van en `MJ_FALLOS_CAP2["itsuki"]`, hoy con tres provisionales).
 
 ---
 
@@ -1051,7 +1052,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Tema del menú principal del Cap. 2, aparte (AU01: en el juego) | 1 |
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
-| Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco», A13) | 1 |
+| Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos», A13) | 1 |
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |

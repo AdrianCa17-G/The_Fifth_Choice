@@ -96,7 +96,7 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
   como en Animaciones). Solo salen cuando ya se jugó algún minijuego del cumpleaños
   (`mj_hay_cap2()`); hasta entonces la pantalla es la del Cap. 1, igual píxel a píxel.
 - **Capítulo 2:** una tarjeta por hermana en el mismo orden, sacada de
-  `CUMPLE_MJ_JUEGO = {"yotsuba": "y3"}` (`10_minijuegos.rpy`); M04–M07 añaden las suyas. Las que
+  `CUMPLE_MJ_JUEGO` (`10_minijuegos.rpy`; hoy `y3` e `it2`); M05–M07 añaden las suyas. Las que
   no existen o no se han jugado salen como «???» con «Juégalo en el cumpleaños.». El
   subtítulo dice «Yotsuba · Cumpleaños».
 - Selector de dificultad siempre visible en la pestaña del Cap. 2 (no depende de
@@ -105,6 +105,9 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
   `ui_estilo = "album"`, `<hermana>_rama_cap2 = "calida"`, las cinco citas en
   `hub_visitadas_cap2` (salen todos los objetos), `bg_departamento` y el tema de la hermana.
   Como es un Replay, no toca `cumple_mj` de la partida ni marca `mj_ganado_y3`.
+- **Fallo conocido (visto en M04a, 22/12/2026; sin arreglar):** el chibi de una tarjeta ya jugada
+  sale en sombra si el minijuego del Cap. 1 de esa hermana no se ha jugado. Causa probable, sin
+  confirmar: al cambiar de pestaña, el Transform conserva el tinte de la tarjeta anterior.
 
 ## 10. Lo que no repite del Relevo de las cinco (Y2)
 

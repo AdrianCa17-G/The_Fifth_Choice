@@ -1322,7 +1322,8 @@ Negativo:
 
 ### cg_ichika_salon_vacio · momento cálido
 
-**Semilla:** ____ · **Keeper:** render 2 de la tercera tanda. **Retoque:** ninguno.
+**Semilla:** ____ · **Keeper:** render 2 de la tercera tanda. **Retoque:** a mano, de Adrian
+(22/12/2026): el trozo de camiseta que asomaba junto al guion; ahí ya solo baja el tirante.
 
 **Líneas:** sostiene 16, de la l. 930 a la 960. Solo sale en la cálida del Cap. 2; el gesto `luz`
 y los demás acaban con la misma luz, así que es una sola imagen.
@@ -1344,7 +1345,7 @@ ojos. El comentario del .rpy la ponía de pie en la orilla; se siguió el texto.
 - La sonrisa suave en vez de «sin sonrisa de actriz»: la LoRA no da nada más serio, y no es la
   cómplice ni el guiño.
 - Asoma el borde de la camiseta de tirantes en el escote. Adrian lo vio algo revelador, pero la
-  4.ª tanda, con escote alto, cambió la prenda y se descartó.
+  4.ª tanda, con escote alto, cambió la prenda y se descartó. Es lo que tapa el retoque del 22/12.
 - La sala, algo más iluminada que «el foco casi en nada» del texto.
 - El colorete.
 

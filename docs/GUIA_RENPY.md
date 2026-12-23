@@ -290,6 +290,16 @@ o lanzar el evento (`renpy.queue_event("rollforward")`). Un `click` espera a que
 transición: para probar uno a mitad de un `with`, `renpy.queue_event("dismiss")` desde
 `config.periodic_callbacks`.
 
+**Testcases: guardar y cargar a mitad de un minijuego** (M04a). `run Return()` tampoco cierra
+el menú de guardar: `keysym "K_ESCAPE"`. Un `e6_mj` inventado tiene que llevar los dicts
+de verdad (`{"itsuki": {"juego": "it1", "resultado": "ganado", "intentos": 2, "datos": {}}}`):
+al cargar, `extra_tras_cargar` los lee y con un texto da error. El estado vivo de un minijuego
+se lee con `renpy.get_screen("mj_it2").scope["vivo"]`. Copiar el proyecto mientras corre otra
+suite puede agotar los 5 s de un `pause`: copiar antes de lanzar.
+
+**`at polaroid_giro(...)` pisa el `pos` del mismo `fixed`** (M04a), porque fija `align`: poner
+el `pos` en un `fixed` de fuera.
+
 **Comparar capturas entre dos copias** (U04b): fijar `_preferences.physical_size`, usar un
 `--savedir` nuevo en cada una y quitar los `SnowBlossom`. Si no, el tamaño de la ventana y los
 pétalos al azar dan diferencias falsas. Antes, comparar dos ejecuciones de la misma versión.
