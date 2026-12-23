@@ -176,7 +176,34 @@ cita 3 (variante B) y no llega al cumpleaños.
   - Yotsuba (16 % en la primera partida) e Ichika (3,84) lo necesitan; Miku (75 %)
     no, y por eso va al final.
 - **No hay beat de la casa.** Su papel pasa a la víspera, una escena corta en casa de
-  los Uesugi.
+  los Uesugi, con un collage por hermana.
+
+### Los collages de la víspera (idea de Adrian, decidido el 22/12/2026)
+
+A los jugadores les gustaron los del beat de casa del Cap. 1. Vuelven la noche del 4 de mayo:
+al preparar el regalo de cada hermana, él la recuerda y se abre su página del álbum.
+
+- **Quién sale:** solo las hermanas con cita en el Cap. 2 (tres por partida), acabara como
+  acabara. Las otras dos, una línea corta sin collage. Igual que en el Cap. 1.
+- **Fotos:** 4 fijas, que ve todo el mundo, y la 5.ª solo si la cita fue cálida.
+
+  | Hermana | Acuario | Cita | Beat | 5.ª (cálida) |
+  |---|---|---|---|---|
+  | Yotsuba | `cg_yotsuba_acuario` | `_montana_rusa`, `_enviar` | `_lista` | `_rueda` |
+  | Ichika | `cg_ichika_acuario` | `_escena`, `_esperando` | `_cuadro` | `_salon_vacio` |
+  | Miku | `cg_miku_acuario` | `_armadura`, `_mirada` | `_tenedor` | `_banco` |
+  | Nino | `cg_nino_acuario` | `_regateo`, `_mancha`, `_toldo` | — | `_cuello` |
+  | Itsuki | `cg_itsuki_acuario` | `_puestos`, `_tachado`, `_taburete` | — | `_pincho` |
+
+  El reparto (acuario, beat, cita y cálida) es de Adrian; qué CG de cada cita y de cada beat es
+  propuesta, cambiable. De la cita: «la cita» y la Decisión, y en Nino e Itsuki también la Grieta.
+  Del beat, la Grieta. Los dos CG de cada beat salen antes de su decisión, así que no dependen de
+  la rama.
+- **Aspecto:** página de papel del álbum, fotos pegadas una a una con washi de su color y una nota
+  a mano; de una hermana a otra, `with pagina`. No es el muro de pétalos del Cap. 1.
+- **Texto:** en G10, unas líneas por hermana según la rama de la cita (~400 palabras en total).
+- **Código:** U13, con la lógica de `07b_collage.rpy`. Los del Cap. 1 no cambian.
+- **Galería:** entran, uno por hermana, como los del Cap. 1 (U08) y en la página del Cap. 2.
 
 ---
 
@@ -381,8 +408,8 @@ corta.
   | Nino, Itsuki | 8 | 5 | 1 | 14 |
 - **La apertura tiene 8 CG nuevos.**
   - **5 individuales**, `cg_<hermana>_acuario`, en la sección de cada hermana de la
-    Galería. Cada una pasa de 13 a 14 CG. Con el collage del beat de casa (U08, mié 30 de
-    diciembre) serán 15 cuadros por hermana: el collage no es un CG nuevo.
+    Galería. Cada una pasa de 13 a 14 CG. Con los collages del beat de casa (U08) y de la víspera
+    (U13) serán 16 cuadros por hermana: los collages no son CG nuevos.
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
 - **La sección «Capítulo 2» necesita al menos 9 CG:** los 3 de la apertura, la víspera
@@ -930,12 +957,12 @@ Estimación (palabras de diálogo, todas las ramas):
 | 5 citas (~2.500 cada una) | 12.700 |
 | 3 beats (medido: Yotsuba 1.554, Ichika 2.001, Miku 1.949) | 5.504 |
 | 6 interconexiones | 7.000 |
-| Víspera | 1.400 |
+| Víspera (con los collages, ~400) | 1.800 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
 | Final malo (A + B + cierre común) | 1.800 |
 | Escena de la madre (solo 3 de 3) | 1.000 |
-| **Total** | **~40.500** |
+| **Total** | **~40.900** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -1094,7 +1121,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días», el de Ichika en «11 días» y el de Miku en «2 días» |
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
-| `persistent.cap1_estado`, `persistent.cap2_completado` | Continuidad entre capítulos |
+| `persistent.cap1_estado`, `persistent.cap2_completado`, `persistent.cap2_estado` | Continuidad entre capítulos. `cap2_estado` (C09): la copia del Cap. 2 que leerá el Cap. 3; tiene que salir ya en la v1.2 |
 | `persistent.prog_mejor` (dict `{h: pct}`, `default {}`) | Mejor % por hermana para las tarjetas de Finales (U07). Lo escribe `progreso_chicas` (`14_progreso_chicas.rpy`) al cerrar cada capítulo; solo sube |
 | `atuendo_cap2` (dict, `default {}`; `detalle` / `bonito` / `practico`) | Menús de atuendo de la apertura; eco en el cumpleaños (G12) |
 | `gesto_cap2` (dict, `default {}`) | Menú de gesto de cada cita; eco en el cumpleaños (G12) |

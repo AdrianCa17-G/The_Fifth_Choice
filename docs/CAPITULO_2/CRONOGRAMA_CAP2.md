@@ -20,10 +20,10 @@ R04 y R05 ya están programados.
 
 **Qué cambió en la v1.5 (21/12/2026)**
 1. **Final malo del Cap. 2** con dos variantes (CAP2_DEFINICION §2). Sustituye al
-   clima `tutor`. Tareas nuevas G17 y C10, todavía sin día.
+   clima `tutor`. Tareas nuevas G17 y C10 (día propuesto el 22/12, §10).
 2. **Premio por los beats:** con 2 de 3, boost + CG 46; con 3 de 3, además la escena
    de la madre y `cg_madre_foto`. G13 crece ~1.000 palabras. Arte nuevo A24 y A25,
-   todavía sin día. **El capítulo pasa de 45 a 47 CG.**
+   con día propuesto el 22/12. **El capítulo pasa de 45 a 47 CG.**
 3. **Finales: 9** (5 románticos, 3 malos —uno por capítulo— y el secreto). Las
    tarjetas de Extras se reorganizan en C10.
 4. **Guiones del fandub del Cap. 2: todos juntos el miércoles 13 de enero** (X03 se
@@ -34,8 +34,8 @@ R04 y R05 ya están programados.
 6. **Puntos de control automáticos + botón «Continuar»** en el menú principal (U11),
    por la petición de un jugador. Sin pregunta en pantalla: guarda solo y avisa en
    una esquina.
-7. Nada de esto mueve la v1.2 (22 de enero). Los días de las tareas nuevas se
-   reparten en otra sesión.
+7. Nada de esto mueve la v1.2 (22 de enero). Las tareas nuevas tienen
+   día propuesto desde el 22/12 (§5 y §10), por confirmar.
 
 **Qué cambió en la v1.4 (12/12/2026)**
 1. **El inglés ya no va detrás de las integraciones, sino detrás de las revisiones narrativas.** Las revisiones cambian, añaden y quitan líneas; traducir antes dejaba huérfana cada línea tocada. Las cinco tandas antiguas (T01–T05) quedan **anuladas** y se sustituyen por tres bloques (§3 bis). T01, que tocaba el viernes 11, no se hizo: correcto.
@@ -230,7 +230,7 @@ los personajes que hablan en ella. En diciembre no se traduce ni una línea de d
 | **TB-1** | **Mar 12 ene** | Citas de **Miku** y **Nino** + beat de Miku (~8.000) | RV3 (9 ene) y RV4 (10 ene) aplicadas |
 | **TB-2** | **Mié 13 ene** | Cita de **Itsuki** + víspera + cumpleaños 1 (~8.500) | RV5 aplicada el 12; el español queda congelado ese mismo día (G16) |
 | **TB-3** | **Jue 14 ene** | Cumpleaños 2 y 3 + chat (~7.000) | Después del congelado |
-| **TB-4** | **Vie 15 ene** | Interconexiones (~7.000) + **huérfanas que queden** + interfaz y minijuegos nuevos + `revisar_traduccion.py english` → **inglés completo** | Después del congelado |
+| **TB-4** | **Vie 15 ene** | Interconexiones (~7.000) + final malo (~1.800) + **huérfanas que queden** + interfaz y minijuegos nuevos + `revisar_traduccion.py english` → **inglés completo** | Después del congelado |
 
 **Qué puede quedar huérfano.** Solo lo que una revisión toque **después** de su tanda. Con RV6
 el día 8 y cada hermana traducida detrás de la suya, lo único que queda expuesto son las líneas
@@ -329,21 +329,22 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 
 | Día | Tarea | Herramienta |
 |---|---|---|
-| Lun 28 | G10 · Víspera (1.400): borrador → corrección → pulido. G11 · Cumpleaños 1: llegada (3 climas), mesa y regalos (~2.500): borrador → corrección · *Code:* C06 · Integrar el beat de Miku + la víspera | Chat + Code |
+| Lun 28 | G10 · Víspera (1.800, con el texto de los collages): borrador → corrección → pulido. G11 · Cumpleaños 1: llegada (2 climas), mesa y regalos (~2.500): borrador → corrección · *Code:* C06 · Integrar el beat de Miku + la víspera | Chat + Code |
 | Mar 29 | G11 · Pulido. **G12 · Cumpleaños 2: el momento de cada hermana y el texto de los minijuegos (~3.500), con un hueco de 10-11 líneas marcado `[NUEVO]` en cada momento para el posible CG de recompensa (§7 bis)**: borrador → corrección · *Code:* M06a · Minijuego de Ichika (lógica) | Chat + Code |
-| **Mié 30** | G12 · Pulido. **RV1 · Revisión narrativa de Yotsuba (día propio)** · *Code:* M06b · Pulir el de Ichika. **U08 · Los collages del beat de casa en la Galería** [NUEVO] | Chat + Code |
+| **Mié 30** | G12 · Pulido. **RV1 · Revisión narrativa de Yotsuba (día propio)** · *Code:* M06b · Pulir el de Ichika. **U08 · Los collages del beat de casa en la Galería** [NUEVO]. **U13 · Los collages de la víspera** [NUEVO] | Chat + Code |
 | Jue 31 – Vie 1 | **Familia (Año Nuevo).** R05 · Post programado | — |
-| Sáb 2 | G13 · Cumpleaños 3: Maruo, Isanari, la pregunta y la foto (3 climas) + chat (~2.600): borrador → corrección. A14a · CG del beat de Yotsuba (2) · *Code:* C07 · Cumpleaños + chat + `clima_cap2` + `cumple_mj` | Chat + Manual + Code |
+| Sáb 2 | G13 · Cumpleaños 3: Maruo, Isanari, la pregunta y la foto (2 climas) + chat (~2.600): borrador → corrección. A14a · CG del beat de Yotsuba (2) · *Code:* C07 · Cumpleaños + chat + `clima_cap2` + `cumple_mj` | Chat + Manual + Code |
 | **Dom 3** | G13 · Pulido. **RV2 · Revisión narrativa de Ichika** · *Code:* **T-UI · Inglés de la interfaz, los minijuegos construidos y los créditos (sin diálogo)** · **Punto de control 2 + decisión de la §7 bis** | Chat + Code |
 
 ### S6 · lun 4 – dom 10 ene · semana 5 (~20 h) · guion completo y arranque del inglés
 
 | Día | Tarea | Herramienta |
 |---|---|---|
+| Lun 4 (descanso) | **G17 · Final malo del Cap. 2 (~1.800):** borrador → corrección; el pulido, mar 5. *Propuesta del 22/12, por confirmar: ocupa el lunes de descanso* | Chat |
 | Mar 5 | G14 · Interconexiones 1–3 (celos de Yotsuba en la 2): borrador → corrección · *Code:* M07a · Minijuego de Miku (deducción, el pastel) | Chat + Code |
-| Mié 6 | G14 · Pulido. G15 · Interconexiones 4–6 (celos de Ichika y Miku): borrador → corrección · *Code:* M07b · Pulir el de Miku | Chat + Code |
+| Mié 6 | G14 · Pulido. G15 · Interconexiones 4–6 (celos de Ichika y Miku): borrador → corrección · *Code:* M07b · Pulir el de Miku. **U14 · Los CG del Cap. 2 en la Galería, con sus títulos** [NUEVO] | Chat + Code |
 | **Jue 7** | G15 · Pulido → **guion completo**. A19 · `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` + fondo del acuario · *Code:* C08 · Interconexiones + celos + eco de la fría | Chat + Manual + Code |
-| **Vie 8** | R06 · Reel + devlog (lugares nuevos + minijuego). **Corte para colaboradores.** **RV6 · Revisión narrativa del MC y los secundarios** (la que toca todo el capítulo) · *Code:* **C09 · Continuidad: `CAP2_DISPONIBLE`, `cap2_desde_menu`, partidas de la v1.1 (old-game), `cap3_inicio` provisional** | Chat + Code |
+| **Vie 8** | R06 · Reel + devlog (lugares nuevos + minijuego). **Corte para colaboradores.** **RV6 · Revisión narrativa del MC y los secundarios** (la que toca todo el capítulo) · *Code:* **C09 · Continuidad: `CAP2_DISPONIBLE`, `cap2_desde_menu`, partidas de la v1.1 (old-game), `cap3_inicio` provisional**. **C10 · Final malo + premios de los beats** (antes de C09) y, por la tarde, **A25 · `cg_madre_foto`** *(propuesta del 22/12, por confirmar)* | Chat + Manual + Code |
 | **Sáb 9** | A14b · CG de los beats de Ichika y Miku (4). A22 · Fondo del restaurante familiar (beat de Ichika). **RV3 · Revisión narrativa de Miku** · *Code:* **TA-1 · Inglés: apertura + cita y beat de Yotsuba** | Manual + Chat + Code |
 | **Dom 10** | A11 · Chibis de Yotsuba, Itsuki y Nino (15). **RV4 · Revisión narrativa de Nino** · *Code:* **TA-2 · Inglés: cita y beat de Ichika** | Manual + Chat + Code |
 
@@ -351,10 +352,10 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 
 | Día | Tarea | Herramienta |
 |---|---|---|
-| **Mar 12** | **RV5 · Revisión narrativa de Itsuki** (última) · *Code:* **TB-1 · Inglés: citas de Miku y Nino + beat de Miku** | Chat + Code |
+| **Mar 12** | **RV5 · Revisión narrativa de Itsuki** (última) · *Code:* **TB-1 · Inglés: citas de Miku y Nino + beat de Miku**. **A24 · CG 46** *(propuesta del 22/12, por confirmar)* | Chat + Manual + Code |
 | **Mié 13** | **G16 · Cierre: aplicar los cambios de las seis revisiones, palabras ≤ 50.000 y líneas ≤ 100 caracteres → ESPAÑOL CONGELADO (PC3)** · *Code:* **TB-2 · Inglés: cita de Itsuki + víspera + cumpleaños 1** · **X03 · Entregar los guiones del fandub del Cap. 2** (Drive; ver §8) | Chat + Code |
 | **Jue 14** | A12 · Chibis de Ichika y Miku (10). A13 · Maruo, 2 sprites (PixAI + una edición de cara en ChatGPT), Raiha `emocionada` (1) y su chibi `neutral` (1) + los 4 iconos de objetos de «El juego de las cinco» · *Code:* **TB-3 · Inglés: cumpleaños 2 y 3 + chat**. **AU02 · Pase de música y SFX del Cap. 2** (primero la tabla; nada cambia sin aprobarla; prompt en §10) | Manual + Code |
-| **Vie 15** | R07 · **Anuncio de la fecha + tráiler corto**. Por la tarde, A23 · Sprites del menú del Cap. 2 (5), **de cuerpo completo, obligatorios** + fondo con cerezos [NUEVO] · *Code:* **TB-4 · Inglés: interconexiones + huérfanas + interfaz y minijuegos nuevos + revisor → INGLÉS COMPLETO** | Chat + Code |
+| **Vie 15** | R07 · **Anuncio de la fecha + tráiler corto**. Por la tarde, A23 · Sprites del menú del Cap. 2 (5), **de cuerpo completo, obligatorios** + fondo con cerezos [NUEVO] · *Code:* **TB-4 · Inglés: interconexiones + final malo + huérfanas + interfaz y minijuegos nuevos + revisor → INGLÉS COMPLETO** | Chat + Code |
 | **Sáb 16** | A16 · CG del cumpleaños: la mesa + la foto ×3 (misma semilla). A15b · Departamento decorado. **T07 · Pase de lectura del inglés** (no solo el revisor: es la fuente del ruso y del turco) · *Code:* P01 · Checklist de rutas en ES y EN + pruebas automáticas (lint, revisor, saltos de depuración por clima) + integrar A23 en el menú y **U10 · fotos de perfil del chat con los chibis del Cap. 2** [NUEVO] + casos de prueba en Android real | Manual + Chat + Code |
 | **Dom 17** | A20 · CG de la víspera + CG del reencuentro de Maruo e Isanari. A17 · `cg_maruo_reunion` rehecho → **juego completo, 47 CG** · *Code:* **P06 · Build privado de beta + guía de prueba → empieza la beta (17 al 19)** | Manual + Code |
 
@@ -442,7 +443,7 @@ a la v1.3.
 
 | # | Mejora | Coste | Preparación que ya se hace |
 |---|---|---|---|
-| 1 | **1 CG de recompensa por minijuego** (5 CG, uno por hermana, después de su minijuego del cumpleaños; solo se ven en la rama cálida, como el 5.º CG de la cita). Cada hermana pasaría de 14 a 15 CG en la Galería (más el collage de U08, que se cuenta aparte) | ~1,5 días de arte | **G12 (29 dic) deja el hueco de 10-11 líneas marcado `[NUEVO]` en el momento de cada hermana**, así la decisión no toca texto y no deja huérfanas sus traducciones |
+| 1 | **1 CG de recompensa por minijuego** (5 CG, uno por hermana, después de su minijuego del cumpleaños; solo se ven en la rama cálida, como el 5.º CG de la cita). Cada hermana pasaría de 14 a 15 CG en la Galería (más los dos collages, U08 y U13, que se cuentan aparte) | ~1,5 días de arte | **G12 (29 dic) deja el hueco de 10-11 líneas marcado `[NUEVO]` en el momento de cada hermana**, así la decisión no toca texto y no deja huérfanas sus traducciones |
 | 2 | Más ecos de elecciones menores (lo que pidió el 66 % de la encuesta). Texto corto repartido, sin escenas nuevas | ~3-4 h de guion + media sesión de inglés | Las revisiones narrativas ya salen con la lista de dónde faltan. Si entra, se escribe **antes del 8 de enero** para que RV6 lo vea y no se traduzca dos veces |
 
 **Descartado y por qué:** 2 CG por minijuego en vez de 1 (el «antes» ya lo hace el marco del
@@ -456,7 +457,7 @@ ruso, turco y guion de fandub); un 6.º minijuego; empezar el Cap. 3.
 
 - **Corte: viernes 8 de enero.** Lo que haya llegado para el Cap. 1 (ruso, turco y voces del fandub) entra en la v1.2. Lo que llegue después, en la v1.3. Avisados el 4 de diciembre (X01). A los traductores y al fandub se les integra en el Discord, con crédito, solo si cumplen el corte.
 - **Beta cerrada (P06), del 17 al 19 de enero.** Con los traductores (Yekta e Invogram) y el fandub: ya leen el guion completo, así que no hay spoiler nuevo, y uno de ellos lee el inglés. Build privado, no público, **con el juego completo: 47 CG y el inglés cerrado el día 15**.
-  - Qué se les pide: las tres rutas de clima del cumpleaños (`invitado` / `amigo` / `tutor`), los 5 minijuegos, una partida cargada de la v1.1 (old-game) y una en inglés.
+  - Qué se les pide: los dos climas del cumpleaños (`invitado` / `amigo`), el final malo (variantes A y B), los 5 minijuegos, una partida cargada de la v1.1 (old-game) y una en inglés.
   - Los reportes se aplican el 19 y el 20, su inglés incluido.
 - **Traducciones del Cap. 2** (ruso, turco, francés, italiano y japonés): van en la
   v1.3, con su propio corte (§11).
@@ -495,7 +496,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 
 | ID | Tarea | Fase | Depende de | Semana | Estado | Notas |
 |---|---|---|---|---|---|---|
-| V02 | Arreglo de Android (segundo plano y volumen) | F1 | — | — | ✅ | Hecho antes de empezar el Cap. 2 |
+| V02 | Arreglo de Android (segundo plano y volumen) | F1 | — | — | ✅ | Hecho antes de empezar el Cap. 2. **Duda (22/12):** no encuentro ese arreglo en `game/`; confirmar con Adrian si se aplicó. Si no, §11 |
 | P00 | Keystores fuera del repo y `.gitignore` | F0 | — | S1 | ✅ | |
 | D01 | Subir cronograma + CAP2_DEFINICION (chibis 25) | F0 | — | S1 | ✅ | |
 | C01 | Estructura del Cap. 2 en código | F0 | — | S1 | ✅ | |
@@ -551,13 +552,13 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A09 | CG de la cita de Nino + calle comercial | F3 | G05 | S4 | ⬜ | 5 CG: `cg_nino_bolsas`, `cg_nino_regateo`, `cg_nino_mancha`, `cg_nino_toldo` y `cg_nino_cuello`. Fondo: `bg_calle_comercial` (la versión de tarde sale por Transform) |
 | A10 | CG de la cita de Itsuki + calle de puestos | F3 | G06 | S4 | ⬜ | Cierra los 25 CG de citas. CG: `cg_itsuki_libreta`, `cg_itsuki_puestos`, `cg_itsuki_tachado`, `cg_itsuki_taburete`, `cg_itsuki_pincho`. Fondo: `bg_calle_puestos` (la versión de noche sale por Transform); al soltar `calle_puestos.webp`, el minijuego de Itsuki (M04) lo usa solo |
 | M05 | Minijuego de Nino | F3 | M01a, M02 | S4 | ⬜ | Diseño cerrado en M01a: `MJ_NINO_CAP2.md` (N2 · «Los pasos de la receta», `n2`). Cifras de los niveles por calibrar en M05a con un buscador de la solución más corta, que además comprueba que cada nivel tiene solución. Fondo `bg_cocina` (Cap. 1) |
-| G10 | Víspera | F2 | G09 | S5 | ⬜ | |
+| G10 | Víspera | F2 | G09 | S5 | ⬜ | Cobra `mc_motivo` (por qué gasta su sueldo en regalos). Incluye el texto de los collages: unas líneas por hermana con cita, según su rama, y una línea corta para las otras (CAP2_DEFINICION §3) |
 | G11 | Cumpleaños 1 (llegada, mesa, regalos) | F2 | G10 | S5 | ⬜ | Llegada de 2 climas (invitado y amigo): el clima tutor desaparece (21/12, CAP2_DEFINICION §2) |
-| C06 | Integrar beat de Miku + víspera | F3 | C05, G09, G10 | S5 | ⬜ | Incluye la pista `acuario` en la apertura (hoy suenan temas provisionales; no entró en C05) |
-| G12 | Cumpleaños 2 (momentos de las cinco) | F2 | G11, M01a, M01b | S5 | ⬜ | **Deja el hueco `[NUEVO]` de 10-11 líneas por hermana para el CG de la §7 bis**. Texto de minijuego de Yotsuba, Nino e Itsuki: §12 de cada `MJ_<H>_CAP2.md` (incluye tres líneas de fallo nuevas de Itsuki) |
+| C06 | Integrar beat de Miku + víspera | F3 | C05, G09, G10 | S5 | ⬜ | Incluye la pista `acuario` en la apertura (hoy suenan temas provisionales; no entró en C05). Deja puestas en la víspera las llamadas a los collages, que construye U13. **Cinta de lugar (visto el 22/12):** los 12 fondos nuevos del Cap. 2 no están en `BG_LUGAR` (`07_ui.rpy`) y `cap2_hub` llama a `ui_escena` sin lugar, así que en el acuario, las citas y el restaurante no sale el nombre del sitio, como sí sale en el Cap. 1. Los nombres entran en T-UI |
+| G12 | Cumpleaños 2 (momentos de las cinco) | F2 | G11, M01a, M01b | S5 | ⬜ | Cobra los ecos de `atuendo_cap2`, `gesto_cap2` y los tres beats (CAP2_DEFINICION §9 y §12). **Deja el hueco `[NUEVO]` de 10-11 líneas por hermana para el CG de la §7 bis**. Texto de minijuego de Yotsuba, Nino e Itsuki: §12 de cada `MJ_<H>_CAP2.md` (incluye tres líneas de fallo nuevas de Itsuki) |
 | A14a | CG del beat de Yotsuba (2) | F3 | G07 | S5 | ⬜ | `cg_yotsuba_calendario` (Llegada) y `cg_yotsuba_lista` (Grieta), en `images/cg/cap2_beats/` |
 | M06 | Minijuego de Ichika | F3 | M01b, M02 | S5 | ⬜ | |
-| G13 | Cumpleaños 3 + chat | F2 | G12 | S5 | ⬜ | Suma la escena de la madre (~1.000 palabras, solo con 3 de 3 beats cálidos), tras el reencuentro y antes de la foto (CAP2_DEFINICION §9). Define el contenido del CG 46 |
+| G13 | Cumpleaños 3 + chat | F2 | G12 | S5 | ⬜ | Cobra `mc_motivo` (la pregunta de Maruo) y `chat_opcion` (el chat): son los dos ecos del Cap. 1 que aún no se leen. Suma la escena de la madre (~1.000 palabras, solo con 3 de 3 beats cálidos), tras el reencuentro y antes de la foto (CAP2_DEFINICION §9). Define el contenido del CG 46 |
 | RV1 | Revisión narrativa · Yotsuba | F4 | G01–G12 | S5 | ⬜ | Mié 30, día propio |
 | C07 | Integrar cumpleaños + chat + `clima_cap2` + `cumple_mj` | F3 | G11–G13, M03–M05 | S5 | ⬜ | Los de Ichika y Miku se enganchan en S6 |
 | RV2 | Revisión narrativa · Ichika | F4 | G03, G08, G11–G13 | S5 | ⬜ | Dom 3, día propio. La cita (G03) no se amplía: decidido el 19/12, ya tiene 2.648 palabras (CAP2_DEFINICION §13) |
@@ -565,14 +566,14 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G14 | Interconexiones 1–3 | F2 | G02–G13, RV1, RV2 | S6 | ⬜ | Completas: 7.000 palabras |
 | G15 | Interconexiones 4–6 | F2 | G14 | S6 | ⬜ | Celos de la interc. 4: la misma condición que el beat de Ichika, con `marca_beat("ichika")` (CAP2_DEFINICION §4) |
 | M07 | Minijuego de Miku | F3 | M01b, M02 | S6 | ⬜ | |
-| A19 | `cg_raiha_tanque`, `cg_yotsuba_raiha`, `cg_foto_acuario` + fondo del acuario | F3 | G01 | S6 | ⬜ | Jue 7 |
+| A19 | `cg_raiha_tanque`, `cg_yotsuba_raiha`, `cg_foto_acuario` + fondo del acuario | F3 | G01 | S6 | ⬜ | Jue 7. Antes, decidir la ropa del protagonista en `cg_foto_acuario` (CAP2_DEFINICION §13) |
 | C08 | Integrar interconexiones + celos + eco de la fría | F3 | G14, G15 | S6 | ⬜ | Jue 7 |
 | **RV6** | **Revisión narrativa · MC y secundarios** | F4 | G01–G15 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). Es la que toca todo el capítulo: va primera del bloque B para que ninguna tanda de inglés quede expuesta |
-| C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). **Ya hecho (19/12):** la tarjeta «Seguir al Capítulo 2» para quien terminó el Cap. 1 en la v1.1 (CAP1 §9). Falta probarla con la build v1.1 publicada: terminar allí, instalar la nueva encima y seguir (PC y Android) |
+| C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). **Ya hecho (19/12):** la tarjeta «Seguir al Capítulo 2» para quien terminó el Cap. 1 en la v1.1 (CAP1 §9). Falta probarla con la build v1.1 publicada: terminar allí, instalar la nueva encima y seguir (PC y Android). **Añadido el 22/12:** (1) **guardar el estado del Cap. 2 para el Cap. 3** (`persistent.cap2_estado`, como `guardar_estado_cap1`): si la v1.2 sale sin esa copia, quien la termine llegará al Cap. 3 sin sus decisiones, como pasó con la v1.1; (2) el rol de créditos del Cap. 2 (`cap2_creditos`, hoy un marcador); (3) el «Continuará» del Cap. 1 dice «Capítulo 2 · En desarrollo» y «faltan el Capítulo 2 y el Capítulo 3»: cambiarlo cuando `CAP2_DISPONIBLE` sea True (texto nuevo para TB-4); (4) cargar una partida de la v1.1 publicada guardada en el menú de la azotea del prólogo (el 1/12 falló una) |
 | A22 | Fondo del restaurante familiar (`bg_restaurante_familiar`) | F3 | G08 | S6 | ⬜ | Sáb 9, con A14b. `images/bg/cap2_beats/restaurante_familiar.webp`; descripción en la cabecera de `03_cap2_beat_Ichika.rpy` |
 | A23 | **Sprites del menú del Cap. 2 (5) + fondo con cerezos** | F3 | U05, A01–A05 | S7 | ⬜ | **[NUEVO] (19/12).** Vie 15, por la tarde. **Los sprites son obligatorios y de cuerpo completo, hasta los zapatos** (decisión de Adrian, 19/12): los `c2_neutral` de hoy, cortados bajo la rodilla, son solo provisionales. Cinco sprites con la ropa de calle, más alegres que los `c2_neutral` (Adrian los ve serios), y un fondo de primavera con cerezos, 1920×1080 (solo el fondo es prescindible: queda el parque). Especificación en GUIA_ARTE §10. Se integra en P01 (sáb 16) |
 | A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Sáb 9. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: `cg_miku_quemado` (Llegada) y `cg_miku_tenedor` (Grieta), en `images/cg/cap2_beats/` |
-| RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio. Ampliar su cita de 2.385 a ~2.500 palabras (~115; CAP2_DEFINICION §10) |
+| RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio. Ampliar su cita de 2.385 a ~2.500 palabras (~115; CAP2_DEFINICION §10). Decidir también el fondo del Sengoku cuando el texto dice «cerámica» y «en la puerta» (§13) |
 | TA-1 | **Inglés: apertura + cita y beat de Yotsuba** (~8.000) | F4 | RV1, RV6 | S6 | ⬜ | **Nuevo (12/12).** Sáb 9 |
 | A11 | Chibis de Yotsuba, Itsuki y Nino (15) | F1 | A01, A04, A05 | S6 | ⬜ | Dom 10. 5 expresiones: ya no se recorta a 3 |
 | RV4 | Revisión narrativa · Nino | F4 | G15, RV6 | S6 | ⬜ | Dom 10, día propio. **DECISIÓN PENDIENTE:** si su cita pasa de 2.446 a ~2.500 palabras (CAP2_DEFINICION §10) |
@@ -588,7 +589,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A16 | CG del cumpleaños (mesa + foto ×3: invitado, amigo y final malo) | F3 | G11, G13 | S7 | ⬜ | Sáb 16. La foto del final malo: las cinco con Raiha, sin él |
 | A15 | Fondo del acuario (con A19) + departamento decorado | F3 | G01, G11 | S7 | ⬜ | A15b (departamento) el sáb 16 |
 | T07 | Pase de lectura del inglés | F4 | TB-4 | S7 | ⬜ | Sáb 16. Es la fuente del ruso y del turco |
-| P01 | Checklist de rutas + pruebas automáticas | F5 | C09, TB-4 | S7 | ⬜ | Sáb 16. Incluye integrar A23 en el menú y comprobar que se ven los zapatos de las cinco (rutas y medidas de `06b_menu_cap2.rpy`, GUIA_ARTE §10) |
+| P01 | Checklist de rutas + pruebas automáticas | F5 | C09, TB-4 | S7 | ⬜ | Sáb 16. Incluye integrar A23 en el menú y comprobar que se ven los zapatos de las cinco (rutas y medidas de `06b_menu_cap2.rpy`, GUIA_ARTE §10). Revisar en el juego los tres fondos por Transform pendientes (`una_luz`, atardecer del parque y `_cierre` del museo; CAP2_DEFINICION §13) |
 | A20 | CG de la víspera + CG del reencuentro de Maruo e Isanari | F3 | G10, G13, A13 | S7 | ⬜ | Dom 17 |
 | A17 | `cg_maruo_reunion` rehecho | F5 | A13 | S7 | ⬜ | Dom 17 |
 | P06 | Beta cerrada (build privado + guía de prueba) | F5 | P01, T07, A16, A20 | S7 | ⬜ | Dom 17 → beta del 17 al 19 (§8). **Sale con el juego completo, sin placeholders** |
@@ -598,13 +599,15 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | P05 | Encuesta del Cap. 2 en ES y EN | F6 | — | S8 | ⬜ | |
 | P03 | Builds + prueba en Android real | F6 | P02, X02 | S8 | ⬜ | |
 | P04 | Lanzamiento v1.2 (itch.io, devlog) + R08 (reel) | F6 | P03 | S8 | ⬜ | Vie 22 |
-| G17 | Final malo del Cap. 2 (A, B y cierre común) | F2 | G13, G15 | Por decidir | ⬜ | **Nueva (21/12).** ~1.800 palabras (CAP2_DEFINICION §2). Antes de RV6 (8 ene), para que la vea, y del congelado |
-| C10 | Integrar el final malo + los premios de los beats + las tarjetas de Finales | F3 | G17, C07, C08 | Por decidir | ⬜ | **Nueva (21/12).** `final_malo_cap2` y saltos tras la cita 2 y la 3; condiciones del CG 46 y de la escena de la madre. Extras: la tarjeta del Cap. 1 agrupa sus dos despidos (sin perder lo desbloqueado en la v1.1) y la segunda pasa al Cap. 2. Títulos nuevos a TB-4 |
-| A24 | CG 46 (premio de 2 de 3 beats) | F3 | G12, G13 | Por decidir | ⬜ | **Nueva (21/12).** Contenido en G12/G13 |
-| A25 | `cg_madre_foto` (premio de 3 de 3) | F3 | G13 | Por decidir | ⬜ | **Nueva (21/12).** Compuesto: la madre sola + las cinco de niñas en grupo (regla de no poner seis en un prompt); fórmula de Maruo para la madre |
+| G17 | Final malo del Cap. 2 (A, B y cierre común) | F2 | G13 | S6 | ⬜ | **Nueva (21/12).** Lun 4, pulido el mar 5 (día propuesto el 22/12, por confirmar). Sustituye a las interc. 4 y 6, así que no espera a G15. Su inglés, en TB-4. ~1.800 palabras (CAP2_DEFINICION §2). Antes de RV6 (8 ene), para que la vea, y del congelado |
+| C10 | Integrar el final malo + los premios de los beats + las tarjetas de Finales | F3 | G17, C07, C08 | S6 | ⬜ | **Nueva (21/12).** Vie 8, antes de C09 (día propuesto el 22/12, por confirmar). `final_malo_cap2` y saltos tras la cita 2 y la 3; condiciones del CG 46 y de la escena de la madre. Extras: la tarjeta del Cap. 1 agrupa sus dos despidos (sin perder lo desbloqueado en la v1.1) y la segunda pasa al Cap. 2. Títulos nuevos a TB-4 |
+| A24 | CG 46 (premio de 2 de 3 beats) | F3 | G12, G13 | S7 | ⬜ | **Nueva (21/12).** Mar 12 (día propuesto el 22/12, por confirmar). Contenido en G12/G13 |
+| A25 | `cg_madre_foto` (premio de 3 de 3) | F3 | G13 | S6 | ⬜ | **Nueva (21/12).** Vie 8 por la tarde (día propuesto el 22/12, por confirmar). Compuesto: la madre sola + las cinco de niñas en grupo (regla de no poner seis en un prompt); fórmula de Maruo para la madre |
 | D05 | Instrucciones del Proyecto en claude.ai | — | — | — | ✅ | **Nueva (21/12).** Manual (Adrian): 9 finales, final malo del Cap. 2 y premios de los beats |
 | U11 | **Puntos de control automáticos + «Continuar» en el menú** | F1 | V01, U05 | S4 | ✅ | **Nueva (21/12), petición de un jugador. Hecha el 21/12.** **Arreglo final (21/12, tarde):** al cargar el punto del fin del prólogo o de una tarde, Ren'Py retrocedía «greedy» hasta la última línea y repetía la cortinilla o el sello; esa animación apagaba `after_rollback` y el punto guardaba y avisaba otra vez. Ahora el punto guarda con `_greedy_rollback = False` (con `default`, para que entre en la partida) y la carga vuelve solo al punto; la marca `_PCCargada` se quitó (GUIA_RENPY §3). APK de prueba con el arreglo: `Desktop/TFC_U11_prueba.apk` (sustituye al de la mañana). **Cambio de Adrian:** «Continuar» no es un botón más: con alguna partida, sustituye a «Cargar» y abre una tarjeta con la captura de la más reciente, «Seguir donde lo dejé», «Cargar» y «Ahora no»; sin partidas el menú no cambia. **Probado en PC (testcases, repetidos con el arreglo final):** carga justo después del punto, sin guardar ni avisar otra vez, en los 7 sitios (prólogo, apertura, tarde 1, Evento 6, apertura y cita del Cap. 2, y una partida de la v1.1 a mitad del Cap. 1 que llega a la tarde 1); «Atrás» y volver a avanzar no guarda otra vez; Replay no guarda; saltando guarda sin aviso; Transiciones apagado, aviso fijo; la tarjeta en los dos menús. El punto del cierre, al cargarlo, va directo a «Continuará» (Ren'Py no repite el rol: las pausas con tiempo no se repiten al cargar). **Sin comprobar:** tardes 2 y 3 (mismo código que la 1), el inicio del cumpleaños y el cierre del Cap. 2 (C07/C08). **Android real (APK de prueba, 21/12): las 6 pasan en el móvil de Adrian:** (1) partida nueva → pasar el prólogo, ver el aviso → cerrar la app a la fuerza desde recientes → abrir: el menú dice «Continuar» → «Seguir donde lo dejé» sigue tras el prólogo; (2) lo mismo tras la tarde 1, en mitad de una línea siguiente; (3) guardar a mano después de un punto → «Continuar» carga esa; (4) «Cargar» de la tarjeta abre la página de siempre con «A»; (5) una partida de la v1.1 del móvil carga y llega al siguiente punto; (6) el aviso no tapa nada en pantalla pequeña. **Original:** Guarda solo, sin pregunta, en la página «Auto»: Cap. 1 (fin del prólogo, fin de la apertura, tras cada tarde, inicio de la semana de exámenes, cierre) y Cap. 2 (fin de la apertura, tras cada cita, inicio del cumpleaños, cierre). Aviso en una esquina, «Punto de control guardado», con el estilo de cada capítulo. «Continuar» en los dos menús carga la partida más reciente. Nada en Replay, minijuegos ni animaciones. Lo que aún no existe del Cap. 2 (cumpleaños, cierre) se engancha con una línea en C07/C08. **Antes de T-UI (3 ene)** para que entren sus 2 cadenas; si no, en TB-4. Casos de prueba en Android real el mismo día |
 | U12 | **El cuarto del MC de día** | F1 | — | S4 | ⬜ | **[NUEVO] (21/12), idea de Adrian.** Hay escenas de día en su cuarto y `bg_cuarto_mc` es de noche (ventana oscura, luces de la ciudad, lámpara y plafón encendidos). **Adrian:** edita el fondo en ChatGPT para que sea igual pero de día (mismo cuarto, mismo encuadre, mismos objetos; luz de mañana, lámparas apagadas), sin rehacerlo. **Code (mié 23, si no el dom 27):** normalizar a 1920×1080 webp y comparar con el de noche (que nada se mueva), `image bg_cuarto_mc_dia`, su entrada en la cinta de lugar de `07_ui.rpy` con el mismo texto (sin cadenas nuevas) y revisar los 33 `scene bg_cuarto_mc` (prólogo, Cap. 1, apertura del Cap. 2, cortinillas, chat) para cambiar los de día. Solo líneas `scene`: el texto congelado del fandub no se toca. Antes de C06/C07, para que las escenas nuevas del Cap. 2 nazcan con el fondo correcto |
+| U13 | **Los collages de la víspera (5)** | F1 | U08, C06 | S5 | ⬜ | **[NUEVO] (22/12), idea de Adrian.** Mié 30, detrás de U08; si ese día no cabe, dom 3. Un collage por hermana con cita en el Cap. 2, en estilo álbum: papel, washi de su color, nota a mano y `with pagina`. 4 fotos fijas (acuario + cita, y el beat en Yotsuba, Ichika y Miku) y la 5.ª si la cita fue cálida; lista en CAP2_DEFINICION §3. Reutiliza la lógica de `07b_collage.rpy`; los del Cap. 1 no cambian. **Sin arte nuevo**, pero las fotos de los beats llegan después: Yotsuba el sáb 2 (A14a), Ichika y Miku el sáb 9 (A14b); hasta entonces, provisionales. Su texto va en el guion de la víspera y se traduce con ella (TB-2). **Galería (decidido el 22/12):** un cuadro más por hermana en su página del Cap. 2, con el mismo visor que U08. Faltan los 5 títulos |
+| U14 | **Los CG del Cap. 2 en la Galería** | F1 | U08, U13, G13 | S6 | ⬜ | **[NUEVO] (22/12), aprobada por Adrian.** Mié 6, detrás de M07b. Hoy solo están los 5 del acuario (`GALERIA`, `08_extras.rpy`); faltan **42 CG** y la sección «Capítulo 2». Página del Cap. 2: Yotsuba, Ichika y Miku, 9 cuadros (acuario, 5 de la cita, 2 del beat y el collage); Nino e Itsuki, 7. Sección «Capítulo 2», 11: 3 de la apertura, la víspera, el reencuentro, la mesa, 3 fotos, el CG 46 y la madre. **47 títulos** (42 CG + 5 collages de la víspera): Claude propone la lista y Adrian la corrige; su inglés, en TB-4. No espera al arte: lo que nadie ha visto sale como «???» |
 | MJ-CG | CG de recompensa de los minijuegos (§7 bis, 5 CG) | F3 | PC2, G12 | S6–S7 | ⬜ | **Se decide el 3 de enero** |
 | ECOS+ | Más ecos de elecciones menores (§7 bis) | F2 | PC2 | S6 | ⬜ | **Se decide el 3 de enero.** Si entra, se escribe antes del 8 de enero (que lo vea RV6) |
 | X03 | Guiones del fandub del Cap. 2 | — | G16 | S7 | ⬜ | Mié 13 ene, con el español congelado. Drive con una carpeta por personaje, Excel y PDF; emoción por línea (primer pase automático desde el sprite de cada show, revisado por Adrian). Voces en la v1.3 |
@@ -629,8 +632,9 @@ sistema nuevo.
 | 3 | Avatar del MC, versión completa | CAP2_DEFINICION §13: 40 archivos; editar `cg_itsuki_azotea` y el retrato familiar; pantalla de personalización traducida; paso en «Seguir al Capítulo 2» |
 | 4 | Correcciones de bugs | De la encuesta del Cap. 2 (P05) y del Discord |
 | 5 | Lo que no entre en la v1.2 | Las mejoras de la §7 bis, si no entran el 3 ene; lo prescindible que se caiga (U04c, el fondo con cerezos de A23) |
-| 6 | Pruebas en Android real | Todo lo que siga «sin comprobar» |
+| 6 | Pruebas en Android real | Todo lo que siga «sin comprobar», y la música al volver de segundo plano si V02 no se aplicó |
 | 7 | Pase de efectos de sonido (idea de Adrian, 21/12) | Prólogo, Cap. 1 y Cap. 2: poner los SFX que ya existen (62 en `audio/sfx`) donde falten y crear los nuevos que haga falta, eligiendo con earshot (`rank` → `find` → `describe`; nuevos con `make`). Parte de las listas de las revisiones narrativas. Va con las voces del Cap. 2 para mezclar voces y SFX en un solo pase. Solo líneas `play`/`queue`: el texto congelado del fandub no se toca |
 | 8 | Sonidos de las cajas de diálogo (idea de Adrian, 21/12) | **Suena solo cuando cambia quien habla**, no en cada caja. Un sonido por hermana (5), uno por secundario (3: Raiha, Isanari, Maruo) y el del protagonista. **Recomendado (se decide en la sesión):** MC, pensamiento y narrador cuentan como un solo hablante con un sonido suave, porque se alternan casi en cada línea; entre ellos no suena. Canal propio con su volumen y opción en Opciones para apagarlo (cadena nueva: entra en la tanda de inglés que toque). No suena en las líneas con voz del fandub: se decide con las voces delante. Los sonidos, una sola familia hecha con earshot (`make_set`). **«Línea clave»** (como el aviso de Danganronpa): `$ linea_clave()` antes de la línea, nunca una etiqueta dentro del texto (cambiaría los identificadores de traducción y del fandub); las líneas salen de la lista de las revisiones narrativas |
+| 9 | El Cap. 2 en Extras → Repetir y Animaciones (visto el 22/12) | Hoy las dos secciones solo tienen el Prólogo y el Cap. 1. Repetir: un tramo del Cap. 2. Animaciones: las del álbum (obturador, página, «Cita completada», calendario, mapa y barra). Propuesta, sin decidir |
 
 **En paralelo:** la definición del Cap. 3.
