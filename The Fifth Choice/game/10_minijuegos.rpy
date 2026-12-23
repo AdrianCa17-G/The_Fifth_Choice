@@ -49,6 +49,7 @@ define E6_MJ_JUEGO = {
 ## Capítulo 2 los lee de aquí; M04–M07 añaden las otras cuatro.
 define CUMPLE_MJ_JUEGO = {
     "yotsuba": "y3",
+    "itsuki": "it2",
 }
 
 define MJ_NIVELES = ["dificil", "media", "asistida"]
@@ -87,6 +88,14 @@ define MJ_PARAMS = {
         "dificil":  {"rondas": 10, "oportunidades": 3, "escala": 0.8, "color": False, "senuelo": True,  "puntos_control": [5]},
         "media":    {"rondas": 8,  "oportunidades": 4, "escala": 1.1, "color": True,  "senuelo": False, "puntos_control": [4]},
         "asistida": {"rondas": 5,  "oportunidades": 6, "escala": 1.6, "color": True,  "senuelo": False, "puntos_control": [3]},
+    },
+    ## Cap. 2 · La ruta de los puestos (10_mj_itsuki_cap2.rpy). pistas = el encargo se
+    ## dice por lo que pasó en la cita; ojeada = queda a la vista una esquina de la libreta.
+    ## Sin puntos de control: cada intento trae otro encargo.
+    "it2": {
+        "dificil":  {"pedidos": 7, "oportunidades": 3, "cantidades": True,  "pistas": True,  "ojeada": False, "puntos_control": []},
+        "media":    {"pedidos": 6, "oportunidades": 4, "cantidades": True,  "pistas": False, "ojeada": False, "puntos_control": []},
+        "asistida": {"pedidos": 4, "oportunidades": 5, "cantidades": False, "pistas": False, "ojeada": True,  "puntos_control": []},
     },
     "i1": {
         "dificil":  {"lineas": 12, "mascara_ini": 25, "energia_ini": 90,  "mascara_actuada": 32, "mascara_sincera": 20, "energia_actuada": 6,  "energia_sincera": 26, "peso_mascara": 1.0, "mantener": 0.70, "tiempo_linea": 2.6, "puntos_control": [6]},
@@ -128,6 +137,14 @@ define MJ_FALLOS = {
     "nino":    [("int", _("Tsk.")), ("int", _("...Otra vez. No mires.")), ("int", _("Otra vez."))],
     "itsuki":  [("int", _("Revisaré desde el principio.")), ("int", _("Revisaré desde el principio.")), ("int", _("Revisaré desde el principio."))],
     "miku":    [("int", _("...Perdón.")), ("int", _("...Perd—")), ("int", _("...Otra vez."))],
+}
+
+## Líneas de fallo propias del cumpleaños (solo con cap=2). La hermana que no esté
+## aquí usa las de MJ_FALLOS. PROVISIONALES: las de Itsuki las escribe G12 (entonces, con _()).
+define MJ_FALLOS_CAP2 = {
+    "itsuki": [("int", "[[CAP2 · pendiente G12] El encargo no coincide. Empiezo otra vez."),
+               ("int", "[[CAP2 · pendiente G12] Sin libreta es más difícil. Otra vez."),
+               ("int", "[[CAP2 · pendiente G12] Despacio. Un puesto y después el siguiente.")],
 }
 
 ################################################################################
@@ -484,6 +501,8 @@ init python:
         """Dice la línea de fallo de la hermana según el nº de fallos acumulados."""
         e = store.mj_estado
         lineas = MJ_FALLOS.get(e["hermana"])
+        if e.get("cap", 1) == 2:
+            lineas = MJ_FALLOS_CAP2.get(e["hermana"], lineas)
         if lineas is None:
             return
         i = e["fallos"]

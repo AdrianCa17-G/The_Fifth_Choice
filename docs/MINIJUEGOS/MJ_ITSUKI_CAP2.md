@@ -1,7 +1,7 @@
 # It2 · La ruta de los puestos (Itsuki, Cap. 2)
 
-Diseño de M01a (17/12/2026). Se programa en M04a (mar 22) y se pule en M04b (mié 23).
-Marco: `MARCO_COMUN.md`. Cuando exista el código, **si este documento y el código no
+Diseño de M01a (17/12/2026). Programado en M04a (22/12/2026, `game/10_mj_itsuki_cap2.rpy`);
+se pule en M04b (mié 23). Marco: `MARCO_COMUN.md`. **Si este documento y el código no
 coinciden, manda el código.**
 
 ## 1. En una línea
@@ -14,8 +14,9 @@ el encargo de memoria. **Verbo: memoria.** Sin reloj.
 - La cálida de «La deuda» acaba con «¿Y lo vas a apuntar?» — «No. Esta vez me lo voy a acordar.»
 - **Propuesta para G12:** a media fiesta se acaba la comida (Itsuki), y ella sale con él a
   por la **segunda ronda** a la calle de puestos, **sin libreta**. Fondo:
-  `bg_calle_puestos_noche` (Transform de A10).
-- Solo se juega si la cita del Cap. 2 fue cálida. Clave propuesta: `it2`.
+  `bg_calle_puestos_noche` (Transform de A10); mientras falte `calle_puestos.webp`, sale
+  `bg_departamento` (el código lo cambia solo).
+- Solo se juega si la cita del Cap. 2 fue cálida. Clave: `it2`.
 
 ## 3. Qué ve y qué hace el jugador
 
@@ -32,18 +33,24 @@ el encargo de memoria. **Verbo: memoria.** Sin reloj.
 2. **El encargo.** Una página de la libreta con lo que pide cada uno. Se lee sin prisa y se
    toca **«Cerrar la libreta»**. Ya no vuelve a abrirse.
 3. **La calle.** Los seis puestos, en el orden de la cita. En cada uno, las fichas de quién
-   puede pedir (las cinco, él y Raiha, con sus chibis). Se tocan los que piden ahí (y
-   cuántos, en difícil) y se pulsa «Siguiente puesto». **No se puede volver atrás:** es la ruta.
+   puede pedir (las cinco, él y Raiha, con sus chibis; él, sin cara: solo texto). Se tocan los
+   que piden ahí (un toque, uno; dos toques, dos, en media y difícil) y se pulsa «Siguiente
+   puesto». **No se puede volver atrás:** es la ruta. Puede haber puestos donde nadie pide.
+
+Sin panel de reglas aparte: cada pantalla dice lo suyo en una línea. El repaso sale en todos
+los intentos. El botón principal no responde durante 0,5 s tras cambiar de pantalla
+(`IT2_T_GUARDA`): un doble clic en «Seguir» cerraría la libreta sin leerla.
 
 HUD: PUESTOS n / 6 y OPORTUNIDADES (estrellas). Sin recurso.
 
 ## 4. Acierto y fallo
 
 - **Fallo:** al dejar un puesto, si falta o sobra alguien (o la cantidad no es esa), se
-  pierde una oportunidad. Itsuki lo corrige y la ronda sigue («Miku era el maíz. Lo tenías
-  en la cabeza, no aquí.»).
-- Sin oportunidades se pierde el intento; el siguiente trae otro encargo (al azar de
-  `IT2_PEDIDOS`).
+  pierde una oportunidad. El aviso corrige uno de los errores («Miku: maíz asado. Lo tenías en
+  la cabeza, no aquí.»), las fichas los enseñan todos (en rojo lo que pedía cada uno, tachado
+  quien no pedía) y la ronda sigue al tocar «Seguir», sin prisa.
+- Sin oportunidades se pierde el intento; el siguiente trae otro encargo (al azar de los seis
+  de `IT2_PEDIDOS`, nunca el que se acaba de perder). Sin puntos de control.
 - **Acierto:** llegar al final de la calle con la bandeja completa.
 
 ## 5. Niveles
@@ -51,18 +58,41 @@ HUD: PUESTOS n / 6 y OPORTUNIDADES (estrellas). Sin recurso.
 | | Asistida | Media | Difícil |
 |---|---|---|---|
 | Pedidos | 4 | 6 | 7 (las cinco, él y Raiha) |
-| Cómo los dice | directo («Miku: maíz asado») | directo, con cantidades | **por lo que pasó en la cita** |
-| La libreta | se le escapa una ojeada: una esquina sigue abierta | cerrada | cerrada |
+| Cómo los dice | directo («Miku: maíz asado») | directo, con cantidades | **por lo que pasó en la cita**, con cantidades |
+| La libreta | se le escapa una ojeada: queda a la vista la mitad de los pedidos | cerrada | cerrada |
 | Oportunidades | 5 | 4 | 3 |
 
+**Cantidades (M04a):** el diseño las ponía en difícil (§3) y en media (§5); están en las dos, de
+una o dos raciones y con dos «×2» por encargo. Se quitan de un nivel con `"cantidades"` en
+`MJ_PARAMS["it2"]`.
+
 **En difícil la dificultad es de pensar, no de memoria pura.** Itsuki habla como contable y
-cada pedido se resuelve con el repaso:
-- «Yotsuba: lo que me comí sin soplar» → bolitas de pulpo.
-- «Ichika: lo que compartimos» → bollos al vapor.
-- «Miku: el que no tenía suficiente salsa» → maíz asado.
-- «Raiha: lo que no cuenta» → pastelitos.
-- «Él: el final» → pinchos.
-- **«Nino: nada.»** Ella cocinó. Ponerle algo es fallo.
+cada pista vale para **un solo puesto**, con lo que enseña el repaso (pie y orden) y lo que pasa
+en la cita. Revisadas una a una en M04a:
+
+| Puesto | Pista | Por qué solo ese |
+|---|---|---|
+| Bolitas | «lo que me comí sin soplar» · «lo que quemaba» | Pie «quemaba»; la única que se come sin soplar |
+| | «donde empezó la ruta» | Es el puesto 1 |
+| Bollos | «lo que compartimos, como en la azotea» | Pie «compartido»; la azotea solo se nombra ahí |
+| | «lo que apunté como compartido» | Pie «compartido»; el último pincho no se apuntó |
+| | «lo que vino después de las bolitas» | Es el puesto 2 |
+| Fideos | «el que llevaba demasiada salsa» · «el que se quedó con toda la salsa» | Pie «demasiada salsa» |
+| | «lo que hubo entre los bollos y el maíz» | Es el puesto 3 |
+| Maíz | «el que no tenía suficiente salsa» · «el que se quedó corto de salsa» | Pie «poca salsa» |
+| | «lo que vino justo antes del postre» | Es el puesto 4; el postre es el 5 |
+| Pastelitos | «lo que va aparte» · «el postre» | Pie «postre: va aparte» |
+| | «el dulce, el mejor de la calle» | El único dulce; lo dice ella en la cita |
+| Pinchos | «el final» · «lo que está al fondo de la calle» | Pie «el final»; es el puesto 6 |
+| | «donde quedó saldada la deuda» | «Los pinchos son el final. Ahí se salda.» |
+
+**Cambiadas respecto al diseño, porque valían para varios puestos:**
+- «lo que no cuenta»: en la cita tampoco cuentan las bolitas, los fideos ni el maíz («Ninguno
+  contó»), y el pie de las bolitas también lo dice. No usar «cuenta» en ninguna pista.
+- «lo que compartimos», a secas: en los pinchos también comparten la bandeja y, en la cálida, el
+  último. Lleva «como en la azotea».
+
+**«Nino: nada.»** Ella cocinó. Ponerle algo es fallo. Sale en la libreta solo con los siete pedidos.
 
 Nivel base y caída tras un fallo: regla A del Cap. 2 (`MJ_YOTSUBA_CAP2.md` §6, CAP2_DEFINICION §9).
 
@@ -73,8 +103,9 @@ De vuelta, con la libreta en la mano y la página nueva en blanco: «¿Esto lo a
 - «Apúntalo como un plan, no como una deuda.»
 - «Apúntalo a mi nombre: la próxima invito yo.»
 
-`datos["libreta"]` = `nada` / `plan` / `mia`. Saltado: vale `None`. Lo cobran G12 y el
-Cap. 3, al lado de `itsuki_disculpa_cap2`.
+`datos["libreta"]` = `nada` / `plan` / `mia`. Saltado: vale `None`; **leerlo con
+`datos.get("libreta")`**, porque si se salta sin jugar `datos` queda vacío (igual que en el de
+Yotsuba). Lo cobran G12 y el Cap. 3, al lado de `itsuki_disculpa_cap2`.
 
 ## 7. Qué lee
 
@@ -85,12 +116,15 @@ Cap. 3, al lado de `itsuki_disculpa_cap2`.
 
 ## 8. Qué escribe
 
-`cumple_mj["itsuki"]`, con `datos = {errores, pedidos, libreta}`.
+`cumple_mj["itsuki"]`, con `datos = {errores, pedidos, libreta, encargo}`: puestos fallados en
+el último intento, cuántos pedidos tenía, la respuesta del cierre y qué encargo de `IT2_PEDIDOS`
+salió (para no repetirlo en el reintento).
 
 ## 9. Extras
 
-Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md` §9): basta con añadir `"itsuki": "it2"` a `CUMPLE_MJ_JUEGO`. El Replay pasa
-`ui_estilo = "album"` e `itsuki_rama_cap2 = "calida"`.
+Hecho: su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md` §9), por
+`"itsuki": "it2"` en `CUMPLE_MJ_JUEGO`. El Replay pasa `ui_estilo = "album"` e
+`itsuki_rama_cap2 = "calida"`.
 
 ## 10. Lo que no repite de Cadena de conversiones (It1)
 
@@ -114,4 +148,17 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   - saltado: ella se acordó de todo y él cargó.
 - **`libreta`:** una línea en la mesa.
 - **Líneas de fallo:** las de `MJ_FALLOS["itsuki"]` («Revisaré desde el principio») son del
-  examen. **G12 escribe tres nuevas** y M04a las usa solo con `cap=2`.
+  examen. **G12 escribe tres nuevas** en `MJ_FALLOS_CAP2["itsuki"]` (`10_minijuegos.rpy`), que
+  solo se usan con `cap=2`. Hoy hay tres provisionales con el marcador `[CAP2 · pendiente G12]`.
+
+## 13. Cómo probar
+
+`jump mj_probar_itsuki_cap2` (consola, Shift+O): `it2_autocomprobar()` y después el minijuego con
+el álbum y la cita cálida. Se elige el nivel (por la regla A o forzado) y si él le llevó el té; al
+acabar, la partida queda como estaba, menos `cumple_mj["itsuki"]`.
+
+**Comprobado en M04a** con testcases en el PC, con clics: los tres niveles; perder seis veces (caída
+hasta asistida, sin repetir encargo) y «Que lo haga ella»; reintentar y ganar; «Saltarlo» y el modo
+«saltar»; Extras; rollback cerrado durante el minijuego y al acabar; guardar y cargar a mitad (el
+intento vuelve al repaso) y después; el de Yotsuba y la línea de fallo de Itsuki del Cap. 1, igual que antes.
+**Sin comprobar:** Android real y táctil, y otros idiomas.

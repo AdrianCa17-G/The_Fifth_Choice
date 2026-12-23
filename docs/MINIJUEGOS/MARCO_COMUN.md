@@ -224,6 +224,7 @@ Para añadir piezas al álbum: **polaroid** (U03) `Frame("ui/album/polaroid.png"
 - Registrarse con `mj_registrar(clave, pantalla, titulo, True, cap=2)` (M03a, 15/12/2026). Con `cap=2`, `mj_ejecutar` comprueba la rama del Cap. 2 (`rama_cap(h, 2)`), guarda el resultado en `cumple_mj[h]` y usa `persistent.mj_ganado_<clave>` para «Ya superaste este minijuego». Sin eso, pisaría el `e6_mj` del Cap. 1 y el I3 miraría la rama del Cap. 1. Primer caso: `y3` (`10_mj_yotsuba_cap2.rpy`).
 - Nivel base y caída tras un fallo: la regla A del Cap. 2 (M01a, `CAP2_DEFINICION` §9 y `MJ_YOTSUBA_CAP2.md` §6), en el marco desde M03b solo con `cap=2`: `mj_nivel(cap)` cuenta `mj_beats_calidos()` y `mj_hasta` lleva la asistencia hasta asistida desde cualquier base. `cumple_mj[h]` guarda además `beats`.
 - Entrada y salidas: `mj_ejecutar` pasa `mj_estado["cap"]` a `mj_transicion` (cuarto argumento, por defecto 1); con 2 el antetítulo dice «MINIJUEGO · CUMPLEAÑOS».
+- Líneas de fallo propias del cumpleaños: `MJ_FALLOS_CAP2[h]` (M04a), solo con `cap=2`; la hermana que no esté ahí usa las de `MJ_FALLOS`.
 - Extras: un minijuego nuevo del Cap. 2 se apunta en `CUMPLE_MJ_JUEGO[h]` y sale solo en la pestaña «Capítulo 2» (`MJ_YOTSUBA_CAP2.md` §9).
 
 Mientras no se adapten, los cinco minijuegos funcionan, pero lo que dibujan a la izquierda de x 440 queda encima o debajo de la columna, y su chibi sigue en la posición antigua.

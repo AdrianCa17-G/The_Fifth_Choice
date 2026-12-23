@@ -23,6 +23,7 @@ La interfaz vive aparte: `06_main_menu.rpy`, `06b_menu_cap2.rpy`, `07_ui.rpy`, `
 | `10_minijuegos.rpy` | Núcleo del Evento 6 y marco común de los minijuegos (`mj_ejecutar`, `mj_marco`) |
 | `10_mj_chibi.rpy` | Chibis y globos de texto que comparten los minijuegos |
 | `10_mj_yotsuba.rpy`, `10_mj_ichika.rpy`, `10_mj_nino.rpy`, `10_mj_itsuki.rpy`, `10_mj_miku.rpy` | Un minijuego por hermana (Y2, I1′, N1′, It1, M3) |
+| `10_mj_yotsuba_cap2.rpy`, `10_mj_itsuki_cap2.rpy` | Minijuegos del cumpleaños del Cap. 2 (Y3, It2) |
 | `10_mj_miku_pulsos.rpy` | Pulsos de `miku_tema` para M3. Generado por `generar_pulsos_miku.py`: no editar a mano |
 | `10_mj_transicion.rpy` | Entrada y salida de los minijuegos |
 | `11_e6_debug.rpy` | Menú de depuración del Evento 6 (`jump e6_debug`, solo desarrollo) |
