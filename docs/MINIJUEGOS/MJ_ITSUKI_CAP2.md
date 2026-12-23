@@ -134,12 +134,13 @@ Hecho: su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_C
 ## 11. Assets [NUEVO]
 
 - **Chibis** de calle (A11–A12) y de Raiha (A13).
-- **Fotos de los seis puestos (A27, 23/12/2026):** `game/images/mj_it2/<clave>.webp`, 512×512, la
+- **Fotos de los seis puestos (A27, hechas el 23/12/2026):** `game/images/mj_it2/<clave>.webp`, 512×512, la
   comida llenando el cuadro y con su fondo (van dentro de una polaroid: no se recortan). Salen en el
   repaso y en la tarjeta de cada puesto. **Van las seis o ninguna** (`IT2_FOTOS`): mientras falte
   una, el juego usa solo texto. En la ruta se ven a unos 176 px: que se reconozcan por la forma. La
   esquina de arriba a la izquierda la tapa el número.
-- **Prompts (PixAI, Tsubaki.2, 1:1, sin LoRA).** Es `[COMIDA]` + el bloque común, igual en las seis:
+- **Prompts (PixAI, Tsubaki.2, 1:1, con el LoRA de las quintillizas a 0.3:** sin él salen más
+  realistas y se leen peor en pequeño**).** Es `[COMIDA]` + el bloque común, igual en las seis:
 
   ```
   masterpiece, best quality, absurdres, no humans, food focus, still life, [COMIDA],
