@@ -118,6 +118,9 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 ## 14. Ecos y texto que necesita G12
 
+- **Llegada (23/12/2026):** la escena empieza en la calle comercial de su cita
+  (`bg_calle_comercial_tarde`, A09): falta algo y Nino se lo lleva a comprarlo. Una o dos líneas y
+  corte a `bg_cocina`, donde se juega. El minijuego no cambia de fondo.
 - **Antes:** Nino echa a todos de la cocina menos a él («Para eso viniste, ¿no? Para probar»).
 - **Después, según `cumple_mj["nino"]`:**
   - ganado sin quemar nada: «Ni una quemada»;

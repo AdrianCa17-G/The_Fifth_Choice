@@ -1,0 +1,227 @@
+# I2 · El horario de la fiesta (Ichika, Cap. 2)
+
+Diseño de M01b (23/12/2026). Se programa en M06a (mar 29) y se pule en M06b (mié 30).
+Marco: `MARCO_COMUN.md`. Cuando exista el código, **si este documento y el código no
+coinciden, manda el código.**
+
+## 1. En una línea
+
+Todas quieren hacer algo a la vez y el jugador coloca las actividades por hora y lugar sin que
+nadie tenga que estar en dos sitios. **Verbo: lógica.** Sin reloj.
+
+## 2. De dónde sale
+
+- **De su beat:** en el restaurante, Ichika cuadró la Golden Week de cabeza. Aquí lo cuadra él
+  y ella solo dice quién choca. El «dato cambiado» de difícil es el del torneo de Yotsuba («no es
+  el 1, es el 2»): un guion no se recalcula, un horario sí.
+- **De su cita:** ella dirige y él hace lo que puede. Por eso el fondo es el escenario de «La
+  escena» con solo el foco, `bg_salon_actos_una_luz` (ya existe). Lo justifica una frase suya:
+  «Imagínate un escenario.» La fiesta sigue siendo en el departamento: las filas son la sala y
+  la cocina.
+- Solo se juega si la cita del Cap. 2 fue cálida. Clave: `i2`.
+
+## 3. Qué ve y qué hace el jugador
+
+- **Arriba, las frases** de las hermanas (2, 3 o 4), en dos columnas y siempre a la vista. Cada
+  una lleva delante el motivo de quien la dice.
+- **En el centro, el horario:** una columna por hora y dos filas, SALA y COCINA.
+- **Abajo, las tarjetas** por colocar. Cada una dice la actividad, su lugar y quién va, con el
+  motivo y la inicial en su color: **Ic, Ni, Mi, Yo, It** (dos letras: Ichika e Itsuki empiezan
+  igual). Sin chibis en el tablero.
+- **Botón «Así queda»:** apagado hasta que no quede ninguna tarjeta abajo.
+
+**Cómo se mueve:** toca una tarjeta y se iluminan las casillas de su lugar; toca una y se coloca.
+Si estaba ocupada, se intercambian. Todo se puede mover las veces que se quiera, gratis. Las
+tarjetas ya puestas (media) van sujetas con washi y no se mueven.
+
+**Las reglas, en una línea cada una** (intro):
+1. «Cada cosa dura una hora y va en su lugar.»
+2. «Nadie puede estar en dos sitios a la vez.»
+3. «Y lo que ellas pidan, se cumple.»
+
+HUD: HORARIO n / N (tarjetas colocadas) y OPORTUNIDADES (destellos). Sin recurso.
+
+## 4. Acierto y fallo
+
+- **Acierto:** al pulsar «Así queda» no hay choques y se cumplen todas las frases.
+- **Fallo:** se pierde una oportunidad e Ichika señala **una sola cosa**, en este orden:
+  1. el primer choque de personas, por hora: «Itsuki está en la sala y en la cocina. A las 6.»;
+  2. si no hay, la primera frase sin cumplir, de arriba abajo: «Nino pidió los platos a las 5.»
+
+  El tablero se queda como estaba.
+- Sin oportunidades se pierde el intento; el siguiente trae otro horario del mismo nivel, nunca
+  el que se acaba de perder. Sin puntos de control.
+- **El cambio (difícil):** al acertar, una hermana cambia su hora. Su frase se tacha y sale la
+  nueva; el tablero no se toca y hay que recolocar. Se conservan las oportunidades que queden.
+
+## 5. Niveles
+
+| `MJ_PARAMS["i2"]` | Asistida | Media | Difícil |
+|---|---|---|---|
+| `horario` (número: 0, 1, 2) | 0 | 1 | 2 |
+| Horas | 3 (de 4 a 6) | 4 (de 4 a 7) | 4 (de 4 a 7) |
+| Tarjetas por colocar | 5 | 5, más 2 ya puestas | 7 |
+| Frases | 2 | 3 | 4 |
+| `marcar`: choques en rojo y frases cumplidas con ✓, al momento | sí | no | no |
+| El cambio | no | no | sí |
+| `oportunidades` | 5 | 4 | 3 |
+
+Con `horario` como número, `mj_mezclar` da el medio camino sin código nuevo: de difícil (2 fallos)
+se pasa a un horario de media con choques marcados y 4 oportunidades; de media, a uno de asistida
+con 4.
+
+Nivel base y caída tras un fallo: regla A del Cap. 2 (`MJ_YOTSUBA_CAP2.md` §6, CAP2_DEFINICION §9).
+
+### Las diez actividades
+
+| Sala | Van | Cocina | Van |
+|---|---|---|---|
+| Karaoke | Ic, Yo | Limonada | Yo, It |
+| Cartas | Mi, It | Palomitas | Ic, It |
+| Mímica | Ic, Ni | Fregar los platos | Ni, Mi |
+| Baile | Ni, Yo | Té | Mi |
+| Trivia de samuráis | Mi, Yo | Bocadillos | Ni, It |
+
+Fuera a propósito: el pastel, los regalos, la comida de Nino y la foto. Ya tienen su escena en el
+cumpleaños.
+
+### Los nueve horarios
+
+📌 = ya puesta. El hueco es la casilla que sobra.
+
+**Asistida (4, 5 y 6)**
+
+| | Frases | Solución · Sala | Solución · Cocina | Hueco |
+|---|---|---|---|---|
+| A1 | Miku: «La trivia, antes que los platos.» · Yotsuba: «¡La limonada, a las 5!» | 4 trivia, 6 karaoke | 4 bocadillos, 5 limonada, 6 platos | Sala, 5 |
+| A2 | Yotsuba: «¡El karaoke, justo después del baile!» · Itsuki: «A las 5 no cuenten conmigo.» | 5 baile, 6 karaoke | 4 limonada, 5 té, 6 bocadillos | Sala, 4 |
+| A3 | Yotsuba: «¡La trivia, justo después de la limonada!» · Miku: «La trivia, antes que el baile.» | 5 trivia, 6 baile | 4 limonada, 5 bocadillos, 6 palomitas | Sala, 4 |
+
+**Media (4, 5, 6 y 7)**
+
+| | Frases | Solución · Sala | Solución · Cocina | Hueco |
+|---|---|---|---|---|
+| M1 | Nino: «Los platos, a las 5.» · Ichika: «El karaoke, antes que el baile.» · Yotsuba: «¡A las 5 no cuenten conmigo!» | 4 mímica 📌, 6 karaoke, 7 baile | 4 té 📌, 5 platos, 6 bocadillos, 7 palomitas | Sala, 5 |
+| M2 | Ichika: «Las palomitas, justo después de los platos.» · Itsuki: «Los bocadillos, antes que la limonada.» · Miku: «A las 6 no cuenten conmigo.» | 4 karaoke 📌, 5 trivia, 7 mímica | 4 platos 📌, 5 palomitas, 6 bocadillos, 7 limonada | Sala, 6 |
+| M3 | Miku: «Los platos, justo después de las palomitas.» · Nino: «El baile, a las 5.» · Yotsuba: «¡A las 7 no cuenten conmigo!» | 4 mímica 📌, 5 baile, 6 karaoke | 4 limonada 📌, 5 palomitas, 6 platos, 7 bocadillos | Sala, 7 |
+
+**Difícil (4, 5, 6 y 7), con el cambio**
+
+| | Frases | Solución | El cambio | Solución nueva (en negrita, lo que se mueve) | Hueco |
+|---|---|---|---|---|---|
+| D1 | Itsuki: «A las 7 no cuenten conmigo.» · Yotsuba: «¡El karaoke, a las 6 no!» · Nino: «La mímica, a las 4.» · Ichika: «El karaoke y los bocadillos, a la vez.» | Sala: 4 mímica, 5 karaoke, 6 trivia. Cocina: 4 limonada, 5 bocadillos, 6 palomitas, 7 té | Nino: «La mímica no es a las 4. Es a las 5.» | Sala: **4 karaoke, 5 mímica**, 6 trivia. Cocina: **4 bocadillos, 5 limonada**, 6 palomitas, 7 té | Sala, 7 (igual tras el cambio) |
+| D2 | Nino: «A las 5 no cuenten conmigo.» · Ichika: «El karaoke y el té, a la vez.» · Itsuki: «Las cartas, antes que las palomitas.» · Miku: «El té, a las 7.» | Sala: 4 trivia, 5 cartas, 6 baile, 7 karaoke. Cocina: 4 bocadillos, 6 palomitas, 7 té | Miku: «El té no es a las 7. Es a las 6.» | Sala: 4 trivia, 5 cartas, **6 karaoke, 7 baile**. Cocina: 4 bocadillos, **6 té, 7 palomitas** | Cocina, 5 (igual tras el cambio) |
+| D3 | Nino: «Los platos, a las 7.» · Ichika: «La mímica, antes que las palomitas.» · Yotsuba: «¡El baile, antes que la trivia!» · Itsuki: «El baile y las palomitas, a la vez.» | Sala: 4 mímica, 5 baile, 6 trivia, 7 karaoke. Cocina: 4 té, 5 palomitas, 7 platos | Nino: «Los platos no son a las 7. Son a las 6.» | Sala: 4 mímica, 5 baile, **6 karaoke, 7 trivia**. Cocina: 4 té, 5 palomitas, **6 platos** | Cocina, 6 → 7 |
+
+### Solución y pistas, comprobadas (23/12/2026)
+
+Con dos buscadores independientes que prueban todas las colocaciones posibles:
+- **Los nueve horarios, y los tres de después del cambio, tienen exactamente una solución.**
+- **No sobra ninguna frase:** si se quita una cualquiera, hay más de una solución.
+- **El hueco siempre es de Ichika:** a la hora de la casilla vacía, ella no está en ninguna tarjeta.
+- Colocaciones sin choques entre las que hay que elegir: 6 en asistida, 12 en media y de 48 a 96
+  en difícil.
+
+**Qué significa cada frase.** Solo hay seis formas, y las frases nuevas tienen que usar una de ellas:
+
+| Forma | Significado exacto |
+|---|---|
+| «X, a las 5» | En esa casilla |
+| «X, a las 6 no» | En cualquier otra |
+| «X, antes que Y» | En una hora anterior; a la misma hora no vale |
+| «X, justo después de Y» | En la hora siguiente |
+| «X y Y, a la vez» | A la misma hora, una en cada lugar |
+| «A las 5 no cuenten conmigo» | Ninguna tarjeta de quien lo dice va a esa hora |
+
+No usar «temprano», «al final», «cerca de» ni «cuando acabe»: valen para varias horas. Ichika nunca
+dice «no cuenten conmigo»: descubriría el hueco antes del cierre.
+
+`i2_autocomprobar()` (como `y3_autocomprobar`) repite estas comprobaciones en el juego: si alguien
+cambia una frase o una hora, avisa.
+
+Las horas son provisionales hasta que G11 fije a qué hora empieza la fiesta. Si cambian, se suma lo
+mismo a todas y las soluciones no varían.
+
+## 6. Cierre (sin respuesta mala)
+
+Todo cuadra y queda una casilla vacía. Ichika le pone el dedo encima, como en el mantel: «¿Y este
+hueco?»
+- «Tuyo.»
+- «De los dos.»
+- «Déjalo vacío.»
+
+`datos["hueco"]` = `ichika` / `dos` / `vacio`. Saltado: **leerlo con `datos.get("hueco")`**, porque
+sin jugar `datos` queda vacío.
+
+**Sirve con los tres beats** (`ichika_beat_cap2`): en el cálido repite el ensayo tachado; en el
+tibio y el frío es la primera vez que él le deja un hueco. El minijuego no cambia: la diferencia la
+pone G12.
+
+## 7. Qué lee
+
+- `rama_cap("ichika", 2)`: cálida.
+- Los tres `*_beat_cap2`: el nivel base (regla A).
+- `gesto_cap2["ichika"]`, **solo si vale `apunte`:** en la intro, el papel tiene una esquina
+  doblada y la nota de él, «Toma 5: la buena». Una línea y cero reglas.
+
+## 8. Qué escribe
+
+`cumple_mj["ichika"]`, con `datos = {errores, horario, hueco}`: confirmaciones falladas en el
+último intento, qué horario salió (para no repetirlo en el reintento) y la respuesta del cierre.
+
+## 9. Extras
+
+Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md` §9): basta con añadir
+`"ichika": "i2"` a `CUMPLE_MJ_JUEGO`. El Replay pasa `ui_estilo = "album"` e
+`ichika_rama_cap2 = "calida"`. El cierre se juega igual.
+
+## 10. Lo que no repite
+
+- **De La máscara se cansa (I1):** ni reloj, ni barras de máscara y energía, ni elegir entre dos
+  tarjetas, ni mantener pulsado.
+- **De los otros cuatro del Cap. 2:**
+  - Yotsuba (observación): aquí no se reconoce a nadie ni se toca a una hermana; se mueven
+    actividades. Por eso no hay chibis en el tablero.
+  - Nino (secuencia): no hay turnos ni nada que se queme, y dos cosas pasan a la vez.
+  - Itsuki (memoria): todo está siempre a la vista.
+  - Miku (deducción): aquí toda la información se da desde el principio.
+
+## 11. Assets [NUEVO]
+
+- **Nada obligatorio:** papel, washi, los motivos `ui/hud_icono_<h>.png` y el fondo
+  `bg_salon_actos_una_luz` (A07, ya está).
+- **Arte (A26, vie 8 de enero): un icono por actividad, 10,** en `images/mj_i2/<clave>.png`, 256×256,
+  fondo transparente: `karaoke`, `cartas`, `mimica`, `baile`, `trivia`, `limonada`, `palomitas`,
+  `platos`, `te` y `bocadillos`. Ayudan a leer la tarjeta de un vistazo en el celular. Mientras falten,
+  solo sale el nombre; el código usa cada icono en cuanto existe (`renpy.loadable`), sin otra sesión.
+- Chibi de calle de Ichika para la columna (A11–A12).
+- **Medidas orientativas** (área de 1440×820): frases, y 112–210; horas, y 220–256; sala, y 260–400;
+  cocina, y 412–552; tarjetas por colocar, dos filas, y 580–832; botón, y 848–928. Casillas de unos
+  300×140, cómodas para el dedo.
+- **Texto nuevo** (para traducir): 10 actividades, 27 frases más 3 cambios, 3 reglas, los avisos y
+  el cierre.
+
+## 12. Ecos y texto que necesita G12
+
+- **Antes:** todas hablan a la vez y nadie sabe qué toca. Ichika le pone un papel delante: «Hoy lo
+  cuadras tú. Yo solo te digo quién choca.» Y para el fondo: «Imagínate un escenario.» **No decir
+  que ella lo sacaría de cabeza:** en la cálida del beat le pidió que no lo contara.
+- **Después, según `cumple_mj["ichika"]`:**
+  - ganado sin errores: «Ni un choque. Te robo para el club.»;
+  - ganado con errores: ella se ríe de quién estuvo en dos sitios a la vez;
+  - saltado: lo cuadra ella en lo que él busca un bolígrafo.
+- **`hueco`:** una línea en su momento, compatible con lo que ya siembra el beat (CAP2_DEFINICION §9):
+  - beat cálido: se duerme en el sofá **en ese hueco**; con `dos`, a su lado; con `vacio`, nadie le
+    pregunta nada;
+  - beat tibio: alarga la mano hacia el bolígrafo para llenarlo, como siempre;
+  - beat frío: es el único rato de la fiesta en que deja el plato.
+- **Líneas de fallo:** las de `MJ_FALLOS["ichika"]` («Se quedó en blanco. Sonrió…») son de la máscara
+  del Cap. 1. **G12 escribe tres nuevas** en `MJ_FALLOS_CAP2["ichika"]`; M06a pone provisionales con
+  el marcador `[CAP2 · pendiente G12]`.
+- Las frases y los avisos de esta ficha son propuesta: los revisa Adrian al pulir M06b.
+
+## 13. Cómo probar
+
+`jump mj_probar_ichika_cap2` (consola, Shift+O), con la misma forma que el de Itsuki: primero
+`i2_autocomprobar()` y después el minijuego con el álbum y la cita cálida; se elige el nivel, el
+horario (los nueve) y el beat de Ichika.

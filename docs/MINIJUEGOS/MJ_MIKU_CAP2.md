@@ -1,0 +1,234 @@
+# M4 · ¿Qué le pasó al pastel? (Miku, Cap. 2)
+
+Diseño de M01b (23/12/2026). Se programa en M07a (mar 5 de enero) y se pule en M07b (mié 6).
+Marco: `MARCO_COMUN.md`. Cuando exista el código, **si este documento y el código no
+coinciden, manda el código.**
+
+## 1. En una línea
+
+A Miku le salen mal las castellas y el jugador averigua qué falló por las señales que dejó cada
+error. **Verbo: deducción.** Sin reloj.
+
+## 2. De dónde sale
+
+- **De su beat:** la castella, los 230 grados, los huevos poco batidos, los dos frascos blancos de
+  Nino y «¿Y si lo abro un poquito?».
+- **De su Grieta:** «Mientras no lo pruebe, todavía puede estar bueno.» Aquí **prueba ella**, y lo
+  que nota es una pista.
+- **De su cita:** Miku examina las castellas fallidas como piezas de museo, en una vitrina y con su
+  cartel. Por eso el fondo es `bg_museo_sengoku` (ya existe).
+- **No es el pastel de la mesa.** Son castellas nuevas, en moldes pequeños para que salgan rápido.
+  Así el juego es el mismo venga el pastel de un beat cálido, tibio o frío (§12).
+- Solo se juega si la cita del Cap. 2 fue cálida. Clave: `m4`.
+
+## 3. Qué ve y qué hace el jugador
+
+- **A la izquierda del área, la vitrina** con la castella y su cartel, que se va llenando:
+  1. **Por arriba:** se ve al salir (negra, hundida, pálida o «bien»).
+  2. **Por dentro:** al tocar **«Cortar»** (cruda, seca, apretada o «bien»).
+  3. **Sabor:** al tocar **«Que la pruebe Miku»**. Dice una de tres: «Está salada.», «No sabe a
+     nada.» o «De sabor, bien.» El cartel lo apunta.
+- **A la derecha, la lista de lo que pudo fallar**, siempre a la vista: cada fila con su error y sus
+  señales. Se tocan los culpables; otro toque los quita.
+- **Arriba de la lista, cuántos fueron:** «Fue 1 cosa.» / «Fueron 2 cosas.»
+- **Botón «Fue eso»:** apagado hasta que se ha cortado, probado y elegido ese número.
+
+**La regla, en una línea** (intro): «Cada error deja siempre todas sus señales. Si falta una, no fue
+ese.»
+
+**Al acertar,** lo que falló queda **arreglado**: se tacha de la lista, no vuelve a fallar y Miku
+dice por qué pasó (§5). Sale la siguiente. Después de la tercera, la última sale dorada.
+
+HUD: CASTELLAS n / 3 y OPORTUNIDADES (ecualizadores). Sin recurso.
+
+## 4. Acierto y fallo
+
+- **Acierto:** señalar exactamente los culpables de esa castella.
+- **Fallo:** se pierde una oportunidad y Miku da **una sola razón**, en este orden:
+  1. si alguno de los elegidos habría dejado una señal que no está: «Si fuera la harina, estaría
+     seca. Y no lo está.»;
+  2. si no, una señal que queda sin explicar: «Eso no explica lo negro.»
+
+  La castella no cambia y la elección se queda como estaba. Está comprobado que toda respuesta
+  equivocada tiene una de las dos razones.
+- Miku nunca dice «una de las dos está bien»: invitaría a probar parejas.
+- Con la castella tapada, no nombra señales de arriba.
+- Sin oportunidades se pierde el intento; el siguiente trae otra partida del mismo nivel, nunca la
+  que se acaba de perder. Las oportunidades son por intento. Sin puntos de control.
+
+## 5. Niveles
+
+| `MJ_PARAMS["m4"]` | Asistida | Media | Difícil |
+|---|---|---|---|
+| `partida` (número: 0, 1, 2) | 0 | 1 | 2 |
+| Culpables por castella | 1 · 1 · 1 | 1 · 2 · 2 | 2 · 2 · 2 |
+| Sospechosos en la lista | 5 | 8 | 8 |
+| `senales`: al tocar un sospechoso se iluminan en el cartel las señales que dejaría | sí | no | no |
+| La segunda, tapada con azúcar | no | no | sí |
+| `oportunidades` | 5 | 4 | 3 |
+
+**Tapada con azúcar:** el cartel dice «Por arriba: tapada con azúcar. No se ve.» Hay que deducirlo
+con lo de dentro y el sabor. Es lo que ella hace en el beat tibio («Lo negro lo tapo con azúcar y no
+se nota»).
+
+Con `partida` como número, `mj_mezclar` da el medio camino sin código nuevo: de difícil (2 fallos)
+se pasa a una partida de media con `senales` y 4 oportunidades; de media, a una de asistida con 4.
+
+Nivel base y caída tras un fallo: regla A del Cap. 2 (`MJ_YOTSUBA_CAP2.md` §6, CAP2_DEFINICION §9).
+
+### Los ocho errores
+
+| Clave | Error | Señales | Al acertar, Miku: |
+|---|---|---|---|
+| `horno` | Horno a 230 | negra · cruda | «Estaba puesto para la comida de Nino. A 160. Sin prisa.» |
+| `abrir` | Abrir el horno a medias | hundida · cruda | «Solo quería ver cómo iba.» |
+| `antes` | Sacarla antes de tiempo | pálida · cruda | «Quise que saliera rápido.» |
+| `demas` | Dejarla de más | negra · seca | «Te estaba contando lo de Kawanakajima.» |
+| `huevos` | Huevos poco batidos | hundida · apretada | «Se me cansó el brazo.» |
+| `harina` | Demasiada harina | seca · apretada | «Se me fue la mano.» |
+| `azucar` | Poco azúcar | pálida · no sabe a nada | «No quise pasarme.» |
+| `frasco` | El otro frasco | salada | «Nino los cambió de sitio.» |
+
+Los motivos importan: en el beat cálido y en el frío, Miku ya sabe lo de los 230 grados y cuál es el
+frasco. Que el horno lo dejara Nino y que los frascos hayan cambiado de sitio evita que parezca que
+no aprendió.
+
+Las palabras de las señales son siempre las mismas en el cartel, en la lista y en los avisos. No usar
+sinónimos («quemada», «blanca», «densa»): el jugador tiene que poder compararlas.
+
+### Las nueve partidas
+
+**Asistida** (entre paréntesis, los dos sospechosos que nunca son)
+
+| | 1.ª | 2.ª | 3.ª |
+|---|---|---|---|
+| A1 (`abrir`, `antes`) | `horno`: negra · cruda · bien | `frasco`: bien · bien · salada | `huevos`: hundida · apretada · bien |
+| A2 (`horno`, `demas`) | `abrir`: hundida · cruda · bien | `harina`: bien · seca y apretada · bien | `azucar`: pálida · bien · no sabe a nada |
+| A3 (`harina`, `horno`) | `demas`: negra · seca · bien | `antes`: pálida · cruda · bien | `frasco`: bien · bien · salada |
+
+**Media**
+
+| | 1.ª | 2.ª | 3.ª |
+|---|---|---|---|
+| M1 | `frasco`: bien · bien · salada | `horno` + `huevos`: negra y hundida · cruda y apretada · bien | `abrir` + `azucar`: hundida y pálida · cruda · no sabe a nada |
+| M2 | `horno`: negra · cruda · bien | `abrir` + `azucar`: hundida y pálida · cruda · no sabe a nada | `demas` + `huevos`: negra y hundida · seca y apretada · bien |
+| M3 | `harina`: bien · seca y apretada · bien | `abrir` + `azucar`: hundida y pálida · cruda · no sabe a nada | `antes` + `huevos`: hundida y pálida · cruda y apretada · bien |
+
+**Difícil** (la 2.ª, tapada)
+
+| | 1.ª | 2.ª, tapada | 3.ª |
+|---|---|---|---|
+| D1 | `horno` + `huevos`: negra y hundida · cruda y apretada · bien | `harina` + `frasco`: no se ve · seca y apretada · salada | `abrir` + `azucar`: hundida y pálida · cruda · no sabe a nada |
+| D2 | `antes` + `huevos`: hundida y pálida · cruda y apretada · bien | `demas` + `harina`: no se ve · seca y apretada · bien | `abrir` + `azucar`: hundida y pálida · cruda · no sabe a nada |
+| D3 | `antes` + `azucar`: pálida · cruda · no sabe a nada | `demas` + `frasco`: no se ve · seca · salada | `horno` + `huevos`: negra y hundida · cruda y apretada · bien |
+
+Orden de cada celda: por arriba · por dentro · sabor.
+
+### Solución y pistas, comprobadas (23/12/2026)
+
+Con un programa que prueba todas las respuestas posibles en cada castella, con la lista tal como
+queda después de tachar lo arreglado:
+- **Las 27 castellas tienen exactamente una respuesta** con el número de culpables que se dice,
+  también las tres tapadas.
+- **El número tiene que verse siempre.** Sin él, algunas tendrían dos respuestas: negra, hundida,
+  cruda y apretada también encaja con `horno`, `abrir` y `huevos` juntos.
+- **Se piensa, no se tacha sin más:** en media y difícil, diez de las quince castellas con dos
+  culpables dejan tres sospechosos posibles, y solo una pareja lo explica todo.
+- Ninguna castella sale con señales que se contradigan (negra y pálida, cruda y seca, salada y sin
+  sabor).
+- D1 empieza con el pastel del beat, sin la sal.
+
+`m4_autocomprobar()` (como `y3_autocomprobar`) repite estas comprobaciones en el juego: si alguien
+cambia una señal o una partida, avisa.
+
+## 6. Cierre (sin respuesta mala)
+
+La última sale dorada. Miku la pone en la vitrina con el cartel en blanco y le da el lápiz: «Falta
+el cartel.»
+- «Hecha por Miku.»
+- «Hecha por los dos.»
+- «Se ruega tocar.»
+
+`datos["cartel"]` = `miku` / `dos` / `tocar`. Saltado: **leerlo con `datos.get("cartel")`**, porque
+sin jugar `datos` queda vacío.
+
+Cierra su arco: siempre explica cosas que hizo otra gente, y esta la hizo ella.
+
+## 7. Qué lee
+
+- `rama_cap("miku", 2)`: cálida.
+- Los tres `*_beat_cap2`: el nivel base (regla A).
+- `gesto_cap2["miku"]`, **solo si vale `mapa`:** en la intro, las tres castellas van numeradas a lápiz,
+  como él numeró las piezas en su mapa. Una línea y cero reglas.
+
+El minijuego no lee `miku_beat_cap2` más que para el nivel: la diferencia entre los tres beats está en
+la entrada que escribe G12.
+
+## 8. Qué escribe
+
+`cumple_mj["miku"]`, con `datos = {errores, partida, cartel}`: respuestas falladas en el último
+intento, qué partida salió (para no repetirla en el reintento) y la respuesta del cierre.
+
+## 9. Extras
+
+Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md` §9): basta con añadir
+`"miku": "m4"` a `CUMPLE_MJ_JUEGO`. El Replay pasa `ui_estilo = "album"` y
+`miku_rama_cap2 = "calida"`. El cierre se juega igual.
+
+## 10. Lo que no repite
+
+- **De El compás (M3):** ni música que seguir, ni notas, ni reflejos, ni concentración, ni combos.
+- **De los otros cuatro del Cap. 2:**
+  - Nino (secuencia): también hay cocina, pero aquí no se cocina: no hay pasos, fuegos ni turnos. Se
+    investiga algo que ya salió mal, y en un museo.
+  - Yotsuba (observación): no hay que reconocer nada; las señales están escritas. Lo difícil es
+    saber qué las causó.
+  - Itsuki (memoria): la lista y el cartel están siempre a la vista.
+  - Ichika (lógica): allí se construye un horario que cumpla todo; aquí se busca la causa de algo
+    que ya pasó.
+
+## 11. Assets [NUEVO]
+
+- **Arte (A26, vie 8 de enero): la castella, 9 imágenes** en `images/mj_m4/`, 512×512, fondo
+  transparente:
+  - **Por fuera, 3:** `fuera_lisa`, `fuera_hundida` y `fuera_azucar` (tapada). La negra y la pálida
+    salen de las dos primeras con `matrixcolor`; no se generan.
+  - **Por dentro, 6** (el corte de cerca, sin corteza): `dentro_bien`, `dentro_cruda`, `dentro_seca`,
+    `dentro_apretada`, `dentro_cruda_apretada` y `dentro_seca_apretada`.
+- **Mientras falten,** la castella se dibuja con formas de color y se juega igual: las señales
+  siempre van escritas. El código usa cada imagen en cuanto existe (`renpy.loadable`, como los iconos
+  de Yotsuba), así que A26 no necesita sesión de Code.
+- La vitrina y el cartel son de interfaz (`Solid`, papel y washi).
+- Chibi de calle de Miku para la columna (A12).
+- **Título:** «¿QUÉ LE PASÓ AL PASTEL?» tiene 23 caracteres y el más largo comprobado en la cinta,
+  22 («CADENA DE CONVERSIONES»). Mirarlo en M07a; si no cabe, «El caso del pastel».
+- **Texto nuevo** (para traducir): 8 errores, 8 señales, 3 frases de sabor, 8 motivos, los avisos de
+  fallo, la regla y el cierre. Los avisos no se montan pegando trozos («Si fuera» + error): una
+  frase entera por caso, para que se puedan traducir.
+
+## 12. Ecos y texto que necesita G12
+
+- **Antes, según `miku_beat_cap2`** (el pastel de la mesa ya se sirvió):
+  - `calida`: se acabó y quiere repetirlo. «Otra. Pero esta vez no me ayudes con el horno.»;
+  - `tibia`: todas beben mucha agua. Ella lo ve y por fin pregunta a qué sabía. Es la primera vez que
+    prueba algo suyo. **G12 decide si se entera de lo de la sal:** hoy la siembra dice «nadie lo sabe»
+    (CAP2_DEFINICION §9), y si juega este minijuego ya lo sabe ella;
+  - `fria`: todas preguntan dónde lo compró. «Quedó mejor que el mío.» Quiere uno suyo, y esta vez no
+    le pide a él la receta.
+- **En los tres:** por qué el museo, en una línea: «Las piezas no se tiran. Se examinan.»
+- **Después, según `cumple_mj["miku"]`:**
+  - ganado sin errores: «Debiste venir con cartel.»;
+  - ganado con errores: ella guarda la peor, «para la colección»;
+  - saltado: la examina ella sola, en voz baja y hasta el final.
+- **`cartel`:** una línea cuando la castella llega a la mesa: con `miku`, alguien lee su nombre en voz
+  alta; con `dos`, Ichika pregunta quién es el otro; con `tocar`, Yotsuba ya la tocó.
+- **Los huevos:** si Nino vuelve a quejarse de que faltan, sin cifra: esta ficha no fija cuántos usan.
+- **Líneas de fallo:** las de `MJ_FALLOS["miku"]` («...Perdón.», «...Perd—», «...Otra vez.») sirven
+  tal cual.
+- Los textos de esta ficha son propuesta: los revisa Adrian al pulir M07b.
+
+## 13. Cómo probar
+
+`jump mj_probar_miku_cap2` (consola, Shift+O), con la misma forma que el de Itsuki: primero
+`m4_autocomprobar()` y después el minijuego con el álbum y la cita cálida; se elige el nivel, la
+partida (las nueve) y si él le marcó el mapa.

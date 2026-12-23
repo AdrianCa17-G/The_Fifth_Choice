@@ -783,9 +783,9 @@ lo que no está escrito ahí queda para G12:
 
   | Hermana | Minijuego (propuesta) | Verbo | Cap. 1, para no repetir |
   |---|---|---|---|
-  | Ichika | El horario de la fiesta (huecos y restricciones) | Lógica | La máscara se cansa |
+  | Ichika | El horario de la fiesta (actividades por hora y lugar, sin que nadie esté en dos sitios) | Lógica | La máscara se cansa |
   | Nino | Los pasos de la receta (ordenar con varios fuegos a la vez) | Secuencia | Compras para seis |
-  | Miku | El pastel (probar y deducir qué falló) | Deducción | El compás |
+  | Miku | ¿Qué le pasó al pastel? (deducir qué falló por las señales) | Deducción | El compás |
   | Yotsuba | El juego de las cinco (reconocer a cada hermana por un detalle) | Observación | Relevo de las cinco |
   | Itsuki | La ruta de los puestos (recordar la cita para armar el menú) | Memoria | Cadena de conversiones |
 
@@ -800,8 +800,18 @@ lo que no está escrito ahí queda para G12:
   (It2 · «La ruta de los puestos»: repasa la ruta, cierra la libreta y se arma el encargo de
   memoria; lógica hecha en M04a, 22/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
   (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
-- El pastel de Miku llega a la mesa según la decisión de su beat; su minijuego, si
-  se activa, es arreglarlo a tiempo.
+- **Diseño de M01b (23/12/2026):** fichas `MJ_ICHIKA_CAP2.md` (I2 · «El horario de la fiesta»: rejilla
+  de horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora) y
+  `MJ_MIKU_CAP2.md` (M4 · «¿Qué le pasó al pastel?»: cada error deja sus señales y se buscan los
+  culpables; en difícil, una castella sale tapada con azúcar). Sin reloj. Acaban con una elección sin
+  respuesta mala (`datos["hueco"]`, `datos["cartel"]`) que cobra G12. Todos los niveles, comprobados:
+  una sola solución.
+- **Fondo de los minijuegos del cumpleaños (23/12/2026): el de la cita de cada una.** Yotsuba, el
+  parque al atardecer; Ichika, el salón de actos con solo el foco; Miku, el museo; Itsuki, la calle de
+  puestos de noche. Nino es la excepción: G12 empieza en la calle comercial y pasa a `bg_cocina`,
+  donde se juega.
+- El pastel de Miku llega a la mesa según la decisión de su beat. Su minijuego **no arregla ese
+  pastel** (en la cálida y la fría está bien): son castellas nuevas, en moldes pequeños.
 - El pastel de bodas del Cap. 3 sería de **construcción** (montar y decorar), un
   verbo distinto de la deducción del Cap. 2.
 - **Regla de dificultad base del Cap. 2 (M01a, 17/12/2026: regla A «Cómo las cuidaste»).**
@@ -813,13 +823,16 @@ lo que no está escrito ahí queda para G12:
     «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
     asistida; el Cap. 1 no cambia.
   - **Extras:** pestaña «Capítulo 2» en Minijuegos con el selector siempre visible (empieza en media).
-  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki); M05 nace así.
+  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki); M05, M06 y M07 nacen así.
 - **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
   la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el
   llavero si se tocó a Raiha; Nino, quién se come la última y «la primera hamburguesa es
   tuya»; Itsuki, la «segunda ronda» que la lleva a los puestos (propuesta), la línea de
   `libreta` y **tres líneas de fallo nuevas** (las de `MJ_FALLOS` son del examen;
-  van en `MJ_FALLOS_CAP2["itsuki"]`, hoy con tres provisionales).
+  van en `MJ_FALLOS_CAP2["itsuki"]`, hoy con tres provisionales); Ichika, la línea de `hueco`
+  según su beat y **tres líneas de fallo nuevas** (`MJ_FALLOS_CAP2["ichika"]`); Miku, por qué hace otra
+  castella según su beat, la línea de `cartel` y si en la tibia se entera de lo de la sal (hoy, «nadie
+  lo sabe»).
 
 ---
 
@@ -1082,6 +1095,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
 | Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos», A13) | 1 |
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
+| La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26) | 9 |
+| Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26) | 10 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja «DECISIÓN», «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
