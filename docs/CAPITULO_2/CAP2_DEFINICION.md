@@ -885,6 +885,7 @@ lo que no está escrito ahí queda para G12:
 | Tarjeta de capítulo | `cortinilla_cap2_inicio`: «La lista de invitados», cinta «Primavera». **Hecha (U05)** (GUIA_UI §4) |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4), con las cinco fotos de PixAI (A21) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
+| Otras tarjetas (como las del Cap. 1) | Encuentro con cada hermana, cumpleaños, fin del capítulo y final malo: **pendientes (U15, dom 27 dic)** |
 | Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel teñido de su color, washi en dos esquinas), como las polaroids: **hecha (U03)**. Las cajas de diálogo se quedan como en el Cap. 1 |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
