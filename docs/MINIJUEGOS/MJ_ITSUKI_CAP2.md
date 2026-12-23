@@ -133,9 +133,31 @@ Hecho: su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_C
 
 ## 11. Assets [NUEVO]
 
-- **Arte:** ninguno obligatorio. Los puestos son tarjetas de texto en papel; chibis de
-  calle (A11–A12) y de Raiha (A13).
-- **Opcional:** un icono por puesto (6).
+- **Chibis** de calle (A11–A12) y de Raiha (A13).
+- **Fotos de los seis puestos (A27, 23/12/2026):** `game/images/mj_it2/<clave>.webp`, 512×512, la
+  comida llenando el cuadro y con su fondo (van dentro de una polaroid: no se recortan). Salen en el
+  repaso y en la tarjeta de cada puesto. **Van las seis o ninguna** (`IT2_FOTOS`): mientras falte
+  una, el juego usa solo texto. En la ruta se ven a unos 176 px: que se reconozcan por la forma. La
+  esquina de arriba a la izquierda la tapa el número.
+- **Prompts (PixAI, Tsubaki.2, 1:1, sin LoRA).** Es `[COMIDA]` + el bloque común, igual en las seis:
+
+  ```
+  masterpiece, best quality, absurdres, no humans, food focus, still life, [COMIDA],
+  close-up, centered, filling the frame, three-quarter view from above, dark wooden stall counter,
+  blurred warm paper lantern lights in the background, warm evening light, steam,
+  clean lineart, soft shading, bright appetizing colors, anime food illustration,
+  go-toubun no hanayome style
+  ```
+
+  | Clave | `[COMIDA]` |
+  |---|---|
+  | `bolitas` | `takoyaki, six round octopus balls in a paper boat tray, brown sauce, bonito flakes, green seaweed powder, thick rising steam` |
+  | `bollos` | `nikuman, two large white steamed buns side by side in a round bamboo steamer, one bun torn open showing meat filling` |
+  | `fideos` | `yakisoba, tall pile of brown stir-fried noodles in an open takeout box, glossy, drenched in dark dripping sauce, chopsticks` |
+  | `maiz` | `yakitoumorokoshi, one whole grilled corn on the cob on a wooden stick, bright yellow kernels, light char marks, dry surface` |
+  | `pastelitos` | `taiyaki, two golden fish-shaped cakes side by side, clear fish scales and tail, sweet red bean filling` |
+  | `pinchos` | `yakitori, four grilled chicken skewers in a row on a small tray, wooden sticks, glossy brown glaze` |
+
 - **Texto nuevo** (para traducir): el repaso (6 pies), la tabla de pedidos con sus variantes
   de difícil (~20 líneas), los avisos y el cierre.
 

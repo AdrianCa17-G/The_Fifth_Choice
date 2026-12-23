@@ -23,6 +23,8 @@
 ##      mientras tanto, bg_departamento.
 ##    · chibis con la ropa de calle (A11–A12): hoy los del Cap. 1.
 ##    · chibi de Raiha (A13): images/chibis/raiha_neutral.png; mientras falte, una «R».
+##    · fotos de los seis puestos (A27): images/mj_it2/<clave>.webp (512×512). Con las
+##      seis, salen en el repaso y en la calle; mientras falte una, solo texto.
 ##    · él va siempre sin cara: solo texto.
 ################################################################################
 
@@ -33,6 +35,7 @@ define IT2_T_GUARDA = 0.5       ## tras cambiar de fase, el botón no responde: 
                                 ## en «Seguir» cerraría la libreta sin haberla leído
 define IT2_BOTON_Y = 846        ## el botón principal no se mueve entre fases (acaba en 926)
 define IT2_FOTO = (216, 300)    ## polaroid del repaso: 6 × 216 + 5 × 20 = 1396 ≤ 1440
+define IT2_FOTO_ALTO = 384      ## con las fotos (A27), la polaroid crece para que quepa el nombre
 define IT2_FICHA = (180, 236)   ## ficha de quién pide: 7 × 180 + 6 × 20 = 1380 ≤ 1440
 define IT2_CHIBI_ZOOM = 0.26
 
@@ -51,6 +54,9 @@ define IT2_PUESTOS = [
     ("pinchos", _("pinchos de pollo"), _("el final"),
         [_("el final"), _("donde quedó saldada la deuda"), _("lo que está al fondo de la calle")]),
 ]
+
+## Las fotos van todas o ninguna: una ruta a medias parecería una pista.
+define IT2_FOTOS = all([renpy.loadable("images/mj_it2/" + x[0] + ".webp") for x in IT2_PUESTOS])
 
 ## Quién puede pedir («mc» = él), en el orden de las fichas.
 define IT2_GENTE = ["ichika", "nino", "miku", "yotsuba", "itsuki", "mc", "raiha"]
@@ -375,10 +381,22 @@ screen it2_hoja(ancho, alto, renglon):
         add Solid("#8FB3D966", xsize=ancho - 40, ysize=2) pos (20, k * renglon)
 
 
+## Foto de un puesto, con su número en una esquina.
+screen it2_foto(k, lado):
+
+    fixed:
+        xysize (lado, lado)
+        add "images/mj_it2/" + IT2_PUESTOS[k][0] + ".webp" xysize (lado, lado) fit "cover"
+        add Solid(IT1_PAPEL, xsize=40, ysize=40)
+        text str(k + 1) style "it1_rotulo" size 28 kerning 0 pos (20, 20) anchor (0.5, 0.5)
+
+
 ## 1 · El repaso: la ruta de la cita, en orden.
 screen it2_repaso(vivo, etiqueta):
 
     $ w, h = IT2_FOTO
+    if IT2_FOTOS:
+        $ h = IT2_FOTO_ALTO
 
     use it2_titulo(_("LA RUTA DE LA CITA"), etiqueta)
     use it2_texto(_("Seis puestos, en orden. Mírala con calma: la vas a necesitar."), 230)
@@ -386,7 +404,7 @@ screen it2_repaso(vivo, etiqueta):
     hbox:
         xpos MJ_AREA_CX
         xanchor 0.5
-        ypos 320
+        ypos (300 if IT2_FOTOS else 320)
         spacing 20
 
         for k, x in enumerate(IT2_PUESTOS):
@@ -396,15 +414,20 @@ screen it2_repaso(vivo, etiqueta):
                     at polaroid_giro(POLAROID_GIRO[k % len(POLAROID_GIRO)])
                     xysize (w, h)
                     add Solid(IT1_PAPEL, xsize=w - 2 * POLAROID_BORDE, ysize=h - 2 * POLAROID_BORDE - POLAROID_PIE) pos (POLAROID_BORDE, POLAROID_BORDE)
+                    if IT2_FOTOS:
+                        fixed:
+                            pos (POLAROID_BORDE, POLAROID_BORDE)
+                            use it2_foto(k, w - 2 * POLAROID_BORDE)
                     add Frame("ui/album/polaroid.png", POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE + POLAROID_PIE)
-                    text str(k + 1) style "it1_rotulo" size 30 xalign 0.5 ypos (POLAROID_BORDE + 10)
+                    if not IT2_FOTOS:
+                        text str(k + 1) style "it1_rotulo" size 30 xalign 0.5 ypos (POLAROID_BORDE + 10)
                     text __(x[1]):
                         style "it1_tinta"
-                        size 28
+                        size (26 if IT2_FOTOS else 28)
                         text_align 0.5
                         xsize (w - 2 * POLAROID_BORDE - 8)
                         xalign 0.5
-                        ypos (POLAROID_BORDE + 118)
+                        ypos (POLAROID_BORDE + (232 if IT2_FOTOS else 118))
                         yanchor 0.5
                         substitute False
                     text __(x[2]).replace(": ", ":\n"):
@@ -420,7 +443,7 @@ screen it2_repaso(vivo, etiqueta):
 
     ## Eco del menú de gesto de la cita: solo si él le llevó el té.
     if gesto_cap2.get("itsuki") == "bebida":
-        use it2_texto(_("Té frío: líquido, no cuenta."), 680)
+        use it2_texto(_("Té frío: líquido, no cuenta."), 710 if IT2_FOTOS else 680)
 
     use it2_boton(vivo, _("Seguir"))
 
@@ -470,13 +493,19 @@ screen it2_calle(vivo):
         add Solid("#0B071259", xsize=520, ysize=200) pos (6, 8)
         add Solid(IT1_PAPEL, xsize=520, ysize=200)
         add "ui/album/washi_itsuki.png" at polaroid_cinta(3) xpos 260 xanchor 0.5 ypos 2 yanchor 0.5
-        text str(vivo.puesto + 1) style "it1_rotulo" size 34 xalign 0.5 ypos 34
+        if IT2_FOTOS:
+            fixed:
+                pos (20, 20)
+                use it2_foto(vivo.puesto, 160)
+        else:
+            text str(vivo.puesto + 1) style "it1_rotulo" size 34 xalign 0.5 ypos 34
         text __(IT2_PUESTOS[vivo.puesto][1]):
             style "it1_tinta_grande"
             text_align 0.5
-            xsize 480
-            xalign 0.5
-            ypos 126
+            xsize (310 if IT2_FOTOS else 480)
+            xpos (350 if IT2_FOTOS else 260)
+            xanchor 0.5
+            ypos (104 if IT2_FOTOS else 126)
             yanchor 0.5
             substitute False
 
