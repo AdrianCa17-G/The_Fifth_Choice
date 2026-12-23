@@ -78,11 +78,12 @@ translate turkish python:
         "fonts/KleeOne-SemiBold.ttf": "fonts/MPLUSRounded1c-Medium.ttf",
     })
 
-## En ruso solo falla Shippori: Klee One, M PLUS Rounded, Noto Sans JP y DejaVuSans
-## tienen cirílico (comprobado con fontTools).
+## En ruso, Shippori no tiene cirílico y Klee One lo dibuja a ancho completo («Я  у ч у с ь»):
+## los pensamientos se iban a 3-5 líneas (R4). M PLUS Rounded lo tiene proporcional.
 translate russian python:
     fuentes_idioma({
         "fonts/ShipporiMinchoB1-SemiBold.ttf": "fonts/NotoSerif-SemiBold.ttf",
+        "fonts/KleeOne-SemiBold.ttf": "fonts/MPLUSRounded1c-Medium.ttf",
     })
 
 ## Valores por defecto de los ajustes.

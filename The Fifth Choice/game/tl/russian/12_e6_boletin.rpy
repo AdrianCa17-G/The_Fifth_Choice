@@ -26,5 +26,5 @@ translate russian strings:
     # game/12_e6_boletin.rpy:187
     old "LA CUENTA"
     # english: "THE TALLY"
-    new "THE TALLY"
+    new "СЧЁТ"
 

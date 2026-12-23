@@ -5,5 +5,5 @@ translate russian strings:
     # game/14_progreso_chicas.rpy:473
     old "CLIC PARA CONTINUAR"
     # english: "CLICK TO CONTINUE"
-    new "CLICK TO CONTINUE"
+    new "НАЖМИ, ЧТОБЫ ПРОДОЛЖИТЬ"
 

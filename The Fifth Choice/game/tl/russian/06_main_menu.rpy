@@ -5,12 +5,12 @@ translate russian strings:
     # game/06_main_menu.rpy:206
     old "¿A quién elegirás?"
     # english: "Who will you choose?"
-    new "Who will you choose?"
+    new "Кого ты выберешь?"
 
     # game/06_main_menu.rpy:220
     old "Todas saben algo que no te quieren enseñar. Tú decides a quién escuchas."
     # english: "Each of them knows something she won't show you. You decide who to listen to."
-    new "Each of them knows something she won't show you. You decide who to listen to."
+    new "Каждая из них знает что-то, чего не хочет тебе показывать. Ты решаешь, кого слушать."
 
     # game/06_main_menu.rpy:247
     old "Empezar el Capítulo 2"
@@ -20,10 +20,10 @@ translate russian strings:
     # game/06_main_menu.rpy:250
     old "Galería"
     # english: "Gallery"
-    new "Gallery"
+    new "Галерея"
 
     # game/06_main_menu.rpy:251
     old "Finales"
     # english: "Endings"
-    new "Endings"
+    new "Концовки"
 
