@@ -138,6 +138,12 @@ volver a exportarlo comprime dos veces.
 | `cumpleanos` (Cap. 2) | 風のお便り (しんさんわーくす) | OpenTracks |
 | `menu_cap2` (Cap. 2) | «Day 1» (Red Velvet), cover de piano | Marco D. Piano Tutorial (con permiso) |
 
+**Redes en inglés (22/12/2026):**
+- `main_theme` se usa también en un reel en inglés. Falta confirmar que el permiso de
+  TheChiporpoise cubre vídeos.
+- «main_theme_quintillizas» se usa en otro reel, pero no es una pista del juego: su origen y sus
+  derechos están sin confirmar. No añadirla a los créditos ni a `audio/`.
+
 
 ### Pistas del Capítulo 2 (AU01, 19/12/2026)
 

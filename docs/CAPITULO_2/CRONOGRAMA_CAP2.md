@@ -399,13 +399,33 @@ primeras cifras).
 | 18 dic ✅ | Las cinco con ropa de calle + el álbum | Las cinco en fila, primeros planos, «Hora de decidir» del álbum y la Llegada de Yotsuba (`redes/R03_2026-12-18.md`) |
 | 25 dic | Navidad (programado) | Felicitación con las cinco en ropa de calle |
 | 1 ene | Año Nuevo (programado) | «El Capítulo 2 llega en enero» |
-| 8 ene | Nuevos lugares + minijuego | El mapa de corcho con las polaroids y 10 s de un minijuego, sin contexto |
+| 8 ene | Nuevos lugares + minijuego | El mapa de corcho con las polaroids y 10 s de un minijuego, sin contexto. **R06 va en español y en inglés.** Pendiente: aprobar el guion, dos voces y ~10 s del minijuego de Yotsuba grabados en cada idioma, después de T-UI (3 ene) |
 | 15 ene | **Fecha de lanzamiento** | Tráiler corto con CG de Llegada y la interfaz |
 | 22 ene | **Lanzamiento v1.2** | Reel de lanzamiento + devlog bilingüe |
 | 29 ene | Exámenes (programado el 23-24) | Agradecimiento y primeras cifras |
 
-Texto en pantalla en español con subtítulos en inglés. Las cuentas solo en inglés se
-replantean después del lanzamiento.
+Texto en pantalla en español con subtítulos en inglés. 
+**Cuentas en inglés (decidido el 22/12).** TikTok e Instagram en inglés, aparte y como
+prueba; textos, calendario y publicación en [`redes/REDES_INGLES.md`](redes/REDES_INGLES.md).
+Cinco vídeos ya montados (28 y 30 dic; 1, 3 y 5 ene). Desde el viernes 8 de enero (R06,
+Avance 3), el mismo devlog sale en español y en inglés, uno en cada cuenta. Después del 22 de
+enero se revisa si se sigue, por clics y descargas más que por vistas.
+
+**Cómo se hacen ahora los reels:** Adrian aprueba el guion y genera la voz; Claude, en el chat
+del Proyecto, monta el vídeo vertical 1080×1920 con el arte y el audio del repo. Ya no hace
+falta un showcase, salvo para enseñar jugabilidad real, que se graba aparte. Siguen las reglas
+de spoilers de arriba.
+
+**Lo aprendido (datos del 22/12):**
+- «Mi novela visual»: 87.879 vistas en Instagram, 96,9 % de no seguidores, 6,1 compartidos por
+  cada 100 vistas y 739 seguidores. Las rutas de Itsuki y Miku: 3,3 y 3,1 compartidos por cada
+  100 vistas.
+- Funciona mejor explicar qué es el juego que presentar a una sola hermana.
+- En TikTok, en el vídeo de la v1.1, la mayoría se fue en el segundo 2: el gancho va en la
+  primera frase y en grande en pantalla.
+- Los vídeos en inglés duran entre 23 y 38 s. La regla de 45–55 s de los reels queda por
+  revisar.
+- Cierre con pregunta y voto: 🎬 Ichika, 🦋 Nino, 🎧 Miku, 🍀 Yotsuba, ⭐ Itsuki.
 
 ---
 
@@ -614,7 +634,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | ECOS+ | Más ecos de elecciones menores (§7 bis) | F2 | PC2 | S6 | ⬜ | **Se decide el 3 de enero.** Si entra, se escribe antes del 8 de enero (que lo vea RV6) |
 | X03 | Guiones del fandub del Cap. 2 | — | G16 | S7 | ⬜ | Mié 13 ene, con el español congelado. Drive con una carpeta por personaje, Excel y PDF; emoción por línea (primer pase automático desde el sprite de cada show, revisado por Adrian). Voces en la v1.3 |
 | X04 | Paquetes de traducción del Cap. 2 (ruso, turco, francés, italiano y japonés) | — | P04 | S10 | ⬜ | v1.3, con corte (§11). Italiano desde el español |
-| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | 🟨 | R01 ✅ · R02 ✅ (primer devlog en reel, con el Discord) · R03 ✅ (las cinco con ropa de calle + álbum de primavera + Llegada de Yotsuba; guion, showcase y textos en `docs/CAPITULO_2/redes/`) · R04 y R05 programados |
+| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | 🟨 | R01 ✅ · R02 ✅ (primer devlog en reel, con el Discord) · R03 ✅ (las cinco con ropa de calle + álbum de primavera + Llegada de Yotsuba; guion, showcase y textos en `docs/CAPITULO_2/redes/`) · R04 y R05 programados · **R06 (8 ene) va en español y en inglés**, uno en cada cuenta. Pendiente: aprobar el guion, dos voces y ~10 s del minijuego de Yotsuba grabados en cada idioma, después de T-UI (3 ene) |
 
 ---
 
