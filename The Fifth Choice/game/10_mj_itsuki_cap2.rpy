@@ -2,7 +2,7 @@
 ##  10_mj_itsuki_cap2.rpy — It2 · La ruta de los puestos (Cap. 2, cumpleaños)
 ##
 ##  Verbo: MEMORIA. M04a (22/12/2026), con el diseño de M01a:
-##  docs/MINIJUEGOS/MJ_ITSUKI_CAP2.md. El pulido es M04b. Nivel base y caída tras
+##  docs/MINIJUEGOS/MJ_ITSUKI_CAP2.md. Pulido en M04b (23/12/2026). Nivel base y caída tras
 ##  un fallo: regla A del Cap. 2 (mj_nivel(2), mj_hasta en 10_minijuegos.rpy).
 ##
 ##  Fases: repaso (seis polaroids) → encargo (la página de la libreta) → calle
@@ -30,9 +30,9 @@
 
 define IT2_FONDO = "bg_calle_puestos_noche" if renpy.loadable("images/bg/cap2_citas/calle_puestos.webp") else "bg_departamento"
 define IT2_T_BIEN = 1.4         ## el puesto acertado se queda a la vista
-define IT2_T_PERDIDO = 2.6
-define IT2_T_GUARDA = 0.5       ## tras cambiar de fase, el botón no responde: un doble clic
-                                ## en «Seguir» cerraría la libreta sin haberla leído
+define IT2_T_GUARDA = 0.5       ## tras cambiar de fase, los botones no responden: un doble clic
+                                ## en «Seguir» cerraría la libreta sin haberla leído, y un toque
+                                ## en las fichas elegiría la respuesta del cierre
 define IT2_BOTON_Y = 846        ## el botón principal no se mueve entre fases (acaba en 926)
 define IT2_FOTO = (216, 300)    ## polaroid del repaso: 6 × 216 + 5 × 20 = 1396 ≤ 1440
 define IT2_FOTO_ALTO = 384      ## con las fotos (A27), la polaroid crece para que quepa el nombre
@@ -44,7 +44,7 @@ define IT2_PUESTOS = [
     ("bolitas", _("bolitas de pulpo"), _("quemaba: no cuenta"),
         [_("lo que me comí sin soplar"), _("lo que quemaba"), _("donde empezó la ruta")]),
     ("bollos", _("bollos al vapor"), _("compartido: sí cuenta"),
-        [_("lo que compartimos, como en la azotea"), _("lo que apunté como compartido"), _("lo que vino después de las bolitas")]),
+        [_("lo que compartimos, como en la azotea"), _("lo que apunté como compartido"), _("lo que vino justo después de las bolitas")]),
     ("fideos", _("fideos chinos"), _("demasiada salsa"),
         [_("el que llevaba demasiada salsa"), _("el que se quedó con toda la salsa"), _("lo que hubo entre los bollos y el maíz")]),
     ("maiz", _("maíz asado"), _("poca salsa"),
@@ -88,7 +88,7 @@ init python:
 
     def it2_nombre(q):
         if q == "mc":
-            return __("Él")
+            return nombre_jugador
         return __(Y3_NOMBRE[q])
 
     def it2_lineas(encargo, p):
@@ -199,10 +199,11 @@ init python:
             self.fase = fase
             self.t_fase = self.reloj.t
 
+        def en_guarda(self):
+            return self.reloj.t - self.t_fase < IT2_T_GUARDA
+
         def boton(self):
             """El botón principal, en todas las fases menos el cierre."""
-            if self.reloj.t - self.t_fase < IT2_T_GUARDA:
-                return
             if self.fase == "repaso":
                 self.cambiar("encargo")
                 self.decir("encargo")
@@ -212,6 +213,9 @@ init python:
                 self.servir()
             elif self.fase == "mal":
                 self.pasar()
+            elif self.fase == "perdido":
+                return {"resultado": "perdido", "progreso": self.puesto, "datos": self.datos()}
+            return None
 
         def cerrar(self):
             self.cambiar("calle")
@@ -233,7 +237,7 @@ init python:
                 pide = self.pide(q)
                 hay = self.marcas.get(q, 0)
                 if pide > 0 and hay == 0:
-                    return __("{}: {}. Lo tenías en la cabeza, no aquí.").format(it2_nombre(q), __(IT2_PUESTOS[self.puesto][1]))
+                    return __("{}: {}. Se te pasó.").format(it2_nombre(q), __(IT2_PUESTOS[self.puesto][1]))
                 if pide > 0 and hay != pide:
                     return __("{}: {}, no {}. Las cantidades también cuentan.").format(it2_nombre(q), pide, hay)
                 if hay > pide and sobra is None:
@@ -267,7 +271,6 @@ init python:
             self.decir("fallo")
             if self.oport <= 0:
                 self.cambiar("perdido")
-                self.espera = IT2_T_PERDIDO
                 self.aviso = _("Sin oportunidades. El próximo encargo será otro.")
 
         def pasar(self):
@@ -286,15 +289,10 @@ init python:
         def tick(self):
             dt = self.reloj.avanzar()
             self.globo.avanzar(dt)
-            if self.espera <= 0.0:
-                return None
-            self.espera -= dt
             if self.espera > 0.0:
-                return None
-            if self.fase == "perdido":
-                return {"resultado": "perdido", "progreso": self.puesto, "datos": self.datos()}
-            self.pasar()
-            return None
+                self.espera -= dt
+                if self.espera <= 0.0:
+                    self.pasar()
 
     mj_registrar("it2", "mj_it2", _("La ruta de los puestos"), True, cap=2)
 
@@ -369,7 +367,7 @@ screen it2_boton(vivo, texto):
         xanchor 0.5
         ypos IT2_BOTON_Y
         xysize (b[0], b[1])
-        use cinta_boton(texto, Function(vivo.boton), "itsuki", b[0], b[1], b[2])
+        use cinta_boton(texto, Function(vivo.boton), "itsuki", b[0], b[1], b[2], not vivo.en_guarda())
 
 
 ## Una hoja de la libreta: papel, sombra y un renglón cada `renglon` px.
@@ -526,7 +524,9 @@ screen it2_calle(vivo):
                     for x in vivo.esquina():
                         text (it2_nombre(x[0]) + ": " + __(x[3])) style "it1_tinta" size 24 substitute False
 
-    if vivo.p["cantidades"]:
+    if vivo.revisado():
+        pass
+    elif vivo.p["cantidades"]:
         use it2_texto(_("Toca a quien pide aquí. Si pide dos, toca dos veces. No se puede volver atrás."), 462)
     else:
         use it2_texto(_("Toca a quien pide aquí. No se puede volver atrás."), 462)
@@ -540,7 +540,7 @@ screen it2_calle(vivo):
         for k, q in enumerate(IT2_GENTE):
             use it2_ficha(vivo, k, q)
 
-    if vivo.fase == "mal":
+    if vivo.fase in ("mal", "perdido"):
         use it2_boton(vivo, _("Seguir"))
     elif vivo.fase == "calle":
         use it2_boton(vivo, _("Siguiente puesto"))
@@ -585,7 +585,7 @@ screen it2_ficha(vivo, k, q):
                 add Transform(MJ_CHIBI_RUTA + "raiha_neutral.png", zoom=IT2_CHIBI_ZOOM) xalign 0.5 ypos (POLAROID_BORDE + hueco + 6) yanchor 1.0
             else:
                 ## Raiha sin chibi todavía (A13) y él, que va siempre sin cara.
-                text ui_mayus(it2_nombre(q)[:2 if q == "mc" else 1]) style "mj_cifra_grande" size 84 xalign 0.5 ypos (POLAROID_BORDE + hueco // 2) yanchor 0.5 substitute False
+                text ui_mayus(it2_nombre(q)[:1]) style "mj_cifra_grande" size 84 xalign 0.5 ypos (POLAROID_BORDE + hueco // 2) yanchor 0.5 substitute False
             text it2_nombre(q) style "mj_cifra_papel" size 24 xalign 0.5 ypos (h - POLAROID_BORDE - 18) yanchor 0.5 substitute False
 
             if pide > 0:
@@ -622,7 +622,7 @@ screen it2_cierre(vivo):
         ypos 550
         spacing 26
         for texto, valor in [(_("No lo apuntes."), "nada"), (_("Apúntalo como un plan, no como una deuda."), "plan"), (_("Apúntalo a mi nombre: la próxima invito yo."), "mia")]:
-            use cinta_boton(__(texto), Function(vivo.apuntar, valor), "itsuki", 940, 80, 28)
+            use cinta_boton(__(texto), Function(vivo.apuntar, valor), "itsuki", 940, 80, 28, not vivo.en_guarda())
 
 
 ################################################################################

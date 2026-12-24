@@ -105,9 +105,10 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
   `ui_estilo = "album"`, `<hermana>_rama_cap2 = "calida"`, las cinco citas en
   `hub_visitadas_cap2` (salen todos los objetos), `bg_departamento` y el tema de la hermana.
   Como es un Replay, no toca `cumple_mj` de la partida ni marca `mj_ganado_y3`.
-- **Fallo conocido (visto en M04a, 22/12/2026; sin arreglar):** el chibi de una tarjeta ya jugada
-  sale en sombra si el minijuego del Cap. 1 de esa hermana no se ha jugado. Causa probable, sin
-  confirmar: al cambiar de pestaña, el Transform conserva el tinte de la tarjeta anterior.
+- **Arreglado en M04b (23/12/2026):** el chibi de una tarjeta ya jugada salía en sombra, y al volver
+  a «Capítulo 1» se encogía. Al cambiar de pestaña, un Transform hereda las propiedades del que
+  sustituye y solo repone las que se le pasan: por eso las dos variantes de `extra_mj_tarjeta`
+  llevan `matrixcolor` y `alpha` explícitos.
 
 ## 10. Lo que no repite del Relevo de las cinco (Y2)
 

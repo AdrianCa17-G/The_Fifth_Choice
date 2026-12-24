@@ -1116,7 +1116,9 @@ screen extra_mj_tarjeta(h, nivel, cap=1):
         $ fondo = TARJETA_TONO[h]
         $ borde = color
         $ titulo = MJ_REGISTRO[juego]["titulo"]
-        $ chibi = mj_chibi(h, "neutral", 0.34)
+        ## Mismo Transform que la sombra, con todo repuesto: al cambiar de pestaña hereda
+        ## el tinte y el zoom de la tarjeta anterior.
+        $ chibi = Transform(mj_chibi(h, "neutral", 0.34), matrixcolor=None, alpha=1.0)
 
     button:
         xysize (190, 390)

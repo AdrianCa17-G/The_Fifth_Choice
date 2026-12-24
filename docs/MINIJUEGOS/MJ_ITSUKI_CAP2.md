@@ -1,7 +1,7 @@
 # It2 · La ruta de los puestos (Itsuki, Cap. 2)
 
 Diseño de M01a (17/12/2026). Programado en M04a (22/12/2026, `game/10_mj_itsuki_cap2.rpy`);
-se pule en M04b (mié 23). Marco: `MARCO_COMUN.md`. **Si este documento y el código no
+pulido en M04b (23/12/2026). Marco: `MARCO_COMUN.md`. **Si este documento y el código no
 coinciden, manda el código.**
 
 ## 1. En una línea
@@ -33,23 +33,23 @@ el encargo de memoria. **Verbo: memoria.** Sin reloj.
 2. **El encargo.** Una página de la libreta con lo que pide cada uno. Se lee sin prisa y se
    toca **«Cerrar la libreta»**. Ya no vuelve a abrirse.
 3. **La calle.** Los seis puestos, en el orden de la cita. En cada uno, las fichas de quién
-   puede pedir (las cinco, él y Raiha, con sus chibis; él, sin cara: solo texto). Se tocan los
+   puede pedir (las cinco, Futaro y Raiha, con sus chibis; él, sin cara: su inicial y su nombre). Se tocan los
    que piden ahí (un toque, uno; dos toques, dos, en media y difícil) y se pulsa «Siguiente
    puesto». **No se puede volver atrás:** es la ruta. Puede haber puestos donde nadie pide.
 
 Sin panel de reglas aparte: cada pantalla dice lo suyo en una línea. El repaso sale en todos
-los intentos. El botón principal no responde durante 0,5 s tras cambiar de pantalla
-(`IT2_T_GUARDA`): un doble clic en «Seguir» cerraría la libreta sin leerla.
+los intentos. Los botones salen apagados durante 0,5 s tras cambiar de pantalla
+(`IT2_T_GUARDA`): un doble clic en «Seguir» cerraría la libreta sin leerla, y un toque en las
+fichas elegiría la respuesta del cierre.
 
 HUD: PUESTOS n / 6 y OPORTUNIDADES (estrellas). Sin recurso.
 
 ## 4. Acierto y fallo
 
 - **Fallo:** al dejar un puesto, si falta o sobra alguien (o la cantidad no es esa), se
-  pierde una oportunidad. El aviso corrige uno de los errores («Miku: maíz asado. Lo tenías en
-  la cabeza, no aquí.»), las fichas los enseñan todos (en rojo lo que pedía cada uno, tachado
+  pierde una oportunidad. El aviso corrige uno de los errores («Miku: maíz asado. Se te pasó.»), las fichas los enseñan todos (en rojo lo que pedía cada uno, tachado
   quien no pedía) y la ronda sigue al tocar «Seguir», sin prisa.
-- Sin oportunidades se pierde el intento; el siguiente trae otro encargo (al azar de los seis
+- Sin oportunidades se pierde el intento. La corrección se queda a la vista hasta «Seguir»; el siguiente trae otro encargo (al azar de los seis
   de `IT2_PEDIDOS`, nunca el que se acaba de perder). Sin puntos de control.
 - **Acierto:** llegar al final de la calle con la bandeja completa.
 
@@ -76,7 +76,7 @@ en la cita. Revisadas una a una en M04a:
 | | «donde empezó la ruta» | Es el puesto 1 |
 | Bollos | «lo que compartimos, como en la azotea» | Pie «compartido»; la azotea solo se nombra ahí |
 | | «lo que apunté como compartido» | Pie «compartido»; el último pincho no se apuntó |
-| | «lo que vino después de las bolitas» | Es el puesto 2 |
+| | «lo que vino justo después de las bolitas» | Es el puesto 2 |
 | Fideos | «el que llevaba demasiada salsa» · «el que se quedó con toda la salsa» | Pie «demasiada salsa» |
 | | «lo que hubo entre los bollos y el maíz» | Es el puesto 3 |
 | Maíz | «el que no tenía suficiente salsa» · «el que se quedó corto de salsa» | Pie «poca salsa» |
@@ -91,6 +91,7 @@ en la cita. Revisadas una a una en M04a:
   contó»), y el pie de las bolitas también lo dice. No usar «cuenta» en ninguna pista.
 - «lo que compartimos», a secas: en los pinchos también comparten la bandeja y, en la cálida, el
   último. Lleva «como en la azotea».
+- «lo que vino después de las bolitas» (M04b): todos los demás vienen después. Lleva «justo».
 
 **«Nino: nada.»** Ella cocinó. Ponerle algo es fallo. Sale en la libreta solo con los siete pedidos.
 
@@ -184,4 +185,9 @@ acabar, la partida queda como estaba, menos `cumple_mj["itsuki"]`.
 hasta asistida, sin repetir encargo) y «Que lo haga ella»; reintentar y ganar; «Saltarlo» y el modo
 «saltar»; Extras; rollback cerrado durante el minijuego y al acabar; guardar y cargar a mitad (el
 intento vuelve al repaso) y después; el de Yotsuba y la línea de fallo de Itsuki del Cap. 1, igual que antes.
-**Sin comprobar:** Android real y táctil, y otros idiomas.
+
+**Comprobado en M04b** (23/12/2026) con testcases en el PC, con clics: los tres niveles completos y
+el paso intermedio de la asistencia; fallar por alguien de más, de menos y por cantidad; perder y
+reintentar; doble clic en «Seguir» y toque durante la guarda del cierre; la asistida, con el modo
+táctil simulado; Extras en las dos pestañas; una partida de Yotsuba.
+**Sin comprobar:** Android real, y otros idiomas.
