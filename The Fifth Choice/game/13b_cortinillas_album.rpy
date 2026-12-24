@@ -144,7 +144,7 @@ screen calendario_hoja(antes, ahora):
             align (0.5, 0.0) yoffset 30
             font HUD_FUENTE size 36 kerning 4 color "#FFFFFF"
 
-    text _("Quedan [tiempo_restante!t]"):
+    text (_("Queda [tiempo_restante!t]") if ahora == 1 else _("Quedan [tiempo_restante!t]")):
         xalign 0.5 ypos 800
         font gui.name_text_font size 56 color "#FFF8FC"
         outlines [(5, "#1B1026", 0, 0)]

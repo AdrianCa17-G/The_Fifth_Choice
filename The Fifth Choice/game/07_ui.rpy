@@ -22,6 +22,7 @@ init -5 python:
         "bg_cuarto_mc": _("Habitación de [nombre_jugador]"),
         "bg_cuarto_mc_dia": _("Habitación de [nombre_jugador]"),
         "bg_comedor": _("Casa de los Uesugi"),
+        "bg_sala": _("Casa de los Uesugi"),
         "bg_escuela": _("Instituto Asaba"),
         "bg_aula": _("Aula · Día"),
         "bg_aula_tarde": _("Aula Vacía"),
@@ -53,6 +54,9 @@ init -5 python:
         "bg_departamento_anochecer",
     ]
 
+    ## Dos fondos de la misma casa: al pasar de uno a otro, el aviso no se repite.
+    BG_UESUGI = ("bg_comedor", "bg_sala")
+
     def ui_revisar_lugar(event, interact=True, **kwargs):
         """Se ejecuta en cada línea de diálogo. Si el FONDO cambió y estamos en
         modo normal, enseña el aviso del lugar unos segundos."""
@@ -69,6 +73,8 @@ init -5 python:
         if store.ui_prologo and actual in BG_OCULTOS_PROLOGO:
             return
         if actual == store.ui_ultimo_lugar:
+            return
+        if actual in BG_UESUGI and store.ui_ultimo_lugar in BG_UESUGI:
             return
         store.ui_ultimo_lugar = actual
         if store.ui_modo == "normal":

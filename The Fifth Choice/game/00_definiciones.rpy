@@ -240,7 +240,7 @@ default itsuki_visitada_cap2  = False
 
 default hub_visitadas_cap2 = []      # hermanas de las citas, en orden de hub (celos y ecos)
 default desaires_cap2 = 0            # frías del Cap. 2; no hay despido
-default clima_cap2 = "amigo"         # "invitado" / "amigo" / "tutor": se calcula en la víspera
+default clima_cap2 = "amigo"         # "invitado" / "amigo": se calcula en C07, no en la víspera
 default yotsuba_beat_cap2 = None     # decisión de cada beat (eco sin puntos)
 default ichika_beat_cap2 = None
 default miku_beat_cap2 = None

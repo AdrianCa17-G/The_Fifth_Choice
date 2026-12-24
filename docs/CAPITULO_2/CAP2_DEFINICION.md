@@ -82,7 +82,7 @@ Isanari (de fotógrafo) y Raiha.
 ### Clima del capítulo: la lista de invitados
 
 El final malo se comprueba al terminar la cita 2 (variante A) y la cita 3 (variante B).
-`clima_cap2` se calcula en la víspera, solo para quien llega a ella, con las mismas
+`clima_cap2` se calcula al llegar al cumpleaños (C07), no en la víspera, con las mismas
 reglas que el clima del Cap. 1:
 
 | Clima | Cuándo | Qué es él en el cumpleaños |
@@ -183,9 +183,9 @@ cita 3 (variante B) y no llega al cumpleaños.
 A los jugadores les gustaron los del beat de casa del Cap. 1. Vuelven la noche del 4 de mayo:
 al preparar el regalo de cada hermana, él la recuerda y se abre su página del álbum.
 
-- **Quién sale:** solo las hermanas con cita en el Cap. 2 (tres por partida), acabara como
-  acabara. Las otras dos, una línea corta sin collage. Igual que en el Cap. 1.
-- **Fotos:** 4 fijas, que ve todo el mundo, y la 5.ª solo si la cita fue cálida.
+- **Quién sale:** las cinco (24/12/2026; antes, solo las tres con cita).
+- **Fotos:** con cita, 4 y la 5.ª en la cálida; sin cita, solo la del acuario.
+- **Se pueden saltar:** los de Itsuki, Miku y Yotsuba, con `vispera_rapida` (menú del Mov. 4).
 
   | Hermana | Acuario | Cita | Beat | 5.ª (cálida) |
   |---|---|---|---|---|
@@ -201,7 +201,7 @@ al preparar el regalo de cada hermana, él la recuerda y se abre su página del 
   la rama.
 - **Aspecto:** página de papel del álbum, fotos pegadas una a una con washi de su color y una nota
   a mano; de una hermana a otra, `with pagina`. No es el muro de pétalos del Cap. 1.
-- **Texto:** en G10, unas líneas por hermana según la rama de la cita (~400 palabras en total).
+- **Texto:** en G10, unas líneas por hermana según la rama de la cita (~3.000 palabras sumando ramas).
 - **Código:** U13, con la lógica de `07b_collage.rpy`. Los del Cap. 1 no cambian.
 - **Galería:** entran, uno por hermana, como los del Cap. 1 (U08) y en la página del Cap. 2.
 
@@ -412,9 +412,9 @@ corta.
     (U13) serán 16 cuadros por hermana: los collages no son CG nuevos.
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
-- **La sección «Capítulo 2» necesita al menos 9 CG:** los 3 de la apertura, la víspera
-  (Raiha eligiendo regalos con él), el reencuentro de Maruo e Isanari, la mesa del
-  cumpleaños y las 3 fotos. Se reutiliza `cg_cinco_aprobadas`.
+- **La sección «Capítulo 2» tiene 15 CG:** los 3 de la apertura, los 4 de la víspera, el
+  reencuentro de Maruo e Isanari, `cg_tres_foto`, la mesa del cumpleaños, las 3 fotos, el
+  CG 46 y la madre. Se reutiliza `cg_cinco_aprobadas`.
 - **Nunca seis personajes en un solo prompt de PixAI.**
 - **Duración en pantalla:** los CG individuales de hermana duran 11-23 líneas; los
   demás, al menos 10.
@@ -683,7 +683,9 @@ Son color, no tramas (§7.5).
   comercial).
 - **Allí conoce a las quintillizas, y Yotsuba es la primera en hacerse su amiga**
   (siembra del Cap. 1 y gancho de Yotsuba antes del hub 1, §7.2). Eco 11.
-- **Víspera:** lo ayuda a elegir los regalos.
+- **Víspera:** envuelve con él los cinco regalos, en papel de boda. Son un antifaz (Ichika), una
+  piedra de afilar (Nino), una lupa (Miku), una caja de almuerzo (Itsuki) y un llavero propio
+  del tiburón ballena (Yotsuba).
 - **Cumpleaños:** Yotsuba la invita en persona: en la víspera pasa por casa de los
   Uesugi a llevarle la invitación.
 
@@ -699,7 +701,8 @@ Son color, no tramas (§7.5).
 | A6 · La foto, la despedida y el cierre | La pregunta del capítulo, una sola vez, en el tren |
 
 ### Isanari
-- **Víspera:** prepara la cámara y le toma el pelo por sus «salidas».
+- **Víspera:** prepara la cámara y le toma el pelo por sus «salidas». Esconde que mañana
+  trabaja en la fiesta.
 - **Cumpleaños:** Maruo lo contrata como fotógrafo. Se reencuentran dos excompañeros
   que no se ven desde hace años: el bromista y el formal («Por fin me pagas algo»).
 - **La foto que cierra el capítulo es suya.** Cómo sale el protagonista en ella depende
@@ -757,6 +760,23 @@ Son color, no tramas (§7.5).
   - Sin LoRA de la madre, se usa la fórmula de Maruo (§10).
   - Va en la sección «Capítulo 2» de la Galería, con el hueco visible y bloqueado.
 - **Palabras:** ~1.000 (entre 800 y 1.200).
+
+**`cg_tres_foto` [NUEVO] (24/12/2026):** foto vieja de Maruo e Isanari de estudiantes, con su
+profesora (la madre) en medio. Isanari la saca en el reencuentro en **todas** las rutas. El texto
+dice «nuestra profesora», para que no parezca la esposa de Isanari, y no revela que es la madre:
+eso lo descubre quien logra 3 de 3. La escena tiene que funcionar también sin el CG (A20; si no
+sale en 3 tandas, v1.3).
+
+**Siembras de la víspera que cobra el cumpleaños (G10):**
+
+| Siembra | Valores | Qué se cobra |
+|---|---|---|
+| Los cinco regalos en papel de boda (`escondite_cap2`) | refrigerador / mesa / cojines / nada | Las cajas iguales y la de Yotsuba, dañada según el escondite |
+| La comida para Itsuki | — | Raiha la lleva aparte y ella la cambia de caja |
+| La campanita (trozo del papel) | marca cálida de Yotsuba | Se la guardó en el bolsillo |
+| El llavero prestado de Raiha | — | Con el suyo propio, él ya puede devolverlo |
+| El trabajo de Isanari | — | Aparece de fotógrafo en la fiesta |
+| Lo que Isanari tapa con el trapo | 3 de 3 | La foto vieja de la madre, restaurada |
 
 **Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
 lo que no está escrito ahí queda para G12:
@@ -971,12 +991,15 @@ Estimación (palabras de diálogo, todas las ramas):
 | 5 citas (~2.500 cada una) | 12.700 |
 | 3 beats (medido: Yotsuba 1.554, Ichika 2.001, Miku 1.918) | 5.473 |
 | 6 interconexiones | 7.000 |
-| Víspera (con los collages, ~400) | 1.800 |
+| Víspera (medido, borrador; con los collages, ~3.000) | 7.422 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
 | Final malo (A + B + cierre común) | 1.800 |
 | Escena de la madre (solo 3 de 3) | 1.000 |
-| **Total** | **~40.900** |
+| **Total** | **~46.500** |
+
+**Aviso (24/12/2026):** la apertura medida tiene ~4.300 palabras, no 2.500; con ella el total
+rondaría las 48.300, a ~1.700 del tope.
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -1033,11 +1056,14 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Apertura: `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` (sección «Capítulo 2») | 3 |
 | Cumpleaños: la mesa (grupo) | 1 |
 | Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo` y final malo: las cinco con Raiha, sin él) | 3 |
-| Víspera (Raiha y los regalos) (A20) | 1 |
+| Víspera: `cg_vispera_regalos`, `_invitacion`, `_entrada` y `_camara` (A28) | 4 |
 | Reencuentro de Maruo e Isanari (A20) | 1 |
+| `cg_tres_foto`, la foto vieja con su profesora (A20, compuesto) [NUEVO] | 1 |
 | CG 46, premio de 2 de 3 beats (contenido en G12/G13) | 1 |
 | La madre, premio de 3 de 3 (`cg_madre_foto`, compuesto) | 1 |
-| **Total del Cap. 2** | **47** |
+| **Total del Cap. 2** | **51** |
+
+La sección «Capítulo 2» de la Galería tiene 15 de ellos.
 
 CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y
@@ -1076,6 +1102,7 @@ desenfocado o cortado).
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`, por Transform) | Cita de Itsuki |
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
+| Sala de los Uesugi (`bg_sala`, `images/bg/sala.webp`; hasta que llegue, `comedor.webp`) [NUEVO] (A28) | Víspera y, desde C06, dos escenas del Cap. 1 |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
 | Fondo de primavera con cerezos para la foto del menú [NUEVO] (A23; hoy, el parque) | Menú principal del Cap. 2 |
@@ -1135,7 +1162,9 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | `miku_marca_beat`, `miku_celos_beat` | Lo mismo en el beat de Miku: su marca de llegada y la hermana de la cita cálida del hub 3 si saltan los celos de la interc. 6. `default` en `03_cap2_beat_Miku.rpy` |
 | `ichika_celos_beat` | Hermana de la cita cálida del hub 2 si saltan los celos de la interc. 4; `None` si no. `default` en `03_cap2_beat_Ichika.rpy` |
 | `nombre_celos` | Nombre de esa hermana para la línea del narrador. `default ""` en `03_cap2_beat_Ichika.rpy`; el beat de Miku también la usa |
-| `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días», el de Ichika en «11 días» y el de Miku en «2 días» |
+| `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días», el de Ichika en «11 días», el de Miku en «2 días» y la víspera en «1 día» |
+| `escondite_cap2` (`refrigerador` / `mesa` / `cojines` / `nada`; `None` hasta la víspera) | Dónde escondió los regalos; `nada` si se agota la cuenta. `default` en `03_cap2_vispera.rpy` |
+| `vispera_rapida` (`True` / `False`) | Salta los collages de Itsuki, Miku y Yotsuba. `default` en `03_cap2_vispera.rpy` |
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `persistent.cap1_estado`, `persistent.cap2_completado`, `persistent.cap2_estado` | Continuidad entre capítulos. `cap2_estado` (C09): la copia del Cap. 2 que leerá el Cap. 3; tiene que salir ya en la v1.2 |
@@ -1201,7 +1230,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 - **U05 (19/12/2026):** `call calendario_hoja(antes, ahora)` va después de cambiar `tiempo_restante`
   (que ya queda guardado aunque la animación no salga). El calendario no está fijo en el mapa: en el
   hub 3 (Golden Week) enseñaría «11 días» cuando faltan 6 o menos. Si G14/G15 o C06 cambian
-  `tiempo_restante`, basta con otra llamada; con un solo día hará falta «Queda 1 día».
+  `tiempo_restante`, basta con otra llamada; con un solo día dice «Queda 1 día» (24/12).
 - **G08 (18/12/2026):** `marca_beat(hermana)` devuelve la rama que marca la llegada de un beat
   (la del Cap. 2 si su cita ya pasó; si no, la del Cap. 1; `None` sin visita). Desde C05
   (22/12/2026) vive en `17_continuidad.rpy`, junto a `rama_cap()`.
