@@ -413,7 +413,7 @@ corta.
     (U13) serán 16 cuadros por hermana: los collages no son CG nuevos.
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
-- **La sección «Capítulo 2» tiene 15 CG:** los 3 de la apertura, los 4 de la víspera, el
+- **La sección «Capítulo 2» tiene 16 CG** (18 si entran los dos por decidir, §11): los 4 de la apertura, los 4 de la víspera, el
   reencuentro de Maruo e Isanari, `cg_tres_foto`, la mesa del cumpleaños, las 3 fotos, el
   CG 46 y la madre. Se reutiliza `cg_cinco_aprobadas`.
 - **Nunca seis personajes en un solo prompt de PixAI.**
@@ -1055,6 +1055,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Beats: 2 por beat | 6 |
 | Apertura: 5 individuales (`cg_<hermana>_acuario`) | 5 |
 | Apertura: `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` (sección «Capítulo 2») | 3 |
+| Apertura: `cg_tren_acuario`, el tren de vuelta (sección «Capítulo 2», A19) [NUEVO] | 1 |
 | Cumpleaños: la mesa (grupo) | 1 |
 | Cumpleaños: la foto, en 3 variantes (`invitado`, `amigo` y final malo: las cinco con Raiha, sin él) | 3 |
 | Víspera: `cg_vispera_regalos`, `_invitacion`, `_entrada` y `_camara` (A28) | 4 |
@@ -1062,9 +1063,12 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | `cg_tres_foto`, la foto vieja con su profesora (A20, compuesto) [NUEVO] | 1 |
 | CG 46, premio de 2 de 3 beats (contenido en G12/G13) | 1 |
 | La madre, premio de 3 de 3 (`cg_madre_foto`, compuesto) | 1 |
-| **Total del Cap. 2** | **51** |
+| **Total del Cap. 2** | **52** |
 
-La sección «Capítulo 2» de la Galería tiene 15 de ellos.
+La sección «Capítulo 2» de la Galería tiene 16 de ellos.
+
+**Por decidir el dom 3 ene (PC2), sin contar en el total:** `cg_regalos_abiertos` (G11) y
+`cg_maruo_pregunta` (G13). Si entran los dos: sección 18, total 54. Si no caben, v1.3.
 
 CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y

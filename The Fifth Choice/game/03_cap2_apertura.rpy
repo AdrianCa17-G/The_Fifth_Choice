@@ -2262,6 +2262,11 @@ label cap2_ap_foto:
 
     narrador "Yotsuba nos dijo adiós con el llavero en la mano hasta que doblamos la esquina."
 
+    ## [NUEVO] cg_tren_acuario (aprobado 24/12; arte jue 7, con A19). Raiha dormida sobre el
+    ## brazo de él, plano muy cerrado, ventana al atardecer; en su mano, el celular con la foto
+    ## de las cinco. De él, solo el brazo, con la ropa de cg_foto_acuario. Cuando exista, cubre
+    ## desde «En el tren de vuelta» hasta «Volvió a dormirse…» (10 líneas) y sustituye ahí a
+    ## bg_negro y a la segunda aparición de cg_foto_acuario.
     scene bg_negro
     with obturador
 
