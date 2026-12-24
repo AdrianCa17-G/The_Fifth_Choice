@@ -11,6 +11,7 @@
 - Al volver atrás a una decisión con tarjetas, las que no se eligieron salen apagadas.
 - Puntos de control automáticos: el juego guarda solo en momentos clave y lo avisa en una esquina.
 - «Continuar» en el menú principal cuando hay alguna partida: sigue desde la más reciente o abre «Cargar».
+- Galería: el collage de pensamientos de cada hermana, con su animación. Quien ya lo vio en la v1.1 lo tiene desbloqueado sin rejugar.
 
 ### Partidas
 - Las partidas de la v1.1 siguen cargando: el proyecto guarda los `.rpyc` de la versión publicada en `old-game/`.

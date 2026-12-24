@@ -204,7 +204,7 @@ al preparar el regalo de cada hermana, él la recuerda y se abre su página del 
   a mano; de una hermana a otra, `with pagina`. No es el muro de pétalos del Cap. 1.
 - **Texto:** en G10, unas líneas por hermana según la rama de la cita (~3.000 palabras sumando ramas).
 - **Código:** U13, con la lógica de `07b_collage.rpy`. Los del Cap. 1 no cambian.
-- **Galería:** entran, uno por hermana, como los del Cap. 1 (U08) y en la página del Cap. 2.
+- **Galería:** entran, uno por hermana, como los del Cap. 1 (U08, hecho el 24/12) y en la página del Cap. 2.
 
 ---
 
@@ -409,7 +409,7 @@ corta.
   | Nino, Itsuki | 8 | 5 | 1 | 14 |
 - **La apertura tiene 8 CG nuevos.**
   - **5 individuales**, `cg_<hermana>_acuario`, en la sección de cada hermana de la
-    Galería. Cada una pasa de 13 a 14 CG. Con los collages del beat de casa (U08) y de la víspera
+    Galería. Cada una pasa de 13 a 14 CG. Con los collages del beat de casa (U08, ya en la Galería) y de la víspera
     (U13) serán 16 cuadros por hermana: los collages no son CG nuevos.
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).

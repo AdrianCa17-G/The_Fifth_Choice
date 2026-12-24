@@ -243,7 +243,7 @@ Son globales: cada una se traduce una vez. Contexto comprobado en el código:
 | Tarde | **Late** | Minijuego de Miku (`10_mj_miku.rpy:682`). Solo aparece ahí; «Tarde libre» es otra cadena. |
 | Pronto | **Early** | Minijuego de Miku. |
 | Bien | **Good** | Minijuego de Miku. |
-| Media | **Medium** | Dificultad en Extras → Repetir (`08_extras.rpy:1212`). |
+| Media | **Medium** | Dificultad en Extras → Repetir (`08_extras.rpy:1400`). |
 | Vacío | **Empty** | Huecos de guardado. |
 | Sí / No | **Yes / No** | Confirmaciones. |
 | VISITADA | **VISITED** | Mapa de hubs. |

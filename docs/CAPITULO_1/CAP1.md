@@ -198,7 +198,9 @@ las hermanas. El paso del Capítulo 1 al 2 está en el §9.
 
 Cerrado: no se añaden CG. Los CG están en `images/cg/` (`cap1_apertura/`,
 `cap1_hubs/`, `cap1_beats/`, `cap1_mov6/`, `cap1_final_malo/`) y la Galería
-(`GALERIA` en `08_extras.rpy`) los agrupa por capítulo y por hermana. Los fondos
+(`GALERIA` en `08_extras.rpy`) los agrupa por capítulo y por hermana. Desde el
+24/12/2026 (v1.2, U08) enseña también el collage del beat casa de cada hermana,
+que no es un CG nuevo. Los fondos
 nuevos del capítulo están en `bg/cap1_hubs/` y `bg/cap1_beats/`.
 
 ---

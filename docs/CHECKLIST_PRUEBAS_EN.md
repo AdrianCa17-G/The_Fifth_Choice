@@ -214,6 +214,7 @@ una vez** para ver las opciones de fallo («Try again» · «Skip it» · «Let 
 - [ ✅] **M8 · Ayuda:** teclas y ratón (las teclas Re Pág/Av Pág cruzadas son una errata del español anotada en ERRATAS_ES (en el repo The_Fifth_Choice_Cap1)).
 - [ ✅] **M9 · Acerca de:** créditos con enlaces y «Version …».
 - [ ✅] **M10 · Extras → Gallery:** títulos de los CG y «CGs UNLOCKED».
+- [ ] **M10b · Collages en la Galería (v1.2, probar en Android):** en la pestaña de cada hermana, su collage del beat de casa entre el fracaso y el examen; un toque completa la animación y otro cierra; con Transiciones apagado sale ya compuesto; los cinco títulos, en inglés después de T-UI.
 - [ ✅] **M11 · Extras → animaciones:** tarjetas de capítulo y tarde, encuentros, tardes Warm/Lukewarm/Cold, entradas y salidas de los
   minijuegos, «Time to Decide», cierre, «End of Prologue» (cabe en su tarjeta).
 - [✅ ] **M12 · Extras → repetir secciones:** PROLOGUE, CHAPTER 01 y la semana («Replay a section. Your saves won't change.»).
