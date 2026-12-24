@@ -2123,7 +2123,7 @@ label cap2_vispera_m5:
 ##
 ##  Un label por hermana, a la escala del beat de casa del Cap. 1. Unas líneas las ven
 ##  todos (acuario y beat). Con cita en el Cap. 2: 4 fotos fijas y la 5.ª solo en la
-##  cálida. Sin cita: la página se abre solo con la foto del acuario y siguen sus líneas.
+##  cálida. Sin cita no hay collage: solo salen sus líneas (en una partida se ven 3 de 5).
 ##  «## FOTO n» va delante de la línea con la que entra cada foto (CAP2_DEFINICION §3).
 ##  «## U13» marca dónde se abre y se cierra la página.
 ##  Itsuki, Miku y Yotsuba se saltan si vispera_rapida es True (menú del Mov. 4).
@@ -2132,7 +2132,7 @@ label cap2_vispera_m5:
 
 label vispera_collage_nino:
 
-    ## U13: abrir la página de Nino. Con cita, las 4 fotos (y la 5.ª); sin cita, solo la FOTO 1.
+    ## U13: abrir la página de Nino. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
 
     if nino_rama_beat == "calida":
 
@@ -2258,7 +2258,7 @@ label vispera_collage_nino:
 
 label vispera_collage_ichika:
 
-    ## U13: abrir la página de Ichika. Con cita, las 4 fotos (y la 5.ª); sin cita, solo la FOTO 1.
+    ## U13: abrir la página de Ichika. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
 
     mc_pensamiento "La he visto dormida en tres sitios distintos del instituto. Ninguno era cómodo."
 
@@ -2384,7 +2384,7 @@ label vispera_collage_itsuki:
 
         return
 
-    ## U13: abrir la página de Itsuki. Con cita, las 4 fotos (y la 5.ª); sin cita, solo la FOTO 1.
+    ## U13: abrir la página de Itsuki. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
 
     if eco_almuerzo == "curry":
 
@@ -2508,7 +2508,7 @@ label vispera_collage_miku:
 
         return
 
-    ## U13: abrir la página de Miku. Con cita, las 4 fotos (y la 5.ª); sin cita, solo la FOTO 1.
+    ## U13: abrir la página de Miku. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
 
     ## FOTO 1 · cg_miku_acuario
     mc_pensamiento "En el acuario estaba sola con el pez más feo. Llevaba media hora leyendo el mismo cartel."
@@ -2622,7 +2622,7 @@ label vispera_collage_yotsuba:
 
         return
 
-    ## U13: abrir la página de Yotsuba. Con cita, las 4 fotos (y la 5.ª); sin cita, solo la FOTO 1.
+    ## U13: abrir la página de Yotsuba. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
 
     ## FOTO 1 · cg_yotsuba_acuario
     mc_pensamiento "Aquel domingo nos esperó 43 minutos en la puerta, para que no llegáramos y no hubiera nadie."

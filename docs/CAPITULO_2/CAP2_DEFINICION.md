@@ -183,8 +183,9 @@ cita 3 (variante B) y no llega al cumpleaños.
 A los jugadores les gustaron los del beat de casa del Cap. 1. Vuelven la noche del 4 de mayo:
 al preparar el regalo de cada hermana, él la recuerda y se abre su página del álbum.
 
-- **Quién sale:** las cinco (24/12/2026; antes, solo las tres con cita).
-- **Fotos:** con cita, 4 y la 5.ª en la cálida; sin cita, solo la del acuario.
+- **Quién sale:** existen los cinco, pero solo se abre el de una hermana con cita en el Cap. 2:
+  3 de 5 por partida (Adrian, 24/12/2026). Las otras dos, solo sus líneas, sin collage.
+- **Fotos:** 4, y la 5.ª en la cálida.
 - **Se pueden saltar:** los de Itsuki, Miku y Yotsuba, con `vispera_rapida` (menú del Mov. 4).
 
   | Hermana | Acuario | Cita | Beat | 5.ª (cálida) |
