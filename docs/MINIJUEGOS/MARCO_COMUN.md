@@ -225,6 +225,8 @@ Para añadir piezas al álbum: **polaroid** (U03) `Frame("ui/album/polaroid.png"
 - Nivel base y caída tras un fallo: la regla A del Cap. 2 (M01a, `CAP2_DEFINICION` §9 y `MJ_YOTSUBA_CAP2.md` §6), en el marco desde M03b solo con `cap=2`: `mj_nivel(cap)` cuenta `mj_beats_calidos()` y `mj_hasta` lleva la asistencia hasta asistida desde cualquier base. `cumple_mj[h]` guarda además `beats`.
 - Entrada y salidas: `mj_ejecutar` pasa `mj_estado["cap"]` a `mj_transicion` (cuarto argumento, por defecto 1); con 2 el antetítulo dice «MINIJUEGO · CUMPLEAÑOS».
 - Líneas de fallo propias del cumpleaños: `MJ_FALLOS_CAP2[h]` (M04a), solo con `cap=2`; la hermana que no esté ahí usa las de `MJ_FALLOS`.
+- Botones que aparecen solos o donde antes había otra cosa que se tocaba: apagados el primer medio segundo (séptimo argumento de `cinta_boton`; en It2, `IT2_T_GUARDA` y `en_guarda()`, M04b). Y al perder, la corrección espera a «Seguir», no a un reloj.
+- Fondo: el de la cita de cada hermana (23/12/2026, `CAP2_DEFINICION` §9).
 - Extras: un minijuego nuevo del Cap. 2 se apunta en `CUMPLE_MJ_JUEGO[h]` y sale solo en la pestaña «Capítulo 2» (`MJ_YOTSUBA_CAP2.md` §9).
 
 Mientras no se adapten, los cinco minijuegos funcionan, pero lo que dibujan a la izquierda de x 440 queda encima o debajo de la columna, y su chibi sigue en la posición antigua.

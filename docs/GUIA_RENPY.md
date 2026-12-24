@@ -316,6 +316,15 @@ al cargar, `extra_tras_cargar` los lee y con un texto da error. El estado vivo d
 se lee con `renpy.get_screen("mj_it2").scope["vivo"]`. Copiar el proyecto mientras corre otra
 suite puede agotar los 5 s de un `pause`: copiar antes de lanzar.
 
+**Testcases: táctil y clics** (M04b). `RENPY_VARIANT="touch large android mobile"` en el entorno
+prueba las variantes táctiles en el PC (no sustituye a un Android). Si el texto sale letra a
+letra, el primer clic solo lo completa: hace falta otro para cerrar la línea.
+
+**Un Transform que cambia en una screen hereda del anterior** (M04b). Si en el mismo sitio un `add`
+pasa de `Transform(x, matrixcolor=..., alpha=...)` a otro Transform sin esas propiedades, el nuevo
+copia el tinte y el zoom del viejo: así salían en sombra o encogidos los chibis de Extras. Dar a
+las dos variantes la misma forma y las propiedades explícitas (`matrixcolor=None, alpha=1.0`).
+
 **`at polaroid_giro(...)` pisa el `pos` del mismo `fixed`** (M04a), porque fija `align`: poner
 el `pos` en un `fixed` de fuera.
 

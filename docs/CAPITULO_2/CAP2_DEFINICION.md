@@ -798,7 +798,7 @@ lo que no está escrito ahí queda para G12:
   como está construido), `MJ_NINO_CAP2.md` (N2 · «Los pasos de la receta»: la receta que
   reescribió en la cálida, por turnos con dos fuegos, en `bg_cocina`) y `MJ_ITSUKI_CAP2.md`
   (It2 · «La ruta de los puestos»: repasa la ruta, cierra la libreta y se arma el encargo de
-  memoria; lógica hecha en M04a, 22/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
+  memoria; terminado en M04b, 23/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
   (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
 - **Diseño de M01b (23/12/2026):** fichas `MJ_ICHIKA_CAP2.md` (I2 · «El horario de la fiesta»: rejilla
   de horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora) y

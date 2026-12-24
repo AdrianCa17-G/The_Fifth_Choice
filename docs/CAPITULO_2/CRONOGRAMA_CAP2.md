@@ -12,9 +12,9 @@ de `docs/`, `docs/MINIJUEGOS/` y `docs/PLAN_TRADUCCION_Y_ENCUESTA.md` (ritmos me
 la v1.1). Si este cronograma choca con CAP2_DEFINICION, manda la definición; si choca con
 el código, manda el código.
 
-**Estado a 22/12/2026 (semana 4).** Guion: la apertura, las cinco citas y los tres beats están
+**Estado a 23/12/2026 (semana 4).** Guion: la apertura, las cinco citas y los tres beats están
 escritos y pulidos; los de Yotsuba e Ichika, integrados con su música (C05) y el de Miku, en C06. Arte: 25 sprites de calle, 5 CG del acuario y
-5 de la cita de Yotsuba, 5 de la cita de Ichika y 5 de la cita de Miku. Música: las 7 pistas y el tema del menú, en el juego (AU01). Interfaz: calendario de hojas, menú principal y tarjeta del Cap. 2 (U05), la tarjeta para quien viene de la v1.1, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum (U06), las tarjetas de Finales que crecen con el progreso (U07) y los puntos de control con «Continuar» (U11). Minijuegos del cumpleaños: el de Yotsuba, terminado (M03), y el de Itsuki, terminado (M04). **Punto de control 1 (dom 20) cumplido**, comprobado contra el repo:
+5 de la cita de Yotsuba, 5 de la cita de Ichika y 5 de la cita de Miku. Música: las 7 pistas y el tema del menú, en el juego (AU01). Interfaz: calendario de hojas, menú principal y tarjeta del Cap. 2 (U05), la tarjeta para quien viene de la v1.1, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum (U06), las tarjetas de Finales que crecen con el progreso (U07) y los puntos de control con «Continuar» (U11). Minijuegos del cumpleaños: el de Yotsuba, terminado (M03), y el de Itsuki, terminado (M04, con fotos propias: A27); los de Nino, Ichika y Miku, diseñados (M01a, M01b) y sin programar. **Punto de control 1 (dom 20) cumplido**, comprobado contra el repo:
 las cinco citas están en los hubs y se juegan enteras con `jump cap2_citas_prueba`. Del menú faltan los cinco sprites de cuerpo completo (A23, obligatorios).
 R04 y R05 ya están programados.
 

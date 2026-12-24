@@ -789,3 +789,10 @@ pone de repuesto la flor de su color con la inicial.
   `libreta`. En difícil se ven en blanco y negro: que se reconozcan por la forma. El corazón
   y el llavero no llevan icono desde M03b (17/12/2026): el juego los recorta de
   `cg_yotsuba_rueda` y `cg_yotsuba_entradas` (`Y3_CG`).
+- **Fotos de comida de «La ruta de los puestos»** (Cap. 2, A27, hechas el 23/12/2026):
+  `game/images/mj_it2/<clave>.webp`, 512×512, con su fondo (van en una polaroid: no se recortan).
+  PixAI, Tsubaki.2, 1:1, 4 por prompt. **También sin personajes conviene el LoRA de las
+  quintillizas, a 0.3:** comparado con el mismo prompt sin LoRA, da un dibujo más limpio y que se
+  lee mejor en pequeño. Las cantidades no siempre salen (de cuatro, una con los cuatro pinchos y una
+  con los dos pasteles): contarlas al elegir. Prompts: `MJ_ITSUKI_CAP2.md` §11.
+- **Pendiente (A26):** la castella de Miku y los iconos de Ichika; listas en la §11 de sus fichas.
