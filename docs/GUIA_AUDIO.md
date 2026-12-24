@@ -194,7 +194,7 @@ de Ichika y, en la rama cálida de Yotsuba, desde que habla Ichika.
 **`hogar` suena exactamente dos veces en todo el prólogo**: bajo el retrato
 familiar y en «Bien. Que sea difícil». Es el tema de Futaro. Si sonara también
 durante la cena dejaría de ser un tema y sería fondo — por eso existe `cena`.
-Desde el Capítulo 1, hogar suena siempre que el fondo es bg_cuarto_mc, sin 
+Desde el Capítulo 1, hogar suena siempre que el fondo es bg_cuarto_mc (o bg_cuarto_mc_dia, el de día), sin 
 importar la situación: es el cuarto y el tema de Futaro. Entra siempre después
 de un stop music, para que lo haga sobre silencio. En el beat casa vuelve al 
 final de cada reflexión con `play music hogar` fadein 2.0 volume 0.7. 

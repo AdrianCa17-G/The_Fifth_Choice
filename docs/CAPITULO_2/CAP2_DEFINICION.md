@@ -1081,7 +1081,7 @@ desenfocado o cortado).
 | Fondo de primavera con cerezos para la foto del menú [NUEVO] (A23; hoy, el parque) | Menú principal del Cap. 2 |
 
 Se reutilizan el departamento, la cocina (`bg_cocina`, `bg/cap1_beats`; también en el beat de Miku), la casa de los Uesugi
-(`comedor`, `cuarto_mc`) y los fondos del Cap. 1 para la variante `promesa` de la
+(`comedor`, `cuarto_mc` y, de día, `cuarto_mc_dia`, U12) y los fondos del Cap. 1 para la variante `promesa` de la
 apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nino.
 
 ### Audio, minijuegos e interfaz

@@ -199,7 +199,7 @@ label cap2_apertura:
 
 label cap2_ap_domingo_raiha:
 
-    scene bg_cuarto_mc
+    scene bg_cuarto_mc_dia
     with fade_dia
 
     play music hogar fadein 2.0 volume 1.0
@@ -261,7 +261,7 @@ label cap2_ap_domingo_raiha:
 
 label cap2_ap_domingo_dormir:
 
-    scene bg_cuarto_mc
+    scene bg_cuarto_mc_dia
     with fade_dia
 
     play music hogar fadein 2.0 volume 1.0
@@ -319,7 +319,7 @@ label cap2_ap_domingo_dormir:
 
 label cap2_ap_domingo_grupo:
 
-    scene bg_cuarto_mc
+    scene bg_cuarto_mc_dia
     with fade_dia
 
     play music hogar fadein 2.0 volume 1.0
@@ -345,7 +345,7 @@ label cap2_ap_domingo_grupo:
 
     mc_pensamiento "Y debajo, cinco respuestas a una sola pregunta."
 
-    scene bg_cuarto_mc
+    scene bg_cuarto_mc_dia
     with dissolve
 
     ## Su mensaje ya estaba enviado: entra como historial (desde = 1).
@@ -400,7 +400,7 @@ label cap2_ap_domingo_grupo:
 
 label cap2_ap_domingo_promesa:
 
-    scene bg_cuarto_mc
+    scene bg_cuarto_mc_dia
     with fade_dia
 
     play music hogar fadein 2.0 volume 1.0

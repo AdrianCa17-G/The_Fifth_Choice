@@ -275,7 +275,8 @@ default persistent.e6_mj_ganado_itsuki  = False
 ##  3. FONDOS BG
 ################################################################################
 
-image bg_cuarto_mc     = "bg/cuarto_mc.webp"
+image bg_cuarto_mc     = "bg/cuarto_mc.webp"        ## de noche
+image bg_cuarto_mc_dia = "bg/cuarto_mc_dia.webp"
 image bg_comedor       = "bg/comedor.webp"
 image bg_escuela     = "bg/escuela.webp"
 image bg_aula          = "bg/aula_manana.webp"

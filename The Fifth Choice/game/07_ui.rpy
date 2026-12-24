@@ -20,6 +20,7 @@ init -5 python:
     BG_LUGAR = {
 
         "bg_cuarto_mc": _("Habitación de [nombre_jugador]"),
+        "bg_cuarto_mc_dia": _("Habitación de [nombre_jugador]"),
         "bg_comedor": _("Casa de los Uesugi"),
         "bg_escuela": _("Instituto Asaba"),
         "bg_aula": _("Aula · Día"),
