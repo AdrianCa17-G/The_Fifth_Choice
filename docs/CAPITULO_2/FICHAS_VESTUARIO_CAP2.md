@@ -25,6 +25,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 20/12/2026 (A08, CG de la cita de Miku y fondo del museo):** prompts, keepers y lecciones de los 5 CG y del fondo al final de §2bis. El CG 5 cambió el texto (l. 887-893): el modelo no dibuja un auricular compartido.
 
+**Revisión del 24/12/2026 (A25, `cg_madre_foto`):** prompts, keepers, composición y lecciones del CG de Rena con las cinco de niñas, al final de §2bis.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -1630,6 +1632,88 @@ Negativo (el de la primera tanda):
 
 El prompt pedía el auricular compartido y el keeper salió con los dos puestos; se queda tal cual
 para poder regenerarlo con su semilla.
+
+---
+
+### cg_madre_foto · Rena con las cinco de niñas (A25, 24/12/2026)
+
+**Qué es:** la foto que guarda Maruo e imprime Isanari; premio de 3 de 3 beats cálidos (CAP2_DEFINICION §9).
+Tres piezas compuestas a 1920×1080: el fondo, Rena sola y las cinco niñas en grupo.
+
+**Configuración:** Tsubaki.2 Pro (7.800), con campo negativo, 1280×720, tandas de 4. Sin LoRA de personaje.
+
+| Pieza | LoRA de serie | Tandas | Keeper | ID de PixAI |
+|---|---|---|---|---|
+| Fondo | 0.3 | 1 | Render 4 | 2092963853692138752 |
+| Las cinco niñas | 0.3 | 1 | Render 2 | ____ (pendiente) |
+| Rena | 0.3 (la 1.ª tanda, a 0.2) | 2 | Render 1 de la segunda | 2092970010918729392 |
+
+**Retoque:** una sola pasada en ChatGPT sobre el render de las niñas, para quitarles el flequillo (raya al
+medio y frente descubierta, como en el anime). Rena no lleva ninguna edición.
+
+**Composición:** `herramientas/componer_madre_foto.py` (fondo, Rena detrás y las niñas delante). Las niñas van a
+1536 px de ancho y Rena al 99 %. Baja la saturación del fondo (el original mide 175 de media) y pone las sombras
+con la luz desde la izquierda. El CG final mide 90 de saturación media: algo más que el 68-84 de referencia,
+por la madera y el tatami. Se acepta.
+
+**Lo que se acepta:**
+- La fila de cinco es simétrica y frontal: es la excepción de los CG de grupo (GUIA_ARTE §7).
+- El flequillo de Rena le roza un ojo, como en el anime.
+- La quinta niña queda algo más alta que las demás: tiene la cabeza ladeada.
+- La carpa cuelga por dentro, junto a la ventana, y no fuera.
+
+**Lecciones nuevas de A25:**
+- **`bangs` siempre pinta flequillo**, aunque lleve delante `center parted`. Para una frente descubierta hay que
+  describir la frente, no el flequillo.
+- **Sin `go-toubun no hanayome style` en el positivo**, y con los peinados de las cinco en el negativo, la LoRA de
+  serie a 0.3 dio cinco niñas idénticas en 4 de 4.
+- **Cinco figuras iguales en una sola fila** salieron cinco en 4 de 4.
+- **`from above her head` o `kneeling upright` dan picado** (4 de 4 en la primera tanda de Rena; se cambiaron los
+  dos a la vez, así que no se sabe cuál pesa más). Con `cowboy shot`, `standing straight` y el picado a 1.35 en el
+  negativo salió de frente en 4 de 4.
+- **Rena no se convierte en Itsuki** ni a 0.2 ni a 0.3 con las estrellas y el ahoge en el negativo (0 de 8).
+- **Para componer, la figura de detrás va sobre gris liso** (recorte limpio con camisa blanca y pelo rojo) y las de
+  delante, dentro de un cuarto parecido, para que traigan su luz.
+- **La edición de ChatGPT salió alineada** con el original (1-2 px) y más grande (1672×941). Por eso se usó entera y
+  no con máscara, como manda la fórmula de Maruo: solo si se comprueba que no movió las caras.
+
+#### Fondo
+
+Positivo:
+```
+masterpiece, best quality, absurdres, scenery, indoors, (no humans, empty room, unoccupied, scenery only:1.2), small old japanese apartment living room, (straight frontal view of the back wall, back wall parallel to the frame:1.25), camera at the eye level of a person sitting on the floor, horizon line roughly horizontal at the middle of the frame, medium distance view, (wide open empty tatami floor in the center of the frame:1.25), worn golden green tatami mats with dark cloth borders, tatami floor filling the lower third of the frame, (closed plain fusuma panels in muted warm beige with thin dark wooden frames along the back wall:1.2), dark wooden pillar, aged ochre plaster wall, (a wooden framed window on the left side of the frame with bright spring daylight coming in:1.15), fresh green leaves outside the window, (a small colorful koinobori carp streamer hanging outside the window:1.1), a low dark wooden shelf with a few old books against the wall on the right edge of the frame, a folded low table leaning against the wall on the right edge, sparse humble room, few belongings, old but clean and cared for, (warm golden late morning sunlight falling across the tatami from the left:1.2), soft warm shadows, warm saturated colors, nostalgic atmosphere, soft shading, detailed background, go-toubun no hanayome style, anime background art
+```
+
+Negativo:
+```
+(1girl, 1boy, people, person, child, crowd, character, human figure, silhouette, doll, mannequin:1.3), face, portrait on the wall, framed photo, family altar, (table in the center of the frame, furniture in the center of the room, cushion in the center of the room, futon:1.25), (open door, open doorway, corridor, view into another room:1.2), western door, door knob, elevator, (corner of the room in the center, diagonal walls, two point perspective:1.2), luxurious room, large traditional mansion, ryokan, temple, tea room, japanese garden, tokonoma alcove, hanging scroll, painted fusuma, crane painting, floral pattern on the panels, modern apartment, sofa, bed, television, computer, air conditioner, bookshelf covering the wall, clutter, trash, broken walls, torn paper, food, cake, plates, cups, (large legible text, calendar, poster, signboard text, kanji text, latin alphabet lettering, logo:1.2), night, sunset, orange sky, rain, dark underlit room, (cool blue lighting, blue color cast over the whole image, monochrome blue tint:1.15), desaturated washed out colors, sepia, dutch angle, tilted camera, rotated composition, diagonal horizon, fisheye, bird's eye view, top down view, aerial view, low angle, worm's eye view, ceiling filling the frame, frame, border, decorative frame, multiple views, split panel, letterboxing, watermark, signature, blurry
+```
+
+Sin `sliding doors` en el negativo: borraría los paneles.
+
+#### Las cinco niñas
+
+Positivo (el del keeper; `center parted bangs` les puso el flequillo que luego se quitó):
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, wide horizontal composition, (5girls, exactly five little girls sitting side by side in one single row:1.3), (identical quintuplet sisters, same face, same hair, same height, same dress:1.3), children, elementary school age, small child proportions, round childish faces, (all five at the same depth, evenly spaced across the frame, shoulder to shoulder:1.2), straight frontal view, camera at the eye level of the seated children, horizon line roughly horizontal, (their heads at the middle of the frame height, the upper third of the frame showing only the empty wall above their heads:1.3), full seated figures, knees near the bottom edge of the frame, (very long straight pink hair reaching the waist, soft coral pink hair, center parted bangs, long side locks, plain hair with no ribbons:1.25), blue eyes, (kneeling on the tatami in seiza, knees together, hands resting on their laps:1.2), (matching simple white sleeveless summer dresses with round necklines, long skirts covering their knees, thin lilac belt with a small lilac bow at the waist:1.25), (each girl with a different cheerful expression:1.2), one laughing with closed eyes, one with a big open mouth smile, one with a shy closed mouth smile, one giggling, one grinning proudly, looking at the viewer, indoors, small old japanese apartment living room, closed plain fusuma panels in muted warm beige with thin dark wooden frames along the back wall, golden green tatami mats with dark cloth borders, a wooden framed window on the left edge with bright spring daylight, sparse humble room, background slightly out of focus, (warm golden late morning sunlight from the left on their faces and hair:1.15), soft shadows on the tatami beneath them, strong horizontal highlight bands in their hair, warm colors, nostalgic family photo atmosphere, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(6girls, six girls, sixth person, 4girls, four girls, extra person in the background:1.3), (adult, woman, mother, teenager, mature body, breasts, cleavage:1.3), 1boy, man, (different hairstyles, different hair colors, short hair, bob cut, brown hair, orange hair, blonde hair, black hair, dark red hair:1.3), (hair ribbons, hair bow, rabbit ear ribbon, headphones, star hair clips, hairband, hat, twintails, ponytail, braid:1.3), (different outfits, school uniform, sailor collar, blazer, cardigan, sweater, colored dress, patterned dress, short skirt, swimsuit, kimono:1.25), (standing, lying down, back view, facing away, girls behind other girls, two rows, girl in the foreground:1.25), (head near the top edge, heads cut off by the top edge, close-up, portrait:1.2), distant shot, tiny figures, crying, sad, angry, sleepy, blank expression, open door, table in front of them, food, cake, toys, large legible text, calendar, night, sunset, (cool blue lighting, blue color cast over the whole image:1.15), dark underlit scene, neon yellow, dutch angle, tilted camera, rotated composition, diagonal horizon, bird's eye view, top down view, low angle, worm's eye view, fisheye, frame, border, multiple views, split panel, watermark, signature, speech bubble, letterboxing, extra arms, extra hands, extra fingers, deformed hands, fused fingers
+```
+
+#### Rena (segunda tanda)
+
+Positivo:
+```
+masterpiece, best quality, official anime screencap, visual novel character sprite, 1girl, solo, only one person in the entire image, only one face in the image, (straight front view, facing the viewer, camera at her eye level:1.3), (cowboy shot:1.2), standing straight, straight back, head upright, shoulders level, centered figure, (her whole head inside the frame, wide empty margin above her hair:1.3), (mature adult woman in her thirties, elegant mother, school teacher:1.25), slender build, long slim face, refined features, (long wavy dark red hair, deep crimson hair falling in loose waves over both shoulders and past her chest:1.25), (long side swept bangs parted on one side, bangs sweeping toward the left side of the image, forehead partly visible:1.25), (both eyes fully visible and uncovered, clear unobstructed face:1.2), (narrow calm violet blue eyes, long eyelashes:1.2), thin eyebrows, small pearl stud earrings, (composed face, the faintest beginning of a smile, closed lips, corners of the mouth barely lifting:1.25), (gentle eyes, quiet warmth in her gaze:1.15), looking straight at the viewer, arms relaxed straight down at her sides, (plain white collared button up shirt, buttoned up to the neck, long sleeves, loose modest fit:1.25), shirt tucked into a plain black high waisted skirt, (plain flat medium grey background, empty solid background:1.25), (evenly lit figure, soft frontal light, flat studio lighting:1.25), strong horizontal highlight bands in her hair, warm colors, clean lineart, soft anime shading, natural hands with five fingers
+```
+
+Negativo:
+```
+(from above, high angle, bird's eye view, top down view, looking down at her, foreshortening, leaning forward, bowing, head lowered:1.35), (head cut off by the top edge, cropped head, hair touching the top edge:1.3), (hard shadows, strong sunlight, dramatic lighting, backlight, rim light, face in shadow, high contrast:1.25), (hair across her nose, hair strand over her face, hair between the eyes, one eye hidden behind hair:1.25), (teenager, young girl, child, high school student, round childish face, big round eyes:1.3), (star hair clips, hair ornament, hair ribbon, hair bow, hairband, ahoge, one strand of hair sticking up, headphones:1.3), (straight blunt bangs, even fringe, hime cut, straight hair, short hair, ponytail, twintails, braid, bun:1.25), (pink hair, orange hair, brown hair, bright scarlet hair:1.2), (broad smile, grin, open mouth, teeth, laughing:1.25), crying, tears, sad, angry, frowning, blushing, heavy blush, sleepy, half closed eyes, closed eyes, glasses, heavy makeup, bright red lipstick, (cleavage, open collar, unbuttoned shirt, tight shirt, huge breasts:1.3), school uniform, sweater vest, blazer, jacket, necktie, neck ribbon, apron, short sleeves, kimono, necklace, (2girls, multiple girls, twins, duplicate character:1.25), 1boy, second face, extreme close-up, room, furniture, window, scenery, patterned background, gradient background, profile view, three quarter view, from behind, looking away, dutch angle, tilted camera, low angle, from below, (cool blue lighting, blue color cast over the whole image:1.15), desaturated washed out colors, frame, border, multiple views, split panel, text, watermark, signature, speech bubble, letterboxing, extra arms, extra hands, extra fingers, deformed hands, fused fingers
+```
 
 ---
 

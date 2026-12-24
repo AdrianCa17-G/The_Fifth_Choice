@@ -301,6 +301,9 @@ image cg_hermanas_estudiando = "cg/estudio_hermanas.webp"
 image cg_cinco_estudiando    = "cg/cinco_estudiando.webp"
 image cg_cinco_repasando     = "cg/cinco_repasando.webp"
 
+# Cap. 2, cumpleaños
+image cg_madre_foto          = "images/cg/cap2_cumple/madre_foto.webp"
+
 ################################################################################
 ##  5. SPRITES
 ################################################################################

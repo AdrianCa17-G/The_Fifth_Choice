@@ -754,12 +754,28 @@ Son color, no tramas (§7.5).
   cierra el círculo.
 - **No repetir:** ni los pudines (beat de Yotsuba) ni la receta (cita de Nino). El
   pastel de Miku no es receta de la madre.
-- **CG `cg_madre_foto` [NUEVO]:** la madre con las cinco de niñas, todavía idénticas.
-  - Son seis figuras y no caben en un solo prompt de PixAI (§5). Se hace con la
-    madre sola y las cinco en grupo, compuestas, o con un encuadre que deje a la
-    madre a medias.
-  - Sin LoRA de la madre, se usa la fórmula de Maruo (§10).
-  - Va en la sección «Capítulo 2» de la Galería, con el hueco visible y bloqueado.
+- **CG `cg_madre_foto`: hecho (A25, 24/12/2026).** Rena con las cinco de niñas, todavía idénticas. Prompts en
+  FICHAS §2bis. Va en la sección «Capítulo 2» de la Galería, con el hueco visible y bloqueado (U14).
+  - **Lo que se ve (G13 escribe mirando esto):**
+    - **El sitio:** la sala de tatami de un departamento viejo y humilde, de día. Paneles correderos lisos al fondo,
+      la pared desconchada bajo la ventana, unos libros viejos y una tabla apoyada a la derecha.
+    - **La fecha:** una carpa de tela (koinobori) cuelga junto a la ventana, a la izquierda; fuera, hojas verdes de
+      primavera. Es lo único que dice que es 5 de mayo: no hay ningún texto.
+    - **Las cinco:** en fila, arrodilladas en el tatami, con las manos sobre el regazo. Mismo pelo rosa muy largo,
+      con raya al medio y la frente descubierta; mismo vestido blanco con lazo lila en la cintura.
+    - **Sus caras, de izquierda a derecha:** la primera ríe a carcajadas con los ojos cerrados; la segunda, igual; la
+      del centro sonríe con la boca cerrada, muy recta; la cuarta sonríe con la cabeza ladeada; la quinta enseña
+      los dientes y se inclina hacia las demás.
+    - **Rena:** detrás, en el centro, más alta que ellas. Pelo rojo oscuro, largo y ondulado, con el flequillo de
+      lado casi sobre un ojo; camisa blanca abotonada hasta el cuello y pendientes de perla. Mira a la cámara con
+      una sonrisa mínima, con la boca cerrada: es la única que casi no sonríe.
+  - **Lo que no se ve, y no se debe escribir como si se viera:** comida, pastel, regalos, mesa, las manos de Rena, un
+    abrazo, ni quién toma la foto. Tampoco se distingue quién es quién entre las cinco.
+  - **Propuesta para la escena, sin decidir (se cierra en G13):** la sonrisa de Rena no se está apagando, está
+    empezando. No sabía sonreír cuando se lo pedían, las cinco intentaban hacerla reír y la cámara disparó medio
+    segundo antes. Isanari, que es fotógrafo y fue su alumno, es quien lo ve.
+  - **Contexto de Adrian para G13:** la madre se llama Rena Nakano. Maruo fue su alumno, después su médico, y se
+    casaron antes de que ella muriera para que él se quedara con las niñas. Por eso la foto la guarda él.
 - **Palabras:** ~1.000 (entre 800 y 1.200).
 
 **`cg_tres_foto` [NUEVO] (24/12/2026):** foto vieja de Maruo e Isanari de estudiantes, con su
