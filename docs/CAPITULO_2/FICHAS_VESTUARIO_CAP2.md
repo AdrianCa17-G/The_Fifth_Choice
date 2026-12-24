@@ -1656,6 +1656,10 @@ medio y frente descubierta, como en el anime). Rena no lleva ninguna edición.
 con la luz desde la izquierda. El CG final mide 90 de saturación media: algo más que el 68-84 de referencia,
 por la madera y el tatami. Se acepta.
 
+**Para recomponer:** la tercera entrada del script es el render de las niñas **retocado en ChatGPT** (1672×941), no
+el de PixAI, y no está en el repo: Adrian lo tiene en Descargas («Cinco hermanas de cabello rosa en tatami.png»).
+Fondo y Rena se vuelven a bajar de PixAI. No se comprobó que el script reproduzca el CG final.
+
 **Lo que se acepta:**
 - La fila de cinco es simétrica y frontal: es la excepción de los CG de grupo (GUIA_ARTE §7).
 - El flequillo de Rena le roza un ojo, como en el anime.
