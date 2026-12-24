@@ -24,7 +24,7 @@ Las interconexiones entre bloques viven en `02_cap1_conexiones.rpy`.
 | Hubs (mapa, evento, control de desaires) | `02_cap1_hubs.rpy` + `hub_mapa.rpy` |
 | Eventos de hermana | `02_cap1_Ichika.rpy`, `_Nino`, `_Miku`, `_Yotsuba`, `_Itsuki` |
 | Beats fijos | `02_cap1_beat_Itsuki.rpy`, `_beat_Nino`, `_beat_casa` (con `07b_collage.rpy`) |
-| Evento 6 | `02_cap1_evento6.rpy` + `10_*.rpy`, `12_e6_pantallas.rpy`, `15_chat_grupo.rpy` |
+| Evento 6 | `02_cap1_evento6.rpy` + `10_*.rpy`, `12_e6_boletin.rpy`, `15_chat_grupo.rpy` |
 | Despido temprano | `02_cap1_final_malo.rpy` (entrada en `05_finales.rpy`) |
 | Cierre | `14_progreso_chicas.rpy`, `16_creditos.rpy` |
 
@@ -141,7 +141,7 @@ cálida**, promesa si no fue visitada y gesto final.
 
 **Notas.** Todas aprueban, siempre. Cada una saca 100 en su materia y entre 60 y
 89 en las demás, según su estado y el estado de entrada. El boletín
-(`12_e6_pantallas.rpy`) solo muestra notas, nunca afinidad.
+(`12_e6_boletin.rpy`) solo muestra notas, nunca afinidad.
 
 **Minijuegos** (detalle en `docs/MINIJUEGOS/`):
 

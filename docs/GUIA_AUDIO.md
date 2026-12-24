@@ -554,6 +554,7 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Cualquier cita | `descubrimiento` no suena |
 | Beat de Yotsuba (C05, 22/12) | `cotidiano`; en la Grieta solo `amb_reloj`; `yotsuba_tema` desde la Decisión hasta el fundido a negro (en la cálida, `descubrimiento` cuando habla Ichika); `cotidiano` al día siguiente |
 | Beat de Ichika (C05, 22/12) | `cotidiano`; `descubrimiento` a 0.6 en la Grieta; `ichika_tema` desde la Decisión hasta «11 días» |
+| Víspera (G10, borrador 24/12) | Sin silencios: `cena`; `caos` al entrar Yotsuba; `cotidiano` desde el trozo de papel; `cena` en el Mov. 4; `hogar` al explicar por qué gasta su sueldo; `cotidiano` con Isanari; `hogar` en la foto. Los collages heredan la pista que suena |
 | Apertura en el acuario | `acuario` (hoy suenan `main_theme` y los temas de hermana, provisionales) |
 | Cumpleaños | `cumpleanos` |
 | Menú principal del Cap. 2 | `menu_cap2` (cover de «Day 1»); lo elige `menu_elegir_musica`. Suena sin cortes en los submenús y para con la tarjeta del capítulo |

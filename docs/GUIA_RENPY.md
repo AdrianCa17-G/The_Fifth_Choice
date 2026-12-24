@@ -51,7 +51,7 @@ corresponde.
 ### `label start` es único
 
 Vive en `00_definiciones.rpy` y en ningún otro archivo. Los demás usan
-`label prologo`, `label cap1_inicio`, etc. Un `label start` duplicado es un error
+`label prologo`, `label cap1_apertura`, etc. Un `label start` duplicado es un error
 de carga.
 
 ### Los puntos se suman con el helper
