@@ -780,10 +780,15 @@ pone de repuesto la flor de su color con la inicial.
   sitio, deja de empalmar.
 - **Las demás van más pequeñas** (`mj_chibi_vista`, zoom 0.34 por defecto), como
   las corredoras del relevo de Yotsuba.
+- **Con la ropa de calle (Cap. 2, A11 y A12):** `game/images/chibis/cap2/<hermana>_<expresion>.png`,
+  mismo formato. El mapa del hub los usa solos en cuanto existan, hermana por hermana (`corcho_chibi`,
+  `hub_corcho.rpy`); si a una le falta una expresión sale su `neutral` de calle, así que conviene
+  meter primero ese. Los minijuegos no miran esa carpeta: siguen con los del Cap. 1.
 - **Raiha (Cap. 2, A13):** un solo chibi, `raiha_neutral.png`, con el mismo formato
   (512×512, pies en la fila ~496). Hoy no tiene ninguno. Sale pequeño (zoom 0.27) en su
   tarjeta de señuelo de «El juego de las cinco» y (zoom 0.26) en su ficha de «La ruta de los
-  puestos»; mientras falte, las dos enseñan una «R».
+  puestos»; mientras falte, las dos enseñan una «R». También se asoma (zoom 0.40) en el mapa del hub del
+  Cap. 2, por azar; ahí, mientras falte, no sale.
 - **Iconos de objetos de «El juego de las cinco»** (Cap. 2, A13): `game/images/mj_y3/<clave>.png`,
   512×512 con fondo transparente, el objeto solo y centrado: `guion`, `receta`, `entrada` y
   `libreta`. En difícil se ven en blanco y negro: que se reconozcan por la forma. El corazón

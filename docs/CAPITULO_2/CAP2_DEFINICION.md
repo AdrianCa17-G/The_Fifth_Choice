@@ -165,7 +165,7 @@ cita 3 (variante B) y no llega al cumpleaños.
 
 | Pieza | Qué es |
 |---|---|
-| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04. **U04a (16/12):** el corcho «Flor de rutas» (`hub_corcho.rpy`) sustituye al mapa provisional; las fotos del mapa quedan para A21. **U04b (19/12):** al volver de la cita, «Cita completada» (`cita_completada`) cierra el hub en negro |
+| **Hub** | Solo la elección: cortinilla, mapa y animación de «tarde completada». Sin texto. **Hoy (C03a, 08/12):** `with pagina` + el mapa de bandas del Cap. 1 como provisional, sin «tarde completada»; el corcho y «Cita completada» llegan en U04. **U04a (16/12):** el corcho «Flor de rutas» (`hub_corcho.rpy`) sustituye al mapa provisional; las fotos del mapa quedan para A21. **U04b (19/12):** al volver de la cita, «Cita completada» (`cita_completada`) cierra el hub en negro. **U04c (23/12):** un chibi por plan libre que reacciona al foco y a la elección, y Raiha, que a veces se asoma y le habla a quien juega (GUIA_UI §4) |
 | **Cita** | La escena con la hermana elegida. Lo único que da puntos |
 | **Interconexión** | El tejido entre bloques: pasa el tiempo, la hermana visitada reacciona, las no visitadas se quejan, hay celos (§7) y se prepara lo siguiente |
 
@@ -1093,7 +1093,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Tema del menú principal del Cap. 2, aparte (AU01: en el juego) | 1 |
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
-| Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos», A13) | 1 |
+| Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos»; también se asoma en el mapa del hub, U04c; A13) | 1 |
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Fotos de los puestos de «La ruta de los puestos» (`images/mj_it2/`; A27) | 6 |
 | La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26) | 9 |

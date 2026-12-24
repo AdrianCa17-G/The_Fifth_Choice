@@ -325,6 +325,17 @@ pasa de `Transform(x, matrixcolor=..., alpha=...)` a otro Transform sin esas pro
 copia el tinte y el zoom del viejo: así salían en sombra o encogidos los chibis de Extras. Dar a
 las dos variantes la misma forma y las propiedades explícitas (`matrixcolor=None, alpha=1.0`).
 
+**Un adorno al azar dentro de una pantalla** (U04c): `renpy.random` queda apuntado en el rollback, y
+`renpy.random.Random()` sin semilla también, porque la saca de él. Para algo que no toca la partida,
+el `random` de Python en una función de `init python` (`corcho_raiha_sale`).
+
+**Animar antes de devolver una elección** (U04c). El botón de una `call screen` solo apunta la elegida
+con `SetScreenVariable`, y un `timer` hace `[Function(renpy.fix_rollback), Return(elegida)]`. Mientras
+dura, los demás botones van con `sensitive False`. «Atrás» a mitad vuelve antes de elegir.
+
+**Testcases: esperar una línea que ya salió antes** (U04c). Tras `FileLoad`, un `pause until` que busca
+un texto en el registro propio se cumple con el de antes de cargar: vaciar el registro primero.
+
 **`at polaroid_giro(...)` pisa el `pos` del mismo `fixed`** (M04a), porque fija `align`: poner
 el `pos` en un `fixed` de fuera.
 

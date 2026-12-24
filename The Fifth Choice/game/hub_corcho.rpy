@@ -9,6 +9,8 @@
 ##  demás. Bajo la casa, los tres huecos de las tardes: la polaroid de cada cita
 ##  ya hecha está en el suyo, en sepia y con el sello de tinta de su tarde (tono
 ##  según la rama, hub_tono).
+##  Abajo, el chibi de cada plan libre (U04c): neutral; con el foco, esfuerzo; al elegirla
+##  salta, feliz, y el mapa se cierra. Las otras solo se ponen tristes en la tarde 3.
 ##
 ##  Solo con ui_estilo "album" (cap2_hub elige la pantalla): el Cap. 1 y el mapa
 ##  de bandas (hub_mapa.rpy) no se tocan. Al final, «Cita completada» (U04b).
@@ -27,6 +29,21 @@ define CORCHO_HUECO_Y = 950             # centro de los tres huecos
 define CORCHO_MINI = 0.32               # polaroid en su hueco (115 × 192 = MAPA_HUECO)
 define CORCHO_TINTA = "#3E2E24"         # = MJ_TINTA_PAPEL
 define CORCHO_VELO = 0.32               # cuánto se apagan las polaroids sin foco
+define CORCHO_SALTO = 0.7               # del clic al cierre del mapa: un salto de mj_chibi_salto
+define CORCHO_TOQUES = 3                # toques seguidos a un chibi para que reaccione
+
+## Easter egg: Raiha se asoma en uno de cada cinco mapas y le habla a quien juega. Saluda
+## con la primera línea; cada toque saca la siguiente. Sin su PNG (A13a), no sale nunca.
+define CORCHO_RAIHA_AZAR = 0.2
+define CORCHO_RAIHA = (1525, 1036, 0.40)    # como `chibi` de CORCHO_PLANES
+define CORCHO_RAIHA_LINEAS = [
+    _("¡Hola! Sí, a ti te hablo."),
+    _("Yo no salgo en el mapa. ¡Shhh!"),
+    _("¿Ya cenaste? ¡No me mientas!"),
+    _("¡Esa espalda, bien recta!"),
+    _("¿A quién elegir? ¡Eso es cosa tuya!"),
+    _("Cuida a mi hermanito, ¿sí?"),
+]
 
 image mapa_corcho_fondo = Fixed(
     Tile("ui/album/mapa_corcho.png", size=(1920, 1080)),
@@ -45,31 +62,33 @@ image mapa_corcho_fondo = Fixed(
 ##            antenas, ahoge) se dibuja DELANTE del marco: corcho_pop.
 ##   fondo  = el fondo de su cita (1920×1080), recortado al centro en vertical.
 ##   sustituto = sprite c2_ que se usa mientras no exista la imagen.
+##   chibi  = (x del centro, y del borde inferior del PNG, zoom).
 init 2 python:
     import math
+    import random
 
     CORCHO_PLANES = [
-        dict(hermana="ichika", nombre=_("Ichika"), pos=(200, 340), giro=-1.6,
+        dict(hermana="ichika", nombre=_("Ichika"), pos=(200, 340), giro=-1.6, chibi=(180, 1002, 0.56),
              linea=_("Esta tarde tengo un papel libre. Es tuyo."), lugar=_("Salón de actos"),
              imagen="images/hubs/cap2/ichika_hub.png",
              fondo="images/bg/cap2_citas/salon_actos.webp",
              sustituto="sprites/ichika_sprites/cap2/ichika_c2_guino.png"),
-        dict(hermana="nino", nombre=_("Nino"), pos=(580, 412), giro=1.4,
+        dict(hermana="nino", nombre=_("Nino"), pos=(580, 412), giro=1.4, chibi=(425, 1036, 0.56),
              linea=_("Hoy cocino yo. Tú cargas las bolsas."), lugar=_("Calle comercial"),
              imagen="images/hubs/cap2/nino_hub.png", subir=16,
              fondo="images/bg/cap2_citas/calle_comercial.webp",
              sustituto="sprites/nino_sprites/cap2/nino_c2_arreglandose.png"),
-        dict(hermana="miku", nombre=_("Miku"), pos=(960, 340), giro=-1.1,
+        dict(hermana="miku", nombre=_("Miku"), pos=(960, 340), giro=-1.1, chibi=(668, 1002, 0.56),
              linea=_("Me sobra una entrada."), lugar=_("Museo de historia"),
              imagen="images/hubs/cap2/miku_hub.png",
              fondo="images/bg/cap2_citas/museo_sengoku.webp",
              sustituto="sprites/miku_sprites/cap2/miku_c2_escondida.png"),
-        dict(hermana="yotsuba", nombre=_("Yotsuba"), pos=(1340, 412), giro=1.8,
+        dict(hermana="yotsuba", nombre=_("Yotsuba"), pos=(1340, 412), giro=1.8, chibi=(1310, 1036, 0.56),
              linea=_("¡Tengo dos entradas! ¿Vienes?"), lugar=_("Parque de diversiones"),
              imagen="images/hubs/cap2/yotsuba_hub.png", subir=205,
              fondo="images/bg/cap2_citas/parque_diversiones.webp",
              sustituto="sprites/yotsuba_sprites/cap2/yotsuba_c2_saludando.png"),
-        dict(hermana="itsuki", nombre=_("Itsuki"), pos=(1720, 340), giro=-1.4,
+        dict(hermana="itsuki", nombre=_("Itsuki"), pos=(1720, 340), giro=-1.4, chibi=(1750, 1002, 0.56),
              linea=_("Cuatro bocados. Te los debo."), lugar=_("Calle de puestos"),
              imagen="images/hubs/cap2/itsuki_hub.png", subir=93,
              fondo="images/bg/cap2_citas/calle_puestos.webp",
@@ -133,6 +152,28 @@ init 2 python:
             fotos[p["hermana"]] = (corcho_foto(p), corcho_foto(p, True))
         return fotos
 
+    def corcho_animar():
+        """¿Salta el chibi al elegir? No saltando, ni con Transiciones apagado, ni al
+        releer una tarde ya elegida (rollback fijo). Al cargar en el mapa, sí."""
+        if renpy.is_skipping() or renpy.in_fixed_rollback():
+            return False
+        return preferences.transitions != 0
+
+    def corcho_chibi(hermana, expresion, zoom):
+        """El chibi de calle (images/chibis/cap2/) si ella ya lo tiene; si le falta esa
+        expresión, su neutral de calle; si no tiene ninguno, el del Cap. 1."""
+        for e in (expresion, "neutral"):
+            ruta = MJ_CHIBI_RUTA + "cap2/" + hermana + "_" + e + ".png"
+            if renpy.loadable(ruta):
+                return Transform(ruta, zoom=zoom)
+        return mj_chibi(hermana, expresion, zoom)
+
+    def corcho_raiha_sale():
+        """¿Se asoma Raiha en este mapa? Con el random de Python: el de renpy.random
+        queda apuntado en el rollback, y esto es solo un adorno de la pantalla."""
+        return (renpy.loadable(MJ_CHIBI_RUTA + "raiha_neutral.png")
+                and random.random() < CORCHO_RAIHA_AZAR)
+
     def corcho_ruta(p):
         """(largo, grados, punto medio) de la ruta de la casa al pie de su
         polaroid. Entra un poco bajo el pie: la polaroid tapa el final."""
@@ -164,6 +205,11 @@ screen mapa_corcho(hub_actual=1):
     ## Las fotos se montan UNA vez por apertura, no en cada hover.
     default fotos = corcho_fotos()
 
+    default elegida = None          # la hermana elegida, mientras su chibi salta
+    default toques = (None, 0)      # easter egg: (hermana, toques seguidos a su chibi)
+    default raiha = corcho_raiha_sale()
+    default raiha_linea = 0
+
     $ visitadas = hub_lista(2)
     $ foco = GetTooltip("mapa_corcho")
 
@@ -171,6 +217,10 @@ screen mapa_corcho(hub_actual=1):
     on "show" action SetVariable("hub_toque", None)
     if renpy.variant("touch") and hub_toque is not None:
         $ foco = hub_toque
+
+    if elegida is not None:
+        $ foco = elegida
+        timer CORCHO_SALTO action [Function(renpy.fix_rollback), Return(elegida)]
 
     add "mapa_corcho_fondo"
 
@@ -208,22 +258,32 @@ screen mapa_corcho(hub_actual=1):
             fixed:
                 xysize (1920, 1080)
                 at corcho_entra(i)
-                use corcho_polaroid(p, fotos[p["hermana"]][0], foco)
+                use corcho_polaroid(p, fotos[p["hermana"]][0], foco, elegida)
+                use corcho_chibi_vista(p, hub_actual, foco, elegida, toques)
 
-    if renpy.variant("touch") and hub_toque is not None:
+    if raiha:
+        use corcho_raiha(raiha_linea, elegida)
+
+    ## A la derecha de la casa: ahí no tapa a ningún chibi.
+    if renpy.variant("touch") and hub_toque is not None and elegida is None:
         text _("Vuelve a tocar para confirmar"):
             font gui.libreta_font
             size 24 color CORCHO_TINTA
-            xcenter CORCHO_HUECO_X[2] + 300 ycenter CORCHO_HUECO_Y
+            xmaximum 220 text_align 0.5
+            xcenter 1140 ycenter 792
 
 
 ## Una polaroid elegible. El velo de foco va encima y fuera del botón: envolver el
 ## botón en un transform que cambia con el foco puede quitarle el foco (GUIA_UI §4).
-screen corcho_polaroid(p, foto, foco):
+screen corcho_polaroid(p, foto, foco, elegida):
     $ h = p["hermana"]
 
     ## Táctil: el primer toque solo selecciona; el segundo elige.
     $ accion = [Function(renpy.fix_rollback), Return(h)]
+    if elegida is not None:
+        $ accion = NullAction()
+    elif corcho_animar():
+        $ accion = SetScreenVariable("elegida", h)
     if renpy.variant("touch") and hub_toque != h:
         $ accion = SetVariable("hub_toque", h)
 
@@ -231,8 +291,8 @@ screen corcho_polaroid(p, foto, foco):
     $ fija = renpy.in_fixed_rollback() and renpy.roll_forward_info() != h
 
     button:
-        sensitive (not fija)
-        selected (hub_toque == h)
+        sensitive (not fija and elegida in (None, h))
+        selected (h in (hub_toque, elegida))
         hover_sound audio.sfx_hhover
         activate_sound audio.sfx_hclick
         xysize CORCHO_POL
@@ -253,6 +313,77 @@ screen corcho_polaroid(p, foto, foco):
 
     if foco is not None and foco != h:
         add Solid("#1B1026", xysize=CORCHO_POL) at corcho_velo(p["pos"], p["giro"])
+
+
+## El chibi de un plan libre. Tocarlo no elige nada: a los CORCHO_TOQUES seguidos da
+## un salto. Es un botón aparte, solo para ratón y táctil (el teclado va por los planes).
+screen corcho_chibi_vista(p, hub_actual, foco, elegida, toques):
+    $ h = p["hermana"]
+    $ cx, cy, z = p["chibi"]
+    $ reacciona = elegida is None and toques == (h, CORCHO_TOQUES)
+
+    $ expresion = "neutral"
+    if h == elegida:
+        $ expresion = "feliz"
+    elif elegida is not None:
+        ## Solo en la última tarde se acaban las oportunidades.
+        if hub_actual == 3:
+            $ expresion = "triste"
+    elif reacciona:
+        $ expresion = "animo"
+    elif h == foco:
+        $ expresion = "esfuerzo"
+
+    $ toque = NullAction()
+    if reacciona:
+        timer CORCHO_SALTO action SetScreenVariable("toques", (None, 0))
+    elif toques[0] == h:
+        $ toque = SetScreenVariable("toques", (h, toques[1] + 1))
+    else:
+        $ toque = SetScreenVariable("toques", (h, 1))
+
+    button:
+        pos (cx, cy) anchor (0.5, 1.0)
+        padding (0, 0)
+        background None
+        keyboard_focus False
+        sensitive (elegida is None)
+        action toque
+        if h == elegida or (reacciona and corcho_animar()):
+            add corcho_chibi(h, expresion, z) at mj_chibi_salto
+        else:
+            add corcho_chibi(h, expresion, z)
+
+
+## Raiha y su nota de papel. Tocarla solo pasa a la línea siguiente.
+screen corcho_raiha(linea, elegida):
+    $ cx, cy, z = CORCHO_RAIHA
+    $ img = mj_chibi("raiha", "neutral", z)
+
+    button:
+        pos (cx, cy) anchor (0.5, 1.0)
+        padding (0, 0)
+        background None
+        keyboard_focus False
+        sensitive (elegida is None)
+        action SetScreenVariable("raiha_linea", linea + 1)
+        add img
+
+    ## La nota: papel del álbum con el borde de su color y un pico hacia ella.
+    $ punta = cy - int(480 * z)
+    add Transform(Solid(EXTRA_COLOR["raiha"], xysize=(22, 22)), rotate=45) xpos cx ypos (punta - 16) anchor (0.5, 0.5)
+    frame:
+        pos (cx, punta - 14) anchor (0.5, 1.0)
+        padding (3, 3)
+        background Solid(EXTRA_COLOR["raiha"])
+        frame:
+            padding (18, 10)
+            background Tile("ui/album/papel.png")
+            text CORCHO_RAIHA_LINEAS[linea % len(CORCHO_RAIHA_LINEAS)]:
+                font gui.libreta_font
+                size 25 color CORCHO_TINTA
+                line_spacing -2
+                xmaximum 270 text_align 0.5
 
 
 ## El pie de la polaroid: el plan a mano, y su nombre y el lugar en su tono.

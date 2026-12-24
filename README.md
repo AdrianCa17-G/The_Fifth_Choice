@@ -29,7 +29,7 @@ Faltan dos capítulos y los finales. El Capítulo 2 está en producción: el dí
 | Capítulo 1 | `02_cap1_*.rpy` | ✅ Lanzado — apertura, 3 hubs, 5 eventos de hermana, 3 beats, Evento 6 y final malo (variantes A y B) |
 | Minijuegos | `10_*.rpy` | ✅ Lanzado — uno por hermana, en el Evento 6 |
 | Interfaz | `06_main_menu.rpy`, `07_ui.rpy`, `08_extras.rpy`, `09_menus_sistema.rpy`, `hub_mapa.rpy`, `12`–`16` | ✅ Lanzado |
-| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar (23/12/2026). Hecho: apertura, hubs con el mapa de corcho y «Cita completada», las cinco citas, los beats de Yotsuba e Ichika (integrados), el beat de Miku (escrito y pulido; se integra en C06), los minijuegos de Yotsuba e Itsuki (terminados) y el diseño de los otros tres, los CG de las citas de Yotsuba, Ichika y Miku, los 25 sprites de calle, 7 pistas de música, el menú principal con su tema, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum, las tarjetas de Finales que crecen con el progreso, la continuidad para quien terminó el Cap. 1 en la v1.1 y los puntos de control automáticos con «Continuar» en el menú. Falta: el final malo del Cap. 2, los sprites de cuerpo completo del menú, interconexiones, víspera, cumpleaños, cierre, programar los minijuegos de Nino, Ichika y Miku, y el resto de los CG y fondos |
+| Capítulo 2 | `03_cap2_*.rpy` | 🟨 En desarrollo, sin publicar (23/12/2026). Hecho: apertura, hubs con el mapa de corcho (con sus chibis) y «Cita completada», las cinco citas, los beats de Yotsuba e Ichika (integrados), el beat de Miku (escrito y pulido; se integra en C06), los minijuegos de Yotsuba e Itsuki (terminados) y el diseño de los otros tres, los CG de las citas de Yotsuba, Ichika y Miku, los 25 sprites de calle, 7 pistas de música, el menú principal con su tema, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum, las tarjetas de Finales que crecen con el progreso, la continuidad para quien terminó el Cap. 1 en la v1.1 y los puntos de control automáticos con «Continuar» en el menú. Falta: el final malo del Cap. 2, los sprites de cuerpo completo del menú, interconexiones, víspera, cumpleaños, cierre, programar los minijuegos de Nino, Ichika y Miku, y el resto de los CG y fondos |
 | Capítulo 3 | `04_capitulo3.rpy` | ⬜ Pendiente |
 | Finales | `05_finales.rpy` | 🟨 Solo el final malo del Capítulo 1; faltan el cálculo final, los cinco románticos, los finales malos de los Capítulos 2 y 3 y el secreto |
 
@@ -125,7 +125,7 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `08_extras.rpy` | Galería, Finales y Extras (minijuegos, animaciones, repetir) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de, Ayuda |
 | `hub_mapa.rpy` | Pantalla del mapa de hubs y animación de tarde completada |
-| `hub_corcho.rpy` | Cap. 2: mapa de corcho «Flor de rutas» y «Cita completada» |
+| `hub_corcho.rpy` | Cap. 2: mapa de corcho «Flor de rutas», sus chibis y «Cita completada» |
 | `10_minijuegos.rpy`, `10_mj_*.rpy` | Marco común, los cinco minijuegos del Cap. 1, los del Cap. 2 (`10_mj_<hermana>_cap2.rpy`, hoy Yotsuba e Itsuki), chibis y transiciones |
 | `11_e6_debug.rpy` | Pruebas del Evento 6 |
 | `12_e6_boletin.rpy` | Boletín de notas |
