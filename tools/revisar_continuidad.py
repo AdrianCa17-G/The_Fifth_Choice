@@ -158,7 +158,7 @@ def capitulo_de(nombre):
 
 def asset_existe(ruta):
     """Ren'Py busca tanto en game/ como en game/images/ y game/audio/."""
-    ruta = ruta.lstrip("/")
+    ruta = re.sub(r"^<[^>]*>", "", ruta).lstrip("/")
     for base in (GAME, GAME / "images", GAME / "audio"):
         if (base / ruta).exists():
             return True
@@ -502,9 +502,11 @@ def revisar_creditos(avisos):
         return
     fechas = {}
     for etiqueta, ruta in (("rpy", rpy), ("md", md)):
+        # Del .rpy solo cuentan los commits que tocan el texto, no la maquetación.
+        filtro = ["--extended-regexp", "-G", r'^    _\("|\("(sub|linea|nota|enlace)", '] if etiqueta == "rpy" else []
         try:
             salida = subprocess.run(
-                ["git", "log", "-1", "--format=%ct", "--", str(ruta.relative_to(RAIZ))],
+                ["git", "log", "-1", "--format=%ct", *filtro, "--", str(ruta.relative_to(RAIZ))],
                 cwd=RAIZ, capture_output=True, text=True, timeout=20)
         except (OSError, subprocess.SubprocessError):
             return
@@ -553,6 +555,9 @@ def autotest():
     assert CLIMAS_CAP2 == {"invitado", "amigo"}
     assert RE_PRUEBA.match("mj_probar_i1") and RE_PRUEBA.match("cortinilla_prueba")
     assert not RE_PRUEBA.match("cap2_vispera")
+    musica = next((GAME / "audio").rglob("*.ogg"), None)
+    if musica:
+        assert asset_existe("<loop 1.347>" + musica.relative_to(GAME).as_posix())
     assert cuenta_triples('"' * 3 + "doc") == 1
     print("autotest: bien")
     return 0
