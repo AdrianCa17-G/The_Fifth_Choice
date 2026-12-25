@@ -12,9 +12,9 @@ de `docs/`, `docs/MINIJUEGOS/` y `docs/PLAN_TRADUCCION_Y_ENCUESTA.md` (ritmos me
 la v1.1). Si este cronograma choca con CAP2_DEFINICION, manda la definición; si choca con
 el código, manda el código.
 
-**Estado a 24/12/2026 (semana 4).** Guion: la apertura, las cinco citas y los tres beats están
+**Estado a 25/12/2026 (semana 4).** Guion: la apertura, las cinco citas y los tres beats están
 escritos y pulidos; la víspera, en borrador completo (G10; pulido, lun 28); los de Yotsuba e Ichika, integrados con su música (C05) y el de Miku, en C06. Arte: 25 sprites de calle, 5 CG del acuario y
-5 de la cita de Yotsuba, 5 de la cita de Ichika y 5 de la cita de Miku, `cg_madre_foto` (A25), y Raiha `emocionada`, su chibi y los 4 iconos de Yotsuba (A13a). Música: las 7 pistas y el tema del menú, en el juego (AU01). Interfaz: calendario de hojas, menú principal y tarjeta del Cap. 2 (U05), la tarjeta para quien viene de la v1.1, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum (U06), las tarjetas de Finales que crecen con el progreso (U07) y los puntos de control con «Continuar» (U11), el cuarto del protagonista de día (U12) los chibis del mapa del hub (U04c) los collages del beat de casa en la Galería (U08) y los de la víspera, construidos y en la Galería (U13; los engancha C06), el historial del chat con scroll (U09) y escribir el mensaje del sábado (U16). Minijuegos del cumpleaños: el de Yotsuba, terminado (M03), y el de Itsuki, terminado (M04, con fotos propias: A27); los de Nino, Ichika y Miku, diseñados (M01a, M01b) y sin programar. **Punto de control 1 (dom 20) cumplido**, comprobado contra el repo:
+5 de la cita de Yotsuba, 5 de la cita de Ichika y 5 de la cita de Miku, `cg_madre_foto` (A25), y Raiha `emocionada`, su chibi y los 4 iconos de Yotsuba (A13a). Música: las 7 pistas y el tema del menú, en el juego (AU01). Interfaz: calendario de hojas, menú principal y tarjeta del Cap. 2 (U05), la tarjeta para quien viene de la v1.1, la barra «páginas del álbum», el chat y el «Continuará» en estilo álbum (U06), las tarjetas de Finales que crecen con el progreso (U07) y los puntos de control con «Continuar» (U11), el cuarto del protagonista de día (U12) los chibis del mapa del hub (U04c) los collages del beat de casa en la Galería (U08) y los de la víspera, construidos y en la Galería (U13; los engancha C06), el historial del chat con scroll (U09) y escribir el mensaje del sábado (U16). Minijuegos del cumpleaños: el de Yotsuba, terminado (M03), y el de Itsuki, terminado (M04, con fotos propias: A27); el de Miku, programado (M07a, falta M07b) y con el arte de su castella (A26); los de Nino e Ichika, diseñados (M01a, M01b) y sin programar. El vie 25, fuera del plan: selector de idioma con banderas (U17), ocultar la interfaz (U18), la Guía (U19) y T-UI casi completa (lo que falta, en TB-4). **Punto de control 1 (dom 20) cumplido**, comprobado contra el repo:
 las cinco citas están en los hubs y se juegan enteras con `jump cap2_citas_prueba`. Del menú faltan los cinco sprites de cuerpo completo (A23, obligatorios).
 R04 y R05 ya están programados.
 
@@ -409,7 +409,7 @@ primeras cifras).
 | 18 dic ✅ | Las cinco con ropa de calle + el álbum | Las cinco en fila, primeros planos, «Hora de decidir» del álbum y la Llegada de Yotsuba (`redes/R03_2026-12-18.md`) |
 | 25 dic | Navidad (programado) | Felicitación con las cinco en ropa de calle |
 | 1 ene | Año Nuevo (programado) | «El Capítulo 2 llega en enero» |
-| 8 ene | Nuevos lugares + minijuego | El mapa de corcho con las polaroids y 10 s de un minijuego, sin contexto. **R06 va en español y en inglés.** Pendiente: aprobar el guion, dos voces y ~10 s del minijuego de Yotsuba grabados en cada idioma, después de T-UI (3 ene) |
+| 8 ene | Nuevos lugares + minijuego | El mapa de corcho con las polaroids y 10 s de un minijuego, sin contexto. **R06 va en español y en inglés.** Pendiente: aprobar el guion, dos voces y ~10 s del minijuego de Yotsuba grabados en cada idioma (su inglés ya está: se puede grabar ya) |
 | 15 ene | **Fecha de lanzamiento** | Tráiler corto con CG de Llegada y la interfaz |
 | 22 ene | **Lanzamiento v1.2** | Reel de lanzamiento + devlog bilingüe |
 | 29 ene | Exámenes (programado el 23-24) | Agradecimiento y primeras cifras |
@@ -444,7 +444,7 @@ de spoilers de arriba.
 | Punto de control | Qué debe estar hecho | Si no se cumple |
 |---|---|---|
 | **PC1 · Dom 20 dic** | G01–G08; **A01–A05 (25 sprites)**; A18 (5 CG del acuario); A06–A08 (15 CG de citas); U01–U06; M02, M03; V01 | Palanca 1 |
-| **PC2 · Dom 3 ene** | G09–G13; RV1, RV2; C06, C07; M04–M06; A09, A10, A14a; AU01; T-UI | Palancas 1 y 2; si faltan más de 2 tareas, plan B. **Aquí se decide la §7 bis** |
+| **PC2 · Dom 3 ene** | G09–G13; RV1, RV2; C06, C07; M04–M06; A09, A10, A14a; AU01 | Palancas 1 y 2; si faltan más de 2 tareas, plan B. **Aquí se decide la §7 bis** |
 | **PC3 · Mié 13 ene** | Español congelado (G16) y RV1–RV6 aplicadas | Plan B |
 | **PC4 · Vie 15 ene** | **Inglés completo** (TB-4 cerrado y revisor sin avisos) | Palanca 5 y, si falta más de una tanda, plan B |
 
@@ -495,6 +495,9 @@ ruso, turco y guion de fandub); un 6.º minijuego; empezar el Cap. 3.
   - Todas salen del inglés terminado y leído (T07), salvo el italiano (Lye), que sale
     del español congelado.
   - El japonés lo hace Wayk, después del francés.
+- **Textos de interfaz nuevos desde la v1.1 (25/12):** lista de 48 textos preparada para francés,
+  italiano, ruso y turco (`dist_traductores/textos_interfaz_nuevos_desde_v1.1.txt`, fuera de git).
+  La devuelven con su idioma al final de cada línea. Los textos del Cap. 2 van en X04.
 - **Fandub del Cap. 2 (21/12/2026):** los guiones salen todos juntos el miércoles 13
   de enero, con el español congelado.
   - Se entregan en un Drive con una carpeta por personaje, con su Excel para marcar y
@@ -503,6 +506,20 @@ ruso, turco y guion de fandub); un 6.º minijuego; empezar el Cap. 3.
     hay que interpretar. El primer pase sale automático de la expresión del sprite de
     cada `show` y del contexto de la escena, y Adrian lo revisa.
   - Las voces van en la v1.3.
+
+---
+
+## 8 bis. Sugerencias de Discord (leídas el 25/12)
+
+**PROPUESTA, por decidir por Adrian.** Nada de esto está aprobado ni en el plan.
+
+- **G13, chat del cumpleaños:** una línea de reclamo por cada hermana sin cita.
+- **Más decisiones:** ya cubierto por ECOS+ (§7 bis).
+- **Cap. 3 o extras:** festival o excursión, misiones secundarias, escenas tras la boda. La rival
+  para las cinco ya está en CAP2_DEFINICION §13.
+- **Descartar:** tienda de ropa.
+- **«Suena a IA»:** un jugador dijo el 14/12, ya con la v1.1, que hay diálogos que suenan así.
+  Pedirle ejemplos antes de RV1 (mié 30).
 
 ---
 
@@ -651,7 +668,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | ECOS+ | Más ecos de elecciones menores (§7 bis) | F2 | PC2 | S6 | ⬜ | **Se decide el 3 de enero.** Si entra, se escribe antes del 8 de enero (que lo vea RV6) |
 | X03 | Guiones del fandub del Cap. 2 | — | G16 | S7 | ⬜ | Mié 13 ene, con el español congelado. Drive con una carpeta por personaje, Excel y PDF; emoción por línea (primer pase automático desde el sprite de cada show, revisado por Adrian). Voces en la v1.3 |
 | X04 | Paquetes de traducción del Cap. 2 (ruso, turco, francés, italiano y japonés) | — | P04 | S10 | ⬜ | v1.3, con corte (§11). Italiano desde el español |
-| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | 🟨 | R01 ✅ · R02 ✅ (primer devlog en reel, con el Discord) · R03 ✅ (las cinco con ropa de calle + álbum de primavera + Llegada de Yotsuba; guion, showcase y textos en `docs/CAPITULO_2/redes/`) · R04 y R05 programados · **R06 (8 ene) va en español y en inglés**, uno en cada cuenta. Pendiente: aprobar el guion, dos voces y ~10 s del minijuego de Yotsuba grabados en cada idioma, después de T-UI (3 ene) |
+| R01–R09 | Reel + devlog de cada viernes (§6) | — | — | S1–S9 | 🟨 | R01 ✅ · R02 ✅ (primer devlog en reel, con el Discord) · R03 ✅ (las cinco con ropa de calle + álbum de primavera + Llegada de Yotsuba; guion, showcase y textos en `docs/CAPITULO_2/redes/`) · R04 y R05 programados · **R06 (8 ene) va en español y en inglés**, uno en cada cuenta. Pendiente: aprobar el guion, dos voces y ~10 s del minijuego de Yotsuba grabados en cada idioma (su inglés ya está desde el vie 25: se puede grabar ya) |
 
 ---
 

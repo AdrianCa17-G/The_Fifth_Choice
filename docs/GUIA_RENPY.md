@@ -470,6 +470,12 @@ Nunca borrar `old-game/` ni recompilar a la fuerza sin él.
 
 ---
 
+### `label hide_windows` (U18)
+
+Ren'Py llama a este label antes de ocultar la interfaz (ojo del menú rápido, tecla H o clic de la
+rueda). Devolver `False` deja que siga como siempre. Está en `09b_idioma_y_guia.rpy` y solo saca el
+aviso de cómo volver las primeras veces.
+
 ## 4. Diagnóstico rápido
 
 Cuando algo «no hace nada», en este orden:

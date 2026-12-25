@@ -16,6 +16,13 @@
 - El chat del grupo guarda su historial: se puede subir con el dedo o la rueda para releer todo lo anterior, separado por capítulos. Las partidas de la v1.1 también lo tienen.
 - En el chat del sábado, el jugador escribe y envía su mensaje.
 - En el Capítulo 2, incluidas las citas, el nombre del lugar aparece unos segundos al llegar, sin tapar las ilustraciones.
+- Selector de idioma con banderas en el menú principal y en Opciones; la primera vez que se abre el juego pregunta el idioma.
+- Guía de botones, menús y guardado, también en el celular. Sustituye a «Ayuda».
+- Botón para ocultar la interfaz y ver la imagen completa (idea de Lye en Discord).
+
+### Arreglos
+- El menú principal decía «v1.0».
+- En el minijuego de Itsuki, «arrastrado» salía en español al jugar en inglés.
 
 ### Partidas
 - Las partidas de la v1.1 siguen cargando: el proyecto guarda los `.rpyc` de la versión publicada en `old-game/`.
