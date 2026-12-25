@@ -199,16 +199,17 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 ## 11. Assets [NUEVO]
 
-- **Arte (A26, vie 8 de enero): la castella, 9 imágenes** en `images/mj_m4/`, 512×512, fondo
-  transparente:
-  - **Por fuera, 3:** `fuera_lisa`, `fuera_hundida` y `fuera_azucar` (tapada). La negra y la pálida
-    salen de las dos primeras con `matrixcolor`; no se generan.
+- **Arte de la castella (A26, hecho el vie 25/12/2026):** 13 archivos en `images/mj_m4/`, `.webp`,
+  512×512, fondo transparente:
+  - **Por fuera, 7:** `fuera_lisa`, `fuera_hundida`, las dos con `_negra` y `_palida`, y `fuera_azucar`.
   - **Por dentro, 6** (el corte de cerca, sin corteza): `dentro_bien`, `dentro_cruda`, `dentro_seca`,
     `dentro_apretada`, `dentro_cruda_apretada` y `dentro_seca_apretada`.
-- **Mientras falten,** la castella se dibuja con formas de color y se juega igual: las señales
-  siempre van escritas. El código usa cada imagen en cuanto existe (`renpy.loadable`, como los iconos
-  de Yotsuba), así que A26 no necesita sesión de Code.
-  Vale `.webp` o `.png` (M07a). Comprobado con imágenes de mentira en los dos formatos.
+  - `fuera_lisa` y `dentro_bien` son de PixAI; las otras siete, ediciones de ChatGPT sobre ellas. Las
+    negras y las pálidas se hicieron tiñendo **solo la tapa**, no con `matrixcolor`: con la castella
+    entera negra, los lados dorados de la tapada delatarían que no lo es (D2 y D3 llevan `demas`).
+  - A los cortes se les quitó la corteza dorada, que chocaba con la negra y la pálida.
+- Las formas de color provisionales ya no están en el código. `m4_autocomprobar()` avisa si falta una
+  imagen.
 - La vitrina y el cartel son de interfaz (`Solid`, papel y washi). El fondo de la vitrina es claro: en
   oscuro, la castella negra no se veía.
 - Chibi de calle de Miku para la columna (A12).
@@ -253,5 +254,6 @@ de arriba; atrás, rueda y saltar bloqueados; guardar y cargar a mitad y tras pe
 Transiciones apagado; modos asistido y saltar; «Saltarlo» si ya se superó; Extras y volver; variante
 táctil. `cumple_mj["miku"]` bien escrito y `e6_mj` intacto. `m4_autocomprobar()` pasa, y se queja si se
 cambia una señal o una partida. Lint sin errores nuevos.
-**Sin comprobar:** un teléfono real, la castella con el arte de A26 y el sonido de oído.
+Repetido el mismo día con el arte de A26.
+**Sin comprobar:** un teléfono real y el sonido de oído.
 Al cargar a mitad, el intento empieza de nuevo (como en los demás) y la partida puede ser otra.

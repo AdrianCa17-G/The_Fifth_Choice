@@ -320,6 +320,11 @@ suite puede agotar los 5 s de un `pause`: copiar antes de lanzar.
 prueba las variantes táctiles en el PC (no sustituye a un Android). Si el texto sale letra a
 letra, el primer clic solo lo completa: hace falta otro para cerrar la línea.
 
+**Testcases: clics que fallan a veces en un minijuego** (M07a). Con varias suites en paralelo, un
+`click` puede agotar los 5 s que da Ren'Py a cada paso. Se quita con `$ _test.timeout = 60.0` en el
+`setup`. Si la suite corre entera pero el proceso no se cierra, `timeout` la corta antes del resumen:
+eso no cuenta como aprobada; repetirla en grupos de dos o tres casos.
+
 **Un Transform que cambia en una screen hereda del anterior** (M04b). Si en el mismo sitio un `add`
 pasa de `Transform(x, matrixcolor=..., alpha=...)` a otro Transform sin esas propiedades, el nuevo
 copia el tinte y el zoom del viejo: así salían en sombra o encogidos los chibis de Extras. Dar a

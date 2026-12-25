@@ -405,7 +405,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | `escalar_cgs.py` | Pasa un lote de CG y fondos a 1920×1080 con Lanczos y WebP 95. Realce de nitidez **solo a las fuentes JPEG** y con umbral. |
 | `generar_ui.py` | Genera los PNG de la interfaz en `game/ui/` (cajas, cintas, tarjetas, iconos, decoración por hermana). Ver `GUIA_UI.md` |
 | `generar_logo.py` | Arma el logo del menú con los sprites `neutral` de las hermanas; con `cap2`, el del Cap. 2 (§10) |
-| `recortar_icono.py` | Recorta un objeto sobre verde liso a un icono 512×512 RGBA, lado mayor 480 px (A13a; lo usará A26). |
+| `recortar_icono.py` | Recorta un objeto sobre verde liso a un icono 512×512 RGBA, lado mayor 480 px (A13a y A26). |
 | `recortar_menu.py` | Quita el fondo y recorta al contenido un sprite del menú (cuerpo completo) |
 | `quitar_fondo_ia.py` |	Quita el fondo de un render con rembg (modelo de anime). Flujo: este → `normalizar_sprite.py` → `limpiar_halo.py --solo-halo` |
 | `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90; con `album`, los de la víspera del Cap. 2 |
@@ -812,4 +812,7 @@ pone de repuesto la flor de su color con la inicial.
   quintillizas, a 0.3:** comparado con el mismo prompt sin LoRA, da un dibujo más limpio y que se
   lee mejor en pequeño. Las cantidades no siempre salen (de cuatro, una con los cuatro pinchos y una
   con los dos pasteles): contarlas al elegir. Prompts: `MJ_ITSUKI_CAP2.md` §11.
-- **Pendiente (A26):** la castella de Miku y los iconos de Ichika; listas en la §11 de sus fichas.
+- **La castella de «¿Qué le pasó al pastel?»** (A26, hecha el 25/12/2026): `game/images/mj_m4/`. Dos
+  renders de PixAI y siete ediciones de ChatGPT, cada una subiendo otra vez la imagen base: salen con el
+  mismo encuadre al píxel y basta un recorte común. Detalle en `MJ_MIKU_CAP2.md` §11.
+- **Pendiente (A26):** los iconos de Ichika; lista en la §11 de su ficha.

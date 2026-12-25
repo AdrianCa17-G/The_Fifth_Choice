@@ -17,11 +17,8 @@
 ##           None si se saltó (leerlo con .get: sin jugar, datos va vacío).
 ##  Prueba:  jump mj_probar_miku_cap2  (consola Shift+O)
 ##
-##  [NUEVO] arte provisional:
-##    · la castella (A26): images/mj_m4/<nombre>, .webp o .png, 512×512, transparente.
-##      Tres por fuera y seis por dentro (ficha, §11). La que falte se dibuja con
-##      formas; la negra y la pálida salen por matrixcolor.
-##    · chibis con la ropa de calle (A12): hoy los del Cap. 1.
+##  Arte: la castella, en images/mj_m4/ (A26): siete por fuera y seis por dentro.
+##  [NUEVO] provisional: chibis con la ropa de calle (A12); hoy, los del Cap. 1.
 ################################################################################
 
 define M4_T_GUARDA = 0.5        ## tras cambiar de fase, el botón no responde a un doble clic
@@ -204,6 +201,8 @@ init python:
                     donde = clave + ", castella " + str(k + 1)
                     tapada = m4_tapada(nivel, k)
                     todas = m4_senales(culpables)
+                    for ruta in (m4_fuera(todas, tapada), m4_dentro(todas)):
+                        e6_verificar(renpy.loadable(ruta), "M4: falta " + ruta + " en " + donde)
                     for a, b in (("negra", "palida"), ("cruda", "seca"), ("salada", "nada")):
                         e6_verificar(not (a in todas and b in todas), "M4: señales que se contradicen en " + donde)
                     for c in culpables:
@@ -216,79 +215,30 @@ init python:
                             e6_verificar(razon is not None, "M4: más de una respuesta en " + donde + ": " + " + ".join(elegidos))
                     quedan = [c for c in quedan if c not in culpables]
 
-    ## --- La castella: la imagen de A26 en cuanto exista; si no, formas ---
-
-    def m4_imagen(nombre):
-        for ext in (".webp", ".png"):
-            ruta = "images/mj_m4/" + nombre + ext
-            if renpy.loadable(ruta):
-                return Transform(ruta, xysize=(512, 512))
-        return None
+    ## --- La castella (A26): images/mj_m4/, 512×512, transparente ---
 
     def m4_fuera(senales=(), tapada=False):
-        """La castella por fuera, 512×512. Sin señales es la que sale bien."""
+        """La castella por fuera. Sin señales es la que sale bien. Lo negro y lo pálido
+        están solo en la tapa: con azúcar, los lados no delatan nada."""
         nombre = "fuera_lisa"
         if tapada:
-            nombre = "fuera_azucar"
-        elif "hundida" in senales:
+            return "images/mj_m4/fuera_azucar.webp"
+        if "hundida" in senales:
             nombre = "fuera_hundida"
-        d = m4_imagen(nombre)
-        if d is None:
-            d = m4_formas_fuera(nombre)
-        if tapada:
-            return d
-        if "negra" in senales:
-            return Transform(d, matrixcolor=TintMatrix("#3F3436"))
-        if "palida" in senales:
-            return Transform(d, matrixcolor=SaturationMatrix(0.35) * BrightnessMatrix(0.08))
-        return d
+        for s in ("negra", "palida"):
+            if s in senales:
+                nombre += "_" + s
+        return "images/mj_m4/" + nombre + ".webp"
 
     def m4_dentro(senales=()):
-        """El corte de cerca, 512×512."""
+        """El corte de cerca, sin corteza."""
         nombre = "dentro"
         for s in ("cruda", "seca", "apretada"):
             if s in senales:
                 nombre += "_" + s
         if nombre == "dentro":
             nombre = "dentro_bien"
-        d = m4_imagen(nombre)
-        if d is None:
-            d = m4_formas_dentro(nombre)
-        return d
-
-    def m4_formas_fuera(nombre):
-        piezas = [Solid("#FFFFFF", xsize=432, ysize=14, xpos=40, ypos=406)]
-        corteza = "#B9702E"
-        if nombre == "fuera_azucar":
-            corteza = "#FBF8F2"
-        for i in range(32):
-            hondo = 0
-            if nombre == "fuera_hundida":
-                hondo = int(100 * (1.0 - ((i - 15.5) / 16.0) ** 2))
-            piezas.append(Solid("#F2CB6C", xsize=12, ysize=226 - hondo, xpos=64 + i * 12, ypos=180 + hondo))
-            piezas.append(Solid(corteza, xsize=12, ysize=52, xpos=64 + i * 12, ypos=180 + hondo))
-        return Fixed(*piezas, xysize=(512, 512))
-
-    def m4_formas_dentro(nombre):
-        miga = "#F6DA88"
-        poro = "#D9B257"
-        if "seca" in nombre:
-            miga = "#EADFC0"
-            poro = "#B8A67C"
-        piezas = [Solid(miga, xsize=384, ysize=300, xpos=64, ypos=106)]
-        if "cruda" in nombre:
-            piezas.append(Solid("#E3A52F", xsize=264, ysize=170, xpos=124, ypos=190))
-            piezas.append(Solid("#F3C75B", xsize=170, ysize=10, xpos=150, ypos=212))
-        if "apretada" in nombre:
-            for i in range(11):
-                piezas.append(Solid(poro, xsize=360, ysize=5, xpos=76, ypos=124 + i * 26))
-        else:
-            for i in range(24):
-                piezas.append(Solid(poro, xsize=14, ysize=14, xpos=88 + (i % 6) * 62 + (i // 6 % 2) * 24, ypos=130 + (i // 6) * 70))
-        if "seca" in nombre:
-            for x, y, alto in ((150, 106, 120), (262, 180, 150), (356, 106, 90)):
-                piezas.append(Solid("#8A7850", xsize=6, ysize=alto, xpos=x, ypos=y))
-        return Fixed(*piezas, xysize=(512, 512))
+        return "images/mj_m4/" + nombre + ".webp"
 
     ## --- Estado vivo ---
 

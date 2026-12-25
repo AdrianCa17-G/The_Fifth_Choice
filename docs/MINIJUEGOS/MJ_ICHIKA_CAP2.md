@@ -190,7 +190,7 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 - **Nada obligatorio:** papel, washi, los motivos `ui/hud_icono_<h>.png` y el fondo
   `bg_salon_actos_una_luz` (A07, ya está).
-- **Arte (A26, vie 8 de enero): un icono por actividad, 10,** en `images/mj_i2/<clave>.png`, 256×256,
+- **Arte (A26, vie 8 de enero; la castella de Miku ya está): un icono por actividad, 10,** en `images/mj_i2/<clave>.png`, 256×256,
   fondo transparente: `karaoke`, `cartas`, `mimica`, `baile`, `trivia`, `limonada`, `palomitas`,
   `platos`, `te` y `bocadillos`. Ayudan a leer la tarjeta de un vistazo en el celular. Mientras falten,
   solo sale el nombre; el código usa cada icono en cuanto existe (`renpy.loadable`), sin otra sesión.

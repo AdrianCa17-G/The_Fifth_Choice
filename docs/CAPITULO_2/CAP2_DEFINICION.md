@@ -846,7 +846,8 @@ lo que no está escrito ahí queda para G12:
 - **Diseño de M01b (23/12/2026):** fichas `MJ_ICHIKA_CAP2.md` (I2 · «El horario de la fiesta»: rejilla
   de horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora) y
   `MJ_MIKU_CAP2.md` (M4 · «¿Qué le pasó al pastel?»: cada error deja sus señales y se buscan los
-  culpables; en difícil, una castella sale tapada con azúcar). Sin reloj. Acaban con una elección sin
+  culpables; en difícil, una castella sale tapada con azúcar; programado en M07a, 25/12/2026: `m4` en
+  `10_mj_miku_cap2.rpy`). Sin reloj. Acaban con una elección sin
   respuesta mala (`datos["hueco"]`, `datos["cartel"]`) que cobra G12. Todos los niveles, comprobados:
   una sola solución.
 - **Fondo de los minijuegos del cumpleaños (23/12/2026): el de la cita de cada una.** Yotsuba, el
@@ -866,7 +867,7 @@ lo que no está escrito ahí queda para G12:
     «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
     asistida; el Cap. 1 no cambia.
   - **Extras:** pestaña «Capítulo 2» en Minijuegos con el selector siempre visible (empieza en media).
-  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki); M05, M06 y M07 nacen así.
+  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki) y M07a (Miku); M05 y M06 nacen así.
 - **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
   la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el
   llavero si se tocó a Raiha; Nino, quién se come la última y «la primera hamburguesa es
@@ -1150,7 +1151,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Chibi de Raiha `neutral` (hecho el 24/12; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos»; también se asoma en el mapa del hub, U04c; A13) | 1 |
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13a, hechos el 24/12). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Fotos de los puestos de «La ruta de los puestos» (`images/mj_it2/`; A27) | 6 |
-| La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26) | 9 |
+| La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26, hecha el 25/12) | 9 |
 | Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26) | 10 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
