@@ -121,8 +121,8 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `05_finales.rpy` | Entrada al final malo del Capítulo 1; aquí irá el resto de finales |
 | `06_main_menu.rpy` | Menú principal del Cap. 1 y elección entre los dos menús |
 | `06b_menu_cap2.rpy` | Menú principal del Cap. 2 «El álbum abierto», su música, sus easter eggs y la tarjeta «Seguir al Capítulo 2» |
-| `07_ui.rpy`, `07b_collage.rpy` | HUD, cinta del lugar, decisiones con peso; collage del beat casa |
-| `08_extras.rpy` | Galería (con los collages del beat casa), Finales y Extras (minijuegos, animaciones, repetir) |
+| `07_ui.rpy`, `07b_collage.rpy` | HUD, cinta del lugar, decisiones con peso; collages del beat casa y de la víspera |
+| `08_extras.rpy` | Galería (con los collages del beat casa y de la víspera), Finales y Extras (minijuegos, animaciones, repetir) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de, Ayuda |
 | `hub_mapa.rpy` | Pantalla del mapa de hubs y animación de tarde completada |
 | `hub_corcho.rpy` | Cap. 2: mapa de corcho «Flor de rutas», sus chibis y «Cita completada» |

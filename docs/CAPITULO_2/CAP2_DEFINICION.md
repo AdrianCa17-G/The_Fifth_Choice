@@ -200,11 +200,17 @@ al preparar el regalo de cada hermana, él la recuerda y se abre su página del 
   propuesta, cambiable. De la cita: «la cita» y la Decisión, y en Nino e Itsuki también la Grieta.
   Del beat, la Grieta. Los dos CG de cada beat salen antes de su decisión, así que no dependen de
   la rama.
-- **Aspecto:** página de papel del álbum, fotos pegadas una a una con washi de su color y una nota
-  a mano; de una hermana a otra, `with pagina`. No es el muro de pétalos del Cap. 1.
+- **Aspecto (Adrian, 24/12):** cada una tiene su página, con sus colores y su composición: Ichika, un escenario con telón
+  y foco; Nino, el mantel de su cocina; Miku, un biombo de olas con nubes de oro y su ecualizador; Yotsuba, el parque con
+  la rueda; Itsuki, los puestos de noche. Encima, ella recortada como una pegatina (la imagen del mapa del corcho, A21; sin
+  arte nuevo), una nota a mano y las fotos, pegadas una a una con washi de su color; de una hermana a otra, `with pagina`.
+  El primer diseño, papel neutro sin sprite, se descartó: las cinco se veían iguales.
 - **Texto:** en G10, unas líneas por hermana según la rama de la cita (~3.000 palabras sumando ramas).
-- **Código:** U13, con la lógica de `07b_collage.rpy`. Los del Cap. 1 no cambian.
-- **Galería:** entran, uno por hermana, como los del Cap. 1 (U08, hecho el 24/12) y en la página del Cap. 2.
+- **Nota a mano, que es también su título en la Galería (Adrian, 24/12):** «Dormir hasta el mediodía», «Un cuchillo que
+  corte», «Quién inventó la lupa», «Se cuentan solos» y «Todo menos una línea». Para Itsuki se descartó «Cuatro bocados»:
+  esa frase ya sale demasiado en su cita y en la víspera.
+- **Código:** U13, hecho el 24/12 en `07b_collage.rpy` (`collage_album_*`; GUIA_UI §4). C06 lo engancha en la víspera. Los del Cap. 1 no cambian.
+- **Galería:** ya están, uno por hermana, como los del Cap. 1 (U08) y en la página del Cap. 2. Se desbloquean al verlos en la víspera; la 5.ª foto sale solo si ya se vio ese CG.
 
 ---
 
@@ -409,8 +415,8 @@ corta.
   | Nino, Itsuki | 8 | 5 | 1 | 14 |
 - **La apertura tiene 8 CG nuevos.**
   - **5 individuales**, `cg_<hermana>_acuario`, en la sección de cada hermana de la
-    Galería. Cada una pasa de 13 a 14 CG. Con los collages del beat de casa (U08, ya en la Galería) y de la víspera
-    (U13) serán 16 cuadros por hermana: los collages no son CG nuevos.
+    Galería. Cada una pasa de 13 a 14 CG. Con los collages del beat de casa (U08) y de la víspera
+    (U13), los dos ya en la Galería, serán 16 cuadros por hermana: los collages no son CG nuevos.
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
 - **La sección «Capítulo 2» tiene 16 CG** (18 si entran los dos por decidir, §11): los 4 de la apertura, los 4 de la víspera, el

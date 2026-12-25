@@ -9,7 +9,8 @@ default persistent.final_malo_temprano_b_visto = False
 ## --- DATOS: al añadir CG nuevos, agrégalos aquí (el % se recalcula solo) ---
 ## (clave, título de la pestaña, hermana o None, [(imagen, nombre), ...])
 ## Un None en la lista empieza página nueva (el Cap. 2 de cada hermana).
-## "collage_fondo_<h>" es su collage del beat de casa: se compone solo.
+## "collage_fondo_<h>" es su collage del beat de casa y "collage_album_<h>", el de la
+## víspera: se componen solos.
 define GALERIA = [
     ("prologo", _("Prólogo"), None, [
         ("cg_familia", _("Retrato familiar")),
@@ -42,6 +43,7 @@ define GALERIA = [
         ("cg_ichika_examen", _("Las cuentas sí salieron")),
         None,
         ("cg_ichika_acuario", _("El delfín de la izquierda")),
+        ("collage_album_ichika", COLLAGE_ALBUM_NOTA["ichika"]),
     ]),
     ("nino", _("Nino"), "nino", [
         ("cg_nino_pasillo", _("Ni una semana")),
@@ -55,6 +57,7 @@ define GALERIA = [
         ("cg_nino_examen", _("No te lo diré dos veces")),
         None,
         ("cg_nino_acuario", _("No me estaba mirando")),
+        ("collage_album_nino", COLLAGE_ALBUM_NOTA["nino"]),
     ]),
     ("miku", _("Miku"), "miku", [
         ("cg_miku_sofa", _("¿Hablando de Sengoku?")),
@@ -66,6 +69,7 @@ define GALERIA = [
         ("cg_miku_examen", _("Mi propia historia")),
         None,
         ("cg_miku_acuario", _("El celacanto")),
+        ("collage_album_miku", COLLAGE_ALBUM_NOTA["miku"]),
     ]),
     ("yotsuba", _("Yotsuba"), "yotsuba", [
         ("cg_yotsuba_corriendo", _("Bienvenido")),
@@ -77,6 +81,7 @@ define GALERIA = [
         ("cg_yotsuba_examen", _("Esta vez no me rendí")),
         None,
         ("cg_yotsuba_acuario", _("Cuarenta y tres minutos")),
+        ("collage_album_yotsuba", COLLAGE_ALBUM_NOTA["yotsuba"]),
     ]),
     ("itsuki", _("Itsuki"), "itsuki", [
         ("cg_itsuki_discusion", _("¿Otra vez tú?")),
@@ -90,6 +95,7 @@ define GALERIA = [
         ("cg_itsuki_examen", _("Una hipótesis comprobada")),
         None,
         ("cg_itsuki_acuario", _("El mejor ángulo de observación")),
+        ("collage_album_itsuki", COLLAGE_ALBUM_NOTA["itsuki"]),
     ]),
 ]
 
@@ -188,6 +194,9 @@ init python:
 
     def galeria_miniatura(nombre):
         """Lo que se ve en el cuadro: el CG, o el collage compuesto y sin pétalos."""
+        if nombre.startswith("collage_album_"):
+            h = nombre[len("collage_album_"):]
+            return Transform(Fixed(collage_album_base(h), collage_album_fotos(h), xysize=(1920, 1080)), crop=(0, 0, 1920, 1080))
         h = galeria_collage(nombre)
         if h is None:
             return nombre
@@ -199,6 +208,8 @@ init python:
             xysize=(1920, 1080))
 
     def galeria_visor(nombre, rotulo):
+        if nombre.startswith("collage_album_"):
+            return Show("visor_collage", h=nombre[len("collage_album_"):], rotulo=rotulo, album=True)
         h = galeria_collage(nombre)
         if h is None:
             return Show("visor_cg", img=nombre, rotulo=rotulo)
@@ -212,6 +223,7 @@ init python:
             assert len(nombres) == n, h + ": " + str(len(nombres)) + " en la primera página"
             assert nombres[-3:] == ["cg_" + h + "_fracaso", "collage_fondo_" + h, "cg_" + h + "_examen"], nombres
             assert pags[1][0][0] == "cg_" + h + "_acuario", pags[1]
+            assert pags[1][-1][0] == "collage_album_" + h, pags[1]
         for s in GALERIA:
             pags = galeria_paginas(s[0])
             assert all(0 < len(p) <= 9 for p in pags), s[0]
@@ -622,6 +634,7 @@ screen visor_cg(img, rotulo):
 ## Repite el collage del beat de casa con sus tiempos (07b_collage.rpy): el fondo
 ## en 0,9 s, el sprite en 0,7 y las fotos cada COLLAGE_PAUSA_FOTO. Un clic lo
 ## completa y otro lo cierra; con Transiciones apagado sale ya compuesto.
+## album=True: el de la víspera (U13), la página del álbum. No lleva rótulo: es su nota.
 transform visor_collage_velo:
     alpha 1.0
     linear 0.9 alpha 0.0
@@ -637,35 +650,49 @@ transform visor_collage_foto(n, x, y, ang):
     pause (1.6 + n * COLLAGE_PAUSA_FOTO)
     collage_polaroid_in(x, y, ang)
 
-screen visor_collage(h, rotulo):
+screen visor_collage(h, rotulo, album=False):
 
     modal True
     zorder 300
 
     default puesto = (preferences.transitions == 0)
     default fotos = [collage_polaroid(cg) for cg in COLLAGE_CG[h]]
+    ## Las fotos del álbum: [cayendo, ya pegadas].
+    default hojas = [collage_album_fotos(h, 0.9), collage_album_fotos(h)] if album else None
 
-    ## El fondo no cambia al completar: así los pétalos no saltan.
-    add ("collage_fondo_" + h)
+    if album:
 
-    if puesto:
+        add ("collage_album_" + h)
+        add hojas[1 if puesto else 0]
 
-        add (h + " neutral") at collage_sprite_pos
+        if not puesto:
 
-        for n, foto in enumerate(fotos):
-            add collage_foto_puesta(foto, n)
+            add Solid("#000000") at visor_collage_velo
+            timer (1.7 + 5 * COLLAGE_PAUSA_FOTO) action SetScreenVariable("puesto", True)
 
     else:
 
-        add Solid("#000000") at visor_collage_velo
-        add (h + " neutral") at visor_collage_sprite
+        ## El fondo no cambia al completar: así los pétalos no saltan.
+        add ("collage_fondo_" + h)
 
-        for n, foto in enumerate(fotos):
-            add foto at visor_collage_foto(n, *COLLAGE_POS[n])
+        if puesto:
 
-        timer (1.6 + len(fotos) * COLLAGE_PAUSA_FOTO) action SetScreenVariable("puesto", True)
+            add (h + " neutral") at collage_sprite_pos
 
-    text rotulo xalign 0.5 yalign 0.975 size 28 color "#FFFFFF" outlines [(4, "#000000CC", 0, 0)]
+            for n, foto in enumerate(fotos):
+                add collage_foto_puesta(foto, n)
+
+        else:
+
+            add Solid("#000000") at visor_collage_velo
+            add (h + " neutral") at visor_collage_sprite
+
+            for n, foto in enumerate(fotos):
+                add foto at visor_collage_foto(n, *COLLAGE_POS[n])
+
+            timer (1.6 + len(fotos) * COLLAGE_PAUSA_FOTO) action SetScreenVariable("puesto", True)
+
+        text rotulo xalign 0.5 yalign 0.975 size 28 color "#FFFFFF" outlines [(4, "#000000CC", 0, 0)]
 
     $ al_clic = Hide("visor_collage") if puesto else SetScreenVariable("puesto", True)
 

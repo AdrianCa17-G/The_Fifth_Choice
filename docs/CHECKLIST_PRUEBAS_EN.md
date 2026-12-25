@@ -215,6 +215,7 @@ una vez** para ver las opciones de fallo («Try again» · «Skip it» · «Let 
 - [ ✅] **M9 · Acerca de:** créditos con enlaces y «Version …».
 - [ ✅] **M10 · Extras → Gallery:** títulos de los CG y «CGs UNLOCKED».
 - [ ] **M10b · Collages en la Galería (v1.2, probar en Android):** en la pestaña de cada hermana, su collage del beat de casa entre el fracaso y el examen; un toque completa la animación y otro cierra; con Transiciones apagado sale ya compuesto; los cinco títulos, en inglés después de T-UI.
+- [ ] **M10c · Collages de la víspera en la Galería (v1.2, probar en Android):** en la segunda página de cada hermana, detrás del acuario; bloqueado hasta verlo en la víspera; un toque completa la animación y otro cierra; la 5.ª foto, solo si se vio la cita cálida; la nota a mano, en inglés después de T-UI y sin salirse del papel.
 - [ ✅] **M11 · Extras → animaciones:** tarjetas de capítulo y tarde, encuentros, tardes Warm/Lukewarm/Cold, entradas y salidas de los
   minijuegos, «Time to Decide», cierre, «End of Prologue» (cabe en su tarjeta).
 - [✅ ] **M12 · Extras → repetir secciones:** PROLOGUE, CHAPTER 01 y la semana («Replay a section. Your saves won't change.»).

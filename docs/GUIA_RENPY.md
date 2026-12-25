@@ -18,7 +18,7 @@ La interfaz vive aparte: `06_main_menu.rpy`, `06b_menu_cap2.rpy`, `07_ui.rpy`, `
 
 | Archivo | Qué contiene |
 |---|---|
-| `07b_collage.rpy` | Collage de pensamientos del beat casa |
+| `07b_collage.rpy` | Collage de pensamientos del beat casa y los de la víspera del Cap. 2 |
 | `hub_mapa.rpy` | Mapa de hubs (`mapa_hub`) y la animación de hub completado (`hub_completado`) |
 | `10_minijuegos.rpy` | Núcleo del Evento 6 y marco común de los minijuegos (`mj_ejecutar`, `mj_marco`) |
 | `10_mj_chibi.rpy` | Chibis y globos de texto que comparten los minijuegos |

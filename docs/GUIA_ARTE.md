@@ -397,7 +397,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | `generar_logo.py` | Arma el logo del menú con los sprites `neutral` de las hermanas; con `cap2`, el del Cap. 2 (§10) |
 | `recortar_menu.py` | Quita el fondo y recorta al contenido un sprite del menú (cuerpo completo) |
 | `quitar_fondo_ia.py` |	Quita el fondo de un render con rembg (modelo de anime). Flujo: este → `normalizar_sprite.py` → `limpiar_halo.py --solo-halo` |
-| `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90 |
+| `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90; con `album`, los de la víspera del Cap. 2 |
 | `ajustar_transiciones.py` |	Cambia `fade` por `dissolve` en BG↔CG y escenas seguidas. Solo informa; `--aplicar escribe` |
 
 ```
@@ -756,7 +756,7 @@ Si un lazo o el ahoge sobresale, se pasa coronilla en HUB_DESTINOS (Yotsuba 124,
 son las filas del primer y el último píxel con alfa ≥ 20, medidas de antemano para no abrir el PNG en el juego.
 Si se borra el par, el juego lo vuelve a medir solo.
 
-**Cap. 2 (U04a, mapa «Flor de rutas»):** otras cinco imágenes exclusivas, en
+**Cap. 2 (U04a, mapa «Flor de rutas»; también la pegatina de los collages de la víspera, U13):** otras cinco imágenes exclusivas, en
 `game/images/hubs/cap2/<hermana>_hub.png`: pose y expresión propias del mapa (ni las del Cap. 1 ni
 las de los sprites), con la ropa de calle del Cap. 2. PNG **transparente de 720 px de ancho y 1.280-1.295 de
 alto** (los cinco reales, A21), cortado por la cintura o el fajín con corte recto abajo y con la cabeza pegada al
