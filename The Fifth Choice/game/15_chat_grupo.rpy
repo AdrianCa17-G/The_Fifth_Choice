@@ -87,6 +87,7 @@ default chat_lista = []
 default chat_n = 0
 default chat_atenuado = False
 default chat_opcion = 0
+default chat_borrador = None          # ChatBorrador mientras el jugador escribe
 
 init python:
 
@@ -301,6 +302,8 @@ init python:
 
 init python:
 
+    import pygame
+
     class ChatScroll(renpy.display.behavior.Adjustment):
         """El scroll de la lista. Abajo, sigue abajo cuando llega un mensaje; si se está
         leyendo arriba, no se mueve."""
@@ -331,12 +334,83 @@ init python:
             scroll.bajar()
             raise renpy.IgnoreEvent()
 
-    ## Auto no cierra el chat mientras se lee arriba.
+    class ChatBorrador(renpy.Displayable):
+        """El mensaje a medio escribir, en la barra. Sale solo, letra a letra; cada toque o
+        tecla adelanta unas cuantas, así que parece que escribe el jugador y nadie se atasca."""
+
+        LETRA = 0.07            # segundos por letra
+        EMPUJE = 3              # letras por toque o tecla
+
+        def __init__(self, texto, tinta, ancho, entero=False):
+            super(ChatBorrador, self).__init__()
+            self.texto = texto
+            self.tinta = tinta
+            self.ancho = ancho
+            self.letras = float(len(texto)) if entero else 0.0
+            self.listo = entero
+            self.antes = None
+
+        def render(self, width, height, st, at):
+            if self.antes is not None and st > self.antes:
+                self.letras += (st - self.antes) / self.LETRA
+            self.antes = st
+            if self.letras >= len(self.texto) and not self.listo:
+                self.listo = True
+                renpy.restart_interaction()         # enciende el botón de enviar
+            cursor = "|" if int(st * 2) % 2 == 0 else ""
+            t = Text(self.texto[:int(self.letras)] + cursor, size=19, color=self.tinta, layout="nobreak", substitute=False)
+            r = renpy.render(t, 4000, height, st, at)
+            rv = renpy.Render(self.ancho, r.height)
+            ## Si no cabe, se ve el final, como en un celular.
+            rv.blit(r, (min(0, self.ancho - 8 - r.width), 0))
+            renpy.redraw(self, 0.25 if self.listo else 0.03)
+            return rv.subsurface((0, 0, self.ancho, r.height))
+
+        def event(self, ev, x, y, st):
+            if renpy.display.focus.get_grab() is not None:      # se está arrastrando la lista
+                return None
+            letra = getattr(ev, "unicode", "")
+            tecla = ev.type == pygame.KEYDOWN and letra and letra.isprintable()
+            if self.listo:
+                ## Quien sigue tecleando no debe disparar atajos (H, S, F...); el espacio envía.
+                if tecla and letra != " ":
+                    raise renpy.IgnoreEvent()
+                return None
+            if tecla or renpy.map_event(ev, "dismiss"):
+                self.letras += self.EMPUJE
+                renpy.redraw(self, 0)
+                raise renpy.IgnoreEvent()
+
+    def chat_escribir(opcion):
+        """Sábado: el jugador escribe y envía el mensaje que eligió. Devuelve la opción.
+        En rollback, al cargar o con «Transiciones» apagado sale ya escrito; saltando, pasa."""
+        mensaje = CHAT_SABADO_OPCION[opcion][0]
+        ventana = store._window
+        store._window = False
+        store.chat_atenuado = False
+        tinta = "#FFF8FC"
+        if store.ui_estilo == "album":
+            tinta = CHAT_TINTA
+        entero = renpy.in_rollback() or preferences.transitions == 0
+        store.chat_borrador = ChatBorrador(__(mensaje[1]), tinta, CHAT_LISTA_W - 64 - 40, entero)
+        renpy.pause()
+        store.chat_borrador = None
+        store.chat_lista = CHAT_SEMANA + [mensaje]
+        store.chat_n = len(store.chat_lista)
+        if not (entero or renpy.is_skipping()):
+            renpy.pause(chat_espera(mensaje))
+        store.chat_atenuado = True
+        store._window = ventana
+        return opcion
+
+    ## Auto no cierra el chat mientras se lee arriba ni envía un mensaje a medio escribir.
     chat_afm_previo = config.afm_callback
 
     def chat_afm():
         pantalla = renpy.get_screen("chat_grupo")
         if pantalla and not pantalla.scope["scroll"].abajo:
+            return False
+        if store.chat_borrador and not store.chat_borrador.listo:
             return False
         return chat_afm_previo is None or chat_afm_previo()
 
@@ -346,6 +420,13 @@ init python:
 transform chat_entra:
     alpha 0.0 yoffset 14
     ease 0.25 alpha 1.0 yoffset 0
+
+## El botón de enviar, cuando el mensaje ya está escrito.
+transform chat_pulso:
+    xanchor 0.5 yanchor 0.5
+    ease 0.45 zoom 1.16
+    ease 0.45 zoom 1.0
+    repeat
 
 transform chat_velo:
     on appear:
@@ -680,21 +761,28 @@ screen chat_grupo():
                 ypos (CHAT_BORDE + CHAT_CAB + 10)
                 ysize CHAT_LISTA_H
 
-        ## Barra de escribir (decorativa)
+        ## Barra de escribir: decorativa, salvo cuando el jugador escribe (chat_escribir)
         fixed:
             xpos (CHAT_BORDE + 14)
             ypos (CHAT_H - CHAT_BORDE - CHAT_BARRA)
             xysize (CHAT_LISTA_W, CHAT_BARRA - 12)
             add chat_redondo(barra_fondo, 24) xysize (CHAT_LISTA_W - 64, CHAT_BARRA - 12)
-            text _("Mensaje"):
-                xpos 22
-                yalign 0.5
-                size 19
-                color barra_tinta
+            if chat_borrador:
+                add chat_borrador xpos 22 yalign 0.5
+            else:
+                text _("Mensaje"):
+                    xpos 22
+                    yalign 0.5
+                    size 19
+                    color barra_tinta
             fixed:
                 xalign 1.0
                 xysize (CHAT_BARRA - 12, CHAT_BARRA - 12)
-                add Transform("ui/hub_sello_fondo.png", matrixcolor=TintMatrix(ui_mezclar(C_ICHIKA, CORT_FONDO, 0.35)), xysize=(CHAT_BARRA - 12, CHAT_BARRA - 12))
+                if chat_borrador and chat_borrador.listo:
+                    add Transform("ui/hub_sello_fondo.png", matrixcolor=TintMatrix(C_ICHIKA), xysize=(CHAT_BARRA - 12, CHAT_BARRA - 12)) at chat_pulso:
+                        pos ((CHAT_BARRA - 12) // 2, (CHAT_BARRA - 12) // 2)
+                else:
+                    add Transform("ui/hub_sello_fondo.png", matrixcolor=TintMatrix(ui_mezclar(C_ICHIKA, CORT_FONDO, 0.35)), xysize=(CHAT_BARRA - 12, CHAT_BARRA - 12))
                 add Transform("ui/flor.png", matrixcolor=TintMatrix("#FFF8FC"), xysize=(30, 30)) align (0.5, 0.5)
 
         ## Las dos washi que la pegan al álbum (de Yotsuba: el grupo es suyo).

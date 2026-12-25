@@ -3964,7 +3964,7 @@ label cap1_interconexion_6:
 
         "«Duerman bien. Recuerden que no es el fin del mundo.»":
 
-            $ chat_opcion = 0
+            $ chat_opcion = chat_escribir(0)
 
             mc_pensamiento "Lo escribí, lo borré y lo volví a escribir." 
             
@@ -3972,7 +3972,7 @@ label cap1_interconexion_6:
 
         "«Confío en las cinco. Pase lo que pase el lunes.»":
 
-            $ chat_opcion = 1
+            $ chat_opcion = chat_escribir(1)
 
             mc_pensamiento "Lo mandé antes de arrepentirme."
 
@@ -3980,7 +3980,7 @@ label cap1_interconexion_6:
 
         "«Si algo sale mal, la culpa es mía. Para eso me pagan.»":
 
-            $ chat_opcion = 2
+            $ chat_opcion = chat_escribir(2)
 
             mc_pensamiento "Mitad broma, mitad cierto."
 

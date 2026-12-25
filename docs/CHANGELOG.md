@@ -14,6 +14,7 @@
 - Galería: el collage de pensamientos de cada hermana, con su animación. Quien ya lo vio en la v1.1 lo tiene desbloqueado sin rejugar.
 - Galería: un hueco más por hermana para su página del álbum de la víspera del Capítulo 2.
 - El chat del grupo guarda su historial: se puede subir con el dedo o la rueda para releer todo lo anterior, separado por capítulos. Las partidas de la v1.1 también lo tienen.
+- En el chat del sábado, el jugador escribe y envía su mensaje.
 - En el Capítulo 2, incluidas las citas, el nombre del lugar aparece unos segundos al llegar, sin tapar las ilustraciones.
 
 ### Partidas
