@@ -118,10 +118,9 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
 
 ## 11. Assets [NUEVO]
 
-- Iconos de objetos (4: guion, receta, entrada, libreta; `images/mj_y3/<clave>.png`, 512×512,
-  A13). Mientras falten, el objeto sale escrito. El corazón y el llavero ya no necesitan
-  icono: salen de los CG de A06.
-- Chibi de Raiha (`images/chibis/raiha_neutral.png`, A13). Mientras falte, una «R».
+- Iconos de objetos (4: guion, receta, entrada, libreta; `images/mj_y3/<clave>.png`, 512×512):
+  hechos (A13a, 24/12/2026). El corazón y el llavero no necesitan icono: salen de los CG de A06.
+- Chibi de Raiha (`images/chibis/raiha_neutral.png`): hecho (A13a).
 - Chibis de calle de las cinco (A11–A12). Hoy salen las del Cap. 1.
 
 ## 12. Ecos y texto que necesita G12

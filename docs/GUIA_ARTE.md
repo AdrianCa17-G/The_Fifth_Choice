@@ -70,6 +70,16 @@ que no caducan.
 | Raiha | «Raiha Uesugi - The Quintessential Quintuplets», trigger `raihau, hair bow, striped shirt, blue overalls` | Illustrious XL → usar Haruka v2 | 0.7 – 0.85 |
 | Futaro (protagonista) | Existe en PixAI (dato de Adrian, 17/12/2026). Nombre: ____ | ____ | ____ |
 
+**Raiha, lecciones de A13a (24/12/2026):**
+- Haruka v2 con su LoRA: 0.85 en el sprite y 0.7 en el chibi.
+- El prompt empieza por `single character, 1girl, solo, only one person in the entire image`, y el negativo lleva `2girls, multiple girls, clones, side by side`. Aun así suele duplicarla: si las figuras no se tocan, se separa una y sirve.
+- Nunca escribir `camera` en el positivo: dibuja cámaras. `sparkling eyes` dibuja destellos.
+- La coleta sale hacia cualquier lado aunque se pida: se voltea la imagen.
+- Iconos: Tsubaki.2 Standard, LoRA de serie a 0.3, 1:1 y fondo verde liso, porque el papel claro se pierde sobre blanco. No pedir títulos: inventa palabras.
+- La libreta de Itsuki es la del icono (tapa roja, espiral arriba, una página): es la referencia para los CG de su cita.
+- El filo claro entre mechones no sale solo con `--tenir-borde`: en A13a se limpió además con un script
+  de una sola vez (no está en `herramientas/`). Repetir los comandos no da el mismo PNG.
+
 Las cinco hermanas tienen LoRA propio y **nativo de Tsubaki.2**: enganchan a su
 valor nominal sin subirles la fuerza, al contrario que Raiha. Con LoRA de
 personaje nativo la semilla deja de ser crítica para mantener el parecido entre
@@ -275,7 +285,7 @@ Tres cosas que no conviene volver a discutir:
 
 - **Raiha no se normaliza por IPD.** Misma distancia entre pupilas significa misma
   cabeza, y una niña con cabeza de adolescente queda flotando respecto al suelo.
-  Su IPD se deriva de la altura una sola vez (68,3) y se aplica igual a sus dos
+  Su IPD se deriva de la altura una sola vez (68,3) y se aplica igual a sus cuatro
   expresiones, para que la cara no cambie de tamaño al alternarlas.
 - **Isanari va entero, no por IPD (v1.1).** Sus renders llegan encuadrados por
   encima de la rodilla y con la cabeza más pequeña respecto al cuerpo que las
@@ -395,6 +405,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | `escalar_cgs.py` | Pasa un lote de CG y fondos a 1920×1080 con Lanczos y WebP 95. Realce de nitidez **solo a las fuentes JPEG** y con umbral. |
 | `generar_ui.py` | Genera los PNG de la interfaz en `game/ui/` (cajas, cintas, tarjetas, iconos, decoración por hermana). Ver `GUIA_UI.md` |
 | `generar_logo.py` | Arma el logo del menú con los sprites `neutral` de las hermanas; con `cap2`, el del Cap. 2 (§10) |
+| `recortar_icono.py` | Recorta un objeto sobre verde liso a un icono 512×512 RGBA, lado mayor 480 px (A13a; lo usará A26). |
 | `recortar_menu.py` | Quita el fondo y recorta al contenido un sprite del menú (cuerpo completo) |
 | `quitar_fondo_ia.py` |	Quita el fondo de un render con rembg (modelo de anime). Flujo: este → `normalizar_sprite.py` → `limpiar_halo.py --solo-halo` |
 | `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90; con `album`, los de la víspera del Cap. 2 |
@@ -784,16 +795,17 @@ pone de repuesto la flor de su color con la inicial.
   mismo formato. El mapa del hub los usa solos en cuanto existan, hermana por hermana (`corcho_chibi`,
   `hub_corcho.rpy`); si a una le falta una expresión sale su `neutral` de calle, así que conviene
   meter primero ese. Los minijuegos no miran esa carpeta: siguen con los del Cap. 1.
-- **Raiha (Cap. 2, A13):** un solo chibi, `raiha_neutral.png`, con el mismo formato
-  (512×512, pies en la fila ~496). Hoy no tiene ninguno. Sale pequeño (zoom 0.27) en su
-  tarjeta de señuelo de «El juego de las cinco» y (zoom 0.26) en su ficha de «La ruta de los
-  puestos»; mientras falte, las dos enseñan una «R». También se asoma (zoom 0.40) en el mapa del hub del
-  Cap. 2, por azar; ahí, mientras falte, no sale.
+- **Raiha (Cap. 2, A13a, hecho el 24/12/2026):** un solo chibi, `raiha_neutral.png`, con el mismo
+  formato (512×512, pies en la fila 496). Con `normalizar_chibi.py --hermana raiha` queda más pequeño
+  que los de las hermanas (la coleta topa arriba): es correcto, es una niña. Sale a zoom 0.27 en su
+  tarjeta de señuelo de «El juego de las cinco», a 0.26 en su ficha de «La ruta de los puestos» y a
+  0.40, por azar, en el mapa del hub del Cap. 2.
 - **Iconos de objetos de «El juego de las cinco»** (Cap. 2, A13): `game/images/mj_y3/<clave>.png`,
   512×512 con fondo transparente, el objeto solo y centrado: `guion`, `receta`, `entrada` y
   `libreta`. En difícil se ven en blanco y negro: que se reconozcan por la forma. El corazón
   y el llavero no llevan icono desde M03b (17/12/2026): el juego los recorta de
-  `cg_yotsuba_rueda` y `cg_yotsuba_entradas` (`Y3_CG`).
+  `cg_yotsuba_rueda` y `cg_yotsuba_entradas` (`Y3_CG`). Los cuatro están hechos (A13a); se
+  recortan de un render sobre verde liso con `recortar_icono.py`.
 - **Fotos de comida de «La ruta de los puestos»** (Cap. 2, A27, hechas el 23/12/2026):
   `game/images/mj_it2/<clave>.webp`, 512×512, con su fondo (van en una polaroid: no se recortan).
   PixAI, Tsubaki.2, 1:1, 4 por prompt. **También sin personajes conviene el LoRA de las

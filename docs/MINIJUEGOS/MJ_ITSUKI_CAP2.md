@@ -134,7 +134,7 @@ Hecho: su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_C
 
 ## 11. Assets [NUEVO]
 
-- **Chibis** de calle (A11–A12) y de Raiha (A13).
+- **Chibis** de calle (A11–A12). El de Raiha ya está (A13a, 24/12/2026).
 - **Fotos de los seis puestos (A27, hechas el 23/12/2026):** `game/images/mj_it2/<clave>.webp`, 512×512, la
   comida llenando el cuadro y con su fondo (van dentro de una polaroid: no se recortan). Salen en el
   repaso y en la tarjeta de cada puesto. **Van las seis o ninguna** (`IT2_FOTOS`): mientras falte

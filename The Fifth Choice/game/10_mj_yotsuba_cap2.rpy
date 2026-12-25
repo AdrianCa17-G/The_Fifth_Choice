@@ -18,13 +18,12 @@
 ##
 ##  [NUEVO] arte provisional:
 ##    · chibis de Yotsuba con la ropa de calle (A11): hoy los del Cap. 1 (images/chibis/).
-##    · objetos (A13): images/mj_y3/<clave>.png (512×512, fondo transparente):
-##      guion, receta, entrada, libreta. Mientras falten, la foto enseña el
-##      objeto escrito. El corazón y el llavero ya salen de los CG de la cita
-##      (Y3_CG, A06); si algún día hay icono, manda el icono.
-##    · chibi de Raiha (A13): images/chibis/raiha_neutral.png. Hoy no tiene
-##      ninguno; mientras falte, su tarjeta enseña una «R».
 ##    · fondo: bg_parque_diversiones_atardecer, el de su cita (23/12/2026).
+##
+##  Objetos (A13a): images/mj_y3/<clave>.png (512×512, fondo transparente):
+##  guion, receta, entrada, libreta. El corazón y el llavero salen de los CG de la
+##  cita (Y3_CG, A06); si algún día hay icono, manda el icono. Chibi de Raiha:
+##  images/chibis/raiha_neutral.png.
 ################################################################################
 
 define Y3_FOTO = 380            ## lado del hueco de la foto grande
@@ -467,7 +466,7 @@ screen mj_y3(hermana, params, inicio, intento, fallos, nivel, titulo):
                     if foto is not None:
                         add foto pos (POLAROID_BORDE, POLAROID_BORDE)
                     else:
-                        ## [NUEVO] icono del objeto: mientras falte, el objeto escrito.
+                        ## Sin icono del objeto, se escribe.
                         text __(r["obj"][1]):
                             style "mj_cuerpo"
                             size 32
@@ -535,7 +534,7 @@ screen mj_y3(hermana, params, inicio, intento, fallos, nivel, titulo):
                                     ypos (POLAROID_BORDE + hueco_t + 6)
                                     yanchor 1.0
                             else:
-                                ## [NUEVO] chibi de Raiha (A13): mientras falte, una «R».
+                                ## Sin chibi de Raiha, una «R».
                                 text "R":
                                     style "mj_cifra_grande"
                                     size 90

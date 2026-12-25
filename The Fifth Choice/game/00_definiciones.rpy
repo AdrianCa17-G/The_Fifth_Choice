@@ -387,8 +387,7 @@ image itsuki c2_sonrojada = "sprites/itsuki_sprites/cap2/itsuki_c2_sonrojada.png
 image itsuki c2_orgullosa     = "sprites/itsuki_sprites/cap2/itsuki_c2_orgullosa.png"
 image itsuki c2_radiante  = "sprites/itsuki_sprites/cap2/itsuki_c2_radiante.png"
 
-## Sprite nuevo de Raiha (mismo tamaño y línea de ojos que raiha_hablando).
-## Code puede moverlo a 00_definiciones.rpy junto a los otros tres.
+## Raiha emocionada (A13a): mismo tamaño y línea de ojos que raiha_hablando.
 image raiha emocionada = "sprites/raiha_sprites/raiha_emocionada.png"
 
 

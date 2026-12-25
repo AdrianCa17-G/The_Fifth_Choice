@@ -22,7 +22,6 @@
 ##    · fondo: bg_calle_puestos_noche en cuanto exista calle_puestos.webp (A10);
 ##      mientras tanto, bg_departamento.
 ##    · chibis con la ropa de calle (A11–A12): hoy los del Cap. 1.
-##    · chibi de Raiha (A13): images/chibis/raiha_neutral.png; mientras falte, una «R».
 ##    · fotos de los seis puestos (A27): images/mj_it2/<clave>.webp (512×512). Con las
 ##      seis, salen en el repaso y en la calle; mientras falte una, solo texto.
 ##    · él va siempre sin cara: solo texto.
@@ -584,7 +583,7 @@ screen it2_ficha(vivo, k, q):
             elif q == "raiha" and renpy.loadable(MJ_CHIBI_RUTA + "raiha_neutral.png"):
                 add Transform(MJ_CHIBI_RUTA + "raiha_neutral.png", zoom=IT2_CHIBI_ZOOM) xalign 0.5 ypos (POLAROID_BORDE + hueco + 6) yanchor 1.0
             else:
-                ## Raiha sin chibi todavía (A13) y él, que va siempre sin cara.
+                ## Él, que va siempre sin cara (y Raiha, si faltara su chibi).
                 text ui_mayus(it2_nombre(q)[:1]) style "mj_cifra_grande" size 84 xalign 0.5 ypos (POLAROID_BORDE + hueco // 2) yanchor 0.5 substitute False
             text it2_nombre(q) style "mj_cifra_papel" size 24 xalign 0.5 ypos (h - POLAROID_BORDE - 18) yanchor 0.5 substitute False
 

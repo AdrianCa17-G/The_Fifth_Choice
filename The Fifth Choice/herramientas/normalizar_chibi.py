@@ -99,6 +99,7 @@ CORONILLA = {
     "yotsuba_triste": 128,
     "yotsuba_esfuerzo": 178,
     "yotsuba_animo": 183,
+    "raiha_neutral": 262,
 }
 
 # Retoque a ojo después de medir (1.00 = sin cambio; 0.97 = 3 % más pequeña).
@@ -112,7 +113,7 @@ AJUSTE_OPTICO = {
 UMBRAL_ALFA = 8
 MIN_COMPONENTE = 30      # px; las motas opacas más chicas se borran
 
-HERMANAS = ["ichika", "nino", "miku", "yotsuba", "itsuki"]
+HERMANAS = ["ichika", "nino", "miku", "yotsuba", "itsuki", "raiha"]
 EXPRESIONES = ["neutral", "animo", "esfuerzo", "triste", "feliz", "mano"]
 EXTS = [".png", ".jpg", ".jpeg", ".webp"]
 

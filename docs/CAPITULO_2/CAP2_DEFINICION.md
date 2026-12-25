@@ -1067,7 +1067,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Set de calle por hermana (`c2_neutral`, `c2_sonriendo`, `c2_sonrojada`, propia, `c2_radiante`). Propias: `c2_guino`, `c2_arreglandose`, `c2_escondida`, `c2_saludando`, `c2_orgullosa` | 25 |
 | Maruo, 2 sprites (con la v1.2, junto al nuevo `cg_maruo_reunion`) | 2 |
 | Menú principal del Cap. 2 [NUEVO]: **cuerpo completo, hasta los zapatos, obligatorio**, con la ropa de calle y exclusivos del menú (A23, vie 15 de enero; hoy salen los `c2_neutral`, provisionales) | 5 |
-| Raiha `emocionada`, la usa la apertura (A13, jue 14 de enero; falta el PNG) | 1 |
+| Raiha `emocionada`, la usa la apertura (A13a, hecha el 24/12) | 1 |
 
 ### CG
 
@@ -1147,8 +1147,8 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Tema del menú principal del Cap. 2, aparte (AU01: en el juego) | 1 |
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
-| Chibi de Raiha `neutral` (no tiene ninguno; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos»; también se asoma en el mapa del hub, U04c; A13) | 1 |
-| Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
+| Chibi de Raiha `neutral` (hecho el 24/12; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos»; también se asoma en el mapa del hub, U04c; A13) | 1 |
+| Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13a, hechos el 24/12). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Fotos de los puestos de «La ruta de los puestos» (`images/mj_it2/`; A27) | 6 |
 | La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26) | 9 |
 | Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26) | 10 |
