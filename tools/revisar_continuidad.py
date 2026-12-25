@@ -6,7 +6,7 @@ Compara el código con sus propias reglas y con los documentos, y reporta:
   PUNTO-PESO        sumar_punto() con un peso que no es 3 (cálida) ni 1 (tibia)
   PUNTO-FRIA        una cita reparte puntos pero no sube desaires_cap<n>
   PUNTO-VISITADA    una cita reparte puntos pero no marca visitada_cap<n> / rama_cap<n>
-  CLIMA-VALOR       clima_cap2 recibe algo que no es invitado / amigo / tutor
+  CLIMA-VALOR       clima_cap2 recibe algo que no es invitado / amigo
   DESPIDO-CAP2      lógica de despido en archivos del Cap. 2 (solo existe en el Cap. 1)
   ASSET-FALTA       image/define audio apunta a un archivo que no está en disco
   ASSET-NUEVO       (no es error) el asset falta y está marcado [NUEVO]
@@ -64,7 +64,7 @@ fijar_raiz(buscar_raiz([Path.cwd().resolve(), Path(__file__).resolve().parent]))
 MAX_CARACTERES = 100
 HERMANAS = ["ichika", "nino", "miku", "yotsuba", "itsuki"]
 PESOS_VALIDOS = {1, 3}
-CLIMAS_CAP2 = {"invitado", "amigo", "tutor"}
+CLIMAS_CAP2 = {"invitado", "amigo"}
 
 # Archivos cuyos labels pueden no estar referenciados (herramientas de desarrollo).
 LABELS_SUELTOS_OK = {"11_e6_debug.rpy", "showcase_v11.rpy"}
@@ -367,7 +367,7 @@ def revisar_puntos(p, avisos):
         for n, v in datos["clima"]:
             if v not in CLIMAS_CAP2:
                 avisos.append(Aviso("CLIMA-VALOR", nombre, n,
-                                    'clima_cap2 = "%s"; los valores son invitado / amigo / tutor' % v))
+                                    'clima_cap2 = "%s"; los valores son invitado / amigo' % v))
 
         if cap == 2 and datos["despido"]:
             avisos.append(Aviso("DESPIDO-CAP2", nombre, datos["despido"][0],
@@ -550,6 +550,7 @@ def autotest():
     assert RE_DINAMICO.search('call expression ("e6_" + h)')
     assert RE_PANTALLA.search("call screen progreso_chicas")
     assert RE_CLIMA.findall('$ clima_cap2 = "tutor"') == ["tutor"]
+    assert CLIMAS_CAP2 == {"invitado", "amigo"}
     assert RE_PRUEBA.match("mj_probar_i1") and RE_PRUEBA.match("cortinilla_prueba")
     assert not RE_PRUEBA.match("cap2_vispera")
     assert cuenta_triples('"' * 3 + "doc") == 1
