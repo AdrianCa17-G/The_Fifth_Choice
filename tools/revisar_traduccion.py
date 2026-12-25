@@ -81,7 +81,7 @@ _NOMBRES = ["Futaro", "Uesugi", "Ichika", "Nino", "Miku", "Yotsuba", "Itsuki", "
 NOMBRES = {"english": _NOMBRES, "turkish": _NOMBRES}
 # Palabras reales parecidas a un nombre (distancia de edición pequeña) que no son erratas.
 NO_SON_NOMBRES = {"english": {"nine", "mike", "maru", "nina", "mika", "milk", "mine", "nano", "mind",
-                              "kind", "find", "wind", "mile"},
+                              "kind", "find", "wind", "mile", "marco"},
                   "turkish": {"nine", "nina", "mini", "miko", "rahat"}}
 # Turco guardado como Windows-1254/Latin-1 y releído como UTF-8 (o al revés): Ã¼ Ä± Å Ý Þ Ð ý þ ð, o «�».
 RE_MOJIBAKE = re.compile("[ÃÄÅÝÞÐýþð�]")

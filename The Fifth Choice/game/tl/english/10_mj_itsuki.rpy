@@ -198,3 +198,8 @@ translate english strings:
     old "Con boost (media)"
     new "Boost (medium)"
 
+translate english strings:
+
+    # game/10_mj_itsuki.rpy:681
+    old "arrastrado"
+    new "carried"

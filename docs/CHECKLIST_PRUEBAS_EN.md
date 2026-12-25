@@ -250,6 +250,15 @@ larga 126, así que el riesgo está en los nombres largos, no en el diálogo con
 
 ---
 
+## 8 bis. Idiomas, Guía y ocultar (U17–U19), en Android real
+
+- [ ] **A9 · Instalación limpia:** elegir English → el aviso y el menú salen en inglés → cerrar y abrir → no vuelve a preguntar.
+- [ ] **A10 · Cambiar de idioma** desde la bandera del menú y desde Opciones.
+- [ ] **A11 · Abrir la Guía** y leer sus tres pestañas (Buttons, Menus, Save).
+- [ ] **A12 · Ocultar la interfaz** en un diálogo, en una decisión y con el chat abierto: un toque la devuelve.
+
+---
+
 ## 9. Cierre (E2)
 
 - [✅] Todo lo reportado, corregido.

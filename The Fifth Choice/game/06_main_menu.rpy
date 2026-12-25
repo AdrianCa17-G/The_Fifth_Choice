@@ -218,7 +218,7 @@ screen menu_cap1():
 
     ## --- TAGLINE ---
     text _("¿A quién elegirás?"):
-        xpos 1350
+        xpos 1285
         xanchor 0.5
         ypos 36
         font gui.name_text_font
@@ -232,7 +232,7 @@ screen menu_cap1():
         at t_tag
 
     text _("Todas saben algo que no te quieren enseñar. Tú decides a quién escuchas."):
-        xpos 1350
+        xpos 1285
         xanchor 0.5
         ypos 104
         xsize 900
@@ -267,6 +267,15 @@ screen menu_cap1():
         yoffset 24
         spacing 10
 
+        ## U17: la bandera del idioma en uso abre el selector (09b_idioma_y_guia.rpy).
+        button:
+            xysize (68, 68)
+            background idioma_icono(False)
+            hover_background idioma_icono(True)
+            action Show("idioma_elegir", dissolve)
+            tooltip _("Idioma")
+            at icono_hover
+
         button:
             xysize (68, 68)
             background ui_icono("info", False)
@@ -275,14 +284,13 @@ screen menu_cap1():
             tooltip _("Acerca de")
             at icono_hover
 
-        if renpy.variant("pc"):
-            button:
-                xysize (68, 68)
-                background ui_icono("ayuda", False)
-                hover_background ui_icono("ayuda", True)
-                action ShowMenu("help")
-                tooltip _("Ayuda")
-                at icono_hover
+        button:
+            xysize (68, 68)
+            background ui_icono("ayuda", False)
+            hover_background ui_icono("ayuda", True)
+            action ShowMenu("help")
+            tooltip _("Guía")
+            at icono_hover
 
         ## iOS no permite botón de salir (norma de Apple).
         if not renpy.variant("ios"):
@@ -308,7 +316,7 @@ screen menu_cap1():
             outlines [(3, "#1B102699", 0, 0)]
 
     ## --- VERSIÓN ---
-    text "v1.0":
+    text "v[config.version]":
         xalign 0.98
         yalign 0.98
         color "#FFFFFF44"

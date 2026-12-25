@@ -322,3 +322,8 @@ translate english strings:
     old "Saltando"
     new "Skipping"
 
+translate english strings:
+
+    # game/screens.rpy:419
+    old "Ocultar"
+    new "Hide"

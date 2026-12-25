@@ -287,6 +287,12 @@ screen aviso_inicial(espera):
 label splashscreen:
     scene bg_negro
 
+    ## U17: la primera vez, el idioma antes del aviso, para que se lea en el suyo.
+    if idioma_por_preguntar():
+        call screen idioma_primera with Dissolve(0.6)
+        $ persistent.idioma_preguntado = True
+        $ renpy.save_persistent()
+
     $ aviso_espera = 0.0
     if not persistent.aviso_visto:
         $ aviso_espera = AVISO_BLOQUEO

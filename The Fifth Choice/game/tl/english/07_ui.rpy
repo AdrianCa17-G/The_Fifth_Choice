@@ -114,3 +114,48 @@ translate english strings:
     old "Queda [tiempo_restante!t]"
     new "[tiempo_restante!tc] left"
 
+translate english strings:
+
+    # game/07_ui.rpy:20
+    old "Salón de actos"
+    new "Auditorium"
+
+    # game/07_ui.rpy:20
+    old "Calle comercial"
+    new "Shopping Street"
+
+    # game/07_ui.rpy:20
+    old "Calle comercial · Tarde"
+    new "Shopping Street · Afternoon"
+
+    # game/07_ui.rpy:20
+    old "Museo de historia"
+    new "History Museum"
+
+    # game/07_ui.rpy:20
+    old "Museo de historia · Al cierre"
+    new "History Museum · Closing Time"
+
+    # game/07_ui.rpy:20
+    old "Parque de diversiones"
+    new "Amusement Park"
+
+    # game/07_ui.rpy:20
+    old "Parque de diversiones · Atardecer"
+    new "Amusement Park · Sunset"
+
+    # game/07_ui.rpy:20
+    old "Calle de puestos"
+    new "Food Stall Street"
+
+    # game/07_ui.rpy:20
+    old "Calle de puestos · Anochecer"
+    new "Food Stall Street · Dusk"
+
+    # game/07_ui.rpy:20
+    old "Acuario"
+    new "Aquarium"
+
+    # game/07_ui.rpy:20
+    old "Restaurante familiar"
+    new "Family Restaurant"

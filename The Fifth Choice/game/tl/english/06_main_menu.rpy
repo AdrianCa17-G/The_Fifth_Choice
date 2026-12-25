@@ -22,3 +22,12 @@ translate english strings:
     old "Empezar el Capítulo 2"
     new "Start Chapter 2"
 
+translate english strings:
+
+    # game/06_main_menu.rpy:276
+    old "Idioma"
+    new "Language"
+
+    # game/06_main_menu.rpy:292
+    old "Guía"
+    new "Guide"

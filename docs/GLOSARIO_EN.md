@@ -410,3 +410,30 @@ C6 cubre desde `e6_despues` (tarde del viernes) hasta `e6_retrato` (cierre del c
      «Whether all five have a group chat about me.» · «Nothing. I just walk.» · «Just point out where to look.» ·
      «Take the notebook, solve it. Save her the afternoon.» · «Carry her basket without a word.»
 3. **«protagonist» → «main character»** también en la narración del final malo (pregunta uno del examen de Yotsuba), como en §14.4.
+
+## 18. Interfaz nueva en `game/tl/english` (25/12/2026)
+
+**Lugares (cinta de lugar del Cap. 2)**
+
+| Español | Inglés |
+|---|---|
+| Salón de actos | Auditorium |
+| Calle comercial · Tarde | Shopping Street · Afternoon |
+| Museo de historia · Al cierre | History Museum · Closing Time |
+| Parque de diversiones · Atardecer | Amusement Park · Sunset |
+| Calle de puestos · Anochecer | Food Stall Street · Dusk |
+| Acuario | Aquarium |
+| Restaurante familiar | Family Restaurant |
+
+**Términos**
+
+| Español | Inglés |
+|---|---|
+| Verdulero / Vendedor / Puestera | Greengrocer / Vendor / Stall Owner |
+| Guía (antes «Ayuda») | Guide |
+| Idioma | Language |
+| Ocultar | Hide |
+| Punto de control guardado | Checkpoint saved |
+| arrastrado (cuaderno de Itsuki) | carried |
+| Capítulo 2 · La lista de invitados | Chapter 2 · The Guest List |
+| las cinco (cumpleaños) | the quintuplets |

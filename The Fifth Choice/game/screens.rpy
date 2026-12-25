@@ -410,6 +410,15 @@ screen quick_menu():
                 tooltip _("Guardar")
                 at icono_hover
 
+            ## U18: como la tecla H o el clic de la rueda; en el celular no había forma.
+            button:
+                xysize (68, 68)
+                background ui_icono("ocultar", False)
+                hover_background ui_icono("ocultar", True)
+                action HideInterface()
+                tooltip _("Ocultar")
+                at icono_hover
+
             button:
                 xysize (68, 68)
                 background ui_icono("menu", False)
@@ -421,12 +430,16 @@ screen quick_menu():
         $ nombre_icono = GetTooltip()
         if nombre_icono:
             text nombre_icono:
-                xalign 0.73
-                xoffset -30
+                xalign 1.0
+                xoffset int(-36 - 536 * gui.quick_zoom - 18)
                 ypos 40
                 size 22
                 color "#FFFFFF"
                 outlines [(3, "#1B102699", 0, 0)]
+
+        ## U19: la primera vez que se juega, avisa de que existe la guía (09b).
+        if not persistent.guia_vista:
+            use guia_aviso
 
 
 ## Este código asegura que la pantalla 'quick_menu' se muestra en el juego,

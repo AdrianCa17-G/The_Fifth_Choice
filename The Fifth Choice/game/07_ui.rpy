@@ -905,6 +905,7 @@ define ICONO_COLOR = {
     "guardar":   C_YOTSUBA,
     "menu":      C_ITSUKI,
     "atras":     "#D9D2E6",
+    "ocultar":   "#D9D2E6",
     "info":      "#FFFFFF",
     "ayuda":     "#FFFFFF",
     "salir":     "#FFFFFF",

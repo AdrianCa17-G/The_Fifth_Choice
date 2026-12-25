@@ -182,3 +182,24 @@ translate english strings:
     old "Volver al menú"
     new "Back to menu"
 
+translate english strings:
+
+    # game/16_creditos.rpy:41
+    old "Tema del menú del Capítulo 2"
+    new "Chapter 2 menu theme"
+
+    # game/16_creditos.rpy:41
+    old "Canción original de Red Velvet"
+    new "Original song by Red Velvet"
+
+    # game/16_creditos.rpy:41
+    old "Cover de piano: Marco D. Piano Tutorial (YouTube), usado con permiso del autor"
+    new "Piano cover: Marco D. Piano Tutorial (YouTube), used with the author's permission"
+
+    # game/16_creditos.rpy:517
+    old "Capítulo 2 · La lista de invitados"
+    new "Chapter 2 · The Guest List"
+
+    # game/16_creditos.rpy:527
+    old "The Fifth Choice sigue en desarrollo: falta el Capítulo 3."
+    new "The Fifth Choice is still in development: Chapter 3 is on the way."

@@ -620,3 +620,56 @@ translate english strings:
     old "Desde el final de la tercera tarde, con lo que elegiste la última vez."
     new "From the end of the third afternoon, with what you chose last time."
 
+translate english strings:
+
+    # game/08_extras.rpy:14
+    old "Medio segundo sin guion"
+    new "Half a Second Off-Script"
+
+    # game/08_extras.rpy:14
+    old "El delfín de la izquierda"
+    new "The Dolphin on the Left"
+
+    # game/08_extras.rpy:14
+    old "Yo sí tengo la cabeza fría"
+    new "I'm the Level-Headed One"
+
+    # game/08_extras.rpy:14
+    old "No me estaba mirando"
+    new "I Wasn't Looking at Myself"
+
+    # game/08_extras.rpy:14
+    old "El arroz y la sal"
+    new "The Rice and the Salt"
+
+    # game/08_extras.rpy:14
+    old "El celacanto"
+    new "The Coelacanth"
+
+    # game/08_extras.rpy:14
+    old "La vuelta que no cuento"
+    new "The Lap I Don't Count"
+
+    # game/08_extras.rpy:14
+    old "Cuarenta y tres minutos"
+    new "Forty-Three Minutes"
+
+    # game/08_extras.rpy:14
+    old "Antes de las presentaciones"
+    new "Before the Introductions"
+
+    # game/08_extras.rpy:14
+    old "El mejor ángulo de observación"
+    new "The Best Observation Angle"
+
+    # game/08_extras.rpy:1256
+    old "Cumpleaños"
+    new "Birthday"
+
+    # game/08_extras.rpy:1257
+    old "Juégalo en el cumpleaños."
+    new "Play it at the birthday party."
+
+    # game/08_extras.rpy:1396
+    old "Los minijuegos del cumpleaños de las cinco."
+    new "The minigames from the quintuplets' birthday."

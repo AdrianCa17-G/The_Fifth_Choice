@@ -66,3 +66,16 @@ translate english strings:
     old "Continuar"
     new "Continue"
 
+translate english strings:
+
+    # game/00_definiciones.rpy:114
+    old "Verdulero"
+    new "Greengrocer"
+
+    # game/00_definiciones.rpy:115
+    old "Vendedor"
+    new "Vendor"
+
+    # game/00_definiciones.rpy:116
+    old "Puestera"
+    new "Stall Owner"

@@ -196,9 +196,18 @@ screen menu_cap2():
     hbox:
         pos (92, 1000)
         spacing 14
+        ## U17: la bandera del idioma en uso abre el selector (09b_idioma_y_guia.rpy).
+        button:
+            xysize (68, 68)
+            padding (0, 0)
+            background idioma_icono(True)
+            hover_background idioma_icono(False)
+            hover_sound audio.sfx_hover
+            activate_sound audio.sfx_click
+            action Show("idioma_elegir", dissolve, album=True)
+            tooltip _("Idioma")
         use menu2_pegatina("info", ShowMenu("about"), _("Acerca de"))
-        if renpy.variant("pc"):
-            use menu2_pegatina("ayuda", ShowMenu("help"), _("Ayuda"))
+        use menu2_pegatina("ayuda", ShowMenu("help"), _("Guía"))
         ## iOS no permite botón de salir (norma de Apple).
         if not renpy.variant("ios"):
             use menu2_pegatina("salir", Quit(confirm=True), _("Salir"))

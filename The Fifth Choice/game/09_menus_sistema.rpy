@@ -15,7 +15,7 @@ define NAV_SISTEMA = [
     (_("Cargar"), "load", "yotsuba", False),
     (_("Opciones"), "preferences", "miku", False),
     (_("Acerca de"), "about", "ichika", False),
-    (_("Ayuda"), "help", "isanari", False),
+    (_("Guía"), "help", "isanari", False),
 ]
 
 define EXTRA_COLOR = {
@@ -29,18 +29,22 @@ define EXTRA_COLOR = {
 ## generar game/tl/<carpeta>/ con Generate Translations y sumar su fila aquí.
 ## Una fila sin carpeta en tl/ no se muestra. Si a una fuente le faltan letras del
 ## idioma, se cambia en su bloque «translate <carpeta> python» (abajo).
-## «Türkçe» ("turkish") vuelve aquí en la T4 del plan, con la traducción integrada.
-## «Русский» lleva su fuente: el botón usa Shippori, que no tiene cirílico.
+## «Русский», «日本語» y «Türkçe» llevan su fuente: el botón usa Shippori, que no tiene
+## cirílico, y en ruso o en turco se cambia por Noto Serif, que no tiene japonés.
+## La bandera de cada uno: IDIOMA_BANDERA (09b_idioma_y_guia.rpy).
 define IDIOMAS = [
     ("Español", None),
     ("English", "english"),
-    ("{font=fonts/NotoSerif-SemiBold.ttf}Русский{/font}", "russian"),
     ("Français", "french"),
     ("Italiano", "italian"),
+    ("{font=fonts/NotoSansJP-Regular.ttf}日本語{/font}", "japanese"),
+    ("{font=fonts/NotoSerif-SemiBold.ttf}Русский{/font}", "russian"),
+    ("{font=fonts/NotoSerif-SemiBold.ttf}Türkçe{/font}", "turkish"),
 ]
 ## Idiomas a medias: solo en modo desarrollador (desde el SDK), nunca en una build.
-## Cada uno se quita de aquí al publicarlo (tareas R5, FR5 e I4 del plan).
-define IDIOMAS_EN_PRUEBA = {"russian", "french", "italian"}
+## Cada uno se quita de aquí al publicarlo (tareas R5, FR5, I4 y T4 del plan). El japonés
+## aún no tiene carpeta en tl/: su bandera sale apagada.
+define IDIOMAS_EN_PRUEBA = {"russian", "french", "italian", "turkish", "japanese"}
 
 ## Fuentes por idioma. Se cambian por archivo con config.font_replacement_map: así
 ## alcanza también a las rutas guardadas en constantes (HUD_FUENTE, HUB_FUENTE) y en
@@ -295,8 +299,6 @@ screen game_menu(title, scroll=None, yinitial=0.0, spacing=0):
 
             $ mostrar = True
             if solo_juego and main_menu:
-                $ mostrar = False
-            if pantalla == "help" and not renpy.variant("pc"):
                 $ mostrar = False
 
             if mostrar:
@@ -574,16 +576,15 @@ screen preferences():
                 use control_barra(_("VELOCIDAD DEL TEXTO"), Preference("text speed"), "ichika")
                 use control_barra(_("AUTOAVANCE"), Preference("auto-forward time"), "nino")
 
-                ## Idioma: cintas neutras (no es de ninguna hermana), repartidas en 480 px.
-                $ idiomas = idiomas_disponibles()
-                $ ancho_idioma = (480 - 10 * (len(idiomas) - 1)) // len(idiomas)
+                ## Idioma: una sola cinta neutra con la bandera; abre el selector (09b, U17).
+                $ idioma_en_uso = idioma_actual()
                 vbox:
                     spacing 18
                     text _("IDIOMA") style "etiqueta_opcion"
-                    hbox:
-                        spacing 10
-                        for nombre_idioma, carpeta in idiomas:
-                            use cinta_boton(nombre_idioma, Language(carpeta), "", ancho_idioma, 58, 22)
+                    fixed:
+                        xysize (480, 58)
+                        use cinta_boton(idioma_en_uso[0], Show("idioma_elegir", dissolve), "", 480, 58, 26)
+                        add idioma_bandera(idioma_en_uso[1]) zoom 0.29 xpos 44 yalign 0.5
 
 
 ## --- HISTORIAL -----------------------------------------------------------------

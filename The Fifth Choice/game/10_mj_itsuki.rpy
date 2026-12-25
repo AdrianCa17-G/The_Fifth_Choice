@@ -678,7 +678,7 @@ screen it1_juego(vivo, color):
         xpos (IT1_CUAD_X + IT1_CUAD_W - 40)
         xanchor 1.0
         ypos (IT1_CUAD_Y + 24)
-        text "arrastrado":
+        text _("arrastrado"):
             style "it1_tinta_nota"
             xalign 1.0
         text it1_fmt(vivo.fantasma):

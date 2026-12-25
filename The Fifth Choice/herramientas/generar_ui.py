@@ -395,11 +395,103 @@ def glifo_guardar():
     return fin_glifo(g)
 
 
+def glifo_ocultar():
+    """Un ojo tachado: quitar la interfaz (U18)."""
+    g, d = nuevo_glifo()
+    # Almendra: dos arcos de circunferencia que se cortan en los extremos
+    n = 24
+    ancho, alto = 44.0, 30.0
+    r = ((ancho / 2) ** 2 + (alto / 2) ** 2) / alto
+    arriba, abajo = [], []
+    for i in range(n + 1):
+        x = -ancho / 2 + ancho * i / n
+        y = math.sqrt(r * r - x * x) - (r - alto / 2)
+        arriba.append(E(34 + x, 34 - y))
+        abajo.append(E(34 + x, 34 + y))
+    contorno = arriba + abajo[::-1]
+    d.line(contorno + contorno[:2], fill=BLANCO, width=int(4.5 * SS), joint="curve")
+    d.ellipse(ER(26, 26, 42, 42), fill=BLANCO)
+    # Raya con su hueco transparente alrededor, para que se lea sobre el ojo
+    d.line([E(17, 52), E(51, 16)], fill=(0, 0, 0, 0), width=int(9.5 * SS))
+    d.line([E(17, 52), E(51, 16)], fill=BLANCO, width=int(4.5 * SS))
+    for x, y in ((17, 52), (51, 16)):
+        d.ellipse(ER(x - 2.25, y - 2.25, x + 2.25, y + 2.25), fill=BLANCO)
+    return fin_glifo(g)
+
+
 def glifo_menu():
     base = Image.new("RGBA", (ICONO, ICONO), (0, 0, 0, 0))
     f = flor(petalo(), 46)
     base.paste(f, ((ICONO - 46) // 2, (ICONO - 46) // 2), f)
     return base
+
+
+# --- Banderas del selector de idioma (U17) -----------------------------------
+# Todas a 3:2 y con la misma esquina redondeada; se dibujan aquí, sin archivos de fuera.
+BANDERA_W, BANDERA_H = 180, 120
+
+
+def bandera(clave):
+    s = 6                                  # supersampling
+    w, h = BANDERA_W * s, BANDERA_H * s
+    g = Image.new("RGB", (w, h), (255, 255, 255))
+    d = ImageDraw.Draw(g)
+
+    if clave in ("fr", "it"):
+        colores = {"fr": ("#0055A4", "#FFFFFF", "#EF4135"), "it": ("#008C45", "#F4F5F0", "#CD212A")}[clave]
+        for i in range(3):
+            d.rectangle((w * i // 3, 0, w * (i + 1) // 3, h), fill=colores[i])
+    elif clave == "ru":
+        for i, c in enumerate(("#FFFFFF", "#0039A6", "#D52B1E")):
+            d.rectangle((0, h * i // 3, w, h * (i + 1) // 3), fill=c)
+    elif clave == "es":
+        d.rectangle((0, 0, w, h), fill="#AA151B")
+        d.rectangle((0, h // 4, w, h * 3 // 4), fill="#F1BF00")
+    elif clave == "ja":
+        r = h * 0.3
+        d.ellipse((w / 2 - r, h / 2 - r, w / 2 + r, h / 2 + r), fill="#BC002D")
+    elif clave == "tr":
+        d.rectangle((0, 0, w, h), fill="#E30A17")
+
+        def disco(cx, radio, color):
+            d.ellipse((cx * h - radio * h, h / 2 - radio * h, cx * h + radio * h, h / 2 + radio * h), fill=color)
+        disco(0.5, 0.25, "#FFFFFF")
+        disco(0.5625, 0.2, "#E30A17")
+        puntos = []
+        for k in range(10):
+            radio = 0.125 * h
+            if k % 2:
+                radio = radio * 0.382
+            ang = math.pi + k * math.pi / 5
+            puntos.append((0.8208 * h + radio * math.cos(ang), h / 2 + radio * math.sin(ang)))
+        d.polygon(puntos, fill="#FFFFFF")
+    elif clave == "en":
+        azul, rojo, blanco = "#012169", "#C8102E", "#FFFFFF"
+        cx, cy = w / 2, h / 2
+        d.rectangle((0, 0, w, h), fill=azul)
+        # Las aspas se alargan fuera del lienzo para que la punta no quede cortada
+        for a, b in (((-w * 0.5, -h * 0.5), (w * 1.5, h * 1.5)), ((w * 1.5, -h * 0.5), (-w * 0.5, h * 1.5))):
+            d.line((a, b), fill=blanco, width=int(h * 6 / 30))
+        rojas = Image.new("L", (w, h), 0)
+        dr = ImageDraw.Draw(rojas)
+        for a, b in (((-w * 0.5, -h * 0.5), (w * 1.5, h * 1.5)), ((w * 1.5, -h * 0.5), (-w * 0.5, h * 1.5))):
+            dr.line((a, b), fill=255, width=int(h * 4 / 30))
+        lados = Image.new("L", (w, h), 0)  # el aspa roja va descentrada, en molinete
+        dl = ImageDraw.Draw(lados)
+        for tri in (((cx, cy), (w, cy), (w, h)), ((cx, cy), (cx, h), (0, h)),
+                    ((cx, cy), (0, cy), (0, 0)), ((cx, cy), (cx, 0), (w, 0))):
+            dl.polygon(tri, fill=255)
+        g.paste(Image.new("RGB", (w, h), rojo), (0, 0), ImageChops.multiply(rojas, lados))
+        for grosor, color in ((10, blanco), (6, rojo)):
+            t = h * grosor / 60
+            d.rectangle((cx - t, 0, cx + t, h), fill=color)
+            d.rectangle((0, cy - t, w, cy + t), fill=color)
+
+    img = g.resize((BANDERA_W, BANDERA_H), Image.LANCZOS).convert("RGBA")
+    img.putalpha(mascara_redondeada(BANDERA_W, BANDERA_H, 14))
+    # Filo oscuro muy suave: sin él, las blancas se pierden sobre el papel del álbum
+    img.alpha_composite(borde_redondeado(BANDERA_W, BANDERA_H, 14, (30, 18, 42, 70), 3))
+    return img
 
 
 # --- Decoración de pantalla (HUD) --------------------------------------------
@@ -746,6 +838,11 @@ def estilo_cap1():
     guardar(glifo_saltar(), "ico_saltar.png")
     guardar(glifo_guardar(), "ico_guardar.png")
     guardar(glifo_menu(), "ico_menu.png")
+    guardar(glifo_ocultar(), "ico_ocultar.png")
+
+    # Banderas del selector de idioma
+    for clave in ("es", "en", "fr", "it", "ja", "ru", "tr"):
+        guardar(bandera(clave), "bandera_" + clave + ".png")
     
     # Decoración de pantalla
     for i in range(5):
