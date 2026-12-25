@@ -46,10 +46,11 @@ define E6_MJ_JUEGO = {
 }
 
 ## Minijuegos del cumpleaños (Cap. 2), por hermana. Extras → Minijuegos →
-## Capítulo 2 los lee de aquí; M04–M07 añaden las otras cuatro.
+## Capítulo 2 los lee de aquí; M05 y M06 añaden las otras dos.
 define CUMPLE_MJ_JUEGO = {
     "yotsuba": "y3",
     "itsuki": "it2",
+    "miku": "m4",
 }
 
 define MJ_NIVELES = ["dificil", "media", "asistida"]
@@ -96,6 +97,14 @@ define MJ_PARAMS = {
         "dificil":  {"pedidos": 7, "oportunidades": 3, "cantidades": True,  "pistas": True,  "ojeada": False, "puntos_control": []},
         "media":    {"pedidos": 6, "oportunidades": 4, "cantidades": True,  "pistas": False, "ojeada": False, "puntos_control": []},
         "asistida": {"pedidos": 4, "oportunidades": 5, "cantidades": False, "pistas": False, "ojeada": True,  "puntos_control": []},
+    },
+    ## Cap. 2 · ¿Qué le pasó al pastel? (10_mj_miku_cap2.rpy). partida = nivel de
+    ## M4_PARTIDAS (número, para que mj_mezclar dé el medio camino); senales = al tocar un
+    ## error se iluminan en el cartel las suyas. Sin puntos de control: otra partida.
+    "m4": {
+        "dificil":  {"partida": 2, "oportunidades": 3, "senales": False, "puntos_control": []},
+        "media":    {"partida": 1, "oportunidades": 4, "senales": False, "puntos_control": []},
+        "asistida": {"partida": 0, "oportunidades": 5, "senales": True,  "puntos_control": []},
     },
     "i1": {
         "dificil":  {"lineas": 12, "mascara_ini": 25, "energia_ini": 90,  "mascara_actuada": 32, "mascara_sincera": 20, "energia_actuada": 6,  "energia_sincera": 26, "peso_mascara": 1.0, "mantener": 0.70, "tiempo_linea": 2.6, "puntos_control": [6]},

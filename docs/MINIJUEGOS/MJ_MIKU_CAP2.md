@@ -1,8 +1,8 @@
 # M4 · ¿Qué le pasó al pastel? (Miku, Cap. 2)
 
-Diseño de M01b (23/12/2026). Se programa en M07a (mar 5 de enero) y se pule en M07b (mié 6).
-Marco: `MARCO_COMUN.md`. Cuando exista el código, **si este documento y el código no
-coinciden, manda el código.**
+Diseño de M01b (23/12/2026). Programado en M07a (vie 25/12/2026, adelantada del 5 de enero;
+`game/10_mj_miku_cap2.rpy`); se pule en M07b (mié 6 de enero), con los textos que revise Adrian.
+Marco: `MARCO_COMUN.md`. **Si este documento y el código no coinciden, manda el código.**
 
 ## 1. En una línea
 
@@ -31,13 +31,21 @@ error. **Verbo: deducción.** Sin reloj.
 - **A la derecha, la lista de lo que pudo fallar**, siempre a la vista: cada fila con su error y sus
   señales. Se tocan los culpables; otro toque los quita.
 - **Arriba de la lista, cuántos fueron:** «Fue 1 cosa.» / «Fueron 2 cosas.»
-- **Botón «Fue eso»:** apagado hasta que se ha cortado, probado y elegido ese número.
+- **Botón «Fue eso»:** apagado hasta que se ha cortado, probado y elegido ese número. También se apaga
+  con la respuesta que acaba de fallar (M07a): un doble clic costaría otra oportunidad.
+- **Bajo el número, una línea que dice qué toca hacer** (M07a): cortarla y probarla, elegir, o quitar
+  lo que sobra.
+- «Cortar» y «Que la pruebe Miku» van en el orden que se quiera.
 
 **La regla, en una línea** (intro): «Cada error deja siempre todas sus señales. Si falta una, no fue
 ese.»
 
 **Al acertar,** lo que falló queda **arreglado**: se tacha de la lista, no vuelve a fallar y Miku
-dice por qué pasó (§5). Sale la siguiente. Después de la tercera, la última sale dorada.
+dice por qué pasó (§5): los motivos salen en su globo, uno detrás de otro, y se quedan escritos en la
+fila tachada. El jugador pasa a la siguiente con «Siguiente castella», y a la dorada con «Sacar la
+última» (M07a: con dos motivos, pasar solo no daba tiempo a leer).
+
+La intro sale solo en el primer intento.
 
 HUD: CASTELLAS n / 3 y OPORTUNIDADES (ecualizadores). Sin recurso.
 
@@ -49,12 +57,14 @@ HUD: CASTELLAS n / 3 y OPORTUNIDADES (ecualizadores). Sin recurso.
      seca. Y no lo está.»;
   2. si no, una señal que queda sin explicar: «Eso no explica lo negro.»
 
-  La castella no cambia y la elección se queda como estaba. Está comprobado que toda respuesta
+  La castella no cambia y la elección se queda como estaba. El aviso sigue en pantalla hasta que se
+  cambia la elección (sin reloj). Está comprobado que toda respuesta
   equivocada tiene una de las dos razones.
 - Miku nunca dice «una de las dos está bien»: invitaría a probar parejas.
 - Con la castella tapada, no nombra señales de arriba.
 - Sin oportunidades se pierde el intento; el siguiente trae otra partida del mismo nivel, nunca la
-  que se acaba de perder. Las oportunidades son por intento. Sin puntos de control.
+  que se acaba de perder. Las oportunidades son por intento. Sin puntos de control. Al perder se ve la
+  última razón y «Seguir»; la solución no se enseña.
 
 ## 5. Niveles
 
@@ -198,10 +208,13 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 - **Mientras falten,** la castella se dibuja con formas de color y se juega igual: las señales
   siempre van escritas. El código usa cada imagen en cuanto existe (`renpy.loadable`, como los iconos
   de Yotsuba), así que A26 no necesita sesión de Code.
-- La vitrina y el cartel son de interfaz (`Solid`, papel y washi).
+  Vale `.webp` o `.png` (M07a). Comprobado con imágenes de mentira en los dos formatos.
+- La vitrina y el cartel son de interfaz (`Solid`, papel y washi). El fondo de la vitrina es claro: en
+  oscuro, la castella negra no se veía.
 - Chibi de calle de Miku para la columna (A12).
 - **Título:** «¿QUÉ LE PASÓ AL PASTEL?» tiene 23 caracteres y el más largo comprobado en la cinta,
-  22 («CADENA DE CONVERSIONES»). Mirarlo en M07a; si no cabe, «El caso del pastel».
+  22 («CADENA DE CONVERSIONES»). **Cabe** (M07a, 25/12): en la cinta, en la entrada y en la tarjeta
+  de Extras. Se queda; falta mirar su inglés en TB-4.
 - **Texto nuevo** (para traducir): 8 errores, 8 señales, 3 frases de sabor, 8 motivos, los avisos de
   fallo, la regla y el cierre. Los avisos no se montan pegando trozos («Si fuera» + error): una
   frase entera por caso, para que se puedan traducir.
@@ -231,4 +244,14 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 `jump mj_probar_miku_cap2` (consola, Shift+O), con la misma forma que el de Itsuki: primero
 `m4_autocomprobar()` y después el minijuego con el álbum y la cita cálida; se elige el nivel, la
-partida (las nueve) y si él le marcó el mapa.
+partida (al azar o una de las tres de ese nivel) y si él le marcó el mapa.
+
+**Probado en M07a (25/12/2026, testcases en una copia, PC):** las nueve partidas ganadas y los tres
+finales del cartel; perder, reintentar con otra partida, 2 fallos (media con señales y 4
+oportunidades), 4 (asistida) y 6 («Que lo haga ella»); la castella tapada, cuyos avisos no nombran lo
+de arriba; atrás, rueda y saltar bloqueados; guardar y cargar a mitad y tras perder un intento;
+Transiciones apagado; modos asistido y saltar; «Saltarlo» si ya se superó; Extras y volver; variante
+táctil. `cumple_mj["miku"]` bien escrito y `e6_mj` intacto. `m4_autocomprobar()` pasa, y se queja si se
+cambia una señal o una partida. Lint sin errores nuevos.
+**Sin comprobar:** un teléfono real, la castella con el arte de A26 y el sonido de oído.
+Al cargar a mitad, el intento empieza de nuevo (como en los demás) y la partida puede ser otra.

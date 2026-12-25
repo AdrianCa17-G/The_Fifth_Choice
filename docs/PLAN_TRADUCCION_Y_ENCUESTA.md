@@ -360,7 +360,7 @@ todavía (R4). El mensaje con los arreglos y la lista de 629 líneas están escr
    `build.classify("game/tl/russian/**", None)` de `options.rpy` y `"russian"` de `IDIOMAS_EN_PRUEBA`
    (`09_menus_sistema.rpy`). Después de copiar sus archivos, volver a pasar Generate Translations → "russian" y
    `tools/referencia_traduccion.py russian`: recuperan los bloques que no se le enviaron (`*_prueba`, «Empezar el Capítulo 2»).
-   El CLI genera también el Cap. 2: borrar los `03_cap2_*`, `06b_menu_cap2`, `10_mj_itsuki_cap2`, `10_mj_yotsuba_cap2`,
+   El CLI genera también el Cap. 2: borrar los `03_cap2_*`, `06b_menu_cap2`, `10_mj_itsuki_cap2`, `10_mj_yotsuba_cap2`, `10_mj_miku_cap2`,
    `13b_cortinillas_album`, `hub_corcho` y las cadenas del Cap. 2 de `00_definiciones`, `08_extras`, `14_progreso_chicas`
    y `16_creditos`. **Primera pasada hecha el 23/12;** se repite entera con su segunda entrega, y después la build privada.
 5. **R5 · Publicar v1.2:** builds en itch, créditos actualizados, devlog mencionándolo.
