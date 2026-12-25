@@ -25,7 +25,9 @@ está publicada; el Cap. 2 está en producción. El proyecto de Ren'Py está en 
 - Sin operadores ternarios: usar `if` / `else`.
 - Todo `show` lleva posición.
 - No tocar el diálogo del Prólogo ni del Cap. 1 sin avisar antes: está congelado (voces del fandub).
-- No borrar archivos `.rpyc`.
+- No borrar archivos `.rpyc`: guardan la compatibilidad de partidas. Única excepción: si se elimina un
+  `.rpy` a propósito, se borra también su `.rpyc` de `game/` (GUIA_RENPY §3). Los de `old-game/` no se
+  tocan nunca.
 - Textos nuevos visibles con `_()` y como frases enteras, sin armarlas por trozos.
 - Ningún diálogo del Cap. 2 se traduce antes de la revisión de su personaje.
 
