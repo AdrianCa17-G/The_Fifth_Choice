@@ -325,6 +325,16 @@ pasa de `Transform(x, matrixcolor=..., alpha=...)` a otro Transform sin esas pro
 copia el tinte y el zoom del viejo: así salían en sombra o encogidos los chibis de Extras. Dar a
 las dos variantes la misma forma y las propiedades explícitas (`matrixcolor=None, alpha=1.0`).
 
+**Un `viewport` que se arrastra con `renpy.pause()` debajo** (U09, chat). Un toque sin mover el dedo continúa y
+un arrastre de más de 10 px (`config.viewport_drag_radius`) no, sin hacer nada. Lo que sí hay que cuidar: el
+toque que frena la inercia cuenta como clic de continuar (en el chat, `chat_clic` lo usa para bajar); después
+de arrastrar, el foco se queda en el viewport y espacio o Enter no continúan hasta mover el ratón; y
+`ui.adjustment` no se queda abajo cuando la lista crece (`ChatScroll`). `mousewheel True` se come la rueda
+también en el tope: dentro no hay rollback.
+
+**Un `define` que usa otro de un archivo posterior** da `NameError`: los archivos cargan por orden de nombre.
+`define -1 X = ...` lo adelanta (`CHAT_CAP2`, que usa `03_cap2_apertura.rpy`).
+
 **Un adorno al azar dentro de una pantalla** (U04c): `renpy.random` queda apuntado en el rollback, y
 `renpy.random.Random()` sin semilla también, porque la saca de él. Para algo que no toca la partida,
 el `random` de Python en una función de `init python` (`corcho_raiha_sale`).

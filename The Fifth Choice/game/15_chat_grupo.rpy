@@ -7,6 +7,9 @@
 ##        ritmo (los anteriores ya están: historial). Un clic completa el chat y
 ##        otro continúa. Al volver, el chat queda ATENUADO detrás de los diálogos.
 ##        hide screen chat_grupo + with dissolve para quitarlo.
+##  Historial (U09): chat_antes() reconstruye lo anterior a esa lista y la pantalla lo
+##        pone delante. Con el chat delante se sube con el dedo o la rueda; el clic,
+##        estando arriba, baja a lo último, y el siguiente continúa.
 ##  Prueba: consola → jump chat_grupo_prueba
 ################################################################################
 
@@ -18,8 +21,13 @@
 ##                                  "almohada", "grupo"
 ##   ("pausa", segundos)       espera más larga entre dos mensajes
 ##   ("borra", h)              el último mensaje de h pasa a «Se eliminó este mensaje»
+##   ("capitulo", texto)       separador de capítulo (historial)
 
 define CHAT_CORAZON = "{font=DejaVuSans.ttf}{size=+8}♥{/size}{/font}"
+
+## Prioridad -1: 03_cap2_apertura.rpy los usa y carga antes que este archivo.
+define -1 CHAT_CAP1 = ("capitulo", _("Capítulo 1"))
+define -1 CHAT_CAP2 = ("capitulo", _("Capítulo 2"))
 
 define CHAT_DEBUT = [
     ("aviso", _("Yotsuba creó el grupo «¡Equipo Quintillizas + Tutor!»")),
@@ -105,6 +113,20 @@ init python:
             ("itsuki", _("Está bien. Una celebración pequeña.")),
         ]
 
+    def chat_antes(lista):
+        """Todo lo del grupo anterior a `lista`, reconstruido con lo que la partida ya guarda."""
+        antes = [CHAT_CAP1]
+        if lista[:1] == CHAT_DEBUT[:1]:         # debut, semana y sábado: ya empiezan por el debut
+            return antes
+        antes = antes + chat_sabado(store.chat_opcion, store.clima_cap1)
+        e6 = chat_e6(rama_de("miku") == "calida")
+        if lista[:1] == e6[:1]:
+            return antes
+        antes = antes + e6
+        if CHAT_CAP2 in lista:                  # el domingo: trae su propio separador
+            return antes
+        return antes + chat_cap2_domingo()      # cualquier chat posterior del Cap. 2
+
     def chat_nombre(quien):
         if quien == "mc":
             return store.nombre_jugador
@@ -112,7 +134,7 @@ init python:
 
     def chat_filas(lista, n):
         """Agrupa lista[:n] en filas para la pantalla y dice quién está fuera.
-        Fila: ("aviso", texto) o (quien, [(texto, foto), ...]) con mensajes seguidos."""
+        Fila: ("aviso", texto), ("capitulo", texto) o (quien, [(texto, foto), ...]) con mensajes seguidos."""
         filas = []
         fuera = set()
         for item in lista[:n]:
@@ -127,8 +149,8 @@ init python:
                 fuera.discard(item[1])
                 filas.append(("aviso", __("Yotsuba añadió a {}").format(__(chat_nombre(item[1])))))
                 continue
-            if tipo == "aviso":
-                filas.append(("aviso", item[1]))
+            if tipo in ("aviso", "capitulo"):
+                filas.append((tipo, item[1]))
                 continue
             if tipo == "borra":
                 for fila in reversed(filas):
@@ -150,7 +172,7 @@ init python:
         tipo = item[0]
         if tipo == "pausa":
             return item[1]
-        if tipo in ("aviso", "sale", "vuelve", "borra"):
+        if tipo in ("aviso", "capitulo", "sale", "vuelve", "borra"):
             return 0.7
         if tipo == "mc":
             return 0.6
@@ -211,6 +233,17 @@ init python:
         filas, fuera = chat_filas(chat_sabado(0, "mixta"), len(chat_sabado(0, "mixta")))
         textos = [m[0] for f in filas if f[0] == "ichika" for m in f[1]]
         assert textos == ["Se eliminó este mensaje", "jajaja"], repr(textos)
+        ## Historial (U09): qué va delante de cada chat, con el estado de la partida actual.
+        sabado = [CHAT_CAP1] + chat_sabado(store.chat_opcion, store.clima_cap1)
+        e6 = chat_e6(rama_de("miku") == "calida")
+        for lista in (CHAT_DEBUT, CHAT_SEMANA, chat_sabado(1, "buena")):
+            assert chat_antes(lista) == [CHAT_CAP1]
+        for calida in (True, False):
+            assert chat_antes(chat_e6(calida)) == sabado
+            for lista in (chat_cap2_raiha(calida), chat_cap2_grupo_a(calida), CHAT_CAP2_DORMIR):
+                assert lista.count(CHAT_CAP2) == 1
+                assert chat_antes(lista) == sabado + e6
+        assert chat_antes([("yotsuba", "x")]) == sabado + e6 + chat_cap2_domingo()
         return True
 
 
@@ -225,6 +258,7 @@ define CHAT_CAB = 104                  # alto del encabezado
 define CHAT_BARRA = 64                 # alto de la barra de escribir
 define CHAT_LISTA_W = CHAT_W - 2 * CHAT_BORDE - 28
 define CHAT_LISTA_H = CHAT_H - 2 * CHAT_BORDE - CHAT_CAB - CHAT_BARRA - 20
+define CHAT_LISTA_AIRE = 44            # al subir del todo, lo primero no queda bajo el degradado
 define CHAT_GLOBO_W = 340
 define CHAT_NEUTRO = "#D9D2E6"
 ## Cap. 2 (ui_estilo "album", U06): el celular es una captura impresa pegada en el
@@ -263,6 +297,50 @@ init python:
         for k in range(10):
             capas.append(Transform(Solid(color), xsize=CHAT_LISTA_W, ysize=6, ypos=k * 6, alpha=0.95 - k * 0.095))
         return Fixed(*capas, xysize=(CHAT_LISTA_W, 60))
+
+
+init python:
+
+    class ChatScroll(renpy.display.behavior.Adjustment):
+        """El scroll de la lista. Abajo, sigue abajo cuando llega un mensaje; si se está
+        leyendo arriba, no se mueve."""
+
+        def __init__(self):
+            super(ChatScroll, self).__init__(range=1, value=1, ranged=chat_scroll_crece)
+            self.abajo = True
+
+        def change(self, value, end_animation=True):
+            rv = super(ChatScroll, self).change(value, end_animation)
+            self.abajo = (self.value >= self.range)
+            return rv
+
+        def bajar(self):
+            self.end_animation(instantly=True)
+            self.change(self.range)
+
+    def chat_scroll_crece(scroll):
+        if scroll.abajo:
+            scroll.value = scroll.range
+
+    def chat_clic(scroll):
+        """Clic de continuar: arriba, baja a lo último y no continúa; abajo, sigue su camino."""
+        ## Tras arrastrar, el foco se queda en la lista y espacio/Enter no continuarían.
+        if isinstance(renpy.display.focus.get_focused(), renpy.display.viewport.Viewport):
+            renpy.display.focus.mouse_handler(None, -1, -1)
+        if not scroll.abajo:
+            scroll.bajar()
+            raise renpy.IgnoreEvent()
+
+    ## Auto no cierra el chat mientras se lee arriba.
+    chat_afm_previo = config.afm_callback
+
+    def chat_afm():
+        pantalla = renpy.get_screen("chat_grupo")
+        if pantalla and not pantalla.scope["scroll"].abajo:
+            return False
+        return chat_afm_previo is None or chat_afm_previo()
+
+    config.afm_callback = chat_afm
 
 
 transform chat_entra:
@@ -423,6 +501,31 @@ screen chat_aviso(texto):
             xalign 0.5
 
 
+## Separador de capítulo: el nombre entre dos líneas finas.
+screen chat_separador(texto):
+    $ tinta_sep = "#CFC6E0"
+    if ui_estilo == "album":
+        $ tinta_sep = CHAT_TINTA
+    hbox:
+        xalign 0.5
+        spacing 14
+        add Solid(tinta_sep, xsize=110, ysize=1, alpha=0.45) yalign 0.5
+        text texto:
+            font gui.name_text_font
+            size 19
+            color tinta_sep
+            yalign 0.5
+        add Solid(tinta_sep, xsize=110, ysize=1, alpha=0.45) yalign 0.5
+
+## Barrita: fina y sin texto; solo avisa de que hay más. No sale si todo cabe.
+style chat_barrita is vscrollbar:
+    xsize 5
+    base_bar Solid("#8E86A033")
+    thumb Solid("#8E86A0CC")
+    unscrollable "hide"
+    keyboard_focus False
+
+
 ## --- La pantalla ---------------------------------------------------------------------
 
 screen chat_grupo():
@@ -432,7 +535,18 @@ screen chat_grupo():
     default degradado = chat_degradado()
     default degradado_album = chat_degradado(CHAT_PAPEL)
 
-    $ filas, fuera = chat_filas(chat_lista, chat_n)
+    ## Lo de antes (U09) va delante. Lo que ya estaba al abrir no se anima.
+    $ antes = chat_antes(chat_lista)
+    $ filas, fuera = chat_filas(antes + chat_lista, len(antes) + chat_n)
+    default viejas = len(filas)
+    default scroll = ChatScroll()
+
+    ## Atenuado, siempre en lo último: es de lo que hablan los diálogos.
+    if chat_atenuado:
+        $ scroll.bajar()
+    else:
+        key "dismiss" action Function(chat_clic, scroll) capture False
+
     $ miembros = 6 - len(fuera)
 
     ## Cap. 2 (ui_estilo "album"): captura impresa pegada en el álbum.
@@ -512,33 +626,45 @@ screen chat_grupo():
                         size 16
                         color cab_sub
 
-        ## Mensajes: pegados abajo; lo viejo se va por arriba (el viewport recorta)
+        ## Mensajes: pegados abajo; lo viejo se va por arriba (el viewport recorta).
+        ## Solo se desplaza con el chat delante: la rueda, atenuado, es «Atrás».
         viewport:
             xpos (CHAT_BORDE + 14)
             ypos (CHAT_BORDE + CHAT_CAB + 10)
             xysize (CHAT_LISTA_W, CHAT_LISTA_H)
+            yadjustment scroll
+            mousewheel (not chat_atenuado)
+            draggable (not chat_atenuado)
 
-            fixed:
-                xysize (CHAT_LISTA_W, CHAT_LISTA_H)
+            frame:
+                background None
+                padding (0, CHAT_LISTA_AIRE, 0, 0)
+                xsize CHAT_LISTA_W
+                yminimum CHAT_LISTA_H
 
                 vbox:
                     yalign 1.0
                     xsize CHAT_LISTA_W
                     spacing 14
 
-                    for fila in filas:
-                        if fila[0] == "aviso":
-                            fixed at chat_entra:
+                    for k, fila in enumerate(filas):
+                        if fila[0] == "capitulo":
+                            fixed:
+                                xsize CHAT_LISTA_W
+                                yfit True
+                                use chat_separador(fila[1])
+                        elif fila[0] == "aviso":
+                            fixed at (chat_entra if k >= viejas else None):
                                 xsize CHAT_LISTA_W
                                 yfit True
                                 use chat_aviso(fila[1])
                         elif fila[0] == "mc":
-                            fixed at chat_entra:
+                            fixed at (chat_entra if k >= viejas else None):
                                 xsize CHAT_LISTA_W
                                 yfit True
                                 use chat_fila_mc(fila[1])
                         else:
-                            fixed at chat_entra:
+                            fixed at (chat_entra if k >= viejas else None):
                                 fit_first True
                                 use chat_fila_hermana(fila[0], fila[1])
 
@@ -546,6 +672,13 @@ screen chat_grupo():
             add degradado_album xpos (CHAT_BORDE + 14) ypos (CHAT_BORDE + CHAT_CAB + 10)
         else:
             add degradado xpos (CHAT_BORDE + 14) ypos (CHAT_BORDE + CHAT_CAB + 10)
+
+        if not chat_atenuado:
+            vbar adjustment scroll:
+                style "chat_barrita"
+                xpos (CHAT_BORDE + 14 + CHAT_LISTA_W + 5)
+                ypos (CHAT_BORDE + CHAT_CAB + 10)
+                ysize CHAT_LISTA_H
 
         ## Barra de escribir (decorativa)
         fixed:
@@ -605,7 +738,8 @@ label chat_ver(lista, desde=0):
 
 ## PRUEBA — consola (Shift+O): jump chat_grupo_prueba
 ## Recorre las tres apariciones: debut, sábado (3 mensajes × 3 climas) y Evento 6
-## (Miku cálida y no cálida). No lee ni escribe variables de ruta ni puntos.
+## (Miku cálida y no cálida). No escribe variables de ruta ni puntos; el historial del
+## Evento 6 sale con las de la partida (chat_opcion, clima_cap1).
 label chat_grupo_prueba:
 
     $ chat_autocomprobar()
@@ -653,7 +787,8 @@ label chat_grupo_prueba:
 
 ## PRUEBA — consola (Shift+O): jump chat_album_prueba
 ## Variante álbum del Cap. 2 (U06) con chats del Cap. 1 de ejemplo: el chat del
-## Cap. 2 lo escribe G13 y lo integra C07. No lee ni escribe variables de ruta.
+## Cap. 2 lo escribe G13 y lo integra C07. No escribe variables de ruta. El primero
+## hace de chat posterior del Cap. 2: lleva delante el historial entero (U09).
 ## Texto con renpy.say: no genera líneas que traducir.
 label chat_album_prueba:
 

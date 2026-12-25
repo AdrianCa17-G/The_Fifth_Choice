@@ -32,6 +32,7 @@ init python:
         else:
             miku = _("...Voy.")
         return [
+            CHAT_CAP2,
             ("yotsuba", _("¡¡Buenos días, equipo!! ¿¿Qué hace todo el mundo en su primer domingo libre??")),
             ("mc", _("Llevo a mi hermana al acuario.")),
             ("yotsuba", _("¡¡¿¿TU HERMANA??!!")),
@@ -53,7 +54,8 @@ init python:
         else:
             miku = _("...Y con poca gente.")
         return [
-            ("mc", _("¿Y la próxima foto, cuándo?")),
+            ("mc", _("¿Y la próxima foto, cuándo?")),       # lo mandó anoche (E6): aún es Cap. 1
+            CHAT_CAP2,
             ("yotsuba", _("¡¡MAÑANA!!")),
             ("yotsuba", _("¡¡Hoy, quiero decir!! ¡¡Ya es mañana!!")),
             ("ichika", _("El fotógrafo elige el sitio. Es lo justo.")),
@@ -62,6 +64,17 @@ init python:
             ("miku", miku),
             ("yotsuba", _("¡¿Dónde?! ¡¡Decide tú!!")),
         ]
+
+    def chat_cap2_domingo():
+        """El chat del domingo que tocó (U09: historial de los chats posteriores)."""
+        calida = rama_de("miku") == "calida"
+        if store.e6_domingo == "raiha":
+            return chat_cap2_raiha(calida)
+        if store.e6_domingo == "grupo":
+            return chat_cap2_grupo_a(calida) + CHAT_CAP2_GRUPO_B
+        if store.e6_domingo == "promesa" and store.e6_domingo_hermana != "":
+            return [CHAT_CAP2]                  # sin chat ese domingo
+        return CHAT_CAP2_DORMIR
 
 ## El hablante miku_c2 vive en 00_definiciones.rpy (§1, Personajes).
 
@@ -127,6 +140,7 @@ define CHAT_CAP2_GRUPO_B = [
 ################################################################################
 
 define CHAT_CAP2_DORMIR = [
+    CHAT_CAP2,
     ("yotsuba", _("¡¡Buenos días, equipo!!")),
     ("pausa", 1.5),
     ("yotsuba", _("¿¿[mc], sigues vivo?? ¡¡Es tu primer domingo libre!!")),
@@ -225,7 +239,7 @@ label cap2_ap_domingo_raiha:
 
     narrador "Era Yotsuba. A las siete y doce de un domingo."
 
-    call chat_ver(chat_cap2_raiha(rama_de("miku") == "calida"), 0) from _call_chat_ver_cap2_raiha
+    call chat_ver(chat_cap2_raiha(rama_de("miku") == "calida"), 1) from _call_chat_ver_cap2_raiha
 
     hide screen chat_grupo
     with dissolve
@@ -289,7 +303,7 @@ label cap2_ap_domingo_dormir:
 
     raiha "Sonaba y sonaba. Alguien tenía que contestar."
 
-    call chat_ver(CHAT_CAP2_DORMIR, 0) from _call_chat_ver_cap2_dormir
+    call chat_ver(CHAT_CAP2_DORMIR, 1) from _call_chat_ver_cap2_dormir
 
     hide screen chat_grupo
     with dissolve
@@ -348,8 +362,8 @@ label cap2_ap_domingo_grupo:
     scene bg_cuarto_mc_dia
     with dissolve
 
-    ## Su mensaje ya estaba enviado: entra como historial (desde = 1).
-    call chat_ver(chat_cap2_grupo_a(rama_de("miku") == "calida"), 1) from _call_chat_ver_cap2_grupo_a
+    ## Su mensaje ya estaba enviado: entra como historial, con el separador (desde = 2).
+    call chat_ver(chat_cap2_grupo_a(rama_de("miku") == "calida"), 2) from _call_chat_ver_cap2_grupo_a
 
     mc_pensamiento "Barato, con comida y con poca gente. Ese sitio no existe."
 
@@ -357,7 +371,7 @@ label cap2_ap_domingo_grupo:
 
     mc_pensamiento "La hoja de la excursión seguía en el comedor, doblada para que no se viera el precio."
 
-    call chat_ver(chat_cap2_grupo_a(rama_de("miku") == "calida") + CHAT_CAP2_GRUPO_B, 8) from _call_chat_ver_cap2_grupo_b
+    call chat_ver(chat_cap2_grupo_a(rama_de("miku") == "calida") + CHAT_CAP2_GRUPO_B, 9) from _call_chat_ver_cap2_grupo_b
 
     hide screen chat_grupo
     with dissolve
