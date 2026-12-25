@@ -42,6 +42,19 @@ init -5 python:
         "bg_biblioteca_anochecer": _("Biblioteca · Anochecer"),
         "bg_pista_atletismo": _("Pista de atletismo"),
         "bg_pista_atletismo_anochecer": _("Pista de atletismo · Anochecer"),
+        ## Cap. 2
+        "bg_salon_actos": _("Salón de actos"),
+        "bg_salon_actos_una_luz": _("Salón de actos"),
+        "bg_calle_comercial": _("Calle comercial"),
+        "bg_calle_comercial_tarde": _("Calle comercial · Tarde"),
+        "bg_museo_sengoku": _("Museo de historia"),
+        "bg_museo_sengoku_cierre": _("Museo de historia · Al cierre"),
+        "bg_parque_diversiones": _("Parque de diversiones"),
+        "bg_parque_diversiones_atardecer": _("Parque de diversiones · Atardecer"),
+        "bg_calle_puestos": _("Calle de puestos"),
+        "bg_calle_puestos_noche": _("Calle de puestos · Anochecer"),
+        "bg_acuario": _("Acuario"),
+        "bg_restaurante_familiar": _("Restaurante familiar"),
         "bg_negro": "",
     }
 
@@ -54,8 +67,13 @@ init -5 python:
         "bg_departamento_anochecer",
     ]
 
-    ## Dos fondos de la misma casa: al pasar de uno a otro, el aviso no se repite.
-    BG_UESUGI = ("bg_comedor", "bg_sala")
+    ## Fondos del mismo sitio: al pasar de uno a otro, el aviso no se repite.
+    BG_MISMO = [("bg_comedor", "bg_sala"),
+                ("bg_salon_actos", "bg_salon_actos_una_luz")]
+
+    def ui_fondo_visible():
+        """False con un CG (u otra cosa que no es un lugar) en pantalla."""
+        return any(BG_LUGAR[t] != "" and renpy.showing(t) for t in BG_LUGAR)
 
     def ui_revisar_lugar(event, interact=True, **kwargs):
         """Se ejecuta en cada línea de diálogo. Si el FONDO cambió y estamos en
@@ -74,10 +92,11 @@ init -5 python:
             return
         if actual == store.ui_ultimo_lugar:
             return
-        if actual in BG_UESUGI and store.ui_ultimo_lugar in BG_UESUGI:
+        if any(actual in g and store.ui_ultimo_lugar in g for g in BG_MISMO):
             return
         store.ui_ultimo_lugar = actual
-        if store.ui_modo == "normal":
+        ## En el Cap. 2 las citas (modo "hub") no tienen cinta fija: también avisan.
+        if store.ui_modo == "normal" or store.ui_estilo == "album":
             renpy.show_screen("lugar_aviso", BG_LUGAR[actual])
 
     config.all_character_callbacks.append(ui_revisar_lugar)
@@ -930,6 +949,13 @@ transform hud_aviso_anim:
     pause 3.5
     ease 0.45 xoffset -800
 
+## Cap. 2: el mismo aviso, pero dura unos 7 s.
+transform hud_aviso_anim_album:
+    xoffset -800
+    ease 0.45 xoffset 0
+    pause 6.1
+    ease 0.45 xoffset -800
+
 style hud_cinta_win is default:
     xpos 0
     ypos 22
@@ -975,10 +1001,14 @@ screen lugar_aviso(lugar):
 
     zorder 91
 
-    if quick_menu:
-        use hud_cinta_vista(lugar, "", "flor", "#E8E0F2", "#2B1B3F", hud_aviso_anim, False)
+    $ album = ui_estilo == "album"
 
-    timer 4.6 action Hide("lugar_aviso")
+    ## En el Cap. 2 la cinta no tapa los CG.
+    if quick_menu and (not album or ui_fondo_visible()):
+        use hud_cinta_vista(lugar, "", "flor", "#E8E0F2", "#2B1B3F",
+                            hud_aviso_anim_album if album else hud_aviso_anim, False)
+
+    timer (7.2 if album else 4.6) action Hide("lugar_aviso")
 
 screen marco_juego():
 
