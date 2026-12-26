@@ -340,7 +340,7 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 
 | Día | Tarea | Herramienta |
 |---|---|---|
-| Lun 28 | G10 · Víspera: pulido (revisar, sin cambio decidido: la FOTO 4 dice «A la tarjeta la agarraba con dos dedos» y en `cg_nino_toldo` la sujeta con las dos manos). G11 · Cumpleaños 1: llegada (2 climas), mesa y regalos (~2.500; los regalos, en un tramo `[NUEVO]` de 10-11 líneas): borrador → corrección · *Code:* C06 · Integrar el beat de Miku + la víspera | Chat + Code |
+| Lun 28 | G10 · Víspera: pulido (revisar, sin cambio decidido: la FOTO 4 dice «A la tarjeta la agarraba con dos dedos» y en `cg_nino_toldo` la sujeta con las dos manos. También: el Mov. 6 dice «las manos en el cuello de mi camisa» y en `cg_nino_cuello` agarra la pechera). G11 · Cumpleaños 1: llegada (2 climas), mesa y regalos (~2.500; los regalos, en un tramo `[NUEVO]` de 10-11 líneas): borrador → corrección · *Code:* C06 · Integrar el beat de Miku + la víspera | Chat + Code |
 | Mar 29 | G11 · Pulido. **G12 · Cumpleaños 2: el momento de cada hermana y el texto de los minijuegos (~3.500), con un hueco de 10-11 líneas marcado `[NUEVO]` en cada momento para el posible CG de recompensa (§7 bis)**: borrador → corrección · *Code:* M06a · Minijuego de Ichika (lógica) | Chat + Code |
 | **Mié 30** | G12 · Pulido. **RV1 · Revisión narrativa de Yotsuba (día propio)**. **A28 · Arte de la víspera** [NUEVO]: `bg_sala` primero y después los 4 CG (`regalos`, `invitacion`, `entrada`, `camara`); lo que no salga, sáb 2 · *Code:* M06b · Pulir el de Ichika | Chat + Manual + Code |
 | Jue 31 – Vie 1 | **Familia (Año Nuevo).** R05 · Post programado | — |

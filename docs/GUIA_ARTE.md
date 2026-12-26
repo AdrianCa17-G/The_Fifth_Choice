@@ -645,6 +645,10 @@ se puede feminizar.
   blanco liso, sin sombra proyectada. Los sprites **no** pasan por el flujo de
   escalado: van por `normalizar_sprite.py`.
 
+- **Lo que hay que leer en un CG va por encima de la caja de texto** (A09). La del Cap. 2 empieza
+  hacia y = 805 en 1920×1080 y es translúcida. La mancha de `cg_nino_mancha` se subió cuatro
+  renglones por esto: tenerlo en cuenta al componer y antes de dar el CG por aprobado.
+
 ### Corrección local en Gemini — flujo validado
 
 Para arreglar detalles de un CG ya generado sin volver a tirar tandas:

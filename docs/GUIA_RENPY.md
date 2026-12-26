@@ -325,6 +325,16 @@ letra, el primer clic solo lo completa: hace falta otro para cerrar la línea.
 `setup`. Si la suite corre entera pero el proceso no se cierra, `timeout` la corta antes del resumen:
 eso no cuenta como aprobada; repetirla en grupos de dos o tres casos.
 
+**Testcases y arneses: los `menu:` no pasan por `renpy.display_menu`** (A09). Van por `menu` del
+store: para contestarlos solos hay que sustituir `menu`; con sustituir solo `renpy.display_menu`, la
+prueba se queda parada en el primer menú. Además, `renpy.show_screen("galeria", seccion="nino")` da
+error: se muestra la pantalla y se cambia su `scope`. Para capturar el diálogo con su caja, usar una
+línea de verdad y un `timer` en una screen de prueba: con `interact=False`, algunas salen sin caja.
+
+**Teñir de atardecer un fondo oscuro** (A09). `BrightnessMatrix` suma lo mismo a los tres canales y
+con valores altos deja un velo gris. Para un tono dorado, `Matrix` con ganancia por canal y un poco de
+suma (`bg_entrada_edificio_tarde`, `00_definiciones.rpy`). Compararlo con una captura al lado del CG.
+
 **Un Transform que cambia en una screen hereda del anterior** (M04b). Si en el mismo sitio un `add`
 pasa de `Transform(x, matrixcolor=..., alpha=...)` a otro Transform sin esas propiedades, el nuevo
 copia el tinte y el zoom del viejo: así salían en sombra o encogidos los chibis de Extras. Dar a
