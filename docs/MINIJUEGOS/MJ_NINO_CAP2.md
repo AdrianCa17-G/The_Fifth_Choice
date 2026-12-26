@@ -1,8 +1,8 @@
 # N2 · Los pasos de la receta (Nino, Cap. 2)
 
 Diseño de M01a (17/12/2026). Programado en M05a (vie 25/12/2026, adelantada del sáb 26;
-`game/10_mj_nino_cap2.rpy`), con las reglas de turnos cerradas por Adrian ese día. Se pule en M05b
-(dom 27), con el arte puesto y los textos revisados. **M05b hecha el vie 25/12** (adelantada).
+`game/10_mj_nino_cap2.rpy`), con las reglas de turnos cerradas por Adrian ese día. Pulido en M05b
+(mismo día, adelantada del dom 27), con su arte, dos fondos y los textos revisados.
 Marco: `MARCO_COMUN.md`. **Si este documento y el código no coinciden, manda el código.**
 
 ## 1. En una línea

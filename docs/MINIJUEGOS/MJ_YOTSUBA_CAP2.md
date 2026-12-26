@@ -96,7 +96,7 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
   como en Animaciones). Solo salen cuando ya se jugó algún minijuego del cumpleaños
   (`mj_hay_cap2()`); hasta entonces la pantalla es la del Cap. 1, igual píxel a píxel.
 - **Capítulo 2:** una tarjeta por hermana en el mismo orden, sacada de
-  `CUMPLE_MJ_JUEGO` (`10_minijuegos.rpy`; hoy `y3`, `it2` y `m4`); M05 y M06 añaden las suyas. Las que
+  `CUMPLE_MJ_JUEGO` (`10_minijuegos.rpy`; hoy `y3`, `it2`, `m4` y `n2`); M06 añade la suya. Las que
   no existen o no se han jugado salen como «???» con «Juégalo en el cumpleaños.». El
   subtítulo dice «Yotsuba · Cumpleaños».
 - Selector de dificultad siempre visible en la pestaña del Cap. 2 (no depende de
