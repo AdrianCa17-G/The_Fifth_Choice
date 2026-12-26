@@ -41,7 +41,7 @@ define N2_PASOS = [
     ("picar", _("Picar la cebolla"), _("Muy fina."), ""),
     ("sofreir", _("Sofreír la cebolla"), _("Sartén, 2 turnos."), _("Necesita la cebolla picada.")),
     ("pan", _("Mojar el pan rallado"), _("En leche."), ""),
-    ("mezclar", _("Mezclarlo todo"), _("Con la cebolla fría."), _("Necesita el pan mojado y la cebolla sofrita.")),
+    ("mezclar", _("Mezclarlo todo"), _("Carne, huevo y cebolla fría."), _("Necesita el pan mojado y la cebolla sofrita.")),
     ("formar", _("Formar hamburguesas"), _("Todas iguales."), _("Necesita la mezcla.")),
     ("salsa", _("Salsa de tomate"), _("Olla, 3 turnos."), ""),
     ("miel", _("Miel en la salsa"), _("Al final."), _("Cuando a la salsa le falte 1 turno.")),
@@ -52,7 +52,7 @@ define N2_PASOS = [
 define N2_TANDAS = {
     1: [_("Freír hamburguesas")],
     2: [_("Freír la tanda 1 de 2"), _("Freír la tanda 2 de 2")],
-    3: [_("Freír la tanda 1 de 3"), _("Freír la tanda 2 de 3"), _("Freír la de Itsuki")],
+    3: [_("Freír la tanda 1 de 3"), _("Freír la tanda 2 de 3"), _("Freír las de Itsuki")],
 }
 
 define N2_NOMBRE = {
@@ -69,7 +69,7 @@ define N2_FALTAN = {1: _("Falta 1 turno."), 2: _("Faltan 2 turnos."), 3: _("Falt
 define N2_LISTO = {
     "cebolla": [_("Lista. Sácala ya o se quema."), _("Lista. Aguanta 1 turno más."), _("Lista. Aguanta 2 turnos más.")],
     "carne": [_("Listas. Sácalas ya o se queman."), _("Listas. Aguantan 1 turno más."), _("Listas. Aguantan 2 turnos más.")],
-    "salsa": [_("Lista, pero sin miel. Ya se quema."), _("Lista, pero sin miel. Échasela ya."), _("Lista, pero sin miel. Aguanta 2 turnos más.")],
+    "salsa": [_("Lista y sin miel. Ya no se salva."), _("Lista, pero sin miel. Échasela ya."), _("Lista, pero sin miel. Aguanta 2 turnos más.")],
     "miel": [_("Lista. Sácala ya o se quema."), _("Lista. Aguanta 1 turno más."), _("Lista. Aguanta 2 turnos más.")],
 }
 define N2_QUEMADO = {
@@ -88,7 +88,7 @@ define N2_MARGEN = [
 define N2_CIERRE = [
     (_("Para Itsuki. Siempre repite."), "itsuki"),
     (_("Para ti. No te has sentado."), "nino"),
-    (_("A medias."), "medias"),
+    (_("A medias, tú y yo."), "medias"),
 ]
 
 ## El arte: nombre → (texto del papel si falta, imagen que la sustituye). Las que no
@@ -106,6 +106,12 @@ define N2_IMAGENES = {
     "sarten_quemada": ("", "la que hubiera"),
     "olla_quemada": ("", "la que hubiera"),
 }
+
+transform n2_calle_fuera(t):
+    on appear, show:
+        alpha 1.0
+    on hide:
+        linear t alpha 0.0
 
 style n2_tinta is default:
     font gui.libreta_font
@@ -531,7 +537,7 @@ init python:
                 return _("Sin oportunidades. Hay que empezar otra vez.")
             if self.puntos is None:
                 return _("Solo se deshace la miel. La salsa sigue igual.")
-            return _("Vuelves a justo antes de ponerlo al fuego.")
+            return _("Vuelves al momento antes de ponerlo al fuego.")
 
         def datos(self, ultima=None):
             return {"quemados": self.quemados, "turnos": len(self.hist), "optimo": self.optimo, "tandas": self.tandas, "ultima": ultima}
@@ -568,7 +574,10 @@ init python:
                 self.cambiar("perdido")
             elif paso in ("sacar_sarten", "sacar_olla"):
                 mj_sfx("acierto")
-                self.globo.poner(_("Bien. Siguiente."))
+                if self.completa():
+                    self.globo.poner(_("Ya está. Sírvelas."))
+                else:
+                    self.globo.poner(_("Bien. Siguiente."))
 
         def quemar(self, plato, puntos):
             mj_sfx("fallo")
@@ -621,7 +630,15 @@ screen mj_n2(hermana, params, inicio, intento, fallos, nivel, titulo):
         $ aviso = _("Llegaron las demás y falta comida.")
         $ tipo = "mal"
 
+    ## La intro, en el lugar de su cita; al empezar, fundido a la cocina. Mientras no
+    ## exista calle_comercial.webp (A09), todo pasa en la cocina.
     add "bg_cocina" fit "cover"
+    if renpy.loadable("images/bg/cap2_citas/calle_comercial.webp"):
+        $ fundido = 0.6
+        if not _preferences.transitions:
+            $ fundido = 0.0
+        showif vivo.fase == "intro":
+            add "bg_calle_comercial_tarde" fit "cover" at n2_calle_fuera(fundido)
 
     use mj_marco(hermana, titulo, intento, fallos, nivel, vivo.hechos(), vivo.pasos(), vivo.restantes(), vivo.total, _("PASOS"), _("LLEGAN EN"), "", vidas=vivo.oport, vidas_max=int(params["oportunidades"]), vidas_txt=_("OPORTUNIDADES"), chibi=vivo.expresion(), globo=vivo.globo, anim=vivo.anim(), aviso=aviso, aviso_tipo=tipo):
 
@@ -690,19 +707,18 @@ screen n2_intro(vivo, etiqueta):
             xpos 70
             ypos 150
             xsize 1100
-            spacing 15
+            spacing 24
 
             text _("Haz la receta entera y sirve. No hay reloj: cada toque es un turno, también esperar.") style "n2_tinta" color "#7A3F86"
             text _("Lo que está al fuego avanza un punto por turno. Cuando esté listo, sácalo tú.") style "n2_tinta"
             text __(N2_MARGEN[vivo.margen]) style "n2_tinta" substitute False
             text _("La cebolla se mezcla fría: déjala 1 turno entero fuera del fuego.") style "n2_tinta"
             text _("La miel va cuando a la salsa le falte 1 turno. Antes, se quema.") style "n2_tinta"
-            text _("Si algo se quema, pierdes una oportunidad y vuelves a justo antes de ponerlo.") style "n2_tinta"
+            text _("Si algo se quema, pierdes una oportunidad y vuelves al momento antes de ponerlo.") style "n2_tinta"
             if vivo.total is None:
                 text _("Las demás llegan cuando esté todo. No hay límite de turnos.") style "n2_tinta"
             else:
                 text __("Las demás llegan en {} turnos.").format(vivo.total) style "n2_tinta" substitute False
-            text _("Si un paso está apagado, tócalo y te dirá qué le falta. No gasta turno.") style "n2_tinta"
 
     use n2_boton(_("Empezar"), Function(vivo.seguir), MJ_AREA_CX - 210, N2_BOTON_Y, MJ_BOTON["primario"], not vivo.en_guarda(), True)
 
@@ -835,7 +851,7 @@ screen n2_cierre(vivo):
         xpos MJ_AREA_CX
         xanchor 0.5
         ypos (MJ_AREA_Y + 4)
-    text _("Queda una en el plato. Nino todavía no se ha sentado."):
+    text _("Queda una en el plato. Nino sigue de pie."):
         style "mj_cuerpo"
         size 28
         xpos MJ_AREA_CX

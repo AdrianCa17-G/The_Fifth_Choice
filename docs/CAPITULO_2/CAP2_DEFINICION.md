@@ -473,7 +473,7 @@ corta.
   estos te arreglo entero») y se le escapa un «Así te ves guapo». Antes decía su
   nombre; se cambió por el doblaje.
 - No sale ninguna cocina en pantalla: el plato aparece en la mesa del cumpleaños. La
-  excepción es su minijuego (M01a), que se juega en `bg_cocina`.
+  excepción es su minijuego (M01a): intro en la calle de la cita y juego en `bg_cocina`.
 
 ### Miku · «La guía» · museo de historia, sala del Sengoku
 - Escrita (G04, 08-09/12/2026): ver `03_cap2_Miku.rpy`.
@@ -839,7 +839,7 @@ lo que no está escrito ahí queda para G12:
   `cumple_mj["yotsuba"]`. Se pule en M03b con el diseño de M01a.
 - **Diseño de M01a (17/12/2026):** fichas en `docs/MINIJUEGOS/MJ_YOTSUBA_CAP2.md` (Y3, tal
   como está construido), `MJ_NINO_CAP2.md` (N2 · «Los pasos de la receta»: la receta que
-  reescribió en la cálida, por turnos con dos fuegos, en `bg_cocina`) y `MJ_ITSUKI_CAP2.md`
+  reescribió en la cálida, por turnos con dos fuegos; intro en la calle y juego en `bg_cocina`) y `MJ_ITSUKI_CAP2.md`
   (It2 · «La ruta de los puestos»: repasa la ruta, cierra la libreta y se arma el encargo de
   memoria; terminado en M04b, 23/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
   (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
@@ -852,8 +852,8 @@ lo que no está escrito ahí queda para G12:
   una sola solución.
 - **Fondo de los minijuegos del cumpleaños (23/12/2026): el de la cita de cada una.** Yotsuba, el
   parque al atardecer; Ichika, el salón de actos con solo el foco; Miku, el museo; Itsuki, la calle de
-  puestos de noche. Nino es la excepción: G12 empieza en la calle comercial y pasa a `bg_cocina`,
-  donde se juega.
+  puestos de noche. Nino es la excepción: G12 empieza en la calle comercial y pasa al minijuego
+  sin cortar antes: la intro va sobre la calle y al empezar funde a `bg_cocina` (25/12).
 - El pastel de Miku llega a la mesa según la decisión de su beat. Su minijuego **no arregla ese
   pastel** (en la cálida y la fría está bien): son castellas nuevas, en moldes pequeños.
 - El pastel de bodas del Cap. 3 sería de **construcción** (montar y decorar), un
@@ -1152,7 +1152,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13a, hechos el 24/12). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Fotos de los puestos de «La ruta de los puestos» (`images/mj_it2/`; A27) | 6 |
 | La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26, hecha el 25/12) | 9 |
-| Fotos de los fuegos de «Los pasos de la receta» (`images/mj_n2/`; 7 necesarias y 4 opcionales; antes de M05b) | 11 |
+| Fotos de los fuegos de «Los pasos de la receta» (`images/mj_n2/`; 7 necesarias y 4 opcionales; M05b, hechas el 25/12) | 11 |
 | Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26) | 10 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |

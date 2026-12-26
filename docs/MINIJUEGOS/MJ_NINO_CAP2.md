@@ -2,7 +2,7 @@
 
 Diseño de M01a (17/12/2026). Programado en M05a (vie 25/12/2026, adelantada del sáb 26;
 `game/10_mj_nino_cap2.rpy`), con las reglas de turnos cerradas por Adrian ese día. Se pule en M05b
-(dom 27), con el arte puesto y los textos revisados.
+(dom 27), con el arte puesto y los textos revisados. **M05b hecha el vie 25/12** (adelantada).
 Marco: `MARCO_COMUN.md`. **Si este documento y el código no coinciden, manda el código.**
 
 ## 1. En una línea
@@ -15,7 +15,8 @@ con dos fuegos. **Verbo: secuencia.** Sin reloj: va por turnos.
 - En la cálida de «La receta», Nino encontró la miel por lo que recordaba («Eran dulces. Al
   final, no al principio. La salsa brillaba») y reescribió la receta con su letra, detrás de
   la lista: «Una cucharada de miel. La que me salga.»
-- El minijuego es esa receta, cocinada el 5 en la cocina (`bg_cocina`, del Cap. 1). Es la única cocina que se ve: el plato llega a la mesa del cumpleaños.
+- El minijuego es esa receta, cocinada el 5 en la cocina (`bg_cocina`, del Cap. 1); la intro se lee todavía en la calle
+  comercial de su cita (§13). Es la única cocina que se ve: el plato llega a la mesa del cumpleaños.
 - «Calcula cinco solo para Itsuki»: en difícil, la última tanda es la suya.
 - Solo se juega si la cita del Cap. 2 fue cálida. Clave: `n2`.
 
@@ -60,7 +61,7 @@ nuez moscada, tomate para la salsa) y la miel.
 | Formar las hamburguesas | tabla | 1 | la mezcla |
 | Salsa de tomate | olla | 3 | — |
 | **Miel en la salsa** | olla | 1 | que a la salsa le falte un turno o menos: «al final» |
-| Freír una tanda (1 / 2 / 3 según el nivel; en difícil la última es «la de Itsuki») | sartén | 2 | formar y la sartén libre |
+| Freír una tanda (1 / 2 / 3 según el nivel; en difícil la última es «las de Itsuki») | sartén | 2 | formar y la sartén libre |
 | Sacar algo del fuego | — | 1 | que esté listo; la salsa, además, con miel |
 | Esperar | — | 1 | — |
 | Servir | — | 0 | todo hecho |
@@ -87,10 +88,10 @@ salida.
 
 | | Asistida | Media | Difícil |
 |---|---|---|---|
-| Tandas | 1 | 2 | 3 («la de Itsuki») |
+| Tandas | 1 | 2 | 3 («las de Itsuki») |
 | Margen antes de quemarse | 2 turnos | 1 | 0: se saca el turno en que está hecho |
 | Turnos | sin límite | óptimo + 3 (19) | óptimo + 2 (22) |
-| Qué necesita cada paso (`ayuda`) | `viva`: la tarjeta dice qué le falta ahora, y se resalta lo que ya se puede | `tarjeta`: escrito, fijo | `receta`: solo la receta («Con la cebolla fría.») |
+| Qué necesita cada paso (`ayuda`) | `viva`: la tarjeta dice qué le falta ahora, y se resalta lo que ya se puede | `tarjeta`: escrito, fijo | `receta`: solo la receta («Carne, huevo y cebolla fría.») |
 | Oportunidades | 5 | 4 | 3 |
 
 **A medio camino** (2 fallos), `mj_mezclar` da: desde difícil, 2 tandas, margen 1, 4 oportunidades, sin
@@ -100,10 +101,10 @@ Nivel base y caída tras un fallo: regla A del Cap. 2 (`MJ_YOTSUBA_CAP2.md` §6,
 
 ## 8. Cierre (sin respuesta mala)
 
-Queda la última hamburguesa. Nino: «¿Para quién es la última?»
+Queda la última hamburguesa («Queda una en el plato. Nino sigue de pie.»). Nino: «¿Para quién es la última?»
 - **Itsuki** (repite, como siempre): «Para Itsuki. Siempre repite.»
 - **Nino** (ella, que nunca se sienta a comer): «Para ti. No te has sentado.»
-- **A medias** (la parten entre los dos): «A medias.»
+- **A medias** (la parten entre los dos): «A medias, tú y yo.»
 
 `datos["ultima"]` = `itsuki` / `nino` / `medias`. Saltado: no hay cierre. **Leerlo con
 `datos.get("ultima")`:** sin jugar, `datos` queda vacío.
@@ -134,8 +135,8 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 ## 13. Assets [NUEVO]
 
-- **Arte propio, PENDIENTE (antes de M05b):** `images/mj_n2/`, `.webp`, 512×512, **con su fondo**: no se
-  recortan, van enmarcadas en cada fuego. Entran solas: se sueltan en la carpeta y se abre el juego.
+- **Arte propio, hecho (25/12/2026):** `images/mj_n2/`, `.webp`, 512×512, RGB, **con su fondo**: no se
+  recortan, van enmarcadas en cada fuego. Están las once. Origen: `GUIA_ARTE.md`.
 
   | Archivo | Qué es | Si falta |
   |---|---|---|
@@ -151,18 +152,25 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   - Con la miel quemada, la olla sigue con `olla_salsa`: la salsa no se pierde.
   - `n2_autocomprobar()` devuelve dos avisos, uno de necesarias y otro de opcionales; la etiqueta de
     prueba los enseña y el juego sigue.
-- Fondo: `bg_cocina` (Cap. 1).
+- **Dos fondos (decisión de Adrian, 25/12):**
+  - Intro: `bg_calle_comercial_tarde`, el lugar de su cita.
+  - Al tocar «Empezar», fundido de 0,6 s a `bg_cocina`, sin bloquear la entrada ni gastar turno. Con
+    Transiciones apagado, cambio directo.
+  - Cocina, fallos y cierre: `bg_cocina`. Los reintentos no tienen intro: empiezan en la cocina.
+  - `images/bg/cap2_citas/calle_comercial.webp` llega con A09. Mientras falte, la intro usa
+    `bg_cocina`; la calle entra sola al soltar el archivo.
 - Chibi de calle de Nino (A11).
 - **Tamaños:** nada por debajo de 24 px en lo que dibuja este minijuego (las etiquetas del HUD, de 20,
   son del marco común). Tarjetas de 350×150; «Sacar», 352×80; «Esperar», 340×80; «Servir», 420×80.
-- **Texto nuevo** (para traducir): todas las cadenas de `10_mj_nino_cap2.rpy`, cuando Adrian las revise.
+- **Texto nuevo** (para traducir): todas las cadenas de `10_mj_nino_cap2.rpy`, revisadas en M05b.
   Frases enteras, una por caso.
 
 ## 14. Ecos y texto que necesita G12
 
 - **Llegada (23/12/2026):** la escena empieza en la calle comercial de su cita
   (`bg_calle_comercial_tarde`, A09): falta algo y Nino se lo lleva a comprarlo. Una o dos líneas y
-  corte a `bg_cocina`, donde se juega. El minijuego no cambia de fondo.
+  **pasa al minijuego sin cortar antes a la cocina**: la intro se juega sobre la calle y es el propio
+  minijuego el que funde a `bg_cocina` (§13).
 - **Antes:** Nino echa a todos de la cocina menos a él («Para eso viniste, ¿no? Para probar»).
 - **Después, según `cumple_mj["nino"]`:**
   - ganado sin quemar nada: «Ni una quemada»;
@@ -191,3 +199,9 @@ difícil, los fallos y los avisos, también con la variante táctil. `cumple_mj[
 turnos. Lint sin avisos nuevos.
 **Sin comprobar:** un teléfono real, el sonido de oído, el arte de verdad y dos platos quemados a la vez
 en pantalla (sí en `n2_autocomprobar()`).
+
+**Probado en M05b (25/12/2026):** con las once imágenes, las tres dificultades ganadas, las tres
+respuestas del cierre, la cebolla, las hamburguesas y la salsa quemadas, la miel antes de tiempo y la
+salsa sin miel en difícil; fondos con un archivo de calle de prueba y sin él, con transiciones y sin
+ellas, un reintento y desde Extras; variante táctil; lint.
+**Sin comprobar:** un teléfono real y la intro sobre la calle de verdad (A09).
