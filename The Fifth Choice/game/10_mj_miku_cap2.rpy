@@ -48,8 +48,8 @@ define M4_ERRORES = [
     ("horno", _("Horno a 230"),
         {"negra": _("Si fuera el horno a 230, estaría negra. Y no lo está."),
          "cruda": _("Si fuera el horno a 230, estaría cruda. Y no lo está.")},
-        _("Estaba puesto para la comida de Nino. A 160. Sin prisa.")),
-    ("abrir", _("Abrir el horno a medias"),
+        _("Nino lo dejó así para su comida. Esta va a 160. Sin prisa.")),
+    ("abrir", _("Abrir el horno para mirar"),
         {"hundida": _("Si hubiera abierto el horno, estaría hundida. Y no lo está."),
          "cruda": _("Si hubiera abierto el horno, estaría cruda. Y no lo está.")},
         _("Solo quería ver cómo iba.")),
@@ -57,7 +57,7 @@ define M4_ERRORES = [
         {"palida": _("Si la hubiera sacado antes, estaría pálida. Y no lo está."),
          "cruda": _("Si la hubiera sacado antes, estaría cruda. Y no lo está.")},
         _("Quise que saliera rápido.")),
-    ("demas", _("Dejarla de más"),
+    ("demas", _("Dejarla demasiado tiempo"),
         {"negra": _("Si la hubiera dejado de más, estaría negra. Y no lo está."),
          "seca": _("Si la hubiera dejado de más, estaría seca. Y no lo está.")},
         _("Te estaba contando lo de Kawanakajima.")),
@@ -73,9 +73,9 @@ define M4_ERRORES = [
         {"palida": _("Si le faltara azúcar, estaría pálida. Y no lo está."),
          "nada": _("Si le faltara azúcar, no sabría a nada. Y a algo sabe.")},
         _("No quise pasarme.")),
-    ("frasco", _("El otro frasco"),
-        {"salada": _("Si fuera el otro frasco, estaría salada. Y no lo está.")},
-        _("Nino los cambió de sitio.")),
+    ("frasco", _("Sal en vez de azúcar"),
+        {"salada": _("Si fuera la sal, estaría salada. Y no lo está.")},
+        _("Nino cambió los frascos de sitio.")),
 ]
 
 ## Lo que dice Miku al probarla (la clave "" es «bien»).
@@ -123,7 +123,7 @@ style m4_tinta is default:
     color "#2F2A44"
 
 style m4_senal is m4_tinta:
-    size 22
+    size 26
 
 style m4_rotulo is m4_tinta:
     size 22
@@ -327,6 +327,8 @@ init python:
                 return _("Sin oportunidades. Las próximas castellas serán otras.")
             if self.fase == "bien":
                 return _("Ya está arreglado. No vuelve a pasar.")
+            if self.fallo():
+                return _("Eso no fue. Cambia tu respuesta.")
             if not self.cortada or not self.probada:
                 return _("Córtala y que la pruebe Miku. Después, toca lo que falló.")
             if len(self.marcas) > len(self.culpables()):
@@ -648,10 +650,10 @@ screen m4_fila(vivo, x):
 
         text __(x[1]) style "m4_tinta" color tinta strikethrough arreglado pos (66, 0) substitute False
         if arreglado:
-            text __(x[3]) style "m4_senal" color tinta pos (66, 36) substitute False
+            text __(x[3]) style "m4_senal" size 24 color tinta pos (66, 34) substitute False
         else:
             hbox:
-                pos (66, 36)
+                pos (66, 34)
                 spacing 12
                 for i, s in enumerate(x[2]):
                     if i > 0:

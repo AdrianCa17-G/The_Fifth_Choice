@@ -1,7 +1,7 @@
 # M4 · ¿Qué le pasó al pastel? (Miku, Cap. 2)
 
 Diseño de M01b (23/12/2026). Programado en M07a (vie 25/12/2026, adelantada del 5 de enero;
-`game/10_mj_miku_cap2.rpy`); se pule en M07b (mié 6 de enero), con los textos que revise Adrian.
+`game/10_mj_miku_cap2.rpy`). Pulido en M07b (mismo día, adelantada del 6 de enero), con los textos ya revisados.
 Marco: `MARCO_COMUN.md`. **Si este documento y el código no coinciden, manda el código.**
 
 ## 1. En una línea
@@ -34,7 +34,8 @@ error. **Verbo: deducción.** Sin reloj.
 - **Botón «Fue eso»:** apagado hasta que se ha cortado, probado y elegido ese número. También se apaga
   con la respuesta que acaba de fallar (M07a): un doble clic costaría otra oportunidad.
 - **Bajo el número, una línea que dice qué toca hacer** (M07a): cortarla y probarla, elegir, o quitar
-  lo que sobra.
+  lo que sobra. Tras un fallo, mientras la respuesta marcada sea la que falló (M07b): «Eso no fue.
+  Cambia tu respuesta.»
 - «Cortar» y «Que la pruebe Miku» van en el orden que se quiera.
 
 **La regla, en una línea** (intro): «Cada error deja siempre todas sus señales. Si falta una, no fue
@@ -90,14 +91,14 @@ Nivel base y caída tras un fallo: regla A del Cap. 2 (`MJ_YOTSUBA_CAP2.md` §6,
 
 | Clave | Error | Señales | Al acertar, Miku: |
 |---|---|---|---|
-| `horno` | Horno a 230 | negra · cruda | «Estaba puesto para la comida de Nino. A 160. Sin prisa.» |
-| `abrir` | Abrir el horno a medias | hundida · cruda | «Solo quería ver cómo iba.» |
+| `horno` | Horno a 230 | negra · cruda | «Nino lo dejó así para su comida. Esta va a 160. Sin prisa.» |
+| `abrir` | Abrir el horno para mirar | hundida · cruda | «Solo quería ver cómo iba.» |
 | `antes` | Sacarla antes de tiempo | pálida · cruda | «Quise que saliera rápido.» |
-| `demas` | Dejarla de más | negra · seca | «Te estaba contando lo de Kawanakajima.» |
+| `demas` | Dejarla demasiado tiempo | negra · seca | «Te estaba contando lo de Kawanakajima.» |
 | `huevos` | Huevos poco batidos | hundida · apretada | «Se me cansó el brazo.» |
 | `harina` | Demasiada harina | seca · apretada | «Se me fue la mano.» |
 | `azucar` | Poco azúcar | pálida · no sabe a nada | «No quise pasarme.» |
-| `frasco` | El otro frasco | salada | «Nino los cambió de sitio.» |
+| `frasco` | Sal en vez de azúcar | salada | «Nino cambió los frascos de sitio.» |
 
 Los motivos importan: en el beat cálido y en el frío, Miku ya sabe lo de los 230 grados y cuál es el
 frasco. Que el horno lo dejara Nino y que los frascos hayan cambiado de sitio evita que parezca que
@@ -105,6 +106,8 @@ no aprendió.
 
 Las palabras de las señales son siempre las mismas en el cartel, en la lista y en los avisos. No usar
 sinónimos («quemada», «blanca», «densa»): el jugador tiene que poder compararlas.
+
+El aviso de `frasco` es «Si fuera la sal, estaría salada. Y no lo está.»
 
 ### Las nueve partidas
 
@@ -210,12 +213,17 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   - A los cortes se les quitó la corteza dorada, que chocaba con la negra y la pálida.
 - Las formas de color provisionales ya no están en el código. `m4_autocomprobar()` avisa si falta una
   imagen.
+- **Tamaños de la lista (M07b):** nombre 28, señales 26, motivo de un error arreglado 24; las dos
+  líneas de la fila, en 72 px (la segunda en y = 34). El motivo más largo (horno) mide 643 de 704 px.
 - La vitrina y el cartel son de interfaz (`Solid`, papel y washi). El fondo de la vitrina es claro: en
   oscuro, la castella negra no se veía.
 - Chibi de calle de Miku para la columna (A12).
 - **Título:** «¿QUÉ LE PASÓ AL PASTEL?» tiene 23 caracteres y el más largo comprobado en la cinta,
   22 («CADENA DE CONVERSIONES»). **Cabe** (M07a, 25/12): en la cinta, en la entrada y en la tarjeta
   de Extras. Se queda; falta mirar su inglés en TB-4.
+- **M07b cambia para TB-4:** «Abrir el horno para mirar», «Dejarla demasiado tiempo», «Sal en vez
+  de azúcar», «Si fuera la sal, estaría salada. Y no lo está.», «Nino lo dejó así para su comida. Esta
+  va a 160. Sin prisa.», «Nino cambió los frascos de sitio.» y «Eso no fue. Cambia tu respuesta.»
 - **Texto nuevo** (para traducir): 8 errores, 8 señales, 3 frases de sabor, 8 motivos, los avisos de
   fallo, la regla y el cierre. Los avisos no se montan pegando trozos («Si fuera» + error): una
   frase entera por caso, para que se puedan traducir.
@@ -256,4 +264,8 @@ táctil. `cumple_mj["miku"]` bien escrito y `e6_mj` intacto. `m4_autocomprobar()
 cambia una señal o una partida. Lint sin errores nuevos.
 Repetido el mismo día con el arte de A26.
 **Sin comprobar:** un teléfono real y el sonido de oído.
+**Probado en M07b (25/12/2026, testcases en una copia, PC, normal y con la variante táctil):**
+`m4_autocomprobar()`, las tres dificultades completas con su cierre, un fallo por nivel con la pista
+nueva (y su vuelta atrás al cambiar la respuesta), la castella tapada y los ocho motivos en la lista
+y en el globo, sin cortes. Lint sin errores de este archivo.
 Al cargar a mitad, el intento empieza de nuevo (como en los demás) y la partida puede ser otra.
