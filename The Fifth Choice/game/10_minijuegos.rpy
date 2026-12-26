@@ -46,9 +46,10 @@ define E6_MJ_JUEGO = {
 }
 
 ## Minijuegos del cumpleaños (Cap. 2), por hermana. Extras → Minijuegos →
-## Capítulo 2 los lee de aquí; M05 y M06 añaden las otras dos.
+## Capítulo 2 los lee de aquí; M06 añade la de Ichika.
 define CUMPLE_MJ_JUEGO = {
     "yotsuba": "y3",
+    "nino": "n2",
     "itsuki": "it2",
     "miku": "m4",
 }
@@ -105,6 +106,14 @@ define MJ_PARAMS = {
         "dificil":  {"partida": 2, "oportunidades": 3, "senales": False, "puntos_control": []},
         "media":    {"partida": 1, "oportunidades": 4, "senales": False, "puntos_control": []},
         "asistida": {"partida": 0, "oportunidades": 5, "senales": True,  "puntos_control": []},
+    },
+    ## Cap. 2 · Los pasos de la receta (10_mj_nino_cap2.rpy). margen = turnos que aguanta
+    ## lo que ya está listo; extra = turnos sobre el óptimo (None = sin límite); ayuda =
+    ## qué dice la tarjeta: solo la receta, lo que necesita, o lo que le falta ahora mismo.
+    "n2": {
+        "dificil":  {"tandas": 3, "margen": 0, "extra": 2,    "oportunidades": 3, "ayuda": "receta",  "puntos_control": []},
+        "media":    {"tandas": 2, "margen": 1, "extra": 3,    "oportunidades": 4, "ayuda": "tarjeta", "puntos_control": []},
+        "asistida": {"tandas": 1, "margen": 2, "extra": None, "oportunidades": 5, "ayuda": "viva",    "puntos_control": []},
     },
     "i1": {
         "dificil":  {"lineas": 12, "mascara_ini": 25, "energia_ini": 90,  "mascara_actuada": 32, "mascara_sincera": 20, "energia_actuada": 6,  "energia_sincera": 26, "peso_mascara": 1.0, "mantener": 0.70, "tiempo_linea": 2.6, "puntos_control": [6]},

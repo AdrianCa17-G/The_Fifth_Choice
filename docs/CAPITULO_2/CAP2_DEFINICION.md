@@ -867,7 +867,7 @@ lo que no está escrito ahí queda para G12:
     «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
     asistida; el Cap. 1 no cambia.
   - **Extras:** pestaña «Capítulo 2» en Minijuegos con el selector siempre visible (empieza en media).
-  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki) y M07a (Miku); M05 y M06 nacen así.
+  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki) y M07a (Miku); M05a (Nino) y M06 nacen así.
 - **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
   la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el
   llavero si se tocó a Raiha; Nino, quién se come la última y «la primera hamburguesa es
@@ -1152,6 +1152,7 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
 | Iconos de objetos de «El juego de las cinco» (`images/mj_y3/`: guion, receta, entrada, libreta; A13a, hechos el 24/12). El corazón y el llavero salen de los CG de A06 (M03b) | 4 |
 | Fotos de los puestos de «La ruta de los puestos» (`images/mj_it2/`; A27) | 6 |
 | La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26, hecha el 25/12) | 9 |
+| Fotos de los fuegos de «Los pasos de la receta» (`images/mj_n2/`; 7 necesarias y 4 opcionales; antes de M05b) | 11 |
 | Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26) | 10 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |

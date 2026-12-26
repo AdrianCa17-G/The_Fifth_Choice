@@ -815,4 +815,6 @@ pone de repuesto la flor de su color con la inicial.
 - **La castella de «¿Qué le pasó al pastel?»** (A26, hecha el 25/12/2026): `game/images/mj_m4/`. Dos
   renders de PixAI y siete ediciones de ChatGPT, cada una subiendo otra vez la imagen base: salen con el
   mismo encuadre al píxel y basta un recorte común. Detalle en `MJ_MIKU_CAP2.md` §11.
+- **Pendiente, antes de M05b:** las fotos de «Los pasos de la receta» (Nino): `game/images/mj_n2/`, `.webp`,
+  512×512, con su fondo, sin recortar. 7 necesarias y 4 opcionales; lista en `MJ_NINO_CAP2.md` §13.
 - **Pendiente (A26):** los iconos de Ichika; lista en la §11 de su ficha.
