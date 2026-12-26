@@ -1635,6 +1635,210 @@ para poder regenerarlo con su semilla.
 
 ---
 
+### CG de la cita de Nino y fondo de la calle comercial (A09, 26/12/2026)
+
+**Configuración:** la de los CG de A06, A07 y A08.
+- Tsubaki.2 Pro (7.800), con campo negativo.
+- LoRA de personaje `中野二乃 アニメ(サンプル)Tsubaki.2バージョン` a 0.8 + LoRA de serie a 0.3.
+- 1280×720, tandas de 4, y después `escalar_cgs.py`.
+- Pesos `(token:1.2)` entre 1.15 y 1.4.
+
+**Fondo:** sin LoRA de personaje, con la de serie a 0.3. Se hizo antes que los CG.
+
+| Imagen | Tandas | Keeper | Semilla | Retoque |
+|---|---|---|---|---|
+| `bg_calle_comercial` | 1 | Render 3 | 2093658684999107318 | Ninguno |
+| `cg_nino_bolsas` | 1 | Render 4 | 2093660428255985701 | Ninguno |
+| `cg_nino_regateo` | 1 | Render 1 | 2093661730240985029 | Recorte y pantalón beige |
+| `cg_nino_mancha` | 1 | Render 3 | 2093663359285946104 | Mancha y huella |
+| `cg_nino_toldo` | 1 | Render 4 | 2093664733109257094 | Ninguno |
+| `cg_nino_cuello` | 3 | Tanda 3, render 1 | 2093668415825907459 | Barbilla y recorte |
+
+**Lecciones nuevas de A09 (valen para los CG de Itsuki y los de los beats):**
+- **Para que ella toque al protagonista:** `both her arms reaching out toward the left edge of the frame,
+  both her hands resting on the ... of someone standing at the left edge` a 1.4, y al negativo
+  `hands near her own face, hands under her chin, ...` a 1.4. Es la receta de `cg_ichika_escena` y dio 4 de 4.
+- **`hands at chin height` lleva las manos a la barbilla de ella**, no a la altura de él (4 de 4). La altura se
+  dice con el objeto que toca, nunca con una parte del cuerpo.
+- **No vetar en el negativo lo que se pide:** `hands on his chest` en el negativo la separaba de él.
+- **El POV con picado y las manos abajo se lee como otra cosa** (arrodillada, tirando de la ropa): 4 de 4
+  descartados. Los gestos sobre el protagonista van de lado y con los dos de pie.
+- **`folded cloth bags` sale como toallas** en 3 de 4. Para bolsas, `canvas tote bags with handles`.
+- **`elderly vendor` con delantal puede salir como señora** (o con flequillo de chica). Si el texto dice
+  que es un hombre, se corta la cabeza con el borde.
+- **Una mancha con huella sale como sello de lacre** en la mayoría. Se elige por la cara y se repinta.
+- **Con los brazos sobre el pecho, la torera se cierra** en casi todos los renders: se elige el que deja
+  ver el cuerpo del pichi arriba y abajo.
+- **La barbilla del protagonista asoma** en 3 de 4 con el bloque a 1.35. Si la pared de detrás es lisa, se
+  borra; no se descarta el render.
+
+**Bloque de continuidad** (sale del fondo):
+- Tiendita: `teal and cream striped awning, slanted wooden ladder shelf filled with glass jars of golden
+  honey, red preserves and colorful tins, light wooden counter, dark brown wooden shop interior with more
+  jars on the shelves, potted green plants along the sidewalk, pale warm beige paving stones`.
+- Calle: `light green striped awning over slanted wooden crates of tomatoes, carrots, leeks and onions, red
+  and white striped awning, old two story shop buildings with cream plaster and light wood facades, trees
+  with fresh green spring leaves`.
+
+**Continuidad de objetos:** dos bolsas de tela, una crema y otra marrón claro. La tarjeta es la de
+`cg_nino_receta` (Cap. 1): papel amarillento con renglones y tinta marrón rojiza.
+
+---
+
+### bg_calle_comercial · la calle desde el centro
+
+**Contenido:** verdulería (toldo verde) y carnicería (toldo rojo) a la izquierda; la tiendita de importados
+(toldo turquesa), con su estante en la acera, a la derecha. `bg_calle_comercial_tarde` sale por Transform.
+También es el fondo de la polaroid de Nino en el corcho y de la intro de su minijuego.
+
+**Del keeper:** el único con el estante entero a la vista al lado del sprite en `0.5`; la calle más larga;
+tomates, y algo que pasa por cebollas, en la verdulería; sin gente ni letras.
+
+**Lo que se acepta:** la calle se curva un poco; un listón del estante cruza las baldas; con el tinte de
+tarde el cielo queda gris verdoso, como en el parque.
+
+**Descartados:** el 1 (suplente), con el estante cortado y la tiendita cerrada; el 2, con la calle corta; el
+4, cerrado por una fila de tiendas.
+
+Positivo:
+```
+masterpiece, best quality, absurdres, scenery, outdoors, (no humans, empty shopping street, unoccupied, scenery only:1.2), camera at eye level, horizon line roughly horizontal, (frontal view straight down the middle of a neighborhood shopping street:1.2), medium distance view, narrow pedestrian street leading into the distance through the middle of the frame, (open empty space in the center of the frame:1.25), pale warm beige paving stones, small traditional japanese shotengai, old two story shop buildings with cream and light wood facades on both sides, open air street under the sky, (a greengrocer shopfront in the left foreground with a green and white striped awning:1.2), (slanted wooden crates full of red tomatoes, onions, carrots and leafy greens on the sidewalk under the green awning:1.2), small blank white price cards stuck in the crates, a butcher shop further down on the left with a red and white striped awning and a glass display counter, (a tiny imported food shop in the right foreground with a teal and cream striped awning:1.2), (a tall wooden shelf standing on the sidewalk under the teal awning, filled with glass jars, honey jars, colorful tins and bottles:1.25), open wooden shopfront with a small counter inside, a row of more small shops with yellow and orange fabric awnings in the distance, plain blank wooden signboards above the shops, potted plants beside the shopfronts, a few trees with fresh green spring leaves at the far end of the street, pale warm spring sky, soft light blue sky fading to warm cream near the horizon, bright warm morning sunlight, warm golden light on the paving stones, soft warm shadows under the awnings, bright colors, warm saturated colors, soft shading, detailed background, go-toubun no hanayome style, anime background art, wide shot
+```
+
+Negativo:
+```
+(1girl, 1boy, people, person, crowd, shopkeeper, customers, pedestrians, character, human figure, silhouette, mannequin:1.3), girl, boy, child, face, animal, cat, (large legible text, signboard text, latin alphabet lettering, japanese text, kanji text, hiragana text, vertical banner text, price numbers, logo:1.25), (stall in the center of the frame, crates in the center of the street, sign in the center of the street:1.2), (arcade roof, covered arcade, glass ceiling, indoors, shopping mall, supermarket interior:1.25), entrance arch, archway, gate, torii, elevator, elevator doors, sliding glass doors, car, truck, motorcycle, bicycle, traffic light, road markings, tall modern buildings, skyscrapers, tangled power lines, (paper lanterns, red lanterns, festival stalls, night market, food carts:1.2), hanging meat, whole fish, amusement park, ferris wheel, beach, night, sunset, dusk, orange evening sky, red sky, neon lights, rain, wet pavement, overcast sky, dark clouds, snow, autumn leaves, cherry blossoms, pink trees, dutch angle, tilted camera, rotated composition, diagonal horizon, fisheye, bird's eye view, top down view, aerial view, low angle, worm's eye view, frame, border, decorative frame, multiple views, split panel, letterboxing, blue color cast over the whole image, monochrome blue tint, desaturated washed out colors, blurry, watermark, text, signature
+```
+
+---
+
+### cg_nino_bolsas · Llegada
+
+**Protagonista:** fuera de cuadro; la cámara es él.
+
+**Del keeper:** el único donde se leen como bolsas; torera abierta con la cinturilla a la vista; cara de
+impaciencia, sin enfado. La lista y la tarjeta no salen: en el texto las saca después.
+
+**El texto se adaptó a la imagen:** «Estaba en la puerta, con dos bolsas de tela dobladas en la mano.» →
+«Me esperaba delante, con dos bolsas de tela vacías en la mano.»
+
+**Lo que se acepta:** sale casi centrada y no se ve ninguna puerta.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, her figure filling most of the frame height, (hair ribbons fully inside the frame with a clear margin above, her head placed slightly lower in the frame:1.2), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, (she faces the viewer, her front fully visible, her face clearly visible:1.2), her body turned very slightly to one side, 1girl, solo, only one person in the entire image, only one face in the image, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, (impatient unimpressed expression, slight frown, small pout, closed mouth:1.2), chin slightly raised, (looking straight at the viewer:1.15), standing upright, (one arm extended forward toward the viewer at chest height, holding out two folded cloth bags:1.25), (two flat neatly folded canvas bags stacked in her hand, one cream colored and one light brown:1.25), plain fabric, other hand resting on her hip, elbow pointing outward, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, soft lavender colour, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, (open cardigan worn unbuttoned, lilac dress bodice clearly visible between the open sides:1.2), (cropped cardigan ending above the waist:1.2), small lilac buttons, outdoors, (standing on the sidewalk in front of a tiny imported food shop:1.15), (teal and cream striped awning crossing the top of the frame above her:1.15), (slanted wooden ladder shelf filled with glass jars of golden honey, red preserves and colorful tins on the left side of the frame:1.2), light wooden counter, dark brown wooden shop interior with more jars on the shelves behind her, potted green plants along the sidewalk, pale warm beige paving stones, jar labels too small to read, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, bright warm morning sunlight from the front, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her hair and shoulders separating her from the dark shop interior, warm saturated colors, the lilac dress clearly lighter than the background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(full body:1.2), (feet, shoes, socks:1.15), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.15), (ribbon cut off by the top edge, hand cut off by the frame edge, bags cut off by the frame edge:1.2), (from behind, back view, back to the viewer, looking back over her shoulder:1.25), strict side profile view of the face, dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, centered symmetrical composition, (smile, grin, open mouth, laughing:1.2), crying, tears, sad, gloomy, shouting, closed eyes, sweat drops, comic effects, (paper in her hand, shopping list, recipe card, letter, envelope, book, notebook, smartphone:1.25), (full shopping bags, bags full of groceries, vegetables in the bag, paper bag, plastic bag:1.2), (handbag, purse, shoulder bag, backpack, bag hanging from her arm:1.2), giant bag, printed bag, logo on the bag, (buttoned cardigan, closed cardigan:1.25), (long cardigan, cardigan below the waist:1.2), brown cardigan, maroon cardigan, burgundy cardigan, red cardigan, sky blue cardigan, blazer, navy blazer, school uniform, sailor collar, green skirt, pleated skirt, pink dress, magenta dress, burgundy dress, red dress, dark purple dress, apron, cleavage, large breasts, (long hair, very long hair, twintails, hair past the shoulders:1.25), (large legible text, signboard text, latin alphabet lettering, japanese text, logo:1.2), (2girls, multiple girls, duplicate character, twins:1.25), shopkeeper, customers, crowd, passersby, (male hand, male arm, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, elevator, elevator doors, sliding doors, door frame, reflections on glass, reflection of a girl, night, sunset, orange evening sky, paper lanterns, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, dark underlit scene, desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_nino_regateo · la cita
+
+**Protagonista:** el brazo con las dos bolsas, por el borde derecho. El comentario del .rpy pedía su
+espalda; se cambió porque enseñaba la nuca y el pelo.
+
+**Del keeper:** la ropa del CG 1, el tomate en una mano y la otra en alto, muy seria.
+
+**Retoque:** recorte del original a x 96-1280, y 0-666 (1184×666), que deja fuera la cabeza del verdulero
+porque parecía una señora; queda solo un trozo de delantal. Pantalón del protagonista, de gris a beige.
+
+**Lo que se acepta:** el suelo muy amarillo; un trazo parecido a un «1» en los carteles.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, her figure filling most of the frame height, (hair ribbons fully inside the frame with a clear margin above, her head placed slightly lower in the frame:1.2), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands near the center of the frame, (her body turned three quarters toward the left side of the frame:1.15), (her face in three quarter view, her face clearly visible:1.2), 1girl, solo, only one girl in the image, only one face in the image, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, (very serious determined expression, stubborn haggling look, slightly furrowed eyebrows, mouth slightly open while talking:1.2), (eyes fixed on the vendor at the left edge of the frame:1.15), standing upright, (holding one ripe red tomato in one hand at chest height:1.25), (other hand raised at shoulder height with an open palm, firm bargaining gesture:1.2), both hands fully inside the frame, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, soft lavender colour, dress waistband visible, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, (open cardigan worn unbuttoned, lilac dress bodice clearly visible between the open sides:1.25), (cropped cardigan ending above the waist, long cardigan sleeves reaching the wrists:1.2), small lilac buttons, (out of focus in the lower left corner, the grey haired head and green apron shoulder of an elderly vendor, cut off by the frame edge:1.2), (on the far right edge of the frame a blurred male arm hanging down, short sleeved navy blue shirt sleeve, bare forearm, a large male hand carrying two bulging canvas tote bags, one cream colored and one light brown, the rest of him cut off by the right frame edge, out of focus:1.25), sharp focus on the girl, outdoors, greengrocer stall on a neighborhood shopping street, (slanted wooden crates of tomatoes, carrots, leeks and onions in front of her on the left side of the frame:1.2), small blank white price cards stuck in the crates, light green striped awning crossing the top of the frame, red and white striped awning further down the street, old two story shop buildings with cream plaster and light wood facades, trees with fresh green spring leaves, pale warm beige paving stones, background softly out of focus, only two or three recognizable background elements, bright warm morning sunlight from the front, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her hair and shoulders, warm saturated colors, the lilac dress clearly lighter than the background, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(male face, boy's face, second face, male eyes, ear, cheek at the frame edge, black male hair, dark hair at the frame edge, young man's head:1.3), (full male figure, male torso, man standing in the center, man in sharp focus:1.2), (vendor looking at the viewer, young woman vendor, second girl:1.25), (2girls, multiple girls, duplicate character, twins:1.25), crowd, other customers, passersby, (looking at viewer, eye contact:1.2), (from behind, back view, back to the viewer, looking back over her shoulder:1.25), strict side profile view of the face, (smile, grin, laughing, cheerful:1.2), crying, tears, sad, gloomy, shouting, screaming, closed eyes, sweat drops, anger mark, comic effects, (many tomatoes in her hands, a tomato in each hand, apple, eating:1.2), (bags in her hands, bag on her arm, handbag, shoulder bag, backpack:1.2), plastic bag, paper bag, printed bag, logo on the bag, paper in her hand, shopping list, recipe card, smartphone, money, coins, wallet, (long dark sleeve on the male arm, wristwatch, bracelet:1.2), (third arm on the girl, extra arms, extra hands:1.2), (full body:1.2), (feet, shoes, socks:1.15), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.15), (ribbon cut off by the top edge, hand cut off by the frame edge:1.2), dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, (buttoned cardigan, closed cardigan, short sleeved cardigan:1.25), (long cardigan, cardigan below the waist:1.2), brown cardigan, maroon cardigan, burgundy cardigan, red cardigan, sky blue cardigan, blazer, navy blazer, school uniform, sailor collar, green skirt, pleated skirt, pink dress, magenta dress, burgundy dress, red dress, dark purple dress, apron on the girl, cleavage, large breasts, (long hair, very long hair, twintails, hair past the shoulders:1.25), (large legible text, signboard text, price numbers, latin alphabet lettering, japanese text, logo:1.2), glass jars, arcade roof, supermarket interior, elevator, sliding doors, night, sunset, orange evening sky, paper lanterns, festival stalls, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, dark underlit scene, desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_nino_mancha · Grieta
+
+**Protagonista:** fuera de cuadro.
+
+**Del keeper:** la mirada en la tarjeta, sin lágrimas; la tarjeta grande y de frente, con la última línea
+escrita a medias.
+
+**Retoque:** el sello de lacre que dibujó PixAI se borró y en su sitio se pintó una mancha seca de color miel
+con la huella de un dedo pequeño. El PNG retocado ya mide 1920×1080.
+
+**Lo que se acepta:** las antenas tocan el borde; dos estantes en vez de uno; el papel, más gastado que en el
+Cap. 1.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium close shot from above her ribbons down to her waist:1.25), (hair ribbons fully inside the frame with a clear margin above, her head placed slightly lower in the frame:1.2), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands off center toward the right half of the frame, (she faces the viewer, her front fully visible:1.15), (her head tilted down toward the card, her face clearly visible, both eyes visible below her bangs:1.2), 1girl, solo, only one person in the entire image, only one face in the image, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, (quiet subdued expression, calm wistful look, closed mouth:1.2), relaxed level eyebrows, (eyes lowered, looking down at the card in her hands:1.25), (holding one old handwritten recipe card with both hands at chest height, the written side of the card facing the viewer:1.3), (worn pale yellow lined paper, creased corners, soft wrinkles:1.2), (lines of small rounded handwriting in faded reddish brown ink, writing too faded and small to read:1.15), (one single dark brown dried stain covering the last line near the bottom of the card, a small round fingerprint in the middle of the stain:1.3), her fingers holding only the side edges of the card, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, soft lavender colour, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, (open cardigan worn unbuttoned, lilac dress bodice clearly visible between the open sides:1.25), long cardigan sleeves reaching the wrists, small lilac buttons, outdoors, in front of a tiny imported food shop, (slanted wooden ladder shelf filled with glass jars of golden honey, red preserves and colorful tins on the left side of the frame:1.15), dark brown wooden shop interior with more jars on the shelves behind her, teal and cream striped awning at the top edge of the frame, jar labels too small to read, background softly out of focus, sharp focus on the girl and the card, only two or three recognizable background elements, (warm golden sunlight falling on her face and on the card:1.2), soft warm shade behind her, warm rim light along her hair and shoulders separating her from the dark shop interior, quiet intimate moment, warm saturated colors, the pale yellow card clearly lighter than the lilac dress, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(looking at viewer, eye contact, looking away to the side:1.25), (smile, grin, open mouth, laughing:1.2), (crying, tears, teary eyes, sobbing:1.2), angry, shouting, surprised, shocked, closed eyes, sweat drops, comic effects, (blood, red stain, blood stain, dripping liquid, wet paint:1.3), (many stains, several stains, stains on her clothes, dirty hands, dirty face:1.2), (heart shape, star shape, drawing on the card, printed picture, photograph, playing card, greeting card:1.2), (blank paper, empty card, back of the card facing the viewer:1.2), (two cards, two sheets of paper, stack of papers, notebook, book, envelope, clipboard, smartphone, pen:1.2), (large legible text, latin alphabet lettering, english text, signboard text, numbers, logo:1.2), (card covering her face, card covering her mouth:1.2), fingers covering the stain, bags in her hands, handbag, shoulder bag, jar in her hands, (full body:1.2), (legs, knees, shoes, feet:1.15), (distant shot, wide shot, small figure:1.2), (extreme close-up, face only:1.15), (ribbon cut off by the top edge, card cut off by the frame edge, hands cut off by the frame edge:1.2), (from behind, back view, back to the viewer, over the shoulder view:1.25), strict side profile view of the face, face hidden by her bangs, dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, bird's eye view, top down view, (buttoned cardigan, closed cardigan, short sleeved cardigan:1.25), (long cardigan, cardigan below the waist:1.2), brown cardigan, maroon cardigan, burgundy cardigan, red cardigan, sky blue cardigan, blazer, navy blazer, school uniform, sailor collar, pink dress, magenta dress, burgundy dress, red dress, dark purple dress, apron, cleavage, large breasts, (long hair, very long hair, twintails, hair past the shoulders:1.25), (2girls, multiple girls, duplicate character, twins, child, little girl:1.25), shopkeeper, customers, crowd, passersby, (male hand, male arm, hand in the foreground, extra hands, extra arms:1.25), male face, boy's face, second face, full male figure, elevator, sliding doors, reflections on glass, reflection of a girl, night, sunset, orange evening sky, paper lanterns, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, dark underlit scene, desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_nino_toldo · Decisión
+
+**Protagonista:** fuera de cuadro. **Sin bolsas a sus pies:** en el texto las lleva él.
+
+**Del keeper:** sujeta la tarjeta con las dos manos, del revés; labios apretados y mirada directa; la torera
+más abierta de la tanda; el toldo, el estante y la carnicería se reconocen.
+
+**Lo que se acepta:** sale centrada; más seria que con rabia.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, her figure filling most of the frame height, (hair ribbons fully inside the frame with a clear margin above, her head placed slightly lower in the frame:1.2), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, (she stands off center toward the left half of the frame:1.2), (she faces the viewer, her front fully visible, her face clearly visible:1.2), 1girl, solo, only one person in the entire image, only one face in the image, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, blue eyes, (tense vulnerable expression, lips pressed tightly together, slightly furrowed eyebrows, holding back her feelings:1.25), (looking straight at the viewer, waiting for an answer:1.2), standing still, stiff shoulders, (pressing an old recipe card against her chest with both hands, both hands resting flat over the card:1.3), (one small worn pale yellow paper card with creased corners, the plain weathered back side of the card facing the viewer:1.2), elbows close to her body, white blouse with a rounded peter pan collar, long sleeves, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, soft lavender colour, dress waistband visible, flared knee length skirt, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, (open cardigan worn unbuttoned, lilac dress bodice clearly visible between the open sides:1.25), (cropped cardigan ending above the waist, long cardigan sleeves reaching the wrists:1.2), small lilac buttons, outdoors, (standing in the shade under a teal and cream striped awning, the awning crossing the top of the frame above her:1.25), slanted wooden ladder shelf filled with glass jars of golden honey, red preserves and colorful tins at the left edge of the frame, (open sunny shopping street stretching into the distance on the right side of the frame:1.2), red and white striped awning, old two story shop buildings with cream plaster and light wood facades, trees with fresh green spring leaves, pale warm beige paving stones, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, bright golden sunlight on the street behind her, (soft warm shade under the awning, warm golden light reflected onto her face:1.15), her face clearly lit, strong warm rim light along her hair and shoulders, quiet tense moment, warm saturated colors, the lilac dress clearly readable in the shade, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(smile, grin, open mouth, laughing:1.25), (crying, tears, teary eyes, sobbing:1.25), shouting, screaming, furious, surprised, shocked, scared, closed eyes, sweat drops, comic effects, (looking away, looking down, eyes closed:1.2), (handwriting on the card, writing facing the viewer, text on the card, wax seal, stamp, stain on the card, picture on the card:1.2), (two cards, two sheets of paper, stack of papers, large sheet of paper, scroll, notebook, book, envelope, letter, clipboard, smartphone, pen:1.2), heart shape, (card covering her face, card held up in front of her face:1.2), (bags in her hands, bag on her arm, shopping bags, handbag, shoulder bag, backpack, jar in her hands:1.2), (full body:1.2), (feet, shoes, socks:1.15), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.15), (ribbon cut off by the top edge:1.2), (from behind, back view, back to the viewer, looking back over her shoulder:1.25), strict side profile view of the face, dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, (buttoned cardigan, closed cardigan, short sleeved cardigan, purple sweater under the dress:1.25), (long cardigan, cardigan below the waist:1.2), brown cardigan, maroon cardigan, burgundy cardigan, red cardigan, sky blue cardigan, blazer, navy blazer, school uniform, sailor collar, green skirt, pleated skirt, pink dress, magenta dress, burgundy dress, red dress, dark purple dress, apron, cleavage, large breasts, (long hair, very long hair, twintails, hair past the shoulders:1.25), (large legible text, signboard text, latin alphabet lettering, japanese text, logo:1.2), (2girls, multiple girls, duplicate character, twins:1.25), shopkeeper, customers, crowd, passersby, (male hand, male arm, hand in the foreground, extra hands, extra arms:1.25), male face, boy's face, second face, full male figure, elevator, sliding doors, reflections on glass, reflection of a girl, night, sunset, orange evening sky, paper lanterns, rain, umbrella, (silhouette, face in shadow, dark underlit scene:1.2), blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_nino_cuello · momento cálido
+
+**Solo en la cálida.** Dos de pie, de lado, en la entrada de su edificio, con sol naranja sobre el hormigón y
+los escalones de `bg_entrada_edificio`.
+
+**Protagonista:** el pecho y el hombro por el borde izquierdo, con la camisa azul marino de manga corta sobre
+la camiseta blanca. Sin barbilla ni pelo.
+
+**Del keeper:** le sujeta la camisa con las dos manos, justo debajo del cuello; sonrojo hasta la nariz, ojos
+bajos y boca entreabierta.
+
+**Retoque:** se borró la barbilla de él y se recortó el original a x 0-1160, y 0-652 para acercarla. El PNG
+retocado ya mide 1920×1080.
+
+**El texto se adaptó a la imagen:** «Apartó la cara, totalmente roja.» → «Bajó la mirada, totalmente roja.»
+
+**Tandas:** la 1.ª, en POV con picado, se descartó entera; en la 2.ª, de lado, las manos fueron a la barbilla
+de ella; la 3.ª es la de abajo.
+
+**Lo que se acepta:** los brazos estirados; las antenas tocan el borde.
+
+Positivo (el de la tercera tanda):
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium shot of her standing, from above her ribbons down to her waist:1.25), (hair ribbons fully inside the frame with a clear margin above, her head placed slightly lower in the frame:1.2), camera at her eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands near the center of the frame, (three quarter view of her, her body turned toward the left edge of the frame:1.2), (both her arms reaching out toward the left edge of the frame, both her hands resting on the shirt collar of someone standing at the left edge, her fingers holding the navy blue fabric of his collar:1.4), (her hands overlapping his shirt, her arms bridging the space between them:1.25), adjusting another's clothes, (in the left foreground a male shoulder and upper chest, open navy blue short sleeved shirt with a navy blue collar over a plain white t-shirt, cropped just above the collar by the top frame edge, the rest of him cut off by the left frame edge, slightly out of focus:1.3), (her face clearly visible in three quarter view:1.2), 1girl, solo, only one girl in the image, only one face in the image, nakano nino, short reddish pink hair, darker rose pink hair, shoulder length hair, large black and green ribbons tied on both sides of her head, twin ribbons, prominent hair ribbons, beautiful detailed blue eyes, (eyes lowered and glancing away to the side, too shy to look at him:1.25), (deep red blush across her cheeks and nose, blushing up to her ears:1.3), (flustered tender expression, small shy mouth, lips slightly parted as if the words just slipped out:1.2), soft vulnerable eyebrows, white blouse with a rounded peter pan collar, small lilac ribbon bow at the collar matching the dress, sleeveless lilac pinafore dress, light purple jumper dress, soft lavender colour, dress waistband visible, short cropped knitted cardigan in deep plum purple, aubergine purple knit, purple toned dark cardigan, (open cardigan worn unbuttoned, lilac dress bodice clearly visible between the open sides:1.2), (cropped cardigan ending above the waist, long cardigan sleeves reaching the wrists:1.2), small lilac buttons, entrance of a quiet apartment building at sunset, smooth pale concrete panel wall behind her glowing orange, a few dark teal steps and a metal handrail softly out of focus on the right side, background strongly out of focus, sharp focus on her face and hands, only two or three recognizable background elements, (warm golden orange sunset light pouring in from the street onto her face and hair:1.3), glowing rim light along her hair, ribbons and shoulders, long soft violet shadows on the concrete wall, soft light bloom, warm light reflected in her eyes, romantic atmosphere, quiet intimate moment, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo (el de la tercera tanda):
+```
+(hands near her own face, hands under her chin, hands on her own cheeks, fists under her chin, hands clasped together, hands on her own chest, hands on her own collar, holding her own ribbon, arms folded:1.4), (empty space between them, standing apart:1.2), (pov, first person view, high angle, from above, kneeling, sitting, crouching:1.25), (undressing, holding a blanket, hands at waist height:1.2), (looking at viewer, eye contact, looking up:1.25), (male face, boy's face, second face, male eyes, male head, male hair, dark hair at the frame edge, male chin, male jaw, ear, cheek at the frame edge:1.35), (full male figure, man in sharp focus, man in the center of the frame, male back:1.25), (male hand, male forearm reaching, third hand, extra hands, extra arms:1.25), (choking, strangling, hands on his face, pushing, punching:1.2), (white shirt collar on the man, dress shirt, necktie, bow tie, scarf, suit, blazer lapel, jacket, long sleeve on the male arm, hood:1.25), (kiss, kissing, hug, closed eyes:1.2), (angry, furious, shouting, scowl, crying, tears, sad, scared:1.2), (broad smile, grin, laughing, teeth:1.2), blank expression, bored, sweat drops, steam, floating hearts, heart symbols, sparkles, comic effects, holding a card, holding paper, holding bags, (full body:1.2), (legs, knees, shoes, feet:1.15), (distant shot, wide shot, small figure:1.2), (extreme close-up, face only:1.15), (ribbon cut off by the top edge:1.25), (from behind, back view, back to the viewer, strict side profile view of the face:1.25), face hidden by her bangs, dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, (buttoned cardigan, closed cardigan, short sleeved cardigan, purple sweater under the dress:1.25), long cardigan, brown cardigan, maroon cardigan, burgundy cardigan, red cardigan, sky blue cardigan, navy cardigan, blazer, navy blazer, school uniform, sailor collar, pink dress, magenta dress, burgundy dress, red dress, dark purple dress, apron, cleavage, large breasts, (long hair, very long hair, twintails, hair past the shoulders:1.25), (2girls, multiple girls, duplicate character, twins:1.25), crowd, passersby, elevator, elevator doors, sliding doors, door, doorway, numbers on the wall, (large legible text, signboard text, latin alphabet lettering, japanese text, logo:1.2), shop awning, glass jars, daytime blue sky, midday light, night, (dark underlit scene, face in shadow, silhouette:1.2), (cool blue lighting on her face, blue color cast over the whole image, monochrome blue tint:1.2), desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers, blurry face
+```
+
+---
+
 ### cg_madre_foto · Rena con las cinco de niñas (A25, 24/12/2026)
 
 **Qué es:** la foto que guarda Maruo e imprime Isanari; premio de 3 de 3 beats cálidos (CAP2_DEFINICION §9).

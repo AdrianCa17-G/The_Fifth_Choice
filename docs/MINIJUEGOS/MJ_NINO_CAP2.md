@@ -157,8 +157,8 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   - Al tocar «Empezar», fundido de 0,6 s a `bg_cocina`, sin bloquear la entrada ni gastar turno. Con
     Transiciones apagado, cambio directo.
   - Cocina, fallos y cierre: `bg_cocina`. Los reintentos no tienen intro: empiezan en la cocina.
-  - `images/bg/cap2_citas/calle_comercial.webp` llega con A09. Mientras falte, la intro usa
-    `bg_cocina`; la calle entra sola al soltar el archivo.
+  - `images/bg/cap2_citas/calle_comercial.webp` está desde A09 (26/12). Si faltara, la intro usa
+    `bg_cocina`.
 - Chibi de calle de Nino (A11).
 - **Tamaños:** nada por debajo de 24 px en lo que dibuja este minijuego (las etiquetas del HUD, de 20,
   son del marco común). Tarjetas de 350×150; «Sacar», 352×80; «Esperar», 340×80; «Servir», 420×80.
@@ -204,4 +204,4 @@ en pantalla (sí en `n2_autocomprobar()`).
 respuestas del cierre, la cebolla, las hamburguesas y la salsa quemadas, la miel antes de tiempo y la
 salsa sin miel en difícil; fondos con un archivo de calle de prueba y sin él, con transiciones y sin
 ellas, un reintento y desde Extras; variante táctil; lint.
-**Sin comprobar:** un teléfono real y la intro sobre la calle de verdad (A09).
+**Sin comprobar:** un teléfono real.

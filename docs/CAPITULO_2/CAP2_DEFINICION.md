@@ -1126,6 +1126,7 @@ desenfocado o cortado).
 | Acuario | Apertura |
 | Salón de actos (`bg_salon_actos` + versión de solo foco, `bg_salon_actos_una_luz`, por Transform) | Cita de Ichika |
 | Calle comercial de barrio (`bg_calle_comercial` + versión de tarde, `bg_calle_comercial_tarde`, por Transform) | Cita de Nino |
+| Entrada del edificio al atardecer (`bg_entrada_edificio_tarde`, por Transform sobre el fondo del Cap. 1) | Despedida cálida de Nino |
 | Museo de historia, sala del Sengoku (`bg_museo_sengoku` + versión de cierre, `bg_museo_sengoku_cierre`, por Transform) | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`, por Transform) | Cita de Itsuki |
@@ -1137,7 +1138,7 @@ desenfocado o cortado).
 
 Se reutilizan el departamento, la cocina (`bg_cocina`, `bg/cap1_beats`; también en el beat de Miku), la casa de los Uesugi
 (`comedor`, `cuarto_mc` y, de día, `cuarto_mc_dia`, U12) y los fondos del Cap. 1 para la variante `promesa` de la
-apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nino.
+apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atardecer, por Transform) para la despedida de la rama calida de Nino.
 
 ### Audio, minijuegos e interfaz
 
@@ -1238,10 +1239,9 @@ apertura y `bg_entrada_edificio.webp` para la despedida de la rama calida de Nin
   - `verdulero`, `vendedor`, `puestera` y `default itsuki_disculpa_cap2` viven en
     `00_definiciones.rpy`. Las variables de la cita de Nino ya estaban allí.
   - `audio.cita_nino` y `audio.cita_itsuki` siguen en el archivo de cada cita, como `cita_miku`.
-  - **Provisional:** los CG `cg_nino_bolsas`, `_regateo`, `_mancha`, `_toldo`, `_cuello` y
-    `cg_itsuki_libreta`, `_puestos`, `_tachado`, `_taburete`, `_pincho`, y los fondos
-    `calle_comercial.webp` y `calle_puestos.webp` (A09, A10) no existen todavía: se ve el tablero
-    de Ren'Py («Couldn't find file»). Basta con soltar los archivos en las rutas
+  - **Provisional:** los CG `cg_itsuki_libreta`, `_puestos`, `_tachado`, `_taburete`, `_pincho` y
+    el fondo `calle_puestos.webp` (A10) no existen todavía: se ve el tablero
+    de Ren'Py («Couldn't find file»). Los de Nino y `calle_comercial.webp` están desde A09 (26/12). Basta con soltar los archivos en las rutas
     ya definidas. La música de las cinco citas ya está (AU01, 19/12).
   - Prueba: `jump cap2_citas_prueba` (GUIA_UI §4).
 - **M03a (15/12/2026):** los minijuegos del cumpleaños se registran con

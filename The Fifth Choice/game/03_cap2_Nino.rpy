@@ -36,7 +36,7 @@
 ##  La posición de la cálida en el menú la baraja decision_peso (07_ui.rpy).
 ################################################################################
 
-## --- [NUEVO] Assets de la cita (rutas propuestas; Code las confirma) ----------
+## --- Assets de la cita -------------------------------------------------------
 
 ## Fondo: calle comercial de barrio, de mañana. Toldos de colores, una verdulería,
 ## una carnicería y, a un lado, una tiendita de importados con su estante en la
@@ -51,14 +51,14 @@ image bg_calle_comercial_tarde = Transform(
 )
 
 ## CG 1 · Llegada (sección de Nino en la Galería). Plano POV, sin el MC. Nino en la
-## puerta de la tiendita de importados, tendiendo hacia la cámara dos bolsas de tela
-## dobladas; en la otra mano, la lista de compras. Del bolsillo del pichi asoma
-## una tarjeta vieja. Cara de «llegas tarde» aunque no sea verdad.
+## puerta de la tiendita de importados, tendiendo hacia la cámara dos bolsas de
+## tela, una crema y otra marrón; la otra mano, en la cadera. Ni lista ni tarjeta.
+## Cara de «llegas tarde» aunque no sea verdad.
 image cg_nino_bolsas = "images/cg/cap2_citas/nino_bolsas.webp"
 
-## CG 2 · La cita (sección de Nino). En la verdulería: Nino regateando con la mano
-## en alto y un tomate en la otra, muy seria; el vendedor, rendido. Del MC solo se
-## ve la espalda en primer plano, cargado de bolsas, cortado por el borde del cuadro.
+## CG 2 · La cita (sección de Nino). En la verdulería: Nino regateando con una
+## mano en alto y un tomate en la otra, muy seria. Del MC solo entra un brazo con
+## las bolsas, por el borde derecho; del verdulero, solo el delantal.
 image cg_nino_regateo = "images/cg/cap2_citas/nino_regateo.webp"
 
 ## CG 3 · La Grieta (sección de Nino). Plano cerrado, sin el MC. Las manos de Nino
@@ -67,15 +67,15 @@ image cg_nino_regateo = "images/cg/cap2_citas/nino_regateo.webp"
 image cg_nino_mancha = "images/cg/cap2_citas/nino_mancha.webp"
 
 ## CG 4 · La Decisión (sección de Nino). Plano POV, sin el MC. Nino bajo el toldo
-## de un puesto, con la tarjeta apretada contra el pecho y las bolsas a sus pies.
-## Mira a quien tiene delante y espera, con los labios apretados.
+## de un puesto, con la tarjeta apretada contra el pecho con las dos manos. Sin
+## bolsas a sus pies: las lleva él. Mira a quien tiene delante y espera, con los
+## labios apretados.
 image cg_nino_toldo = "images/cg/cap2_citas/nino_toldo.webp"
 
 ## CG 5 · Momento cálido (sección de Nino). Solo en la rama cálida. Tono romántico.
-## En la puerta de su edificio, al atardecer, con las bolsas en el suelo. Nino, muy
-## cerca, le arregla con las dos manos el cuello de la camisa al MC, con la cara
-## girada a un lado y roja. Del MC solo entran el cuello y el hombro por el borde,
-## desenfocados; nunca la cara.
+## En la puerta de su edificio, al atardecer. De lado, los dos de pie: Nino le
+## arregla la camisa al MC con las dos manos, roja y con la mirada baja. Él entra
+## por el borde izquierdo (cuello, hombro y pecho), sin barbilla ni pelo.
 image cg_nino_cuello = "images/cg/cap2_citas/nino_cuello.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
@@ -110,7 +110,7 @@ label cap2_cita_nino:
     scene cg_nino_bolsas
     with dissolve
 
-    narrador "Estaba en la puerta, con dos bolsas de tela dobladas en la mano. Me las tendió antes de saludar."
+    narrador "Me esperaba delante, con dos bolsas de tela vacías en la mano. Me las tendió antes de saludar."
 
     if e6_domingo == "promesa" and e6_domingo_hermana == "nino":
 
@@ -958,7 +958,7 @@ label cap2_nino_m6:
 
     ############################################################################
     ##  MOVIMIENTO 6 · Despedida
-    ##  Cálida: la puerta de su edificio (bg_entrada_edificio, del Cap. 1). Él no
+    ##  Cálida: la puerta de su edificio (bg_entrada_edificio_tarde). Él no
     ##          sube: arriba están las cuatro. CG 5, tono romántico: antes de
     ##          llevarse las bolsas, ella le arregla el cuello de la camisa («No
     ##          vas a venir así al cumpleaños»), siembra la moda para el Cap. 3 y
@@ -975,7 +975,7 @@ label cap2_nino_m6:
 
     if nino_rama_cap2 == "calida":
 
-        scene bg_entrada_edificio
+        scene bg_entrada_edificio_tarde
         with obturador
 
         narrador "Dejé las bolsas en la entrada de su edificio. Arriba estaban las otras cuatro."
@@ -1021,7 +1021,7 @@ label cap2_nino_m6:
 
             narrador "Nunca me había dicho nada bonito. Ni por equivocación."
 
-        narrador "Apartó la cara, totalmente roja."
+        narrador "Bajó la mirada, totalmente roja."
 
         nino "...Para el cumpleaños. Digo. No dije nada."
 
@@ -1029,7 +1029,7 @@ label cap2_nino_m6:
 
         mc_pensamiento "Sabía lo que ella sentía. Y no me miraba para no ver que yo lo había entendido."
 
-        scene bg_entrada_edificio
+        scene bg_entrada_edificio_tarde
         with dissolve
 
         show nino c2_arreglandose at pj_habla(0.5)

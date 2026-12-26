@@ -31,6 +31,7 @@ init -5 python:
         "bg_azotea_tarde": _("Azotea · Atardecer"),
         "bg_edificio": _("Edificio de las Nakano"),
         "bg_entrada_edificio": _("Entrada · Edificio de las Nakano"),
+        "bg_entrada_edificio_tarde": _("Entrada · Edificio de las Nakano"),
         "bg_departamento": _("Departamento Nakano"),
         "bg_departamento_anochecer": _("Departamento Nakano · Anochecer"),
         "bg_cocina": _("Cocina de las Nakano"),

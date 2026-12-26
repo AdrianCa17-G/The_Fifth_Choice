@@ -630,8 +630,8 @@ screen mj_n2(hermana, params, inicio, intento, fallos, nivel, titulo):
         $ aviso = _("Llegaron las demás y falta comida.")
         $ tipo = "mal"
 
-    ## La intro, en el lugar de su cita; al empezar, fundido a la cocina. Mientras no
-    ## exista calle_comercial.webp (A09), todo pasa en la cocina.
+    ## La intro, en el lugar de su cita; al empezar, fundido a la cocina. Si faltara
+    ## calle_comercial.webp, todo pasa en la cocina.
     add "bg_cocina" fit "cover"
     if renpy.loadable("images/bg/cap2_citas/calle_comercial.webp"):
         $ fundido = 0.6
