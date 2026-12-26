@@ -285,7 +285,12 @@ image bg_edificio      = "bg/edificio.webp"
 image bg_entrada_edificio      = "bg/entrada_edificio.webp" 
 image bg_entrada_edificio_tarde = Transform(
     "bg/entrada_edificio.webp",
-    matrixcolor = BrightnessMatrix(0.26) * SaturationMatrix(1.5) * TintMatrix("#ffb46c")
+    matrixcolor = Matrix([
+        2.1, 0.0, 0.0, 0.09,
+        0.0, 1.45, 0.0, 0.09,
+        0.0, 0.0, 0.7, 0.09,
+        0.0, 0.0, 0.0, 1.0,
+    ])
 )
 image bg_departamento  = "bg/departamento.webp"
 image bg_departamento_anochecer = "images/bg/departamento_anochecer.webp"

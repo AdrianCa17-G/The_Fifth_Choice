@@ -1648,11 +1648,11 @@ para poder regenerarlo con su semilla.
 | Imagen | Tandas | Keeper | Semilla | Retoque |
 |---|---|---|---|---|
 | `bg_calle_comercial` | 1 | Render 3 | 2093658684999107318 | Ninguno |
-| `cg_nino_bolsas` | 1 | Render 4 | 2093660428255985701 | Ninguno |
-| `cg_nino_regateo` | 1 | Render 1 | 2093661730240985029 | Recorte y pantalón beige |
-| `cg_nino_mancha` | 1 | Render 3 | 2093663359285946104 | Mancha y huella |
-| `cg_nino_toldo` | 1 | Render 4 | 2093664733109257094 | Ninguno |
-| `cg_nino_cuello` | 3 | Tanda 3, render 1 | 2093668415825907459 | Barbilla y recorte |
+| `cg_nino_bolsas` | 1 | Render 4 | 2093660428255985701 | Manos retocadas por Adrian |
+| `cg_nino_regateo` | 1 | Render 1 | 2093661730240985029 | Recorte y pantalón beige; manos retocadas por Adrian |
+| `cg_nino_mancha` | 1 | Render 3 | 2093663359285946104 | Mancha y huella; manos retocadas por Adrian. La última línea y la mancha se subieron cuatro renglones para que la caja de texto no las tape. |
+| `cg_nino_toldo` | 1 | Render 4 | 2093664733109257094 | Manos retocadas por Adrian |
+| `cg_nino_cuello` | 3 | Tanda 3, render 1 | 2093668415825907459 | Barbilla y recorte; manos retocadas por Adrian |
 
 **Lecciones nuevas de A09 (valen para los CG de Itsuki y los de los beats):**
 - **Para que ella toque al protagonista:** `both her arms reaching out toward the left edge of the frame,
