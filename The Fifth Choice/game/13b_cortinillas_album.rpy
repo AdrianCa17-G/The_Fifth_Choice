@@ -542,6 +542,7 @@ label cortinilla_encuentro_prueba:
 ##      call cortinilla_cap2_malo       # abre o cierra el final malo; no suena
 ##  Todas acaban en negro, como cortinilla_cap2_inicio, y también sin animación.
 ##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_<mayo|cumple|fin|malo>_prueba
+##  TODAS DE UNA VEZ: jump cortinillas_cap2_prueba
 ################################################################################
 
 ## Rótulo y título, centrados en x; la cinta, debajo.
@@ -748,9 +749,10 @@ define CORT2_MURAL = [
 
 init python:
     def cort2_mural(visitadas):
-        """[(hermana, n de su foto)] en el orden de CORT2_MURAL. Ninguna es la 5.ª (la de la
-        cálida): con esas cuatro no se destripa nada."""
-        citas = [(h, n) for n in (2, 3, 4) for h in visitadas]
+        """[(hermana, n de su foto)] en el orden de CORT2_MURAL. Solo CG que esta partida ya
+        vio: los del acuario (1) salen siempre, y los dos de cada cita elegida (2 y 3), en
+        cualquier rama. La 4 y la 5 no: dependen del beat o de la rama."""
+        citas = [(h, n) for n in (2, 3) for h in visitadas]
         acuario = [(h, 1) for h in PETALO_ORDEN]
         return citas[3:5] + acuario[:2] + citas[:1] + acuario[2:3] + citas[1:2] + acuario[3:4] + citas[2:3] + acuario[4:]
 
@@ -988,6 +990,34 @@ label cortinilla_cap2_malo_prueba:
     with dissolve
     call cortinilla_cap2_malo from _call_cortinilla_cap2_malo_prueba
     $ renpy.say(narrador, "Fin de la tarjeta.")
+    return
+
+
+## TODAS seguidas y sin tocar nada, en el orden del juego: jump cortinillas_cap2_prueba
+## Un clic pasa a la siguiente. Cambia las citas del Cap. 2: en una partida de prueba.
+label cortinillas_cap2_prueba:
+    $ ui_estilo = "album"
+    $ cort2_vistas = Cort2Vistas()
+    $ hub_visitadas_cap2 = ["nino", "yotsuba", "miku"]
+    $ quick_menu = False
+    window hide
+    call cortinilla_cap2_inicio from _call_cort2_todas_1
+    $ prueba_i = 0
+    while prueba_i < 5:
+        $ cort2_vistas = Cort2Vistas()
+        scene mapa_corcho_fondo
+        with dissolve
+        call cortinilla_encuentro(PETALO_ORDEN[prueba_i]) from _call_cort2_todas_2
+        scene expression corcho_plan(PETALO_ORDEN[prueba_i])["fondo"]
+        with pagina
+        $ renpy.pause(0.6)
+        $ prueba_i += 1
+    call cortinilla_cap2_mayo from _call_cort2_todas_3
+    call cortinilla_cap2_cumple from _call_cort2_todas_4
+    call cortinilla_cap2_fin from _call_cort2_todas_5
+    call cortinilla_cap2_malo from _call_cort2_todas_6
+    $ quick_menu = True
+    $ renpy.say(narrador, "Fin de las tarjetas del Capítulo 2.")
     return
 
 
