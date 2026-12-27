@@ -353,7 +353,7 @@ label cortinilla_cap2_prueba:
 
 
 ################################################################################
-##  TARJETAS DE U15 — Encuentro y Cumpleaños
+##  TARJETAS DE U15 — Encuentro, Cumpleaños y Fin del capítulo
 ##
 ##  Mismas reglas que las demás del álbum (citac_animar): un clic las corta; saltando,
 ##  con «Transiciones» apagado o en rollback no salen. Además, cada una sale UNA vez por
@@ -371,6 +371,7 @@ define CORT2_RITMOS = {
     "encuentro": dict(vuelo=0.34, washi=0.52, texto=0.46, cinta=0.62, total=1.9),
     "cumple": dict(fotos=0.75, paso_foto=0.10, velas=1.45, paso=0.26, rotulo=2.75,
                    titulo=2.95, cinta=3.40, soplo=4.55, total=5.8),
+    "fin": dict(tapa=1.10, golpe=1.65, rotulo=2.0, titulo=2.30, cinta=3.10, total=6.4),
     "mayo": dict(total=7.6),            # el resto, CORT_RITMOS["largo"], como cort_examen.ogg
 }
 
@@ -531,13 +532,14 @@ label cortinilla_encuentro_prueba:
 
 
 ################################################################################
-##  5 DE MAYO y CUMPLEAÑOS
+##  5 DE MAYO, CUMPLEAÑOS y FIN DEL CAPÍTULO
 ##
 ##  Uso (se enganchan en C07 y C10):
 ##      call cortinilla_cap2_mayo       # la del inicio, cuya cinta cambia a «5 de mayo»
 ##      call cortinilla_cap2_cumple     # «Cinco deseos», en el cumpleaños
+##      call cortinilla_cap2_fin        # justo antes de progreso_chicas, en cap2_barra
 ##  Todas acaban en negro, como cortinilla_cap2_inicio, y también sin animación.
-##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_<mayo|cumple>_prueba
+##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_<mayo|cumple|fin>_prueba
 ################################################################################
 
 ## Rótulo y título, centrados en x; la cinta, debajo.
@@ -729,12 +731,118 @@ transform cort2_llama(prende, apaga):
         easeout 0.16 alpha 0.0 xoffset 34
 
 
+## --- Fin del capítulo: la página de esta partida (sus tres tardes, con las fotos de cada
+## cita sobre el mundo de cada hermana) y la tapa del álbum que se cierra encima: un mural
+## con las fotos del capítulo. El giro es el de `pagina`, al revés.
+define CORT2_CARTON = "#B98F6B"
+
+## Las fotos de la tapa: (centro, giro), en orden de dibujo. Las cinco del acuario y, en
+## los sitios que quedan, las de las citas de esta partida.
+define CORT2_MURAL = [
+    ((330, 545), -4), ((1720, 540), 5),
+    ((345, 190), 3), ((800, 165), -3), ((1260, 185), 2), ((1700, 175), -4),
+    ((360, 965), -3), ((815, 985), 2), ((1275, 965), -2), ((1705, 975), 4),
+]
+
+init python:
+    def cort2_mural(visitadas):
+        """[(hermana, n de su foto)] en el orden de CORT2_MURAL. Ninguna es la 5.ª (la de la
+        cálida): con esas cuatro no se destripa nada."""
+        citas = [(h, n) for n in (2, 3, 4) for h in visitadas]
+        acuario = [(h, 1) for h in PETALO_ORDEN]
+        return citas[3:5] + acuario[:2] + citas[:1] + acuario[2:3] + citas[1:2] + acuario[3:4] + citas[2:3] + acuario[4:]
+
+screen cortinilla_cap2_fin():
+    zorder 95
+
+    default fotos = corcho_fotos()
+    default visitadas = list(hub_lista(2)[:3])
+    $ r = CORT2_RITMOS["fin"]
+
+    timer 0.01 action Function(cort_sonar, "album_fin")
+
+    add Tile("ui/album/papel.png")
+    for k, h in enumerate(visitadas):
+        $ x = 320 + 640 * k
+        $ p = corcho_plan(h)
+        use cort2_franja(h, x - 312, 624)
+        use cort2_foto(h, 2, (x - 36, 205), -3, 1.02)
+        use cort2_foto(h, 3, (x + 34, 868), 3, 1.06)
+        fixed:
+            xysize CORCHO_POL
+            at corcho_colocar((x - 130, 540), p["giro"] * 2, 0.66, 1.0)
+            use cort2_polaroid(p, fotos[h][0])
+            use corcho_pie(p)
+        fixed:
+            xysize (180, 180)
+            at corcho_colocar((x + 165, 530), 0, 1.0, 1.0)
+            add "ui/flor.png" align (0.5, 0.5) zoom 3.6 matrixcolor TintMatrix("#FFFDF6")
+            fixed:
+                xysize (132, 132) align (0.5, 0.5)
+                use corcho_sello(k + 1, TARJETA_TONO[h])
+    add Solid("#1B1026") at cort2_sombra(r["tapa"], r["golpe"] - r["tapa"])
+
+    fixed:
+        xysize (1920, 1080)
+        at cort2_tapa(r["tapa"], r["golpe"] - r["tapa"])
+
+        add Tile("ui/album/papel.png") matrixcolor TintMatrix(CORT2_CARTON)
+        for (h, n), (xy, giro) in zip(cort2_mural(visitadas), CORT2_MURAL):
+            use cort2_foto(h, n, xy, giro, 1.04)
+
+        ## El lomo, con una tira de cada una.
+        add Tile("ui/album/papel.png") xysize (104, 1080) matrixcolor TintMatrix("#7A5A44")
+        add Solid("#1B1026", xysize=(14, 1080)) xpos 104 alpha 0.25
+        for i, h in enumerate(PETALO_ORDEN):
+            add ("ui/album/washi_" + h + ".png") at corcho_colocar((52, 140 + 200 * i), 0, 0.90, 1.0)
+
+        ## La etiqueta: papel con un marco de las cinco washi.
+        add Solid("#1B1026", xysize=(1290, 440)) pos (403, 334) alpha 0.35
+        fixed:
+            pos (390, 320) xysize (1290, 440)
+            add Tile("ui/album/papel.png")
+            add Solid(CORCHO_TINTA, xysize=(1250, 2)) pos (20, 52)
+            add Solid(CORCHO_TINTA, xysize=(1250, 2)) pos (20, 386)
+        for i, h in enumerate(PETALO_ORDEN):
+            add ("ui/album/washi_" + h + ".png") at corcho_colocar((519 + 258 * i, 326), 0, 1.1, 1.0)
+            add ("ui/album/washi_" + h + ".png") at corcho_colocar((1551 - 258 * i, 756), 0, 1.1, 1.0)
+
+        use cort2_textos(_("CAPÍTULO 02"), _("La lista de invitados"), _("Fin del capítulo"), r, 1035, 388, "#D9D2E6")
+
+
+## Una foto del capítulo con su washi, por su centro.
+screen cort2_foto(h, n, xy, giro, z):
+    $ pw, ph, capas = collage_album_capas(h, n)
+    fixed:
+        xysize (pw, ph)
+        at corcho_colocar(xy, giro, z, 1.0)
+        for c in capas:
+            add c
+        add ("ui/album/washi_" + h + ".png") at corcho_colocar((pw // 2, -4), -3, 0.80, 1.0)
+
+
+## La tapa espera de canto (invisible) y cae sobre la página; el golpe la asienta.
+transform cort2_tapa(espera, dur):
+    perspective (100.0, PAGINA_CAMARA, 100000.0)
+    matrixanchor (0.0, 0.5)
+    matrixtransform RotateMatrix(0.0, PAGINA_ANGULO, 0.0)
+    matrixcolor TintMatrix("#6c645f")
+    alpha 0.0
+    pause espera
+    alpha 1.0
+    easeout dur matrixtransform RotateMatrix(0.0, 0.0, 0.0) matrixcolor TintMatrix("#ffffff")
+
+
 label cortinilla_cap2_mayo:
     call cort2_tarjeta("mayo") from _call_cort2_tarjeta_3
     return
 
 label cortinilla_cap2_cumple:
     call cort2_tarjeta("cumple") from _call_cort2_tarjeta
+    return
+
+label cortinilla_cap2_fin:
+    call cort2_tarjeta("fin") from _call_cort2_tarjeta_1
     return
 
 ## Lo común de todas. clave = la de CORT2_RITMOS y la de su pantalla.
@@ -754,8 +862,10 @@ label cort2_tarjeta(clave):
     ## Los nombres, escritos enteros: así Ren'Py puede cargar las fotos por adelantado.
     if clave == "mayo":
         show screen cortinilla_cap2_mayo
-    else:
+    elif clave == "cumple":
         show screen cortinilla_cap2_cumple
+    else:
+        show screen cortinilla_cap2_fin
     $ citac_dismiss_previo = _dismiss_pause
     $ _dismiss_pause = False
     if clave in ("mayo", "cumple"):
@@ -792,6 +902,21 @@ label cortinilla_cap2_cumple_prueba:
     scene bg_cuarto_mc_dia
     with dissolve
     call cortinilla_cap2_cumple from _call_cortinilla_cap2_cumple_prueba
+    $ renpy.say(narrador, "Fin de la tarjeta.")
+    return
+
+
+## Cambia hub_visitadas_cap2 y tres ramas del Cap. 2: en una partida de prueba.
+label cortinilla_cap2_fin_prueba:
+    $ ui_estilo = "album"
+    $ cort2_vistas = Cort2Vistas()
+    $ hub_visitadas_cap2 = ["nino", "yotsuba", "miku"]
+    $ nino_rama_cap2 = "calida"
+    $ yotsuba_rama_cap2 = "tibia"
+    $ miku_rama_cap2 = "calida"
+    scene bg_departamento
+    with dissolve
+    call cortinilla_cap2_fin from _call_cortinilla_cap2_fin_prueba
     $ renpy.say(narrador, "Fin de la tarjeta.")
     return
 

@@ -14,7 +14,7 @@ Genera, desde cero y sin material ajeno:
   game/audio/sfx/cort_mj_<h>_entrada.ogg   entrada de un minijuego (10_mj_transicion.rpy)
   game/audio/sfx/cort_mj_<h>_ganado.ogg    salida, minijuego ganado
   game/audio/sfx/cort_mj_<h>_saltado.ogg   salida, «Que lo haga ella» (una nota suave)
-  game/audio/sfx/cort_album_<encuentro|cumple>.ogg   tarjetas del Cap. 2 (U15)
+  game/audio/sfx/cort_album_<encuentro|cumple|fin>.ogg   tarjetas del Cap. 2 (U15)
                                            (con el obturador, la pagina y el visor:
                                            «python generar_cortinillas.py album»)
   game/audio/sfx/acierto.mp3 / fallo.mp3   acierto y fallo dentro de los minijuegos
@@ -483,6 +483,7 @@ def derivar_album(ffmpeg):
 RITMOS_ALBUM = {
     "encuentro": dict(vuelo=0.34, washi=0.52),
     "cumple": dict(fotos=0.75, paso_foto=0.10, velas=1.45, paso=0.26, titulo=2.95, soplo=4.55),
+    "fin": dict(tapa=1.10, golpe=1.65, titulo=2.30, cinta=3.10),
 }
 DO3, SOL3, DO4, MI4, SOL4 = 130.81, 196.00, 261.63, 329.63, 392.00
 LA4_, DO5, RE5_, MI5_, SOL5, DO6 = 440.00, 523.25, 587.33, 659.25, 783.99, 1046.50
@@ -592,6 +593,28 @@ def j_album_cumple(ffmpeg):
     return p
 
 
+def j_album_fin(ffmpeg):
+    """La tapa cae (aire y papel), el golpe del álbum al cerrarse, tres notas que bajan
+    y la cinta que lo sella."""
+    r = RITMOS_ALBUM["fin"]
+    p = Pista(6.2)
+    p.nivel = -3.0
+    p.apretar = 2.6
+    aire(p, r["tapa"], r["golpe"] - r["tapa"] + 0.05, 200, 1600, 0.22, 0.85, 0.4, 51)
+    recorte(p, "hoja.mp3", 0.12, 0.55, r["tapa"], 0.20, ffmpeg)
+    t = np.arange(int(0.5 * SR)) / SR                            # el golpe: grave y mate
+    grave = np.sin(2 * np.pi * (62 * t + 1.6 * (1 - np.exp(-t / 0.03)))) * np.exp(-t / 0.085)
+    p._suma(r["golpe"], grave * 0.75, 0.5)
+    toque(p, r["golpe"], 130.0, 0.55, 1400, 0.5, 52)
+    aire(p, r["golpe"], 0.30, 250, 1500, 0.20, 0.05, 0.5, 53)    # el aire que sale
+    for i, f in enumerate([SOL4, MI4, DO4]):
+        cuerda(p, f, r["titulo"] + i * 0.24, 0.36, 1.8, 0.6 - 0.1 * i)
+    aire(p, r["cinta"] - 0.16, 0.17, 2500, 7000, 0.13, 0.85)
+    toque(p, r["cinta"], 220.0, 0.28, 3000, 0.5, 54)
+    rasgueo(p, [DO3, SOL3, DO4, MI4, SOL4], r["cinta"] + 0.12, 0.28, 2.6, 0.05)
+    return p
+
+
 if __name__ == "__main__":
     ffmpeg = shutil.which("ffmpeg")
     ## «python generar_cortinillas.py album»: solo lo del Cap. 2, las cortinillas y las
@@ -603,6 +626,7 @@ if __name__ == "__main__":
         derivar_album(ffmpeg)
         guardar(j_album_encuentro(ffmpeg), "cort_album_encuentro", ffmpeg)
         guardar(j_album_cumple(ffmpeg), "cort_album_cumple", ffmpeg)
+        guardar(j_album_fin(ffmpeg), "cort_album_fin", ffmpeg)
         sys.exit(0)
     ## «python generar_cortinillas.py mj»: solo los dos efectos de minijuego
     ## (así no se reescriben los .ogg de las cortinillas).

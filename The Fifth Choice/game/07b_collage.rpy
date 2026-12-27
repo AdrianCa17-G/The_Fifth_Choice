@@ -271,18 +271,23 @@ init 600 python:
             SnowBlossom("ui/caida_" + _h + "_flor.png", count=3, border=50, yspeed=(40, 90), xspeed=(20, 50)),
             xysize=(1920, 1080)))
 
-    def collage_album_polaroid(h, n, espera=None):
-        """La foto n (1-5) en su sitio de la página. espera = segundos hasta que cae y
-        se le aprieta la washi (los movimientos de «Cita completada»); None = ya pegada."""
+    def collage_album_capas(h, n):
+        """(ancho, alto, capas) de la foto n (1-5) con su marco y su sombra, sin washi.
+        La usa también la cortinilla del fin del capítulo (13b_cortinillas_album.rpy)."""
         w, alto = COLLAGE_ALBUM_VENTANA
         pw = w + 2 * POLAROID_BORDE
         ph = alto + 2 * POLAROID_BORDE + POLAROID_PIE
         marco = Frame("ui/album/polaroid.png", POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE, POLAROID_BORDE + POLAROID_PIE)
-        capas = [
+        return pw, ph, [
             Transform(marco, xysize=(pw, ph), pos=(5, 8), matrixcolor=TintMatrix("#000000"), alpha=0.18),
             Transform("album_foto_" + COLLAGE_ALBUM_CG[h][n - 1], pos=(POLAROID_BORDE, POLAROID_BORDE)),
             Transform(marco, xysize=(pw, ph)),
         ]
+
+    def collage_album_polaroid(h, n, espera=None):
+        """La foto n (1-5) en su sitio de la página. espera = segundos hasta que cae y
+        se le aprieta la washi (los movimientos de «Cita completada»); None = ya pegada."""
+        pw, ph, capas = collage_album_capas(h, n)
         ## La de la cálida, con dos tiras, como en «Cita completada».
         tiras = [((pw // 2, -7), -4 if n % 2 else 4)]
         if n == 5:
