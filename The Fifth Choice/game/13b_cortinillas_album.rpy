@@ -231,8 +231,8 @@ label calendario_hoja_prueba:
 ################################################################################
 ##  TARJETA DEL CAPÍTULO 2 (U05) — «La lista de invitados»
 ##
-##  La página gira y deja una del álbum vacía; las cinco fotos del mapa (A21) caen
-##  una por nota, y entran el capítulo, el título y la washi «Primavera».
+##  La página gira, bajan los papeles de primavera de las cinco, sus fotos del mapa (A21)
+##  caen una por nota, y entran el capítulo, el título y la washi «Primavera».
 ##  Los tiempos son los de CORT_RITMOS["largo"] (13_transiciones.rpy): el jingle
 ##  cort_capitulo.ogg está escrito sobre ellos.
 ##  Un clic la corta; saltando o con «Transiciones» apagado no sale (citac_animar).
@@ -241,6 +241,13 @@ label calendario_hoja_prueba:
 
 define CORT2_TOTAL = 5.4
 
+## Motivos de cada papel: (x, y, zoom, giro) dentro de su franja de 384 px.
+define CORT2_PRIMAVERA = [
+    (40, 70, 0.80, -14), (344, 150, 0.95, 12), (36, 330, 1.00, 10), (350, 430, 0.75, -12),
+    (60, 590, 0.95, -8), (200, 545, 0.60, 14), (330, 660, 1.00, 10), (70, 830, 0.80, 16),
+    (320, 890, 0.90, -14), (190, 1025, 1.05, 6), (40, 1020, 0.70, -10), (350, 1045, 0.70, 12),
+]
+
 ## mayo=True: su variante del cumpleaños (cortinilla_cap2_mayo, abajo).
 screen cortinilla_cap2(mayo=False):
     zorder 95
@@ -248,20 +255,28 @@ screen cortinilla_cap2(mayo=False):
     default fotos = corcho_fotos()
     $ r = CORT_RITMOS["largo"]
 
-    add Tile("ui/album/papel.png", size=(1920, 1080))
+    if not mayo:
+        timer 0.01 action Function(cort_sonar, "capitulo")
+
+    add Tile("ui/album/papel.png")
+
+    ## Los papeles de primavera: uno por hermana, con su color y sus motivos.
+    for i, h in enumerate(PETALO_ORDEN):
+        fixed:
+            pos (384 * i, 0) xysize (384, 1080)
+            at cort2_baja(0.40 + i * 0.10)
+            add Tile("ui/album/papel.png") matrixcolor TintMatrix(hub_claro(PETALO_COLOR[h], 0.35))
+            for x, y, z, giro in CORT2_PRIMAVERA:
+                add ("ui/hub_motivo_" + h + ".png") matrixcolor TintMatrix("#FFFFFF") at corcho_colocar((x, y), giro, z, 0.70)
+            add Tile("ui/album/papel.png") xysize (8, 1080) xpos 376
 
     if mayo:
-        ## Con el cambio de cinta suben los fondos de las cinco, uno por nota.
+        ## Con el cambio de cinta suben los mundos de las cinco, uno por nota.
         for i, h in enumerate(PETALO_ORDEN):
             fixed:
                 xysize (1920, 1080)
                 at cort2_sube(r["cambio"] + 0.45 + i * r["paso_flor"])
                 use cort2_franja(h, 384 * i, 384)
-        ## El papel del título: crema sobre crema, no se ve hasta que suben.
-        add Solid("#1B1026", xysize=(1300, 400)) pos (318, 582) at cort2_sombra(r["cambio"] + 0.75, 0.3)
-        fixed:
-            pos (310, 570) xysize (1300, 400)
-            add Tile("ui/album/papel.png")
 
     for i, h in enumerate(PETALO_ORDEN):
         $ p = corcho_plan(h)
@@ -269,31 +284,36 @@ screen cortinilla_cap2(mayo=False):
             xysize (1920, 1080)
             at citac_cae(r["hermanas"] + i * r["paso"])
             fixed:
-                if mayo:
-                    ## Cada foto se aparta al centro de su franja.
-                    at cort2_aparta(r["cambio"] + 0.45, 64 * i - 128)
-                fixed:
-                    xysize CORCHO_POL
-                    at corcho_colocar((320 + 320 * i, 300), p["giro"] * 2, 0.72, 1.0)
-                    add "ui/album/mapa_sombra.png" pos (-34, -28)
-                    add fotos[h][0] pos (CORCHO_BORDE, CORCHO_BORDE)
-                    add "ui/album/mapa_polaroid.png"
-                    add corcho_pop(p) pos (CORCHO_BORDE, CORCHO_BORDE)
-                    add ("ui/album/washi_" + h + ".png") at corcho_colocar((180, 590), -3, 1.0, 1.0)
+                xysize CORCHO_POL
+                at corcho_colocar((192 + 384 * i, 278 + 26 * (i % 2)), p["giro"] * 2, 0.82, 1.0)
+                use cort2_polaroid(p, fotos[h][0])
+                add ("ui/album/washi_" + h + ".png") at corcho_colocar((180, 4), -4, 0.85, 1.0)
+
+    ## El papel del título, con una tira de cada una arriba y abajo.
+    fixed:
+        xysize (1920, 1080)
+        at cort_aparece(r["rotulo"] - 0.15, 0.25)
+        add Solid("#1B1026", xysize=(1300, 430)) pos (320, 592) alpha 0.28
+        fixed:
+            pos (310, 580) xysize (1300, 430)
+            add Tile("ui/album/papel.png")
+        for i, h in enumerate(PETALO_ORDEN):
+            add ("ui/album/washi_" + h + ".png") at corcho_colocar((440 + 260 * i, 584), 0, 1.1, 1.0)
+            add ("ui/album/washi_" + h + ".png") at corcho_colocar((1480 - 260 * i, 1006), 0, 1.1, 1.0)
 
     text _("CAPÍTULO 02"):
-        xalign 0.5 ypos 590
+        xalign 0.5 ypos 630
         font HUD_FUENTE size 40 kerning 10 color "#3E2E24"
         at cort_aparece(r["rotulo"], 0.5)
 
     text _("La lista de invitados"):
-        xalign 0.5 ypos 660
+        xalign 0.5 ypos 690
         font gui.libreta_font size 120 color "#3E2E24"
         at cort_aparece(r["titulo"], 0.5)
 
     fixed:
         xysize (460, 72)
-        xalign 0.5 ypos 860
+        xalign 0.5 ypos 874
         at cort_aparece(r["cinta"], 0.4)
         fixed:
             if mayo:
@@ -303,18 +323,19 @@ screen cortinilla_cap2(mayo=False):
                 align (0.5, 0.5)
                 font gui.libreta_font size 40 color "#3E2E24"
 
+    add "sakura_petals" at cort_aparece(r["titulo"], 0.6)
+
     if mayo:
         fixed:
-            ypos 860 ysize 72
+            ypos 874 ysize 72
             at cort2_aprieta(r["cambio"] + 0.25)
             use cort2_cinta(_("5 de mayo"), CORT_ORO)
-        add "sakura_petals" at cort_aparece(r["cambio"] + 0.6, 0.4)
         add "sakura_petals" xoffset 300 at cort_aparece(r["cambio"] + 0.6, 0.4)
 
 
 label cortinilla_cap2_inicio:
 
-    if ui_estilo != "album" or not citac_animar():
+    if not cort2_animar("inicio"):
         scene bg_negro
         return
 
@@ -325,7 +346,6 @@ label cortinilla_cap2_inicio:
 
     ## Blindada mientras gira la página, como «Cita completada».
     show screen cortinilla_cap2
-    $ cort_sonar("capitulo")
     $ citac_dismiss_previo = _dismiss_pause
     $ _dismiss_pause = False
     with pagina
@@ -345,6 +365,7 @@ label cortinilla_cap2_inicio:
 
 label cortinilla_cap2_prueba:
     $ ui_estilo = "album"
+    $ cort2_vistas = Cort2Vistas()
     scene bg_cuarto_mc
     with dissolve
     call cortinilla_cap2_inicio from _call_cortinilla_cap2_prueba
@@ -590,11 +611,6 @@ transform cort2_sube(espera):
     yoffset 1080
     pause espera
     easein 0.45 yoffset 0
-
-transform cort2_aparta(espera, dx):
-    xoffset 0
-    pause espera
-    ease 0.55 xoffset dx
 
 ## La cinta vieja se despega y cae.
 transform cort2_arranca(espera):
