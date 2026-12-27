@@ -65,6 +65,40 @@ init python:
             ("yotsuba", _("¡¿Dónde?! ¡¡Decide tú!!")),
         ]
 
+    def chat_cap2_dormir(miku_calida):
+        """Variante «dormir»: escriben las cinco y Raiha contesta desde el celular de él
+        (sale como «mc»)."""
+        if miku_calida:
+            miku = _("Que descanse. Yo también estaría dormida.")
+        else:
+            miku = _("...Que descanse.")
+        return [
+            CHAT_CAP2,
+            ("yotsuba", _("¡¡Buenos días, equipo!!")),
+            ("pausa", 1.5),
+            ("yotsuba", _("¿¿[mc], sigues vivo?? ¡¡Es tu primer domingo libre!!")),
+            ("ichika", _("Déjenlo dormir. Se lo ganó.")),
+            ("nino", _("¿Todavía duerme? Qué vago.")),
+            ("itsuki", _("¿Y sin desayunar?")),
+            ("miku", miku),
+            ("pausa", 2.0),
+            ("mc", _("hola soy raiha la hermana. esta dormido")),
+            ("mc", _("le dije que dormir tambien es importante")),
+            ("yotsuba", _("¡¡HOLA, RAIHA!! ¡¡Soy Yotsuba!!")),
+            ("mc", _("la de la pista?")),
+            ("yotsuba", _("¡¡¿¿Cómo sabes eso??!!")),
+            ("mc", _("lo adivine yo")),
+            ("yotsuba", _("¡¡Entonces tenemos que conocernos!! ¿¿Qué te gusta??")),
+            ("mc", _("los peces. bueno no. ya soy grande")),
+            ("yotsuba", _("¡¡A mí me encantan los peces y soy muy grande!!")),
+            ("yotsuba", _("¡¡Ya está!!")),
+            ("yotsuba", _("¡¡ACUARIO!! ¡¡HOY!! ¡¡LAS CINCO!!")),
+            ("nino", _("¿Quién decidió eso?")),
+            ("yotsuba", _("¡¡Raiha!!")),
+            ("pausa", 1.5),
+            ("nino", _("...Bueno.")),
+        ]
+
     def chat_cap2_domingo():
         """El chat del domingo que tocó (U09: historial de los chats posteriores)."""
         calida = rama_de("miku") == "calida"
@@ -74,7 +108,7 @@ init python:
             return chat_cap2_grupo_a(calida) + CHAT_CAP2_GRUPO_B
         if store.e6_domingo == "promesa" and store.e6_domingo_hermana != "":
             return [CHAT_CAP2]                  # sin chat ese domingo
-        return CHAT_CAP2_DORMIR
+        return chat_cap2_dormir(calida)
 
 ## El hablante miku_c2 vive en 00_definiciones.rpy (§1, Personajes).
 
@@ -136,33 +170,6 @@ define CHAT_CAP2_GRUPO_B = [
 ]
 
 ################################################################################
-## Variante «dormir»: Raiha contesta desde el celular de él (sale como «mc»).
-################################################################################
-
-define CHAT_CAP2_DORMIR = [
-    CHAT_CAP2,
-    ("yotsuba", _("¡¡Buenos días, equipo!!")),
-    ("pausa", 1.5),
-    ("yotsuba", _("¿¿[mc], sigues vivo?? ¡¡Es tu primer domingo libre!!")),
-    ("pausa", 2.0),
-    ("mc", _("hola soy raiha la hermana. esta dormido")),
-    ("mc", _("le dije que dormir tambien es importante")),
-    ("yotsuba", _("¡¡HOLA, RAIHA!! ¡¡Soy Yotsuba!!")),
-    ("mc", _("la de la pista?")),
-    ("yotsuba", _("¡¡¿¿Cómo sabes eso??!!")),
-    ("mc", _("lo adivine yo")),
-    ("yotsuba", _("¡¡Entonces tenemos que conocernos!! ¿¿Qué te gusta??")),
-    ("mc", _("los peces. bueno no. ya soy grande")),
-    ("yotsuba", _("¡¡A mí me encantan los peces y soy muy grande!!")),
-    ("yotsuba", _("¡¡Ya está!!")),
-    ("yotsuba", _("¡¡ACUARIO!! ¡¡HOY!! ¡¡LAS CINCO!!")),
-    ("nino", _("¿Quién decidió eso?")),
-    ("yotsuba", _("¡¡Raiha!!")),
-    ("pausa", 1.5),
-    ("nino", _("...Bueno.")),
-]
-
-################################################################################
 ##  ENTRADA
 ################################################################################
 
@@ -170,8 +177,11 @@ label cap2_apertura:
 
     $ ui_escena("normal")
 
-    ## Tarjeta del capítulo: «La lista de invitados» (U05, 13b_cortinillas_album.rpy).
-    call cortinilla_cap2_inicio from _call_cortinilla_cap2_inicio
+    ## La tarjeta del capítulo sale al final (cap2_ap_foto): enseña la ropa de calle, que
+    ## las cinco estrenan en el acuario.
+    stop music fadeout 0.6
+    scene bg_negro
+    with dissolve
 
     ## A1 · El domingo. Cualquier valor raro de e6_domingo cae en «dormir».
     if e6_domingo == "raiha":
@@ -275,6 +285,14 @@ label cap2_ap_domingo_raiha:
 
 label cap2_ap_domingo_dormir:
 
+    ## Abre con el chat, a oscuras: él duerme y el celular no para (idea de Adrian, 27/12).
+    $ renpy.pause(0.8)
+
+    call chat_ver(chat_cap2_dormir(rama_de("miku") == "calida"), 1) from _call_chat_ver_cap2_dormir
+
+    hide screen chat_grupo
+    with dissolve
+
     scene bg_cuarto_mc_dia
     with fade_dia
 
@@ -303,10 +321,7 @@ label cap2_ap_domingo_dormir:
 
     raiha "Sonaba y sonaba. Alguien tenía que contestar."
 
-    call chat_ver(CHAT_CAP2_DORMIR, 1) from _call_chat_ver_cap2_dormir
-
-    hide screen chat_grupo
-    with dissolve
+    narrador "Me puso la pantalla delante. La leí entera. Después la leí otra vez."
 
     mc "Raiha. Ese es mi celular."
 
@@ -2333,8 +2348,9 @@ label cap2_ap_foto:
 
     stop music fadeout 2.0
 
-    scene bg_negro
-    with pagina
+    ## Tarjeta del capítulo: «La lista de invitados» (13b_cortinillas_album.rpy). Va aquí y
+    ## no al empezar, para no enseñar la ropa antes del estreno. Acaba en bg_negro.
+    call cortinilla_cap2_inicio from _call_cortinilla_cap2_inicio
 
     narrador "Primer día de vacaciones."
 

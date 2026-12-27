@@ -241,7 +241,7 @@ init python:
             assert chat_antes(lista) == [CHAT_CAP1]
         for calida in (True, False):
             assert chat_antes(chat_e6(calida)) == sabado
-            for lista in (chat_cap2_raiha(calida), chat_cap2_grupo_a(calida), CHAT_CAP2_DORMIR):
+            for lista in (chat_cap2_raiha(calida), chat_cap2_grupo_a(calida), chat_cap2_dormir(calida)):
                 assert lista.count(CHAT_CAP2) == 1
                 assert chat_antes(lista) == sabado + e6
         assert chat_antes([("yotsuba", "x")]) == sabado + e6 + chat_cap2_domingo()
