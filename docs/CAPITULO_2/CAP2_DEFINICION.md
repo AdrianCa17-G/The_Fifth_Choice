@@ -32,6 +32,12 @@ Cada hermana la responde según su rama del capítulo:
 - Termina el **5 de mayo**, el cumpleaños canónico de las quintillizas.
 - Dura unas cinco semanas.
 
+**Edades (27/12/2026), como en el canon:** en el Cap. 1 (febrero-marzo, segundo año) las
+cinco tienen 17. El curso nuevo empieza en abril (tercero) y el **5 de mayo cumplen 18**.
+La graduación es en marzo del año siguiente. El protagonista tiene la misma edad y cumplió
+18 el 15 de abril. El juego no lo dice en ningún sitio: se dice **una sola vez, en el
+cumpleaños** (§9).
+
 **Calendario:**
 
 | Bloque | Momento |
@@ -678,7 +684,8 @@ Son color, no tramas (§7.5).
 ### Raiha
 - **Apertura:** todas las variantes de `e6_domingo` acaban en el acuario.
   - `raiha`: era la salida prometida.
-  - `dormir`: Raiha lo despierta a mediodía y lo arrastra.
+  - `dormir`: abre con el chat, a oscuras: escriben las cinco, él duerme y Raiha contesta
+    desde su celular. Después lo despierta a mediodía y lo arrastra (idea de Adrian, 27/12).
   - `grupo`: las cinco proponen ir.
   - `promesa`: él cumple primero lo prometido, con Raiha de acompañante y en el
     fondo del Cap. 1, y después llegan al acuario.
@@ -705,7 +712,7 @@ Son color, no tramas (§7.5).
 | A3 · Las otras cuatro, una a una | Ichika en los delfines, Nino en las medusas, Miku en el celacanto, Itsuki en la cafetería de los atunes |
 | A4 · El gran tanque | Reacción según `e6_estado_entrada` y eco 11 |
 | A5 · Yotsuba y Raiha | **Gancho:** Yotsuba le regala el último llavero del tiburón ballena; Raiha se lo presta «hasta que sepa qué quiere ella» |
-| A6 · La foto, la despedida y el cierre | La pregunta del capítulo, una sola vez, en el tren |
+| A6 · La foto, la despedida y el cierre | La pregunta del capítulo, una sola vez, en el tren. Cierra la tarjeta «La lista de invitados» (27/12) |
 
 ### Isanari
 - **Víspera:** prepara la cámara y le toma el pelo por sus «salidas». Esconde que mañana
@@ -742,6 +749,10 @@ Son color, no tramas (§7.5).
 8. El chat del grupo.
 9. Barra con leyenda.
 10. Créditos, «Continuará» y `cap3_inicio`.
+
+**Los 18 (27/12/2026):** la edad se dice una vez y con naturalidad (§1). Idea, por
+escribir: él suelta «Yo los cumplí hace tres semanas. No se lo dije a nadie.» y las cinco
+se indignan.
 
 ### La madre (premio de 3 de 3, decidido el 21/12/2026)
 
@@ -1215,9 +1226,9 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
   - Sprites de calle con prefijo `c2_` (`yotsuba c2_neutral`…).
   - Escenas con las seis: Raiha en 0.10 y las cinco de 0.40 a 0.88.
 - **C02 (03/12/2026):** `miku_c2` y `raiha emocionada` ya están definidos en
-  `03_cap2_apertura.rpy`. `stop music` al empezar `cap2_apertura` no hace falta: cada
-  variante del domingo arranca con `play music hogar`. La tarjeta `cortinilla_cap2_inicio`
-  está desde U05.
+  `03_cap2_apertura.rpy`. La tarjeta `cortinilla_cap2_inicio`
+  está desde U05; desde el 27/12 sale al final de la apertura, y `cap2_apertura` empieza
+  con `stop music` y `bg_negro`.
 - **06/12/2026:** `miku_c2`, `raiha emocionada` y los sprites `c2_` (incluidos los
   cinco `c2_radiante`) viven ya en `00_definiciones.rpy`.
 - **C03a (08/12/2026):** `cap2_hub(n)` (`03_cap2_hubs.rpy`) muestra `mapa_hub(n, cap=2)`,

@@ -243,8 +243,9 @@ En una partida de la v1.1 que ya había pasado uno de esos menús, su eco vale
 `end_replay` antes), y además `guardar_estado_cap1()` no hace nada con `_in_replay`:
 repetir el Cap. 1 nunca pisa la copia.
 
-**Menú principal.** Con `CAP2_DISPONIBLE` y `persistent.cap1_estado` sale el menú del Cap. 2
-(`06b_menu_cap2.rpy`), que trae «Empezar el Capítulo 2»; si no, el del Cap. 1 de siempre. Entra por `cap2_desde_menu`, que devuelve la copia al
+**Menú principal.** Con `CAP2_DISPONIBLE` y `persistent.cap1_estado` el menú del Cap. 1 lleva
+una sexta cinta, «Capítulo 2»; el del Cap. 2 (`06b_menu_cap2.rpy`), con «Empezar el Capítulo 2»,
+sale al terminar la apertura (27/12). Los dos entran por `cap2_desde_menu`, que devuelve la copia al
 store (`cargar_estado_cap1()`) y salta a `cap2_inicio`. Quien no tenga copia
 ve la tarjeta siguiente.
 
