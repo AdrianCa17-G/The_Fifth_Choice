@@ -454,3 +454,6 @@ C6 cubre desde `e6_despues` (tarde del viernes) hasta `e6_retrato` (cierre del c
 Las ocho señales van **siempre con la misma palabra** (cartel, lista y avisos): la deducción depende
 de ello.
 
+**Temperaturas del horno:** en inglés llevan siempre «°C» («230 °C», «160 °C»), también en el beat de
+Miku cuando se traduzca (TB-1).
+

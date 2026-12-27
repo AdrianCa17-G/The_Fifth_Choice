@@ -6,7 +6,7 @@
 
     # game/10_mj_miku_cap2.rpy:34
     old "Eso no explica lo negro."
-    new "That doesn't explain the black."
+    new "That doesn't explain why it's black."
 
     # game/10_mj_miku_cap2.rpy:34
     old "hundida"
@@ -66,19 +66,19 @@
 
     # game/10_mj_miku_cap2.rpy:47
     old "Horno a 230"
-    new "Oven at 230"
+    new "Oven at 230 °C"
 
     # game/10_mj_miku_cap2.rpy:47
     old "Si fuera el horno a 230, estaría negra. Y no lo está."
-    new "If it were the oven at 230, it'd be black. And it isn't."
+    new "If it were the oven at 230 °C, it'd be black. And it isn't."
 
     # game/10_mj_miku_cap2.rpy:47
     old "Si fuera el horno a 230, estaría cruda. Y no lo está."
-    new "If it were the oven at 230, it'd be raw. And it isn't."
+    new "If it were the oven at 230 °C, it'd be raw. And it isn't."
 
     # game/10_mj_miku_cap2.rpy:47
     old "Nino lo dejó así para su comida. Esta va a 160. Sin prisa."
-    new "That was Nino's setting. This one goes at 160. No rush."
+    new "That was Nino's setting. This one goes at 160 °C. No rush."
 
     # game/10_mj_miku_cap2.rpy:47
     old "Abrir el horno para mirar"
@@ -158,7 +158,7 @@
 
     # game/10_mj_miku_cap2.rpy:47
     old "Se me fue la mano."
-    new "My hand slipped."
+    new "I got carried away."
 
     # game/10_mj_miku_cap2.rpy:47
     old "Poco azúcar"

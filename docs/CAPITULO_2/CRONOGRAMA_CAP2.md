@@ -149,7 +149,7 @@ los días.
   de sprites, **3.200**.
 - **Falta:** lo imprescindible, 373.000–482.000 (alcanza entre el 7 y el 11 de enero); todo el
   arte, 493.000–602.000 (entre el 11 y el 15). Supone reclamarlos a diario y que se acumulan.
-- **Orden de gasto:** A10, A28, A14a, A19, A14b + A22, A13b, A24, A16, A15b, A20 y los cinco
+- **Orden de gasto:** A10, A28, A14a, A14b + A22, A19, A13b, A24, A16, A15b, A20 y los cinco
   sprites de A23. Al final: chibis (A11, A12), iconos de Ichika (A26) y el fondo con cerezos.
 - Si entre el 3 y el 6 de enero sobran tokens, se adelanta primero **A14b + A22** (sus beats ya
   están pulidos) y después **A19**: la apertura todavía espera su pulido final. Antes de A19 hay
