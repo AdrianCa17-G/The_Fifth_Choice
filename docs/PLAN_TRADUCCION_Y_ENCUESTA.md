@@ -279,6 +279,11 @@ Cap. 2, sin cambiar su estructura.
 | I2 · Traducción completa recibida | ⬜ | | Entrega única (Prólogo + Cap. 1). Fecha límite 08/01/2027 para la v1.2; si no, v1.3 |
 | I3 · Integración + build privada de prueba | ⬜ | | Revisor + lint. Quitar `build.classify("game/tl/italian/**", None)` de `options.rpy`. El selector de banderas ya admite los siete (U17, 25/12) |
 | I4 · Publicar con italiano + créditos | ⬜ | | Quitar `"italian"` de `IDIOMAS_EN_PRUEBA`; créditos «@RealistikLye» en `16_creditos.rpy` y `CREDITOS.md` |
+| PT1 · Preparar tl/portuguese, glosario, bandera, revisor y prólogo | ⬜ | | Adelanto del dom 3 ene, antes de las 19:00 (cronograma §5 bis) |
+| PT2 · Resto del Cap. 1 | ⬜ | | |
+| PT3 · Cap. 2 | ⬜ | | Desde el español ya congelado |
+| PT4 · Revisión de una persona nativa | ⬜ | | Adrian la pide en una publicación en enero |
+| PT5 · Publicar | ⬜ | | Solo con PT4 hecha. v1.3; si no llega, v1.4 |
 
 Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (explicar en Notas)
 
@@ -456,3 +461,17 @@ español**: glosario `docs/GLOSARIO_TRADUCTOR_ES.md` (versión en español de `G
    idiomas (U17): no hay que rehacerlo.
 4. I4 · Publicar: builds, créditos («@RealistikLye») en `16_creditos.rpy` y `CREDITOS.md`, devlog; quitar
    `"italian"` de `IDIOMAS_EN_PRUEBA`.
+
+## 10. Traducción al portugués de Brasil
+
+Contexto (27/12/2026): va en la **v1.3**, oculto hasta entonces. Se traduce **desde el español**,
+mirando el inglés para no perder quién habla ni el género: el español omite el sujeto, y eso fue lo
+que falló en el ruso (ver «Reglas comunes»). Las fuentes del juego ya tienen todas las letras.
+
+1. **PT1 · Preparar:** `tl/portuguese` (Generate Translations), glosario, bandera, revisor y prólogo.
+   Igual que los demás idiomas a medias: fila en `IDIOMAS`, en `IDIOMAS_EN_PRUEBA` y excluido de la
+   build en `options.rpy`. Del CLI, borrar los archivos y cadenas del Cap. 2, como en el francés.
+2. **PT2 · Resto del Cap. 1.**
+3. **PT3 · Cap. 2**, desde el español ya congelado.
+4. **PT4 · Revisión de una persona nativa.** Adrian la pide en una publicación en enero.
+5. **PT5 · Publicar**, solo con PT4 hecha. Si no llega a la v1.3, va a la v1.4.
