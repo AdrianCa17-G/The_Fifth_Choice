@@ -35,6 +35,7 @@ game/audio/sfx/    papel_mesa, timbre, silla, toque_puerta,
                    cort_completado_<h>, cort_completado_<h>_tibia,
                    cort_completado_fria
                    cort_mj_<h>_<entrada|ganado|saltado>
+                   cort_album_<encuentro|cumple|fin>       (Cap. 2)
 
 game/audio/        amb_viento.ogg, silencio_exterior.ogg, amb_reloj.ogg
 
@@ -280,6 +281,14 @@ Suenan por el canal `cortinilla` (ver §7). `cort_sonar(jingle)` reproduce
 | `cort_mj_<h>_<entrada\|ganado\|saltado>` | Entrada y salida de los minijuegos (`10_mj_transicion.rpy`) |
 | `cort_mj_<h>_saltado` | Rótulo «Hora de decidir» de las decisiones con peso (`07_ui.rpy`) |
 | `cort_completado_<h>[_tibia]` | Barra de progreso de las chicas (`14_progreso_chicas.rpy`, con su propio `prog_sonar`, que funde el sting anterior) |
+
+**Las tarjetas del Cap. 2 (U15) suenan a álbum, no a campanitas.** `cort_album_encuentro`,
+`cort_album_cumple` y `cort_album_fin` son cuerda pulsada sintetizada (tipo ukelele, en Do
+mayor) con papel de `hoja.mp3`; los saca `python generar_cortinillas.py album` y van por el
+canal `cortinilla`. Encuentro es una sola para las cinco y muy corta, para no pisar la
+música de la cita. «5 de mayo» usa `cort_examen` (es la tarjeta del inicio, que usa
+`cort_capitulo`, con el cambio de cinta) y el final malo no suena. Sus tiempos están en
+`CORT2_RITMOS` y copiados en `RITMOS_ALBUM`: si cambia uno, cambia el otro.
 
 **Las cortinillas del Cap. 2 no son jingles.** `obturador` y `pagina`
 (`13b_cortinillas_album.rpy`) suenan con un efecto real, no con campanitas: el clic de

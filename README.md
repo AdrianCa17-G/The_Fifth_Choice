@@ -131,7 +131,7 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `11_e6_debug.rpy` | Pruebas del Evento 6 |
 | `12_e6_boletin.rpy` | Boletín de notas |
 | `13_transiciones.rpy` | Cortinillas de capítulo, tarde, examen y finales |
-| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: obturador y paso de página; calendario de hojas y tarjeta del capítulo |
+| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: obturador y paso de página; calendario de hojas y tarjetas del capítulo |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar capítulo (la del Cap. 2, en estilo álbum) |
 | `15_chat_grupo.rpy` | Chat de grupo de las quintillizas |
 | `16_creditos.rpy` | Aviso inicial, créditos (fuente única) y «Continuará» |

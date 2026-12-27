@@ -16,6 +16,7 @@
 - El chat del grupo guarda su historial: se puede subir con el dedo o la rueda para releer todo lo anterior, separado por capítulos. Las partidas de la v1.1 también lo tienen.
 - En el chat del sábado, el jugador escribe y envía su mensaje.
 - En el Capítulo 2, incluidas las citas, el nombre del lugar aparece unos segundos al llegar, sin tapar las ilustraciones.
+- En el Capítulo 2, una tarjeta del álbum presenta cada cita: la foto elegida, el nombre de la hermana y el lugar.
 - Selector de idioma con banderas en el menú principal y en Opciones; la primera vez que se abre el juego pregunta el idioma.
 - Guía de botones, menús y guardado, también en el celular. Sustituye a «Ayuda».
 - Botón para ocultar la interfaz y ver la imagen completa (idea de Lye en Discord).
