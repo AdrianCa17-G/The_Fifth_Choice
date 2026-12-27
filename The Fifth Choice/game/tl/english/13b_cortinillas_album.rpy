@@ -15,3 +15,15 @@
     # game/13b_cortinillas_album.rpy:281
     old "Primavera"
     new "Spring"
+
+    # game/13b_cortinillas_album.rpy:332
+    old "5 de mayo"
+    new "May 5"
+
+    # game/13b_cortinillas_album.rpy:702
+    old "Cinco deseos"
+    new "Five Wishes"
+
+    # game/13b_cortinillas_album.rpy:895
+    old "Fuera de la lista"
+    new "Off the List"

@@ -40,7 +40,7 @@ RE_ETIQUETA = re.compile(r'\{(?!\{)[^{}]*\}|\[(?!\[)[^\[\]]*\]')
 # puede quedar idéntica sin ser un olvido.
 IGUALES = {"no", "ok", "extras", "futaro", "uesugi", "ichika", "nino", "miku", "yotsuba", "itsuki",
            "nakano", "raiha", "isanari", "maruo", "asaba", "tsk", "combo", "auto", "escape", "ctrl", "d",
-           "pad", "sticks", "a", "the", "fifth", "choice", "h", "min", "s", "m", "cm", "mm", "l", "dl"}
+           "pad", "sticks", "a", "the", "fifth", "choice", "h", "min", "s", "m", "cm", "mm", "l", "dl", "castellas"}
 
 # Reglas por idioma: (expresión regular, forma correcta según el glosario).
 GLOSARIO = {

@@ -437,3 +437,20 @@ C6 cubre desde `e6_despues` (tarde del viernes) hasta `e6_retrato` (cierre del c
 | arrastrado (cuaderno de Itsuki) | carried |
 | Capítulo 2 · La lista de invitados | Chapter 2 · The Guest List |
 | las cinco (cumpleaños) | the quintuplets |
+
+**Minijuegos de Nino y Miku del Cap. 2 (27/12/2026)**
+
+| Español | Inglés |
+|---|---|
+| Los pasos de la receta / Las hamburguesas de Nino | The Recipe Steps / Nino's Hamburger Steaks |
+| hamburguesa(s) de Nino | patty / patties |
+| sartén / olla / tabla | pan / pot / board |
+| Sacar / Esperar / Servir | Take out / Wait / Serve |
+| castella | castella (plural *castellas*) |
+| ¿Qué le pasó al pastel? | What Happened to the Cake? |
+| Por arriba / Por dentro / Sabor | Top / Inside / Taste |
+| negra · hundida · pálida · cruda · seca · apretada · salada · no sabe a nada | black · sunken · pale · raw · dry · dense · salty · no taste |
+
+Las ocho señales van **siempre con la misma palabra** (cartel, lista y avisos): la deducción depende
+de ello.
+

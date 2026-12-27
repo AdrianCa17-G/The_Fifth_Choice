@@ -220,7 +220,7 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 - Chibi de calle de Miku para la columna (A12).
 - **Título:** «¿QUÉ LE PASÓ AL PASTEL?» tiene 23 caracteres y el más largo comprobado en la cinta,
   22 («CADENA DE CONVERSIONES»). **Cabe** (M07a, 25/12): en la cinta, en la entrada y en la tarjeta
-  de Extras. Se queda; falta mirar su inglés en TB-4.
+  de Extras. Se queda. En inglés (27/12), «What Happened to the Cake?» cabe en los tres sitios.
 - **M07b cambia para TB-4:** «Abrir el horno para mirar», «Dejarla demasiado tiempo», «Sal en vez
   de azúcar», «Si fuera la sal, estaría salada. Y no lo está.», «Nino lo dejó así para su comida. Esta
   va a 160. Sin prisa.», «Nino cambió los frascos de sitio.» y «Eso no fue. Cambia tu respuesta.»
