@@ -14,6 +14,9 @@ Genera, desde cero y sin material ajeno:
   game/audio/sfx/cort_mj_<h>_entrada.ogg   entrada de un minijuego (10_mj_transicion.rpy)
   game/audio/sfx/cort_mj_<h>_ganado.ogg    salida, minijuego ganado
   game/audio/sfx/cort_mj_<h>_saltado.ogg   salida, «Que lo haga ella» (una nota suave)
+  game/audio/sfx/cort_album_encuentro.ogg   tarjetas del Cap. 2 (U15)
+                                           (con el obturador, la pagina y el visor:
+                                           «python generar_cortinillas.py album»)
   game/audio/sfx/acierto.mp3 / fallo.mp3   acierto y fallo dentro de los minijuegos
                                            (solo estos dos: «python generar_cortinillas.py mj»)
 
@@ -35,7 +38,7 @@ import sys
 import numpy as np
 from PIL import Image, ImageDraw
 from scipy.io import wavfile
-from scipy.signal import fftconvolve
+from scipy.signal import butter, fftconvolve, lfilter, sosfilt
 
 AQUI = os.path.dirname(os.path.abspath(__file__))
 GAME = os.path.join(AQUI, "..", "game")
@@ -97,6 +100,7 @@ class Pista:
         self.seco = False     # True = sin la sala (reverberación)
         self.nivel = -3.0     # pico final en dB
         self.fundido = 0.35   # segundos del fundido de salida
+        self.apretar = 0.0    # > 0 = compresión suave (golpes con mucho pico y poco cuerpo)
 
     def _suma(self, t0, onda, pan):
         i = int(t0 * SR)
@@ -149,6 +153,8 @@ class Pista:
             humedo = np.stack([fftconvolve(self.x[:, c], sala[:, c])[: self.n] for c in (0, 1)], axis=1)
             humedo /= (np.abs(humedo).max() + 1e-9)
             y = y * 0.80 + humedo * 0.22
+        if self.apretar > 0.0:
+            y = np.tanh(y / np.abs(y).max() * self.apretar)
         fin = np.minimum(1.0, (self.n - np.arange(self.n)) / (self.fundido * SR))
         y *= fin[:, None]
         return y / np.abs(y).max() * 10 ** (self.nivel / 20.0)
@@ -470,15 +476,109 @@ def derivar_album(ffmpeg):
         print("  ", os.path.relpath(salida, GAME), "(pico {:+.1f} dB)".format(ALBUM_PICO_DB - pico))
 
 
+# Tarjetas de U15 (13b_cortinillas_album.rpy, CORT2_RITMOS). A propósito, sin las
+# campanitas del Cap. 1: cuerda pulsada (como un ukelele) en Do mayor, y papel. El papel
+# es el de hoja.mp3; lo demás, síntesis. El final malo no suena.
+# Si cambias un tiempo aquí, cámbialo en CORT2_RITMOS y vuelve a generar.
+RITMOS_ALBUM = {
+    "encuentro": dict(vuelo=0.34, washi=0.52),
+}
+DO3, SOL3, DO4, MI4, SOL4 = 130.81, 196.00, 261.63, 329.63, 392.00
+LA4_, DO5, RE5_, MI5_, SOL5, DO6 = 440.00, 523.25, 587.33, 659.25, 783.99, 1046.50
+
+
+def banda(x, bajo, alto):
+    return sosfilt(butter(2, [bajo, alto], "bandpass", fs=SR, output="sos"), x)
+
+
+def cuerda(p, f, t0, amp=0.5, cola=1.0, pan=0.5):
+    """Cuerda pulsada (Karplus-Strong): un soplo de ruido que da vueltas y se apaga."""
+    n = int(cola * 1.6 * SR)
+    # el filtro de dos muestras retrasa media: con f altas la parte entera desafina
+    # poco, y se corrige remuestreando.
+    vuelta = int(SR / f - 0.5)
+    real = SR / (vuelta + 0.5)
+    rng = np.random.default_rng(int(f))
+    x = np.zeros(int(n * real / f) + SR // 100 + 2 if real > f else n + SR // 100)
+    pulso = rng.uniform(-1, 1, vuelta)
+    pulso = np.convolve(np.r_[pulso, pulso], np.ones(3) / 3, "same")[:vuelta]
+    x[:vuelta] = pulso - pulso.mean()
+    g = 0.5 * 10 ** (-3.0 / (f * cola))             # -60 dB en `cola` segundos
+    a = np.zeros(vuelta + 2)
+    a[0], a[vuelta], a[vuelta + 1] = 1.0, -g, -g
+    onda = lfilter([1.0], a, x)
+    pos = np.arange(0, len(onda) - 1, f / real)
+    onda = np.interp(pos, np.arange(len(onda)), onda)
+    onda = onda / (np.abs(onda).max() + 1e-9)
+    # la caja del instrumento: un poco de cuerpo grave
+    onda = onda + 0.5 * banda(onda, 180, 700)
+    onda *= np.minimum(1.0, (len(onda) - np.arange(len(onda))) / (0.05 * SR))
+    p._suma(t0, onda * amp, pan)
+
+
+def rasgueo(p, notas, t0, amp=0.3, cola=1.6, paso=0.028):
+    for i, f in enumerate(notas):
+        cuerda(p, f, t0 + i * paso, amp, cola, 0.35 + 0.3 * i / max(1, len(notas) - 1))
+
+
+def aire(p, t0, dur, bajo, alto, amp, pico=0.4, pan=0.5, semilla=3):
+    """Soplo de aire: ruido en una banda que sube hasta `pico` (0-1) y se va."""
+    n = int(dur * SR)
+    t = np.arange(n) / float(n)
+    onda = banda(np.random.default_rng(semilla).standard_normal(n), bajo, alto)
+    env = np.where(t < pico, t / pico, (1 - t) / (1 - pico)) ** 1.6
+    p._suma(t0, onda / np.abs(onda).max() * env * amp, pan)
+
+
+def toque(p, t0, f=190.0, amp=0.4, chasquido=2200, pan=0.5, semilla=4):
+    """La yema del dedo sobre papel: golpe corto y mate con un poco de roce."""
+    t = np.arange(int(0.12 * SR)) / SR
+    ruido = banda(np.random.default_rng(semilla).standard_normal(len(t)), 500, chasquido)
+    onda = 0.8 * np.sin(2 * np.pi * f * t) * np.exp(-t / 0.018)
+    onda += 0.9 * ruido / np.abs(ruido).max() * np.exp(-t / 0.012)
+    p._suma(t0, onda * amp, pan)
+
+
+def recorte(p, origen, desde, dur, t0, amp, ffmpeg, bajo=150, pan=0.5):
+    """Un trozo de un efecto que ya está en el juego, con entrada y salida suaves."""
+    ruta = os.path.join(GAME, "audio", "sfx", origen)
+    crudo = subprocess.run([ffmpeg, "-v", "error", "-ss", str(desde), "-t", str(dur), "-i", ruta,
+                            "-ac", "1", "-ar", str(SR), "-f", "f32le", "-"], capture_output=True, check=True).stdout
+    x = banda(np.frombuffer(crudo, dtype=np.float32).astype(float), bajo, 12000)
+    n = np.arange(len(x))
+    x = x * np.minimum(1.0, n / (0.02 * SR)) * np.minimum(1.0, (len(x) - n) / (0.08 * SR))
+    p._suma(t0, x / (np.abs(x).max() + 1e-9) * amp, pan)
+
+
+def j_album_encuentro(ffmpeg):
+    """La foto se despega, vuela, se posa y la washi la sujeta. Dos notas: «ahí vamos»."""
+    r = RITMOS_ALBUM["encuentro"]
+    p = Pista(1.45)
+    p.seco = True
+    p.nivel = -3.0
+    p.apretar = 2.2
+    p.fundido = 0.25
+    toque(p, 0.0, 620.0, 0.22, 5000, 0.4)                       # salta la chincheta
+    recorte(p, "hoja.mp3", 0.12, 0.34, 0.02, 0.30, ffmpeg)      # el papel en el aire
+    toque(p, r["vuelo"], 170.0, 0.50, 1800, 0.42)               # se posa
+    cuerda(p, SOL4, r["vuelo"], 0.42, 0.9, 0.45)
+    aire(p, r["washi"] - 0.09, 0.10, 2500, 7000, 0.16, 0.8)     # la cinta
+    toque(p, r["washi"], 240.0, 0.30, 3500, 0.55)
+    cuerda(p, DO5, r["washi"], 0.46, 1.0, 0.55)
+    cuerda(p, MI5_, r["washi"] + 0.03, 0.30, 0.9, 0.6)
+    return p
+
+
 if __name__ == "__main__":
     ffmpeg = shutil.which("ffmpeg")
-    ## «python generar_cortinillas.py album»: solo el obturador y la página del
-    ## Cap. 2 (no reescribe nada del Cap. 1).
+    ## «python generar_cortinillas.py album»: solo lo del Cap. 2, las cortinillas y las
+    ## tarjetas de U15 (no reescribe nada del Cap. 1).
     if "album" in sys.argv[1:]:
         if ffmpeg is None:
             sys.exit("ffmpeg no esta en el PATH.")
         print("Album:")
         derivar_album(ffmpeg)
+        guardar(j_album_encuentro(ffmpeg), "cort_album_encuentro", ffmpeg)
         sys.exit(0)
     ## «python generar_cortinillas.py mj»: solo los dos efectos de minijuego
     ## (así no se reescriben los .ogg de las cortinillas).

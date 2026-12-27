@@ -37,6 +37,9 @@ label cap2_hub(n=1):
 
     stop music fadeout 0.8
 
+    ## U15: la tarjeta se queda puesta y la pasa como hoja el `with pagina` de la cita.
+    call cortinilla_encuentro(destino) from _call_cortinilla_encuentro
+
     $ ui_escena("hub", destino)
     if destino in CAP2_CITAS_LISTAS:
         call expression ("cap2_cita_" + destino) from _call_expression_cap2_cita

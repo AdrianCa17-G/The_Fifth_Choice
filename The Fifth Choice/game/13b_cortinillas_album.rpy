@@ -324,6 +324,181 @@ label cortinilla_cap2_prueba:
 
 
 ################################################################################
+##  TARJETAS DE U15 — Encuentro
+##
+##  Mismas reglas que las demás del álbum (citac_animar): un clic las corta; saltando,
+##  con «Transiciones» apagado o en rollback no salen. Además, cada una sale UNA vez por
+##  partida: volver atrás y avanzar no la repite (cort2_animar).
+##  Suenan por el canal `cortinilla` (cort_sonar), para poder callarlas al cortar. El
+##  sonido lo lanza un `timer` de la pantalla y no el label: la animación empieza a contar
+##  con las fotos ya cargadas, y desde el label sonaba hasta 1 s antes que la imagen.
+##
+##  CORT2_RITMOS: segundo en que entra cada pieza, desde que sale la tarjeta. Los que
+##  tienen sonido están copiados en RITMOS_ALBUM de generar_cortinillas.py: si cambias
+##  uno, cambia el otro y regenera (`python generar_cortinillas.py album`).
+################################################################################
+
+define CORT2_RITMOS = {
+    "encuentro": dict(vuelo=0.34, washi=0.52, texto=0.46, cinta=0.62, total=1.9),
+}
+
+
+init python:
+    class Cort2Vistas(NoRollback):
+        """Las tarjetas que ya salieron en esta partida, una por atributo. NoRollback: al
+        volver atrás no se olvida; se guarda con la partida."""
+
+    def cort2_animar(clave):
+        """¿Sale la tarjeta? Si dice que sí, la apunta como vista."""
+        if store.ui_estilo != "album" or not citac_animar():
+            return False
+        if getattr(store.cort2_vistas, clave, False):
+            return False
+        setattr(store.cort2_vistas, clave, True)
+        return True
+
+default cort2_vistas = Cort2Vistas()
+
+
+## La polaroid del mapa, sin colocar (va dentro de un fixed de CORCHO_POL).
+screen cort2_polaroid(p, foto):
+    add "ui/album/mapa_sombra.png" pos (-34, -28)
+    add foto pos (CORCHO_BORDE, CORCHO_BORDE)
+    add "ui/album/mapa_polaroid.png"
+    add corcho_pop(p) pos (CORCHO_BORDE, CORCHO_BORDE)
+
+
+## La cinta de washi con su texto; crece con él (otros idiomas).
+screen cort2_cinta(texto, color):
+    frame:
+        xalign 0.5
+        xminimum 400 ysize 72
+        padding (56, 0)
+        background Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix(color))
+        text texto:
+            align (0.5, 0.5)
+            font gui.libreta_font size 40 color CORCHO_TINTA
+            layout "nobreak"
+
+
+################################################################################
+##  ENCUENTRO — del mapa a la cita
+##
+##  La polaroid elegida se despega del corcho, desde donde estaba, y cae en la página de
+##  su hermana (el fondo de su collage de la víspera); su washi la sujeta y al lado queda
+##  la nota con su nombre y el lugar.
+##
+##  Uso (solo en cap2_hub, entre el mapa y la cita):
+##      call cortinilla_encuentro(destino) from _call_cortinilla_encuentro
+##  NO tiene salida propia: se esconde sin `with`, así que el `with pagina` que abre cada
+##  cita coge la tarjeta como escena vieja y la pasa como una hoja.
+##  PRUEBA: consola (Shift+O) → jump cortinilla_encuentro_prueba
+################################################################################
+
+screen cortinilla_encuentro(h):
+    zorder 95
+
+    default foto = corcho_foto(corcho_plan(h))
+    $ p = corcho_plan(h)
+    $ r = CORT2_RITMOS["encuentro"]
+
+    timer 0.01 action Function(cort_sonar, "album_encuentro")
+
+    add ("ui/album/collage_" + h + ".webp") at cort_aparece(0.0, 0.25)
+
+    ## La nota, detrás de la foto.
+    fixed:
+        xysize (820, 430)
+        pos (1290, 540) anchor (0.5, 0.5)
+        at cort2_nota(r["texto"])
+        add Solid("#1B1026", xysize=(820, 430)) alpha 0.22 pos (8, 12)
+        add Tile("ui/album/papel.png")
+        vbox:
+            xalign 0.5 yalign 0.5
+            spacing 14
+            text _("ENCUENTRO"):
+                xalign 0.5
+                font HUD_FUENTE size 34 kerning 10 color TARJETA_TONO[h]
+            text p["nombre"]:
+                xalign 0.5
+                font gui.libreta_font size 130 color CORCHO_TINTA
+            fixed:
+                xysize (820, 72)
+                at cort_aparece(r["cinta"], 0.2)
+                use cort2_cinta(p["lugar"], ui_mezclar(PETALO_COLOR[h], "#FFFFFF", 0.35))
+
+    fixed:
+        xysize CORCHO_POL
+        at cort2_despega(p["pos"], p["giro"], r["vuelo"])
+        use cort2_polaroid(p, foto)
+        use corcho_pie(p)
+        add ("ui/album/washi_" + h + ".png") at citac_pega((180, 4), -4, r["washi"])
+
+
+## Sale de donde la dejó el foco del mapa (corcho_pol: derecha, a 1,05 y 10 px más arriba).
+transform cort2_despega(xy, giro, dur):
+    anchor (0.5, 0.5)
+    pos xy yoffset -10 rotate 0 zoom 1.05
+    parallel:
+        easein dur pos (560, 540) yoffset 0
+    parallel:
+        easein dur rotate (giro * 2)
+    parallel:
+        easeout (dur * 0.5) zoom 1.55
+        easein (dur * 0.5) zoom 1.42
+
+transform cort2_nota(espera):
+    alpha 0.0 xoffset -60 rotate 1.2
+    pause espera
+    parallel:
+        linear 0.16 alpha 1.0
+    parallel:
+        easein 0.26 xoffset 0
+
+
+label cortinilla_encuentro(h):
+
+    ## Una por tarde.
+    if not cort2_animar("encuentro_%d" % len(hub_visitadas_cap2)):
+        return
+
+    $ cort_qm_previo = quick_menu
+    $ quick_menu = False
+    window hide
+
+    show screen cortinilla_encuentro(h)
+    ## La primera pausa se gasta en cargar las fotos. Después, 0,3 s blindados: el clic del
+    ## mapa no se la lleva. Luego, un clic la corta.
+    $ renpy.pause(0.01, hard=True)
+    $ renpy.pause(0.3, hard=True)
+    $ renpy.pause(CORT2_RITMOS["encuentro"]["total"] - 0.3)
+
+    stop cortinilla fadeout 0.2
+    hide screen cortinilla_encuentro
+
+    $ quick_menu = cort_qm_previo
+    window auto
+
+    return
+
+
+label cortinilla_encuentro_prueba:
+    $ ui_estilo = "album"
+    $ prueba_i = 0
+    while prueba_i < 5:
+        $ cort2_vistas = Cort2Vistas()
+        scene mapa_corcho_fondo
+        with dissolve
+        call cortinilla_encuentro(PETALO_ORDEN[prueba_i]) from _call_cortinilla_encuentro_prueba
+        scene expression corcho_plan(PETALO_ORDEN[prueba_i])["fondo"]
+        with pagina
+        $ renpy.pause(0.6)
+        $ prueba_i += 1
+    $ renpy.say(narrador, "Fin de los cinco encuentros.")
+    return
+
+
+################################################################################
 ##  PRUEBA
 ################################################################################
 
