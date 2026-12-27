@@ -241,7 +241,8 @@ label calendario_hoja_prueba:
 
 define CORT2_TOTAL = 5.4
 
-screen cortinilla_cap2():
+## mayo=True: su variante del cumpleaños (cortinilla_cap2_mayo, abajo).
+screen cortinilla_cap2(mayo=False):
     zorder 95
 
     default fotos = corcho_fotos()
@@ -249,19 +250,36 @@ screen cortinilla_cap2():
 
     add Tile("ui/album/papel.png", size=(1920, 1080))
 
+    if mayo:
+        ## Con el cambio de cinta suben los fondos de las cinco, uno por nota.
+        for i, h in enumerate(PETALO_ORDEN):
+            fixed:
+                xysize (1920, 1080)
+                at cort2_sube(r["cambio"] + 0.45 + i * r["paso_flor"])
+                use cort2_franja(h, 384 * i, 384)
+        ## El papel del título: crema sobre crema, no se ve hasta que suben.
+        add Solid("#1B1026", xysize=(1300, 400)) pos (318, 582) at cort2_sombra(r["cambio"] + 0.75, 0.3)
+        fixed:
+            pos (310, 570) xysize (1300, 400)
+            add Tile("ui/album/papel.png")
+
     for i, h in enumerate(PETALO_ORDEN):
         $ p = corcho_plan(h)
         fixed:
             xysize (1920, 1080)
             at citac_cae(r["hermanas"] + i * r["paso"])
             fixed:
-                xysize CORCHO_POL
-                at corcho_colocar((320 + 320 * i, 300), p["giro"] * 2, 0.72, 1.0)
-                add "ui/album/mapa_sombra.png" pos (-34, -28)
-                add fotos[h][0] pos (CORCHO_BORDE, CORCHO_BORDE)
-                add "ui/album/mapa_polaroid.png"
-                add corcho_pop(p) pos (CORCHO_BORDE, CORCHO_BORDE)
-                add ("ui/album/washi_" + h + ".png") at corcho_colocar((180, 590), -3, 1.0, 1.0)
+                if mayo:
+                    ## Cada foto se aparta al centro de su franja.
+                    at cort2_aparta(r["cambio"] + 0.45, 64 * i - 128)
+                fixed:
+                    xysize CORCHO_POL
+                    at corcho_colocar((320 + 320 * i, 300), p["giro"] * 2, 0.72, 1.0)
+                    add "ui/album/mapa_sombra.png" pos (-34, -28)
+                    add fotos[h][0] pos (CORCHO_BORDE, CORCHO_BORDE)
+                    add "ui/album/mapa_polaroid.png"
+                    add corcho_pop(p) pos (CORCHO_BORDE, CORCHO_BORDE)
+                    add ("ui/album/washi_" + h + ".png") at corcho_colocar((180, 590), -3, 1.0, 1.0)
 
     text _("CAPÍTULO 02"):
         xalign 0.5 ypos 590
@@ -277,10 +295,21 @@ screen cortinilla_cap2():
         xysize (460, 72)
         xalign 0.5 ypos 860
         at cort_aparece(r["cinta"], 0.4)
-        add Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix("#D9D2E6"))
-        text _("Primavera"):
-            align (0.5, 0.5)
-            font gui.libreta_font size 40 color "#3E2E24"
+        fixed:
+            if mayo:
+                at cort2_arranca(r["cambio"])
+            add Transform(Frame("ui/album/mj_cinta.png", 40, 0, 40, 0), matrixcolor=TintMatrix("#D9D2E6"))
+            text _("Primavera"):
+                align (0.5, 0.5)
+                font gui.libreta_font size 40 color "#3E2E24"
+
+    if mayo:
+        fixed:
+            ypos 860 ysize 72
+            at cort2_aprieta(r["cambio"] + 0.25)
+            use cort2_cinta(_("5 de mayo"), CORT_ORO)
+        add "sakura_petals" at cort_aparece(r["cambio"] + 0.6, 0.4)
+        add "sakura_petals" xoffset 300 at cort_aparece(r["cambio"] + 0.6, 0.4)
 
 
 label cortinilla_cap2_inicio:
@@ -324,7 +353,7 @@ label cortinilla_cap2_prueba:
 
 
 ################################################################################
-##  TARJETAS DE U15 — Encuentro
+##  TARJETAS DE U15 — Encuentro y 5 de mayo
 ##
 ##  Mismas reglas que las demás del álbum (citac_animar): un clic las corta; saltando,
 ##  con «Transiciones» apagado o en rollback no salen. Además, cada una sale UNA vez por
@@ -340,6 +369,7 @@ label cortinilla_cap2_prueba:
 
 define CORT2_RITMOS = {
     "encuentro": dict(vuelo=0.34, washi=0.52, texto=0.46, cinta=0.62, total=1.9),
+    "mayo": dict(total=7.6),            # el resto, CORT_RITMOS["largo"], como cort_examen.ogg
 }
 
 
@@ -495,6 +525,134 @@ label cortinilla_encuentro_prueba:
         $ renpy.pause(0.6)
         $ prueba_i += 1
     $ renpy.say(narrador, "Fin de los cinco encuentros.")
+    return
+
+
+################################################################################
+##  5 DE MAYO
+##
+##  Uso (se enganchan en C07 y C10):
+##      call cortinilla_cap2_mayo       # la del inicio, cuya cinta cambia a «5 de mayo»
+##  Todas acaban en negro, como cortinilla_cap2_inicio, y también sin animación.
+##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_mayo_prueba
+################################################################################
+
+## Rótulo y título, centrados en x; la cinta, debajo.
+screen cort2_textos(rotulo, titulo, cinta, r, x, y, color, tinta=CORCHO_TINTA):
+    fixed:
+        xysize (1400, 400)
+        xpos x xanchor 0.5 ypos y
+        text rotulo:
+            xalign 0.5
+            font HUD_FUENTE size 40 kerning 10 color tinta
+            at cort_aparece(r["rotulo"], 0.4)
+        text titulo:
+            xalign 0.5 ypos 48
+            font gui.libreta_font size 120 color tinta
+            at cort_aparece(r["titulo"], 0.4)
+        fixed:
+            ypos 222 ysize 72
+            at cort_aparece(r["cinta"], 0.25)
+            use cort2_cinta(cinta, color)
+
+
+transform cort2_sombra(espera, dur):
+    alpha 0.0
+    pause espera
+    linear dur alpha 0.45
+
+
+## El mundo de una hermana (el fondo de su collage), recortado a una franja vertical.
+screen cort2_franja(h, x, ancho):
+    add ("ui/album/collage_" + h + ".webp"):
+        crop ((1920 - ancho) // 2, 0, ancho, 1080)
+        xpos x
+
+
+## --- 5 de mayo: la tarjeta del capítulo vuelve y su cinta cambia, como «Semana de
+## exámenes» en el Cap. 1 (cortinilla_cap1_examenes); con su mismo jingle, que es el del
+## inicio más el cambio.
+screen cortinilla_cap2_mayo():
+    zorder 95
+
+    timer 0.01 action Function(cort_sonar, "examen")
+    use cortinilla_cap2(mayo=True)
+
+transform cort2_sube(espera):
+    yoffset 1080
+    pause espera
+    easein 0.45 yoffset 0
+
+transform cort2_aparta(espera, dx):
+    xoffset 0
+    pause espera
+    ease 0.55 xoffset dx
+
+## La cinta vieja se despega y cae.
+transform cort2_arranca(espera):
+    pause espera
+    parallel:
+        easeout 0.35 yoffset 220 rotate 14
+    parallel:
+        pause 0.15
+        linear 0.20 alpha 0.0
+
+transform cort2_aprieta(espera):
+    alpha 0.0 yoffset -26
+    pause espera
+    parallel:
+        linear 0.08 alpha 1.0
+    parallel:
+        easein 0.16 yoffset 0
+
+
+label cortinilla_cap2_mayo:
+    call cort2_tarjeta("mayo") from _call_cort2_tarjeta_3
+    return
+
+## Lo común de todas. clave = la de CORT2_RITMOS y la de su pantalla.
+label cort2_tarjeta(clave):
+
+    if not cort2_animar(clave):
+        scene bg_negro
+        return
+
+    $ cort_qm_previo = quick_menu
+    $ quick_menu = False
+    window hide
+    stop music fadeout 0.6
+
+    ## Blindada mientras entra, como «Cita completada». Las del cumpleaños pasan página:
+    ## en la del fin el álbum se cierra.
+    ## Los nombres, escritos enteros: así Ren'Py puede cargar las fotos por adelantado.
+    show screen cortinilla_cap2_mayo
+    $ citac_dismiss_previo = _dismiss_pause
+    $ _dismiss_pause = False
+    if clave in ("mayo", "cumple"):
+        with pagina
+    else:
+        with Dissolve(PAGINA_TOTAL)
+    $ _dismiss_pause = citac_dismiss_previo
+    $ renpy.pause(CORT2_RITMOS[clave]["total"] - PAGINA_TOTAL)
+
+    stop cortinilla fadeout 0.6
+    scene bg_negro
+    $ renpy.hide_screen("cortinilla_cap2_" + clave)
+    with Dissolve(0.8)
+
+    $ quick_menu = cort_qm_previo
+    window auto
+
+    return
+
+
+label cortinilla_cap2_mayo_prueba:
+    $ ui_estilo = "album"
+    $ cort2_vistas = Cort2Vistas()
+    scene bg_cuarto_mc_dia
+    with dissolve
+    call cortinilla_cap2_mayo from _call_cortinilla_cap2_mayo_prueba
+    $ renpy.say(narrador, "Fin de la tarjeta.")
     return
 
 
