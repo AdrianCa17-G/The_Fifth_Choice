@@ -130,7 +130,12 @@ init python:
 # ==============================================================
 screen boton_menu(texto, accion, hermana):
 
-    $ color = PETALO_COLOR[hermana]
+    ## Sin hermana (""): neutra, con la flor.
+    $ color = "#F2EDF5"
+    $ clave = "flor"
+    if hermana in PETALO_COLOR:
+        $ color = PETALO_COLOR[hermana]
+        $ clave = hermana
     $ oscuro = ui_mezclar(color, "#000000", 0.72)
     $ claro = ui_mezclar(color, "#FFFFFF", 0.35)
 
@@ -145,12 +150,12 @@ screen boton_menu(texto, accion, hermana):
         background Fixed(
             Transform("ui/menu_cinta.png", matrixcolor=TintMatrix("#1B1026"), alpha=0.80),
             Transform("ui/menu_cinta_borde.png", matrixcolor=TintMatrix(color)),
-            Transform("ui/hud_icono_" + hermana + ".png", matrixcolor=TintMatrix(color), xpos=52, yalign=0.5))
+            Transform("ui/hud_icono_" + clave + ".png", matrixcolor=TintMatrix(color), xpos=52, yalign=0.5))
 
         hover_background Fixed(
             Transform("ui/menu_cinta.png", matrixcolor=TintMatrix(claro)),
             Transform("ui/menu_cinta_borde.png", matrixcolor=TintMatrix("#FFFFFF")),
-            Transform("ui/hud_icono_" + hermana + ".png", matrixcolor=TintMatrix(oscuro), xpos=52, yalign=0.5))
+            Transform("ui/hud_icono_" + clave + ".png", matrixcolor=TintMatrix(oscuro), xpos=52, yalign=0.5))
 
         text texto:
             xpos 112
@@ -243,12 +248,20 @@ screen menu_cap1():
         outlines [(3, "#1B1026CC", 0, 0)]
         at t_tag
 
-    ## --- LAS CINCO CINTAS ---
+    ## --- LAS CINCO CINTAS (seis con «Capítulo 2»: más juntas, para no tocar el logo) ---
+    $ aire = 25
+    $ alto = 0.88
+    if menu_cap2_listo():
+        $ aire = 14
+        $ alto = 0.93
     vbox:
         xpos 0.06
-        yalign 0.88
-        spacing 25
+        yalign alto
+        spacing aire
 
+        ## Hasta terminar la apertura del Cap. 2 no sale su menú (06b_menu_cap2.rpy).
+        if menu_cap2_listo():
+            use boton_menu(_("Capítulo 2"), Start("cap2_desde_menu"), "")
         use boton_menu(_("Comenzar"), Start(), "ichika")
         ## U11: con alguna partida, «Continuar» (18_puntos_control.rpy).
         if menu_continuar_visible():

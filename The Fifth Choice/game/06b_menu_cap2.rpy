@@ -7,8 +7,9 @@
 ##  abrir el juego; la hermana del renglón señalado conserva el color y las otras se
 ##  apagan. No comparte nada con el menú del Cap. 1 (06_main_menu.rpy).
 ##
-##  CUÁNDO SALE: menu_es_cap2(), es decir, con el Cap. 1 terminado
-##  (persistent.cap1_estado) y CAP2_DISPONIBLE (17_continuidad.rpy).
+##  CUÁNDO SALE: menu_es_cap2(), al terminar la apertura del Cap. 2: enseña la ropa de
+##  calle, que se estrena en el acuario. Hasta entonces sigue el del Cap. 1, con la cinta
+##  «Capítulo 2» si ya se puede empezar (menu_cap2_listo).
 ##
 ##  CAPAS, de atrás a delante: fondo de la foto → las cinco → menu2_pagina.png, un
 ##  solo PNG de pantalla completa con la ventana transparente. El marco tapa el corte
@@ -48,8 +49,12 @@ image menu2_logo = Transform("images/Logo_Menu_cap2.png", zoom=0.42)
 
 init python:
 
-    def menu_es_cap2():
+    def menu_cap2_listo():
+        """¿Se puede empezar el Cap. 2 desde el menú?"""
         return CAP2_DISPONIBLE and bool(persistent.cap1_estado)
+
+    def menu_es_cap2():
+        return menu_cap2_listo() and renpy.seen_label("cap2_interconexion_1")
 
     MENU2_SPR = {
         "ichika":  "images/sprites/ichika_sprites/cap2/ichika_c2_neutral.png",
