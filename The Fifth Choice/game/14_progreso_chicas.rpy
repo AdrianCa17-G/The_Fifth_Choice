@@ -90,7 +90,7 @@ init python:
         """Como cort_sonar, pero fundiendo el sting que siga sonando."""
         ruta = "audio/sfx/cort_" + jingle + ".ogg"
         if renpy.loadable(ruta):
-            renpy.music.play(ruta, channel="cortinilla", loop=False, fadeout=PROG_STING_SOLAPE)
+            renpy.music.play(ruta, channel="cortinilla", loop=False, fadeout=PROG_STING_SOLAPE, relative_volume=CORT_VOLUMEN)
 
     def prog_valores():
         """Porcentaje de cada hermana, leído de puntos_* (sin escribirlos)."""

@@ -26,9 +26,10 @@
 init python:
     import math
 
-    ## Canal propio, en el mezclador de MÚSICA: es un motivo musical, no un
-    ## golpe, y así no pisa ni el canal `sound` ni la pista que esté sonando.
-    renpy.music.register_channel("cortinilla", "music", loop=False)
+    ## Canal propio, para no pisar ni el canal `sound` ni la pista que esté sonando. En
+    ## el volumen de SONIDO (desde la v1.2): en el de Música se callaba al silenciarla.
+    renpy.music.register_channel("cortinilla", "sfx", loop=False)
+    CORT_VOLUMEN = 0.6      # algo por encima de como sonaba con la Música al 70 %
 
     CORT_W     = config.screen_width
     CORT_H     = config.screen_height
@@ -118,7 +119,7 @@ init python:
             return
         ruta = "audio/sfx/cort_" + jingle + ".ogg"
         if renpy.loadable(ruta):
-            renpy.music.play(ruta, channel="cortinilla", loop=False)
+            renpy.music.play(ruta, channel="cortinilla", loop=False, relative_volume=CORT_VOLUMEN)
 
 
 ################################################################################
