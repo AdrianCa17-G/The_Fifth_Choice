@@ -221,10 +221,10 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 - **Título:** «¿QUÉ LE PASÓ AL PASTEL?» tiene 23 caracteres y el más largo comprobado en la cinta,
   22 («CADENA DE CONVERSIONES»). **Cabe** (M07a, 25/12): en la cinta, en la entrada y en la tarjeta
   de Extras. Se queda. En inglés (27/12), «What Happened to the Cake?» cabe en los tres sitios.
-- **M07b cambia para TB-4:** «Abrir el horno para mirar», «Dejarla demasiado tiempo», «Sal en vez
+- **Cambios de M07b** (ya en inglés desde el 27/12): «Abrir el horno para mirar», «Dejarla demasiado tiempo», «Sal en vez
   de azúcar», «Si fuera la sal, estaría salada. Y no lo está.», «Nino lo dejó así para su comida. Esta
   va a 160. Sin prisa.», «Nino cambió los frascos de sitio.» y «Eso no fue. Cambia tu respuesta.»
-- **Texto nuevo** (para traducir): 8 errores, 8 señales, 3 frases de sabor, 8 motivos, los avisos de
+- **Texto del minijuego** (en inglés desde el 27/12): 8 errores, 8 señales, 3 frases de sabor, 8 motivos, los avisos de
   fallo, la regla y el cierre. Los avisos no se montan pegando trozos («Si fuera» + error): una
   frase entera por caso, para que se puedan traducir.
 
@@ -269,3 +269,7 @@ Repetido el mismo día con el arte de A26.
 nueva (y su vuelta atrás al cambiar la respuesta), la castella tapada y los ocho motivos en la lista
 y en el globo, sin cortes. Lint sin errores de este archivo.
 Al cargar a mitad, el intento empieza de nuevo (como en los demás) y la partida puede ser otra.
+
+**Inglés (27/12/2026, adelanto de TB-4):** `tl/english/10_mj_miku_cap2.rpy`, con capturas en PC y el
+revisor sin avisos; las temperaturas, con «°C» (`GLOSARIO_EN.md`). Las frases de Miku se repasan
+después de RV3. Sin comprobar: un teléfono real.

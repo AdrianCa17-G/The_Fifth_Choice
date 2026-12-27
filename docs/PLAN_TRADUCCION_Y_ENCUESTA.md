@@ -284,7 +284,7 @@ Cap. 2, sin cambiar su estructura.
 | PT3 · Cap. 2 | ⬜ | | Desde el español ya congelado |
 | PT4 · Revisión de una persona nativa | ⬜ | | Adrian la pide en una publicación en enero |
 | PT5 · Publicar | ⬜ | | Solo con PT4 hecha. v1.3; si no llega, v1.4 |
-| TB-4 (adelanto) · Interfaz del Cap. 2: minijuegos de Nino y Miku y cortinillas | ✅ | 27/12 | 196 cadenas; revisor sin avisos y lint; comprobado con capturas en PC. Sin diálogo del Cap. 2 ni menús de las etiquetas de prueba. Lo que falta de TB-4, en el cronograma (§10) |
+| TB-4 (adelanto) · Interfaz del Cap. 2: minijuegos de Nino y Miku y cortinillas | ✅ | 27/12 | 196 cadenas; revisor sin avisos y lint; comprobado con capturas en PC. Sin diálogo del Cap. 2 ni menús de las etiquetas de prueba. Las plantillas, en una copia con `translate english --strings-only` (no crea bloques de diálogo), quitando los menús de prueba. Lo que falta de TB-4, en el cronograma (§10) |
 
 Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (explicar en Notas)
 

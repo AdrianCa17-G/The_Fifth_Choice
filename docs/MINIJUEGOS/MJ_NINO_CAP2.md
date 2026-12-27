@@ -205,3 +205,6 @@ respuestas del cierre, la cebolla, las hamburguesas y la salsa quemadas, la miel
 salsa sin miel en difícil; fondos con un archivo de calle de prueba y sin él, con transiciones y sin
 ellas, un reintento y desde Extras; variante táctil; lint.
 **Sin comprobar:** un teléfono real.
+
+**Inglés (27/12/2026, adelanto de TB-4):** `tl/english/10_mj_nino_cap2.rpy`, con capturas en PC y el
+revisor sin avisos. Las frases de Nino se repasan después de RV4. Sin comprobar: un teléfono real.
