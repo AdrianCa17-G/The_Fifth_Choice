@@ -353,7 +353,7 @@ label cortinilla_cap2_prueba:
 
 
 ################################################################################
-##  TARJETAS DE U15 — Encuentro y 5 de mayo
+##  TARJETAS DE U15 — Encuentro y Cumpleaños
 ##
 ##  Mismas reglas que las demás del álbum (citac_animar): un clic las corta; saltando,
 ##  con «Transiciones» apagado o en rollback no salen. Además, cada una sale UNA vez por
@@ -369,6 +369,8 @@ label cortinilla_cap2_prueba:
 
 define CORT2_RITMOS = {
     "encuentro": dict(vuelo=0.34, washi=0.52, texto=0.46, cinta=0.62, total=1.9),
+    "cumple": dict(fotos=0.75, paso_foto=0.10, velas=1.45, paso=0.26, rotulo=2.75,
+                   titulo=2.95, cinta=3.40, soplo=4.55, total=5.8),
     "mayo": dict(total=7.6),            # el resto, CORT_RITMOS["largo"], como cort_examen.ogg
 }
 
@@ -529,12 +531,13 @@ label cortinilla_encuentro_prueba:
 
 
 ################################################################################
-##  5 DE MAYO
+##  5 DE MAYO y CUMPLEAÑOS
 ##
 ##  Uso (se enganchan en C07 y C10):
 ##      call cortinilla_cap2_mayo       # la del inicio, cuya cinta cambia a «5 de mayo»
+##      call cortinilla_cap2_cumple     # «Cinco deseos», en el cumpleaños
 ##  Todas acaban en negro, como cortinilla_cap2_inicio, y también sin animación.
-##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_mayo_prueba
+##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_<mayo|cumple>_prueba
 ################################################################################
 
 ## Rótulo y título, centrados en x; la cinta, debajo.
@@ -606,8 +609,132 @@ transform cort2_aprieta(espera):
         easein 0.16 yoffset 0
 
 
+## --- Cumpleaños: las cinco, cada una delante de su mundo y detrás de la mesa. Empieza en
+## penumbra; cada vela (una tira de su washi con un pétalo de llama) que se enciende aclara
+## la sala, y al final un soplo las apaga.
+## (x de su centro, y de la coronilla) en el PNG de c2_radiante.
+define CORT2_FIESTA = {
+    "ichika":  (403, 54),
+    "nino":    (392, 48),
+    "miku":    (387, 58),
+    "yotsuba": (364, 104),
+    "itsuki":  (396, 92),
+}
+define CORT2_FIESTA_ZOOM = 1.12
+define CORT2_MESA_Y = 676
+
+screen cortinilla_cap2_cumple():
+    zorder 95
+
+    $ r = CORT2_RITMOS["cumple"]
+
+    timer 0.01 action Function(cort_sonar, "album_cumple")
+
+    add Tile("ui/album/papel.png")
+
+    for i, h in enumerate(PETALO_ORDEN):
+        fixed:
+            xysize (1920, 1080)
+            at cort2_baja(r["fotos"] - 0.45 + i * r["paso_foto"])
+            use cort2_franja(h, 384 * i, 384)
+            add Tile("ui/album/papel.png") xysize (10, 1080) xpos (384 * i - 5)
+
+    ## Las de los lados, primero: Miku queda delante.
+    for i in (0, 4, 1, 3, 2):
+        $ h = PETALO_ORDEN[i]
+        $ cx, cy = CORT2_FIESTA[h]
+        add ("images/sprites/" + h + "_sprites/cap2/" + h + "_c2_radiante.png"):
+            pos (192 + 384 * i - int(cx * CORT2_FIESTA_ZOOM), 150 - int(cy * CORT2_FIESTA_ZOOM))
+            zoom CORT2_FIESTA_ZOOM
+            at cort2_asoma(r["fotos"] + i * r["paso_foto"])
+
+    ## La penumbra: cinco velos, uno menos por vela.
+    for i in range(5):
+        add Solid("#1B1026") at cort2_aclara(r["velas"] + i * r["paso"], 0.16)
+
+    ## La mesa: un mantel de los cinco colores con sus motivos, y la washi de cada una de cenefa.
+    for i, h in enumerate(PETALO_ORDEN):
+        fixed:
+            pos (384 * i, CORT2_MESA_Y) xysize (384, 404)
+            add Tile("ui/album/papel.png") matrixcolor TintMatrix(hub_claro(PETALO_COLOR[h], 0.25))
+            for x, y, z, giro in CORT2_CONFETI:
+                add ("ui/hub_motivo_" + h + ".png") matrixcolor TintMatrix("#FFFFFF") at corcho_colocar((x, y), giro, z, 0.75)
+        add ("ui/album/washi_" + h + ".png") at corcho_colocar((192 + 384 * i, CORT2_MESA_Y), 0, 1.64, 1.0)
+
+    for i, h in enumerate(PETALO_ORDEN):
+        $ x = 192 + 384 * i
+        add ("ui/album/washi_" + h + ".png") matrixcolor TintMatrix("#FFF4F4") at corcho_colocar((x, CORT2_MESA_Y - 92), 90, 0.72, 1.0)
+        fixed:
+            xysize (200, 200)
+            pos (x, CORT2_MESA_Y - 172) anchor (0.5, 1.0)
+            at cort2_llama(r["velas"] + i * r["paso"], r["soplo"] + 0.05 * i)
+            add "ui/mj_foco.png" align (0.5, 1.0) xysize (190, 190) matrixcolor TintMatrix("#FFC04D") alpha 0.35
+            add "ui/petalo.png" align (0.5, 1.0) crop (51, 2, 58, 81) rotate 180 zoom 1.25 matrixcolor TintMatrix("#F7A531")
+            add "ui/petalo.png" align (0.5, 0.96) crop (51, 2, 58, 81) rotate 180 zoom 0.65 matrixcolor TintMatrix("#FFF0B5")
+
+    ## La tarjeta de la tarta.
+    fixed:
+        pos (560, 748) xysize (800, 318)
+        at cort_aparece(r["rotulo"] - 0.15, 0.25)
+        add Solid("#1B1026", xysize=(800, 318)) pos (8, 10) alpha 0.22
+        add Tile("ui/album/papel.png")
+    use cort2_textos(_("CAPÍTULO 02"), _("Cinco deseos"), _("5 de mayo"), r, 960, 762, "#D9D2E6")
+
+    ## Pedido el deseo, llueven pétalos de los cinco colores.
+    add "sakura_petals" at cort_aparece(r["soplo"] + 0.15, 0.4)
+    add "sakura_petals" xoffset 300 at cort_aparece(r["soplo"] + 0.15, 0.4)
+
+
+## Motivos de cada franja del mantel: (x, y, zoom, giro).
+define CORT2_CONFETI = [
+    (66, 104, 0.60, -12), (196, 84, 0.42, 10), (322, 118, 0.60, 14),
+    (130, 206, 0.48, 16), (262, 214, 0.52, -14),
+    (62, 322, 0.56, 8), (194, 332, 0.42, -10), (326, 316, 0.58, -8),
+]
+
+transform cort2_baja(espera):
+    yoffset -1080
+    pause espera
+    easein 0.40 yoffset 0
+
+transform cort2_asoma(espera):
+    alpha 0.0 yoffset 260
+    pause espera
+    parallel:
+        linear 0.10 alpha 1.0
+    parallel:
+        easein 0.28 yoffset -18
+        ease 0.14 yoffset 0
+
+transform cort2_aclara(espera, a):
+    alpha a
+    pause espera
+    linear 0.18 alpha 0.0
+
+## Prende con un saltito, tiembla y se va hacia la derecha con el soplo.
+transform cort2_llama(prende, apaga):
+    alpha 0.0 xoffset 0
+    parallel:
+        yzoom 0.3
+        pause prende
+        easein 0.12 yzoom 1.15
+        block:
+            ease 0.22 yzoom 0.94
+            ease 0.26 yzoom 1.06
+            repeat
+    parallel:
+        pause prende
+        linear 0.06 alpha 1.0
+        pause (apaga - prende - 0.06)
+        easeout 0.16 alpha 0.0 xoffset 34
+
+
 label cortinilla_cap2_mayo:
     call cort2_tarjeta("mayo") from _call_cort2_tarjeta_3
+    return
+
+label cortinilla_cap2_cumple:
+    call cort2_tarjeta("cumple") from _call_cort2_tarjeta
     return
 
 ## Lo común de todas. clave = la de CORT2_RITMOS y la de su pantalla.
@@ -625,7 +752,10 @@ label cort2_tarjeta(clave):
     ## Blindada mientras entra, como «Cita completada». Las del cumpleaños pasan página:
     ## en la del fin el álbum se cierra.
     ## Los nombres, escritos enteros: así Ren'Py puede cargar las fotos por adelantado.
-    show screen cortinilla_cap2_mayo
+    if clave == "mayo":
+        show screen cortinilla_cap2_mayo
+    else:
+        show screen cortinilla_cap2_cumple
     $ citac_dismiss_previo = _dismiss_pause
     $ _dismiss_pause = False
     if clave in ("mayo", "cumple"):
@@ -652,6 +782,16 @@ label cortinilla_cap2_mayo_prueba:
     scene bg_cuarto_mc_dia
     with dissolve
     call cortinilla_cap2_mayo from _call_cortinilla_cap2_mayo_prueba
+    $ renpy.say(narrador, "Fin de la tarjeta.")
+    return
+
+
+label cortinilla_cap2_cumple_prueba:
+    $ ui_estilo = "album"
+    $ cort2_vistas = Cort2Vistas()
+    scene bg_cuarto_mc_dia
+    with dissolve
+    call cortinilla_cap2_cumple from _call_cortinilla_cap2_cumple_prueba
     $ renpy.say(narrador, "Fin de la tarjeta.")
     return
 

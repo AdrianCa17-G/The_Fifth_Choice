@@ -14,7 +14,7 @@ Genera, desde cero y sin material ajeno:
   game/audio/sfx/cort_mj_<h>_entrada.ogg   entrada de un minijuego (10_mj_transicion.rpy)
   game/audio/sfx/cort_mj_<h>_ganado.ogg    salida, minijuego ganado
   game/audio/sfx/cort_mj_<h>_saltado.ogg   salida, «Que lo haga ella» (una nota suave)
-  game/audio/sfx/cort_album_encuentro.ogg   tarjetas del Cap. 2 (U15)
+  game/audio/sfx/cort_album_<encuentro|cumple>.ogg   tarjetas del Cap. 2 (U15)
                                            (con el obturador, la pagina y el visor:
                                            «python generar_cortinillas.py album»)
   game/audio/sfx/acierto.mp3 / fallo.mp3   acierto y fallo dentro de los minijuegos
@@ -482,6 +482,7 @@ def derivar_album(ffmpeg):
 # Si cambias un tiempo aquí, cámbialo en CORT2_RITMOS y vuelve a generar.
 RITMOS_ALBUM = {
     "encuentro": dict(vuelo=0.34, washi=0.52),
+    "cumple": dict(fotos=0.75, paso_foto=0.10, velas=1.45, paso=0.26, titulo=2.95, soplo=4.55),
 }
 DO3, SOL3, DO4, MI4, SOL4 = 130.81, 196.00, 261.63, 329.63, 392.00
 LA4_, DO5, RE5_, MI5_, SOL5, DO6 = 440.00, 523.25, 587.33, 659.25, 783.99, 1046.50
@@ -569,6 +570,28 @@ def j_album_encuentro(ffmpeg):
     return p
 
 
+def j_album_cumple(ffmpeg):
+    """Caen las cinco fotos, se encienden las cinco velas (una nota cada una), el acorde
+    del título y, al final, el soplo que las apaga."""
+    r = RITMOS_ALBUM["cumple"]
+    p = Pista(6.4)
+    p.nivel = -3.0
+    p.apretar = 2.0
+    for i in range(5):
+        toque(p, r["fotos"] + 0.2 + i * r["paso_foto"], 180.0 + 12 * i, 0.20, 1800, 0.25 + 0.125 * i, 20 + i)
+    for i, f in enumerate([DO5, RE5_, MI5_, SOL5, DO6]):
+        t0 = r["velas"] + i * r["paso"]
+        aire(p, t0 - 0.05, 0.22, 1800, 6000, 0.09, 0.25, 0.2 + 0.15 * i, 30 + i)   # prende
+        cuerda(p, f, t0, 0.42, 1.3, 0.2 + 0.15 * i)
+        cuerda(p, f / 2, t0, 0.16, 1.3, 0.2 + 0.15 * i)
+    rasgueo(p, [DO4, MI4, SOL4, DO5, MI5_], r["titulo"], 0.34, 2.2)
+    rasgueo(p, [SOL4, DO5, MI5_], r["titulo"] + 0.45, 0.20, 1.8)
+    aire(p, r["soplo"] - 0.30, 0.95, 350, 2600, 0.42, 0.35, 0.5, 41)               # fuuu
+    cuerda(p, SOL5, r["soplo"] + 0.55, 0.20, 1.4, 0.45)
+    cuerda(p, DO6, r["soplo"] + 0.67, 0.18, 1.4, 0.55)
+    return p
+
+
 if __name__ == "__main__":
     ffmpeg = shutil.which("ffmpeg")
     ## «python generar_cortinillas.py album»: solo lo del Cap. 2, las cortinillas y las
@@ -579,6 +602,7 @@ if __name__ == "__main__":
         print("Album:")
         derivar_album(ffmpeg)
         guardar(j_album_encuentro(ffmpeg), "cort_album_encuentro", ffmpeg)
+        guardar(j_album_cumple(ffmpeg), "cort_album_cumple", ffmpeg)
         sys.exit(0)
     ## «python generar_cortinillas.py mj»: solo los dos efectos de minijuego
     ## (así no se reescriben los .ogg de las cortinillas).
