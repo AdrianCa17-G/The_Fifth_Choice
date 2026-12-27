@@ -18,14 +18,14 @@ Todo lo aprendido montando la interfaz. **Transversal**: vale para los tres cap�
 | `00_definiciones.rpy` | los `Character` (con `ui_personaje`) |
 | `07_ui.rpy` | funciones de UI, flor, HUD, cinta del lugar, decisiones con peso |
 | `07b_collage.rpy` |	Collage de pensamientos del beat casa (datos `COLLAGE_CG` y `COLLAGE_POS`) y los de la víspera del Cap. 2 (`COLLAGE_ALBUM_*`, `collage_album_prueba`) |
-| `06_main_menu.rpy` | menú principal: `main_menu` elige entre `menu_cap1` (aquí) y `menu_cap2` |
+| `06_main_menu.rpy` | menú principal: `main_menu` elige entre `menu_cap1` (aquí) y `menu_cap2`, que sale al terminar la apertura del Cap. 2 |
 | `06b_menu_cap2.rpy` | menú principal del Cap. 2 «El álbum abierto» y la elección de su música; tarjeta `cap2_aviso` para quien viene de la v1.1 |
 | `08_extras.rpy` | Galería (datos en GALERIA; los collages del beat de casa y de la víspera, con `visor_collage`), Finales (tarjetas que crecen con el progreso, `final_sprite`) y el popup de versiones (final_versiones) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de, confirmaciones y la lista `IDIOMAS` |
 | `09b_idioma_y_guia.rpy` | Selector de idioma con banderas (U17), ocultar la interfaz (U18), la Guía (`screen help`, U19) y `guia_autocomprobar()` |
 | `hub_mapa.rpy` |	Pantalla del mapa de hubs (`HUB_DESTINOS`, el orden de la tabla es el orden en pantalla)
 | `hub_corcho.rpy` | Mapa del hub del Cap. 2 «Flor de rutas» (`mapa_corcho`, `CORCHO_PLANES`), «Cita completada» (`cita_completada`, `CITAC_*`) y sus pruebas (`mapa_corcho_prueba`, `cita_completada_prueba`) |
-| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: `obturador` y `pagina` (transiciones), su sonido (`album_con_sonido`, `config.with_callback`) y `cortinillas_album_prueba`; el calendario de hojas (`calendario_hoja`) la tarjeta del capítulo (`cortinilla_cap2_inicio`) y las cinco de U15 (Encuentro, 5 de mayo, Cinco deseos, fin y final malo) |
+| `13b_cortinillas_album.rpy` | Cortinillas del Cap. 2: `obturador` y `pagina` (transiciones), su sonido (`album_con_sonido`, `config.with_callback`) y `cortinillas_album_prueba`; el calendario de hojas (`calendario_hoja`), la tarjeta del capítulo (`cortinilla_cap2_inicio`) y las cinco de U15 (Encuentro, 5 de mayo, Cinco deseos, fin y final malo) |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar un capítulo (`PROG_IMAGEN`, `progreso_chicas`; la del Cap. 2, `progreso_album`) y el mejor % por hermana (`persistent.prog_mejor`) |
 | `12_e6_boletin.rpy` | Evento 6: boletín de notas (`boletin_cinco`), tintes del CG de las cinco y su audio. La Galería vive en `08_extras.rpy` |
 | `15_chat_grupo.rpy` | Chat del grupo «¡Equipo Quintillizas + Tutor!» (`chat_grupo`, `chat_ver`) y los mensajes de sus tres apariciones (`CHAT_DEBUT`, `CHAT_SEMANA`, `chat_sabado`, `chat_e6`); variante álbum del Cap. 2 por `ui_estilo` |

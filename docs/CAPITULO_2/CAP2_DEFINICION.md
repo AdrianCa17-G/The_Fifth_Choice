@@ -903,7 +903,8 @@ lo que no está escrito ahí queda para G12:
     Miku tiene que verse tranquila, no apagada.
   - `radiante` es también el sprite del 60 % de la barra.
 - **Regla de estreno:** en el Cap. 2, cada hermana estrena la ropa de calle en su CG
-  del acuario; su sprite de calle sale después.
+  del acuario; su sprite de calle sale después. Vale también para la interfaz: por eso la
+  tarjeta del capítulo y el menú del álbum esperan al final de la apertura (27/12).
 - **`c2_radiante`** se estrena en la cita de cada hermana, en un momento que ven las tres
   ramas, y se repite una vez solo en la cálida. No sale en la apertura.
 - **Atuendos decididos (A00, 02/12/2026):**
@@ -947,10 +948,10 @@ lo que no está escrito ahí queda para G12:
 
 | Elemento | Cap. 2 |
 |---|---|
-| Menú principal | «El álbum abierto»: **hecho (U05)**, propio del capítulo y sin nada del menú del Cap. 1 (GUIA_UI §4). Sustituye al del Cap. 1 cuando existe `persistent.cap1_estado` y `CAP2_DISPONIBLE` es True (`ui_estilo` no sirve aquí porque viaja dentro de cada partida y el menú no tiene partida). «Capítulo 1» rejuega desde el principio; terminarlo otra vez sustituye el estado con el que empieza el Cap. 2. Faltan los sprites y el fondo definitivos (A23) |
+| Menú principal | «El álbum abierto»: **hecho (U05)**, propio del capítulo y sin nada del menú del Cap. 1 (GUIA_UI §4). Sustituye al del Cap. 1 **al terminar la apertura** (27/12), porque enseña la ropa de calle; hasta entonces, el del Cap. 1 lleva la cinta «Capítulo 2» si existe `persistent.cap1_estado` y `CAP2_DISPONIBLE` es True (`ui_estilo` no sirve aquí porque viaja dentro de cada partida y el menú no tiene partida). «Capítulo 1» rejuega desde el principio; terminarlo otra vez sustituye el estado con el que empieza el Cap. 2. Faltan los sprites y el fondo definitivos (A23) |
 | Logo del menú | **Hecho (U05)**, solo en el menú del Cap. 2: misma composición con los sprites de calle `c2_`, cantoneras y washi (`generar_logo.py cap2`). El del Cap. 1 se queda en su menú |
 | Tema del menú | **Hecho (AU01, 19/12):** cover de piano de «Day 1» (Red Velvet, canal Marco D. Piano Tutorial), con permiso de su autor. `menu_elegir_musica` (`config.start_callbacks`) lo elige antes de que suene el menú (GUIA_RENPY §3). El cover de «Hatsukoi» (canal ESUG) se reserva para el Cap. 3 |
-| Tarjeta de capítulo | `cortinilla_cap2_inicio`: «La lista de invitados», cinta «Primavera». **Hecha (U05)** (GUIA_UI §4) |
+| Tarjeta de capítulo | `cortinilla_cap2_inicio`: «La lista de invitados», cinta «Primavera». **Hecha (U05)**; sale al final de la apertura (27/12) (GUIA_UI §4) |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4), con las cinco fotos de PixAI (A21) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
 | Otras tarjetas (como las del Cap. 1) | Encuentro con cada hermana, «5 de mayo» (la del inicio, cuya cinta cambia: abre el cumpleaños), «Cinco deseos» (al sentarse a la mesa), fin del capítulo y final malo: **hechas (U15)** (GUIA_UI §4). Encuentro ya sale en `cap2_hub`; las demás se enganchan en C07 y C10 |
@@ -1166,7 +1167,7 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
 | La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26, hecha el 25/12) | 9 |
 | Fotos de los fuegos de «Los pasos de la receta» (`images/mj_n2/`; 7 necesarias y 4 opcionales; M05b, hechas el 25/12) | 11 |
 | Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26) | 10 |
-| Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» | 3 |
+| Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» (en el menú del Cap. 1, cinta «Capítulo 2») | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja «DECISIÓN», «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |
 | Texturas de papel y cinta washi en los cinco colores | Set de UI |

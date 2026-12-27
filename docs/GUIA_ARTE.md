@@ -742,7 +742,8 @@ hasta los zapatos**, a diferencia de los del juego, que se cortan bajo la rodill
 
 El menú del Cap. 2 (`06b_menu_cap2.rpy`) es el álbum abierto, con las cinco dentro de una
 foto grande. **Provisional:** salen los `c2_neutral` (el marco de la foto tapa su corte bajo
-la rodilla) y el fondo del parque.
+la rodilla) y el fondo del parque. Sale al terminar la apertura del Cap. 2, así que sus
+sprites pueden llevar la ropa de calle sin adelantarla (27/12).
 
 **[NUEVO] A23 (vie 15 ene, por la tarde). Los sprites son obligatorios y de cuerpo completo, igual que
 los del Cap. 1 (decisión de Adrian, 19/12/2026); solo el fondo es prescindible:**

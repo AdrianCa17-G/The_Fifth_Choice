@@ -245,7 +245,7 @@ repetir el Cap. 1 nunca pisa la copia.
 
 **Menú principal.** Con `CAP2_DISPONIBLE` y `persistent.cap1_estado` el menú del Cap. 1 lleva
 una sexta cinta, «Capítulo 2»; el del Cap. 2 (`06b_menu_cap2.rpy`), con «Empezar el Capítulo 2»,
-sale al terminar la apertura (27/12). Los dos entran por `cap2_desde_menu`, que devuelve la copia al
+sale al terminar la apertura (27/12). El final malo no guarda copia: no desbloquea nada. Los dos entran por `cap2_desde_menu`, que devuelve la copia al
 store (`cargar_estado_cap1()`) y salta a `cap2_inicio`. Quien no tenga copia
 ve la tarjeta siguiente.
 
@@ -257,7 +257,7 @@ ve la tarjeta siguiente.
   (no cambian después del hub 3) y clima, entrada a los exámenes y promesas, de las reglas del
   Cap. 1. **Si cambian `cap1_interconexion_6`, `e6_iniciar` o `e6_marcar_ganchos`, cambiar también esta.**
 - `cap2_desde_v11` (`03_cap2_inicio.rpy`) pregunta el domingo, lo único que falta, con las opciones del
-  Evento 6, y guarda `cap1_estado`: desde ahí sale siempre el menú del Cap. 2. Los `eco_*` quedan en `None`.
+  Evento 6, y guarda `cap1_estado`: desde ahí el menú lleva la cinta «Capítulo 2» y, terminada la apertura, sale el del Cap. 2. Los `eco_*` quedan en `None`.
 - La foto es de la última partida que cerró el hub 3 (también desde Repetir → Días de tutoría), no
   siempre la que se terminó. Si falta o acabó en despido, la tarjeta ofrece rejugar el Cap. 1.
 

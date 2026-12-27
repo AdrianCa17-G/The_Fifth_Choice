@@ -1,8 +1,8 @@
 ################################################################################
 ## 06_main_menu.rpy (v5)
 ## Menú principal - The Fifth Choice
-## main_menu elige: el del Cap. 1 (menu_cap1, aquí) o, con el Cap. 1 terminado, el
-## del Cap. 2 (menu_cap2, 06b_menu_cap2.rpy).
+## main_menu elige: el del Cap. 1 (menu_cap1, aquí) o, terminada la apertura del
+## Cap. 2, el suyo (menu_cap2, 06b_menu_cap2.rpy).
 ## v5: cinco cintas (una por hermana, con su motivo). Al pasar el ratón por una
 ##     se enciende su sprite. Galería y Finales como opciones nuevas. Iconos de
 ##     utilidad (Acerca de, Ayuda, Salir) arriba a la derecha.

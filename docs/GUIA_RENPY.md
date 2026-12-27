@@ -247,6 +247,12 @@ prioridad de carga. Los estilos de `screens.rpy` (init −1) no ven variables de
 **Un `default` dentro de una pantalla se evalúa una vez por apertura**, y sirve
 para decidir «primera vez» (la entrada animada del menú principal).
 
+**«¿Ya llegó el jugador aquí?», sin variable nueva:** `renpy.seen_label("…")` vale para todas
+las partidas y sobrevive al reinicio (`menu_es_cap2`, `06b_menu_cap2.rpy`). Para probarlo como
+la primera vez, `renpy.mark_label_unseen("…")`: borrar el nombre de `persistent._seen_ever` no
+sirve, porque Ren'Py lo guarda con una huella. Borrar la carpeta de guardado tampoco basta: el
+persistente tiene copia en `game/saves`.
+
 **En ATL, las operaciones van entre paréntesis:** `rotate (i * 72)`.
 
 **La música del menú principal se reinicia** si el `Play` va dentro de la
