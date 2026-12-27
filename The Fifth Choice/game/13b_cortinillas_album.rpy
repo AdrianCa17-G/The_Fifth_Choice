@@ -353,7 +353,7 @@ label cortinilla_cap2_prueba:
 
 
 ################################################################################
-##  TARJETAS DE U15 — Encuentro, Cumpleaños y Fin del capítulo
+##  TARJETAS DE U15 — Encuentro, Cumpleaños, Fin del capítulo y Final malo
 ##
 ##  Mismas reglas que las demás del álbum (citac_animar): un clic las corta; saltando,
 ##  con «Transiciones» apagado o en rollback no salen. Además, cada una sale UNA vez por
@@ -372,6 +372,7 @@ define CORT2_RITMOS = {
     "cumple": dict(fotos=0.75, paso_foto=0.10, velas=1.45, paso=0.26, rotulo=2.75,
                    titulo=2.95, cinta=3.40, soplo=4.55, total=5.8),
     "fin": dict(tapa=1.10, golpe=1.65, rotulo=2.0, titulo=2.30, cinta=3.10, total=6.4),
+    "malo": dict(caen=1.0, paso=0.24, rotulo=2.7, titulo=3.1, cinta=3.8, total=7.2),
     "mayo": dict(total=7.6),            # el resto, CORT_RITMOS["largo"], como cort_examen.ogg
 }
 
@@ -532,14 +533,15 @@ label cortinilla_encuentro_prueba:
 
 
 ################################################################################
-##  5 DE MAYO, CUMPLEAÑOS y FIN DEL CAPÍTULO
+##  5 DE MAYO, CUMPLEAÑOS, FIN DEL CAPÍTULO y FINAL MALO
 ##
 ##  Uso (se enganchan en C07 y C10):
 ##      call cortinilla_cap2_mayo       # la del inicio, cuya cinta cambia a «5 de mayo»
 ##      call cortinilla_cap2_cumple     # «Cinco deseos», en el cumpleaños
 ##      call cortinilla_cap2_fin        # justo antes de progreso_chicas, en cap2_barra
+##      call cortinilla_cap2_malo       # abre o cierra el final malo; no suena
 ##  Todas acaban en negro, como cortinilla_cap2_inicio, y también sin animación.
-##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_<mayo|cumple|fin>_prueba
+##  PRUEBA: consola (Shift+O) → jump cortinilla_cap2_<mayo|cumple|fin|malo>_prueba
 ################################################################################
 
 ## Rótulo y título, centrados en x; la cinta, debajo.
@@ -833,6 +835,57 @@ transform cort2_tapa(espera, dur):
     easeout dur matrixtransform RotateMatrix(0.0, 0.0, 0.0) matrixcolor TintMatrix("#ffffff")
 
 
+## --- Final malo: el departamento de las cinco, en gris y a pantalla completa, con sus
+## polaroids delante. Ellas se borran una a una y por los huecos solo se ve la sala vacía.
+## Muda a propósito, también la entrada (sin `with pagina`).
+define CORT2_MALO_ORDEN = [2, 0, 4, 1, 3]           # turno en que se borra cada una
+
+screen cortinilla_cap2_malo():
+    zorder 95
+
+    default fotos = corcho_fotos()
+    $ r = CORT2_RITMOS["malo"]
+
+    fixed:
+        xysize (1920, 1080)
+        at cort2_gris
+
+        add "bg_departamento" xysize (1920, 1080)
+        add Solid("#000000") alpha 0.25
+
+        add "sakura_petals" alpha 0.35
+
+        for i, h in enumerate(PETALO_ORDEN):
+            $ p = corcho_plan(h)
+            fixed:
+                xysize CORCHO_POL
+                at corcho_colocar((212 + 374 * i, 338 + 22 * (i % 2)), p["giro"] * 2, 0.98, 1.0)
+                add "ui/album/mapa_sombra.png" pos (-34, -28) alpha 0.35
+                ## El hueco: la misma sala, algo más clara.
+                add Solid("#FFFFFF", xysize=CORCHO_VENTANA) pos (CORCHO_BORDE, CORCHO_BORDE) alpha 0.10
+                add "ui/album/mapa_polaroid.png"
+                fixed:
+                    xysize CORCHO_POL
+                    at cort2_borra(r["caen"] + CORT2_MALO_ORDEN[i] * r["paso"])
+                    use cort2_polaroid(p, fotos[h][0])
+                add ("ui/album/washi_" + h + ".png") at corcho_colocar((180, 4), -4, 0.85, 1.0)
+
+        ## La oscuridad sube desde abajo y deja sitio al título.
+        for k in range(6):
+            add Solid("#000000", xysize=(1920, 440 - 24 * k)) ypos (640 + 24 * k) alpha 0.20
+
+        use cort2_textos(_("FINAL MALO"), _("Fuera de la lista"), _("Fin"), r, 960, 740, "#C9C9C9", "#FFFFFF")
+
+
+transform cort2_gris:
+    matrixcolor SaturationMatrix(0.0)
+
+transform cort2_borra(espera):
+    alpha 1.0
+    pause espera
+    ease 0.7 alpha 0.0
+
+
 label cortinilla_cap2_mayo:
     call cort2_tarjeta("mayo") from _call_cort2_tarjeta_3
     return
@@ -844,6 +897,11 @@ label cortinilla_cap2_cumple:
 label cortinilla_cap2_fin:
     call cort2_tarjeta("fin") from _call_cort2_tarjeta_1
     return
+
+label cortinilla_cap2_malo:
+    call cort2_tarjeta("malo") from _call_cort2_tarjeta_2
+    return
+
 
 ## Lo común de todas. clave = la de CORT2_RITMOS y la de su pantalla.
 label cort2_tarjeta(clave):
@@ -858,14 +916,16 @@ label cort2_tarjeta(clave):
     stop music fadeout 0.6
 
     ## Blindada mientras entra, como «Cita completada». Las del cumpleaños pasan página:
-    ## en la del fin el álbum se cierra.
+    ## en la del fin el álbum se cierra y la del final malo no suena.
     ## Los nombres, escritos enteros: así Ren'Py puede cargar las fotos por adelantado.
     if clave == "mayo":
         show screen cortinilla_cap2_mayo
     elif clave == "cumple":
         show screen cortinilla_cap2_cumple
-    else:
+    elif clave == "fin":
         show screen cortinilla_cap2_fin
+    else:
+        show screen cortinilla_cap2_malo
     $ citac_dismiss_previo = _dismiss_pause
     $ _dismiss_pause = False
     if clave in ("mayo", "cumple"):
@@ -917,6 +977,16 @@ label cortinilla_cap2_fin_prueba:
     scene bg_departamento
     with dissolve
     call cortinilla_cap2_fin from _call_cortinilla_cap2_fin_prueba
+    $ renpy.say(narrador, "Fin de la tarjeta.")
+    return
+
+
+label cortinilla_cap2_malo_prueba:
+    $ ui_estilo = "album"
+    $ cort2_vistas = Cort2Vistas()
+    scene bg_departamento
+    with dissolve
+    call cortinilla_cap2_malo from _call_cortinilla_cap2_malo_prueba
     $ renpy.say(narrador, "Fin de la tarjeta.")
     return
 
