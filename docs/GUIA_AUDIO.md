@@ -285,7 +285,7 @@ Suenan por el canal `cortinilla` (ver §7). `cort_sonar(jingle)` reproduce
 **Las tarjetas del Cap. 2 (U15) suenan a álbum, no a campanitas.** `cort_album_encuentro`,
 `cort_album_cumple` y `cort_album_fin` son cuerda pulsada sintetizada (tipo ukelele, en Do
 mayor) con papel de `hoja.mp3`; los saca `python generar_cortinillas.py album` y van por el
-canal `cortinilla`. Encuentro es una sola para las cinco y muy corta, para no pisar la
+canal `tarjeta`. Encuentro es una sola para las cinco y muy corta, para no pisar la
 música de la cita. «5 de mayo» usa `cort_examen` (es la tarjeta del inicio, que usa
 `cort_capitulo`, con el cambio de cinta) y el final malo no suena. Sus tiempos están en
 `CORT2_RITMOS` y copiados en `RITMOS_ALBUM`: si cambia uno, cambia el otro.
@@ -440,6 +440,15 @@ En el `init python` de `13_transiciones.rpy`. Es para los jingles de las
 cortinillas (§4): **también va al mezclador de música**, porque es un motivo
 musical y no un golpe, y así no pisa ni `sound` ni la pista que esté sonando. No
 cicla. Las pantallas lo cierran con `stop cortinilla fadeout …` al terminar.
+
+```renpy
+renpy.music.register_channel("tarjeta", "sfx", loop=False)
+```
+
+En `13b_cortinillas_album.rpy`, para todas las tarjetas del Cap. 2, la del inicio incluida
+(`cort2_sonar`, a `CORT2_VOLUMEN`). **Va al mezclador de Sonido** (Adrian, 27/12): en el de
+Música se callaban al silenciar la música, y con el deslizador de fábrica (70 %, unos
+12 dB menos) sonaban muy por debajo del paso de página.
 
 Los efectos que no pueden cortarse entre sí van por `audio`, el canal de efectos
 de Ren'Py que admite varios sonidos a la vez: `play audio sfx_estomago`,

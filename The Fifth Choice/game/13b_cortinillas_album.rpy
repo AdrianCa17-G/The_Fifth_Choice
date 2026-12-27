@@ -241,6 +241,19 @@ label calendario_hoja_prueba:
 
 define CORT2_TOTAL = 5.4
 
+init python:
+    ## Canal de las tarjetas del Cap. 2, en el volumen de SONIDO: con la música silenciada
+    ## se siguen oyendo. El `cortinilla` del Cap. 1 va en el de Música.
+    renpy.music.register_channel("tarjeta", "sfx", loop=False)
+
+    CORT2_VOLUMEN = 0.6     # algo por encima del paso de página
+
+    def cort2_sonar(jingle):
+        """cort_sonar (13_transiciones.rpy), por el canal `tarjeta`."""
+        ruta = "audio/sfx/cort_" + jingle + ".ogg"
+        if renpy.loadable(ruta):
+            renpy.music.play(ruta, channel="tarjeta", loop=False, relative_volume=CORT2_VOLUMEN)
+
 ## Motivos de cada papel: (x, y, zoom, giro) dentro de su franja de 384 px.
 define CORT2_PRIMAVERA = [
     (40, 70, 0.80, -14), (344, 150, 0.95, 12), (36, 330, 1.00, 10), (350, 430, 0.75, -12),
@@ -256,7 +269,7 @@ screen cortinilla_cap2(mayo=False):
     $ r = CORT_RITMOS["largo"]
 
     if not mayo:
-        timer 0.01 action Function(cort_sonar, "capitulo")
+        timer 0.01 action Function(cort2_sonar, "capitulo")
 
     add Tile("ui/album/papel.png")
 
@@ -352,7 +365,7 @@ label cortinilla_cap2_inicio:
     $ _dismiss_pause = citac_dismiss_previo
     $ renpy.pause(CORT2_TOTAL - PAGINA_TOTAL)
 
-    stop cortinilla fadeout 0.6
+    stop tarjeta fadeout 0.6
     scene bg_negro
     hide screen cortinilla_cap2
     with Dissolve(0.8)
@@ -379,7 +392,7 @@ label cortinilla_cap2_prueba:
 ##  Mismas reglas que las demás del álbum (citac_animar): un clic las corta; saltando,
 ##  con «Transiciones» apagado o en rollback no salen. Además, cada una sale UNA vez por
 ##  partida: volver atrás y avanzar no la repite (cort2_animar).
-##  Suenan por el canal `cortinilla` (cort_sonar), para poder callarlas al cortar. El
+##  Suenan por el canal `tarjeta` (cort2_sonar), para poder callarlas al cortar. El
 ##  sonido lo lanza un `timer` de la pantalla y no el label: la animación empieza a contar
 ##  con las fotos ya cargadas, y desde el label sonaba hasta 1 s antes que la imagen.
 ##
@@ -457,7 +470,7 @@ screen cortinilla_encuentro(h):
     $ p = corcho_plan(h)
     $ r = CORT2_RITMOS["encuentro"]
 
-    timer 0.01 action Function(cort_sonar, "album_encuentro")
+    timer 0.01 action Function(cort2_sonar, "album_encuentro")
 
     add ("ui/album/collage_" + h + ".webp") at cort_aparece(0.0, 0.25)
 
@@ -528,7 +541,7 @@ label cortinilla_encuentro(h):
     $ renpy.pause(0.3, hard=True)
     $ renpy.pause(CORT2_RITMOS["encuentro"]["total"] - 0.3)
 
-    stop cortinilla fadeout 0.2
+    stop tarjeta fadeout 0.2
     hide screen cortinilla_encuentro
 
     $ quick_menu = cort_qm_previo
@@ -604,7 +617,7 @@ screen cort2_franja(h, x, ancho):
 screen cortinilla_cap2_mayo():
     zorder 95
 
-    timer 0.01 action Function(cort_sonar, "examen")
+    timer 0.01 action Function(cort2_sonar, "examen")
     use cortinilla_cap2(mayo=True)
 
 transform cort2_sube(espera):
@@ -649,7 +662,7 @@ screen cortinilla_cap2_cumple():
 
     $ r = CORT2_RITMOS["cumple"]
 
-    timer 0.01 action Function(cort_sonar, "album_cumple")
+    timer 0.01 action Function(cort2_sonar, "album_cumple")
 
     add Tile("ui/album/papel.png")
 
@@ -779,7 +792,7 @@ screen cortinilla_cap2_fin():
     default visitadas = list(hub_lista(2)[:3])
     $ r = CORT2_RITMOS["fin"]
 
-    timer 0.01 action Function(cort_sonar, "album_fin")
+    timer 0.01 action Function(cort2_sonar, "album_fin")
 
     add Tile("ui/album/papel.png")
     for k, h in enumerate(visitadas):
@@ -953,7 +966,7 @@ label cort2_tarjeta(clave):
     $ _dismiss_pause = citac_dismiss_previo
     $ renpy.pause(CORT2_RITMOS[clave]["total"] - PAGINA_TOTAL)
 
-    stop cortinilla fadeout 0.6
+    stop tarjeta fadeout 0.6
     scene bg_negro
     $ renpy.hide_screen("cortinilla_cap2_" + clave)
     with Dissolve(0.8)
