@@ -478,8 +478,8 @@ corta.
   ella empieza a contar algo de su madre y lo corta con «Olvídalo».
 - **Fría:** «Buscarlo en el súper». Un sobre de condimento; la tarjeta acaba en una
   bolsa de la compra.
-- **Momento cálido (CG 5):** en la puerta de su edificio le arregla el cuello de la
-  camisa («No vas a venir así al cumpleaños»), siembra su lado de la moda («Un día de
+- **Momento cálido (CG 5):** en la puerta de su edificio lo agarra de la camisa con una mano
+  y le arregla el cuello («No vas a venir así al cumpleaños»), siembra su lado de la moda («Un día de
   estos te arreglo entero») y se le escapa un «Así te ves guapo». Antes decía su
   nombre; se cambió por el doblaje.
 - No sale ninguna cocina en pantalla: el plato aparece en la mesa del cumpleaños. La

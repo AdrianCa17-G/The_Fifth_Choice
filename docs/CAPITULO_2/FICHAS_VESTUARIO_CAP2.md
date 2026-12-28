@@ -1245,8 +1245,8 @@ Negativo:
 
 ### cg_ichika_escena · la cita
 
-**Semilla:** ____ · **Keeper:** render 2 de la primera tanda. **Retoque:** dedos con la herramienta
-de manos de PixAI, si hace falta.
+**Semilla:** ____ · **Keeper:** render 2 de la primera tanda. **Retoque (28/12/2026):** el tirante
+rosa caía por el brazo junto al borde del suéter; ahora sube y se apoya en el hombro.
 
 **Líneas:** sostiene 13, de la l. 312 a la 336. Tronco común (antes del menú de gesto).
 

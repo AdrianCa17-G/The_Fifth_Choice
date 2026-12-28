@@ -281,7 +281,8 @@ o el Replay empieza sin fondo.
 sound en medio lo corta.
 
 **Pantalla + `renpy.pause` nunca con `modal True`**: la pausa no termina y el
-juego se cuelga sin error. Ver `GUIA_UI.md` §5.
+juego se cuelga sin error. Ver `GUIA_UI.md` §5. Para capturar una pantalla modal en una prueba
+(el visor de la Galería): `renpy.call_screen` y, encima, otra pantalla con un `timer` que haga la captura.
 
 **Ver en pantalla un archivo de `tl/` entero, sin testcases** (T2c, 23/12). En una copia del proyecto:
 `config.language` en un `init` temprano y `config.label_overrides` para mandar `splashscreen` a un label
