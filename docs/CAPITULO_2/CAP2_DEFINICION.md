@@ -756,6 +756,47 @@ Son color, no tramas (§7.5).
 escribir: él suelta «Yo los cumplí hace tres semanas. No se lo dije a nadie.» y las cinco
 se indignan.
 
+### El pelo de Nino (decidido el 27/12/2026)
+
+- **Origen:** jugadores preguntaron por qué lo lleva corto desde el inicio.
+- **Motivo:** de niñas, las cinco lo llevaban largo, como su madre (se ve en `cg_madre_foto`). Cada
+  una se lo fue cambiando; Itsuki lo conserva largo. Nino fue la última: se lo cortó justo antes de
+  empezar en este instituto, antes de conocer al protagonista. Creyó que así dolería menos acordarse
+  de ella, y no fue así. Conserva los lazos de entonces. No se copia el motivo del anime.
+- **Ya puesto (27/12):** en su cita, el verdulero nota el pelo corto (`cap2_nino_m2`, sobre
+  `cg_nino_regateo`; lo ven las tres ramas).
+- **G11, la mesa.** Lo ven todos, con humor. Texto aprobado:
+
+  ```renpy
+  yotsuba "¡El álbum de los cumpleaños! ¡Esta es del año pasado!"
+  mc "¿Y esta quién es? La del pelo hasta la cintura."
+  narrador "Cuatro cabezas giraron hacia la misma."
+  nino "...Soy yo."
+  mc "¿Te lo cortaste?"
+  nino "No. Se me encogió."
+  ichika "Salió así del baño y nadie se atrevió a decir nada en toda la cena."
+  itsuki "Yo dije que te quedaba bien."
+  nino "Mentira. Dijiste: «Por fin vas a tardar menos en el baño»."
+  ```
+
+- **Cuidado en G11:** si se jugó la cita de Nino, él ya oyó al verdulero. Las preguntas de él
+  necesitan una variante en la que ya lo sabe.
+- **G12, la cocina.** Solo en la cálida. Texto aprobado:
+
+  ```renpy
+  nino "De niñas, las cinco llevábamos el pelo largo, igual que mi madre."
+  nino "Mis hermanas se lo fueron cambiando. Yo no quise. Sentía que era algo suyo."
+  mc "¿Y por qué te lo cortaste?"
+  nino "Porque me miraba al espejo y me acordaba de ella. Pensé que así dolería menos."
+  mc "¿Y dolió menos?"
+  nino "...No."
+  narrador "Se tocó uno de los lazos."
+  nino "Estos los usaba cuando lo tenía largo. No fui capaz de guardarlos."
+  ```
+
+- Quien escriba G11 y G12 puede ajustar cómo entran y salen estas líneas, no el motivo. El álbum es
+  solo texto: no pide arte nuevo.
+
 ### La madre (premio de 3 de 3, decidido el 21/12/2026)
 
 - **Origen:** jugadores del Cap. 1 preguntaron por qué no se ve a la madre ni hay
@@ -1048,7 +1089,7 @@ rondaría las 48.300, a ~1.700 del tope.
   | Yotsuba | 2.546 | Nada |
   | Ichika | 2.648 | Nada |
   | Miku | 2.385 | Ampliar ~115 en RV3 (9 ene) |
-  | Nino | 2.446 | Quizá ~55: se decide en RV4 (10 ene) |
+  | Nino | 2.472 (27/12, con las tres líneas del verdulero) | Quizá ~28: se decide en RV4 (10 ene) |
   | Itsuki | 2.498 | Nada |
 
   Se amplía antes de traducir cada cita (CRONOGRAMA §3 bis).
@@ -1322,7 +1363,8 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
     Cap. 1.
 - **Cita de Ichika (G03), para RV2 (3 ene): decidido el 19/12, no se amplía.** El pulido de G08 señaló
   que podía recuperar ~350 palabras, pero con 2.648 ya pasa de las ~2.500 de la regla de §10.
-- **Cita de Nino, para RV4 (10 ene): DECISIÓN PENDIENTE.** Si se le suman ~55 palabras para llegar a 2.500.
+- **Cita de Nino, para RV4 (10 ene): DECISIÓN PENDIENTE.** Si se le suman ~28 palabras para llegar a 2.500
+  (tiene 2.472 desde el 27/12).
   El Cap. 2 no tiene aún nada traducido: se pueden cambiar líneas hasta que empiece el inglés de cada
   cita (TB-1, 12 ene, para Miku y Nino). Solo es intocable el texto publicado del Cap. 1.
 - **`cg_foto_acuario`:** decidir la ropa del protagonista ese domingo antes de generarlo.
