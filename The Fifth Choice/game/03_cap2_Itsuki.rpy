@@ -45,47 +45,53 @@
 ##  pollo», «farolillos», «taburete», «fajín».
 ################################################################################
 
-## --- [NUEVO] Assets de la cita (rutas propuestas; Code las confirma) ----------
+## --- Assets de la cita --------------------------------------------------------
 
-## Fondo: una calle estrecha de puestos de comida, a media tarde. Toldos de colores,
-## humo de las planchas, carteles escritos a mano, farolillos de papel colgados
-## (todavía apagados) y, a un lado, un par de mesas altas con taburetes.
-## Sirve para toda la cita (la entrada de la calle sale en el CG 1).
+## Fondo: una calle estrecha de puestos de comida, a media tarde, vista desde el
+## centro. Toldos de colores, una plancha de bolitas de pulpo, vaporeras de bambú,
+## carteles en blanco, farolillos rojos apagados en fila a los dos lados y dos
+## mesas altas. Sirve para toda la cita.
 image bg_calle_puestos = "images/bg/cap2_citas/calle_puestos.webp"
 
-## La misma calle al anochecer, con los farolillos encendidos (Mov. 5 y 6).
-image bg_calle_puestos_noche = Transform(
-    "images/bg/cap2_citas/calle_puestos.webp",
-    matrixcolor = BrightnessMatrix(-0.10) * SaturationMatrix(0.92) * TintMatrix("#f4d2b0")
+## La misma calle al anochecer (Mov. 5 y 6): Transform más la capa de farolillos
+## encendidos. El fondo tiene sol en el suelo y solo con el Transform no es de noche.
+image bg_calle_puestos_noche = Composite(
+    (1920, 1080),
+    (0, 0), Transform(
+        "images/bg/cap2_citas/calle_puestos.webp",
+        matrixcolor = BrightnessMatrix(-0.13) * SaturationMatrix(0.80) * TintMatrix("#b898b0")
+    ),
+    (0, 0), "images/bg/cap2_citas/calle_puestos_farolillos.webp"
 )
 
 ## CG 1 · Llegada (sección de Itsuki en la Galería). Plano POV, sin el MC. Itsuki
-## bajo el cartel de la entrada de la calle de puestos, con la libreta pequeña
-## abierta en una mano y un lápiz en la otra. Muy seria, repasando la página.
-## Detrás, los toldos y el humo de los puestos.
+## bajo el cartel en blanco de la entrada, con la libreta pequeña abierta en una mano
+## y un lápiz en la otra. Muy seria, repasando la página. Detrás, los farolillos y
+## los puestos.
 image cg_itsuki_libreta = "images/cg/cap2_citas/itsuki_libreta.webp"
 
 ## CG 2 · La cita (sección de Itsuki). Itsuki de pie junto a un puesto, con una
-## bandeja de bolitas de pulpo en una mano y un palillo en la otra, las mejillas
-## llenas y los ojos brillando. Del MC solo se ve un brazo por el borde del cuadro.
+## bandeja de bolitas de pulpo en una mano y un palillo en la otra, el carrillo
+## lleno, muy seria y con los ojos brillando. Del MC solo se ve un brazo por el borde
+## izquierdo.
 image cg_itsuki_puestos = "images/cg/cap2_citas/itsuki_puestos.webp"
 
-## CG 3 · La Grieta (sección de Itsuki). Plano cerrado, sin el MC. La libreta
-## abierta sobre una mesa alta: una página llena de líneas tachadas y una sola sin
-## tachar. La mano de Itsuki sostiene el lápiz encima, sin bajarlo.
+## CG 3 · La Grieta (sección de Itsuki). Sin el MC. Itsuki sentada detrás de la
+## libreta, abierta sobre la mesa: líneas tachadas y una palabra corta sin tachar,
+## bajo la punta del lápiz que tiene en la mano, sin bajarlo.
 image cg_itsuki_tachado = "images/cg/cap2_citas/itsuki_tachado.webp"
 
-## CG 4 · La Decisión (sección de Itsuki). Plano POV, sin el MC. Itsuki sentada en
-## el único taburete libre de la mesa alta, con la libreta cerrada entre las manos y
-## una bandeja con un solo pincho de pollo. Mira a quien tiene delante y espera.
+## CG 4 · La Decisión (sección de Itsuki). Plano POV, sin el MC. Itsuki sentada en un
+## taburete junto a la mesa alta, con la libreta cerrada y el lápiz entre las manos;
+## en la mesa, una bandeja con un solo pincho de pollo. Mira a quien tiene delante y
+## espera.
 image cg_itsuki_taburete = "images/cg/cap2_citas/itsuki_taburete.webp"
 
-## CG 5 · Momento cálido (sección de Itsuki). Solo en la rama cálida. Tono
-## romántico. La calle de noche, con los farolillos encendidos. Los dos sentados
-## en dos taburetes de la mesa alta, hombro con hombro. Itsuki, muy sonrojada y sin
-## mirarlo, le acerca el último pincho de pollo con una mano; la otra descansa sobre
-## la libreta cerrada, encima de la mano de él. Al MC se le ve de lado y de espaldas,
-## con la cara fuera de cuadro o tapada por un farolillo en primer plano.
+## CG 5 · Momento cálido (sección de Itsuki). Solo en la rama cálida. De noche, con
+## los farolillos encendidos a los dos lados. La mesa queda entre los dos y de él
+## solo se ve el brazo, por el borde derecho. Itsuki, muy sonrojada y sin mirarlo,
+## sostiene el último pincho en una mano y tiene la otra sobre la de él, encima de la
+## libreta.
 image cg_itsuki_pincho = "images/cg/cap2_citas/itsuki_pincho.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
@@ -1031,7 +1037,7 @@ label cap2_itsuki_m6:
         scene cg_itsuki_pincho
         with dissolve
 
-        narrador "Me senté. Los taburetes estaban tan juntos que nuestros hombros se tocaban."
+        narrador "Me senté. Los taburetes estaban tan juntos que nuestras rodillas se tocaban."
 
         narrador "Ella no se apartó."
 

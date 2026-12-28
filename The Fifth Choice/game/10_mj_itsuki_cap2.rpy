@@ -18,9 +18,9 @@
 ##           "mia", y None si se saltó (leerla con .get: sin jugar, datos va vacío).
 ##  Prueba:  jump mj_probar_itsuki_cap2  (consola Shift+O)
 ##
+##  Fondo: bg_calle_puestos_noche (A10). Si faltara calle_puestos.webp, bg_departamento.
+##
 ##  [NUEVO] arte provisional:
-##    · fondo: bg_calle_puestos_noche en cuanto exista calle_puestos.webp (A10);
-##      mientras tanto, bg_departamento.
 ##    · chibis con la ropa de calle (A11–A12): hoy los del Cap. 1.
 ##    · fotos de los seis puestos (A27): images/mj_it2/<clave>.webp (512×512). Con las
 ##      seis, salen en el repaso y en la calle; mientras falte una, solo texto.

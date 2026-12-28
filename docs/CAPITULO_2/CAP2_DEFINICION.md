@@ -543,7 +543,8 @@ corta.
   la disculpa (CG 3). Si `e6_disculpa_pendiente` está activa: «Lo anoté». **Cambió en
   G06: la disculpa es «el último hilo».** Si ella la tacha, ya no le debe nada y no
   queda ninguna razón para verlo; por eso la deja pendiente a propósito. Ella lo
-  empieza a decir y se corta; él lo entiende en un pensamiento.
+  empieza a decir y se corta; él lo entiende en un pensamiento. En el CG 3 sale ella detrás de la
+  libreta abierta, no solo su mano.
 - **Cálida:** «Decir lo de aquel día, sin adornos». Él se disculpa primero y ella
   responde con la suya, formal.
 - **Tibia:** «Romper el hielo con una broma y el último pincho». Quedan «a mano» con
@@ -552,11 +553,12 @@ corta.
   Él le devuelve lo de los seis puestos; ella le devuelve el precio exacto de sus cuatro
   pinchos y escribe «saldado» sobre la página entera. Es un gesto generoso, pero
   de transacción: gana el orgullo de los dos.
-- **Momento cálido (CG 5):** **cambió en G06.** De noche, bajo los farolillos, los
-  dos sentados juntos en dos taburetes de la mesa alta, hombro con hombro; ella,
-  sonrojada, le da el último pincho sin apuntarlo
-  y con la otra mano cierra la libreta, encima de la mano de él: «Esto no lo apuntes» (antes:
-  el último bocado «con las orejas rojas»). Es lo primero que le da gratis.
+- **Momento cálido (CG 5):** **cambió en G06 y en A10.** De noche, con los farolillos encendidos a los
+  dos lados. La mesa queda entre los dos y de él solo se ve el brazo, por el borde derecho (ya no van
+  «hombro con hombro»; en el texto son las rodillas las que se tocan). Ella, sonrojada, le da el último
+  pincho sin apuntarlo: lo sostiene en una mano y tiene la otra sobre la de él, encima de la libreta:
+  «Esto no lo apuntes» (antes de G06: el último bocado «con las orejas rojas»). Es lo primero que le da
+  gratis.
 - **Semillas del Mov. 2 (pulido G06):** en la libreta hay una línea vieja tachada,
   «Compañera de laboratorio: un libro de química» (se lo devolvió el último día del colegio
   anterior y no han vuelto a hablar), que sostiene la Grieta; e «Ichika no presta. Regala.
@@ -1086,7 +1088,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 
 | Asset | Cantidad |
 |---|---|
-| Citas: 4 fijos + 1 cálido por hermana | 25 |
+| Citas: 4 fijos + 1 cálido por hermana (hechos los 25, A06–A10) | 25 |
 | Beats: 2 por beat | 6 |
 | Apertura: 5 individuales (`cg_<hermana>_acuario`) | 5 |
 | Apertura: `cg_raiha_tanque`, `cg_yotsuba_raiha` y `cg_foto_acuario` (sección «Capítulo 2») | 3 |
@@ -1119,6 +1121,8 @@ Hechos en A08 (20/12/2026): los cinco CG y el fondo, en `images/cg/cap2_citas/` 
 
 CG de la cita de Itsuki (G06): `cg_itsuki_libreta` (Llegada), `cg_itsuki_puestos` (la cita),
 `cg_itsuki_tachado` (Grieta), `cg_itsuki_taburete` (Decisión) y `cg_itsuki_pincho` (cálida).
+Hechos en A10 (27/12/2026), con el fondo y la capa de farolillos. Prompts y keepers en
+FICHAS_VESTUARIO_CAP2 §2bis.
 
 CG de la cita de Nino (G05): `cg_nino_bolsas` (Llegada), `cg_nino_regateo` (la cita),
 `cg_nino_mancha` (Grieta), `cg_nino_toldo` (Decisión) y `cg_nino_cuello` (cálida).
@@ -1141,7 +1145,7 @@ desenfocado o cortado).
 | Entrada del edificio al atardecer (`bg_entrada_edificio_tarde`, por Transform sobre el fondo del Cap. 1) | Despedida cálida de Nino |
 | Museo de historia, sala del Sengoku (`bg_museo_sengoku` + versión de cierre, `bg_museo_sengoku_cierre`, por Transform) | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
-| Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`, por Transform) | Cita de Itsuki |
+| Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`: Transform más la capa `calle_puestos_farolillos.webp`) | Cita de Itsuki |
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
 | Sala de los Uesugi (`bg_sala`, `images/bg/sala.webp`; hasta que llegue, `comedor.webp`) [NUEVO] (A28) | Víspera y, desde C06, dos escenas del Cap. 1 |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
@@ -1251,10 +1255,8 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
   - `verdulero`, `vendedor`, `puestera` y `default itsuki_disculpa_cap2` viven en
     `00_definiciones.rpy`. Las variables de la cita de Nino ya estaban allí.
   - `audio.cita_nino` y `audio.cita_itsuki` siguen en el archivo de cada cita, como `cita_miku`.
-  - **Provisional:** los CG `cg_itsuki_libreta`, `_puestos`, `_tachado`, `_taburete`, `_pincho` y
-    el fondo `calle_puestos.webp` (A10) no existen todavía: se ve el tablero
-    de Ren'Py («Couldn't find file»). Los de Nino y `calle_comercial.webp` están desde A09 (26/12). Basta con soltar los archivos en las rutas
-    ya definidas. La música de las cinco citas ya está (AU01, 19/12).
+  - El arte de las citas ya está: Nino y `calle_comercial.webp` desde A09 (26/12); Itsuki,
+    `calle_puestos.webp` y la capa de la noche desde A10 (27/12). La música de las cinco citas, AU01 (19/12).
   - Prueba: `jump cap2_citas_prueba` (GUIA_UI §4).
 - **M03a (15/12/2026):** los minijuegos del cumpleaños se registran con
   `mj_registrar(..., cap=2)`: `mj_ejecutar` mira `rama_cap(h, 2)`, guarda en `cumple_mj[h]`
@@ -1263,8 +1265,8 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
 - **U04a (16/12/2026):** con `ui_estilo` «album», `cap2_hub(n)` hace `scene mapa_corcho_fondo`
   + `with pagina` y `call screen mapa_corcho(n)` (`hub_corcho.rpy`), que devuelve la hermana igual
   que `mapa_hub`; sin el estilo, sigue el mapa de bandas. `mapa_hub` no cambia. Los textos de los
-  planes viven en `CORCHO_PLANES` (§5). Las fotos de PixAI ya están (A21, 19/12). Faltan los fondos de las otras cuatro citas (A07–A10; el del parque ya está, A06), que también
-  son el fondo de cada polaroid.
+  planes viven en `CORCHO_PLANES` (§5). Las fotos de PixAI ya están (A21, 19/12). Los fondos de las cinco citas ya están (A06–A10); son también
+  el fondo de cada polaroid.
 - **U04b (19/12/2026):** `cap2_hub` hace `call cita_completada` justo después de apuntar la cita en
   `hub_visitadas_cap2`. No recibe nada, no guarda estado de partida ni toca puntos: lee la última
   de la lista y su rama (`hub_rama(h, 2)`). Sin el estilo álbum no hace nada.

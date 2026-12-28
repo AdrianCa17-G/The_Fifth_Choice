@@ -1839,6 +1839,211 @@ Negativo (el de la tercera tanda):
 
 ---
 
+### CG de la cita de Itsuki y fondo de la calle de puestos (A10, 27/12/2026)
+
+**Configuración:** la de los CG de A06 a A09.
+- Tsubaki.2 Pro (7.800), con campo negativo.
+- LoRA de personaje `中野五月 サンプル(アニメ)Tsubaki.2バージョン` a 0.8 + LoRA de serie a 0.3.
+- 1280×720, tandas de 4, y después `escalar_cgs.py`.
+- Pesos `(token:1.2)` entre 1.15 y 1.45.
+
+**Fondo:** sin LoRA de personaje, con la de serie a 0.3. Se hizo antes que los CG.
+
+| Imagen | Tandas | Keeper | Semilla | Retoque |
+|---|---|---|---|---|
+| `bg_calle_puestos` | 1 | Render 1 | 2093973998564219231 | Ninguno; la noche lleva una capa de farolillos encendidos |
+| `cg_itsuki_libreta` | 1 | Render 4 | 2093975613241150187 | Manos, por Adrian |
+| `cg_itsuki_puestos` | 1 | Render 3 | 2094094384526369602 | Manos, por Adrian |
+| `cg_itsuki_tachado` | 2 | Tanda 1, render 3 | 2094096561236617550 | Mesa, libreta y manos subidas; líneas de la página pintadas; ahoge completado. Manos, por Adrian |
+| `cg_itsuki_taburete` | 1 | Render 1 | 2094100377105346472 | Boca neutra y pincho con trozos. Manos, por Adrian |
+| `cg_itsuki_pincho` | 2 | Tanda 2, render 3 | 2094103888562446319 | Farolillos a la derecha, ahoge completado, mancha del codo borrada y lienzo ampliado. Ya mide 1920×1080 |
+
+**Lecciones nuevas de A10 (valen para los CG de los beats y del cumpleaños):**
+- **La ropa se describe entera aunque la vaya a tapar una mesa.** Sin la falda en el prompt, los cuatro
+  renders del CG 5 salieron con falda crema, y dos con la blusa de manga corta.
+- **Sentada a la mesa y de frente, lo que hay sobre la mesa cae bajo la caja de texto** (4 de 4 en el CG 3).
+  Pedir la cámara más alta no lo arregla: la tumba sobre la mesa (4 de 4). Sale mejor subir la mesa, el objeto
+  y las manos en el retoque, y completar el fondo por arriba.
+- **Comprobar cada CG con la caja real** (`ui/caja.png` en x 290, y 804): decidió el keeper del CG 5.
+- **`earnest expectant expression` da sonrisa** en 4 de 4, con `smile` a 1.25 en el negativo. La mirada sale bien:
+  se retoca la boca.
+- **La libreta se abre siempre como un libro**, aunque se pida la espiral arriba.
+- **Un brazo que cuelga, cortado por arriba, parece una pierna con pantalón corto.** Tiene que verse el arranque
+  del hombro.
+- **Para que del protagonista salga solo el brazo:** `only a male arm, ... the rest of him outside the frame beyond
+  the right edge` a 1.4, sin nombrar su camiseta, y `male neck, male chest` en el negativo. 4 de 4 sin barbilla.
+- **La receta de los dos brazos de ella hacia él** (A09) funciona también con él a la derecha.
+- **El ahoge sale cortado por arriba en más de la mitad**, aunque se pida margen a 1.25. Se elige el entero o se
+  completa en el retoque.
+- **Un fondo con sol en el suelo no se vuelve noche con un Transform.** Hace falta encender algo: una capa PNG
+  encima del mismo fondo.
+
+**Bloque de continuidad** (sale del fondo): `narrow lane of small wooden food stalls, warm honey brown wooden walls
+and counters, mustard yellow and cream striped awning, deep red awning, indigo blue awning, a straight row of
+identical tall bright red paper lanterns with black caps hanging at the same height, warm beige stone paving, thin
+white steam`.
+
+**Continuidad de objetos:** la libreta es pequeña, de tapa roja lisa y sin espiral, y se abre como un libro. El icono
+del minijuego (espiral arriba) se queda como está. El lápiz es amarillo. La bandeja de los pinchos es negra.
+
+---
+
+### bg_calle_puestos · la calle desde el centro
+
+**Contenido:** puesto de bolitas de pulpo a la izquierda, vaporeras de bambú a la derecha, farolillos rojos en fila a
+los dos lados y dos mesas altas al fondo. `bg_calle_puestos_noche` es el mismo fondo con un Transform y la capa
+`calle_puestos_farolillos.webp`. También es el fondo de la polaroid de Itsuki en el corcho y de su minijuego.
+
+**Del keeper:** el único de frente y centrado, con los farolillos a la misma altura («Todos a la misma altura»). Rojos,
+por «la cara tan roja como los farolillos».
+
+**Lo que se acepta:** farolillos alargados; la pared del puesto de la izquierda, cerrada; dos taburetes a la vista,
+que el sprite casi tapa; algo de sol en el suelo en la versión de noche.
+
+**Descartados:** el 4 (suplente), con la calle hacia la izquierda; el 3, cerrado por una pared; el 2, en diagonal.
+
+Positivo:
+```
+masterpiece, best quality, absurdres, scenery, outdoors, (no humans, empty food stall street, unoccupied, scenery only:1.2), camera at eye level, horizon line roughly horizontal, (frontal view straight down the middle of a narrow street of japanese food stalls:1.25), medium distance view, narrow pedestrian lane leading into the distance through the middle of the frame, (open empty space in the center of the frame:1.25), warm grey stone paving, (rows of small wooden street food stalls standing side by side on both sides of the lane:1.25), dark brown wooden stall frames and wooden counters, (a food stall in the left foreground with a mustard yellow and cream striped awning, an iron griddle full of round golden octopus balls on its counter:1.2), (thin white steam rising from the griddles:1.2), (a food stall on the right side with an indigo blue cloth awning, bamboo steamers stacked on its counter:1.15), more stalls with cream, orange and deep red cloth awnings further down the lane, (one straight row of identical round bright red paper lanterns hanging under the awnings along each side of the lane, all at the same height, evenly spaced:1.3), plain red paper lanterns in daylight, small blank cream paper price cards on the counters, plain blank wooden signboards above the stalls, (two tall small round wooden tables with a few wooden stools at the right side of the lane in the middle distance:1.15), old wooden buildings behind the stalls, a narrow strip of pale golden sky above the lane, (warm late afternoon sunlight, low golden sun:1.2), long soft shadows on the paving, warm golden light on the awnings and counters, bright colors, warm saturated colors, soft shading, clean lineart, detailed background, go-toubun no hanayome style, anime background art, wide shot
+```
+
+Negativo:
+```
+(1girl, 1boy, people, person, crowd, vendor, shopkeeper, cook, customers, pedestrians, character, human figure, silhouette, mannequin:1.3), girl, boy, child, face, animal, cat, (large legible text, signboard text, latin alphabet lettering, japanese text, kanji text, hiragana text, text on the lanterns, text on the curtains, vertical banner text, nobori flags, price numbers, logo:1.3), (stall in the center of the frame, table in the center of the frame, stools in the center of the frame, sign in the center of the street:1.25), (diagonal view of the street, side view of a single stall, close-up of food:1.2), (glowing lanterns, lit lanterns, lamps turned on, light bulbs, string lights, neon lights:1.2), (white lanterns, yellow lanterns, lanterns at different heights, crooked row of lanterns, lanterns in the center of the frame, giant lantern:1.2), (night, night market, dark sky, starry sky, dusk, blue hour, red sky, fireworks:1.25), midday light, bright blue sky, (arcade roof, covered arcade, glass ceiling, indoors, shopping mall, restaurant interior:1.25), entrance arch, archway, gate, torii, shrine, temple, elevator, elevator doors, sliding glass doors, (greengrocer, crates of vegetables, fruit stand, shelves of glass jars, teal awning, green awning:1.2), car, truck, food truck, motorcycle, bicycle, traffic light, road markings, tall modern buildings, skyscrapers, tangled power lines, hanging meat, whole fish, thick smoke covering the street, fire, flames, amusement park, ferris wheel, beach, rain, wet pavement, overcast sky, dark clouds, snow, autumn leaves, cherry blossoms, pink trees, dutch angle, tilted camera, rotated composition, diagonal horizon, fisheye, bird's eye view, top down view, aerial view, low angle, worm's eye view, frame, border, decorative frame, multiple views, split panel, letterboxing, blue color cast over the whole image, monochrome blue tint, desaturated washed out colors, blurry, watermark, text, signature
+```
+
+---
+
+### cg_itsuki_libreta · Llegada
+
+**Protagonista:** fuera de cuadro; la cámara es él.
+
+**Del keeper:** el cartel en blanco encima, los farolillos en fila hacia el fondo, el ahoge entero, y la libreta y el
+lápiz bien legibles.
+
+**Lo que se acepta:** la mirada va un poco por encima de la página; el cartel sale muy amarillo.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her knees, her figure filling most of the frame height, (clear margin above her hair, her head placed slightly lower in the frame:1.25), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, (she stands off center toward the right half of the frame:1.2), (she faces the viewer, her front fully visible, her face clearly visible:1.2), her body turned very slightly to one side, 1girl, solo, only one person in the entire image, only one face in the image, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair falling behind her back, (golden yellow star hair clips on both sides of her bangs:1.2), blue eyes, (very serious focused expression, studious concentrated look, closed mouth, level eyebrows:1.2), (eyes lowered, reading the small notebook in her hand, both eyes visible below her bangs:1.25), formal composed posture, standing straight, (holding a small open pocket notebook in one hand at chest height, the plain red back cover of the notebook facing the viewer, black spiral binding along its top edge:1.3), (a yellow wooden pencil held in her other hand, the pencil tip pointing at the notebook page:1.25), elbows close to her body, both hands fully inside the frame, cream blouse with long puffed sleeves, high ruffled collar, (long coral red flared maxi skirt with a small cherry print, small red cherries printed across the skirt:1.2), high waisted skirt, wide dark red sash belt tied in a bow at the front of her waist, outdoors, (standing at the entrance of a narrow lane of small wooden food stalls, a wide plain blank wooden signboard hanging across the top of the frame above her:1.2), warm honey brown wooden walls and counters, mustard yellow and cream striped awning, deep red awning, indigo blue awning, (a straight row of identical tall bright red paper lanterns with black caps hanging at the same height on the left side of the frame:1.2), plain red paper lanterns in daylight, warm beige stone paving, thin white steam rising from the stalls behind her, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, warm late afternoon sunlight from the front, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her hair and shoulders, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(looking at viewer, eye contact, looking away to the side:1.2), (smile, grin, open mouth, laughing:1.25), crying, tears, sad, angry, shouting, surprised, closed eyes, sweat drops, comic effects, (writing facing the viewer, handwriting, text on the notebook, title on the cover, picture on the cover:1.25), (large notebook, big book, textbook, clipboard, tablet, smartphone, loose sheets of paper, scroll, menu, two notebooks:1.25), (notebook covering her face:1.2), (two pencils, pen, brush, chopsticks, skewer, food in her hands, eating:1.2), (bag, handbag, shoulder bag, backpack:1.2), (cropped head, hair cut off by the top edge, hand cut off by the frame edge:1.25), (full body, feet, shoes:1.15), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.2), (from behind, back view, back to the viewer, looking back over her shoulder:1.25), strict side profile view of the face, centered symmetrical composition, dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, (silver hair clips, missing hair clip, hair ribbons, two ahoge, multiple antenna hairs:1.2), short hair, twintails, ponytail, braid, (pink skirt, magenta skirt, purple skirt, green skirt, pleated skirt, short skirt, miniskirt, knee length skirt:1.25), strawberry print, apple print, floral print, polka dots, large print, plain skirt, school uniform, red vest, sweater vest, blazer, cardigan, sailor collar, short sleeves, kimono, yukata, apron, cleavage, large breasts, (2girls, 3girls, multiple girls, duplicate character, twins:1.25), vendor, shopkeeper, customers, crowd, passersby, (male hand, male arm, hand in the foreground, extra hands, extra arms:1.2), male face, boy's face, second face, full male figure, (large legible text, signboard text, text on the lanterns, latin alphabet lettering, japanese text, kanji text, hiragana text, price numbers, logo:1.3), (glowing lanterns, lit lanterns, night, night market, dusk, dark sky, neon lights:1.2), bright blue sky, torii, shrine, temple, elevator, sliding glass doors, glass jars, crates of vegetables, thick smoke, fire, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, dark underlit scene, desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_itsuki_puestos · la cita
+
+**Protagonista:** el brazo por el borde izquierdo, con manga corta azul marino.
+
+**Del keeper:** el carrillo lleno y la cara seria a la vez, el ahoge entero y la bandeja en el centro, lejos de la caja.
+**No sonríe a propósito:** la primera sonrisa completa es la del pastelito con forma de pez.
+
+**Lo que se acepta:** el ahoge roza el borde de arriba; el cuello de volante, más abierto que en el sprite; la bandeja
+parece un cuenco.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, her figure filling most of the frame height, (clear margin above her hair, her head placed slightly lower in the frame:1.25), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands slightly right of the center of the frame, (her body turned three quarters toward the left side of the frame:1.15), (her face in three quarter view, her face clearly visible:1.2), 1girl, solo, only one girl in the image, only one face in the image, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair falling behind her back, (golden yellow star hair clips on both sides of her bangs:1.2), blue eyes, (both cheeks round and full of food, stuffed cheeks, chewing with her mouth closed:1.35), (small closed mouth, serious dignified expression:1.2), (wide open shining blue eyes, delighted bright gaze, relaxed level eyebrows:1.2), light blush on her cheeks, looking toward the left edge of the frame, standing upright, (holding a small boat shaped wooden tray of round octopus balls in one hand at chest height, takoyaki covered in glossy brown sauce and green seaweed powder:1.3), (a thin wooden toothpick held upright in her other hand near her shoulder:1.25), both hands fully inside the frame, cream blouse with long puffed sleeves, high ruffled collar, (long coral red flared maxi skirt with a small cherry print, small red cherries printed across the skirt:1.2), high waisted skirt, wide dark red sash belt tied in a bow at the front of her waist, (on the far left edge of the frame a blurred male arm, short sleeved navy blue shirt sleeve on his upper arm, bare forearm hanging down, the rest of him cut off by the left frame edge, out of focus:1.25), sharp focus on the girl, outdoors, (standing next to a small wooden street food stall on the right side of the frame, an iron griddle full of round golden octopus balls on its counter behind her:1.2), (thin white steam rising from the griddle:1.2), mustard yellow and cream striped awning crossing the top right of the frame, warm honey brown wooden walls and counters, (narrow lane of wooden food stalls stretching into the distance on the left side of the frame:1.15), deep red awning, indigo blue awning, a straight row of identical tall bright red paper lanterns with black caps hanging at the same height, plain red paper lanterns in daylight, warm beige stone paving, background softly out of focus, only two or three recognizable background elements, warm late afternoon sunlight from the front, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her hair and shoulders, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(broad smile, grin, open mouth, laughing, teeth, tongue:1.3), (food sticking out of her mouth, food held between her lips, toothpick in her mouth:1.25), (angry pout, annoyed, frowning, scowl:1.25), crying, tears, sad, surprised, scared, closed eyes, sweat drops, sparkles, comic effects, (live octopus, tentacles, squid:1.25), (large plate, bowl, big box, two trays, chopsticks, fork, skewer of meat:1.2), ice cream, candy, (notebook, book, pencil, smartphone, bag, handbag:1.2), (male face, boy's face, second face, male eyes, ear, cheek at the frame edge, male chin, male hair, dark hair at the frame edge, male head:1.3), (full male figure, male torso, man standing in the center, man in sharp focus:1.2), (long dark sleeve on the male arm, wristwatch, bracelet:1.2), (2girls, 3girls, multiple girls, duplicate character, twins:1.25), vendor, shopkeeper, customers, crowd, passersby, (third arm on the girl, extra arms, extra hands:1.2), (tray covering her face, hand covering her mouth:1.2), (cropped head, hair cut off by the top edge, hand cut off by the frame edge:1.25), (full body, feet, shoes:1.2), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.15), (from behind, back view, back to the viewer, looking back over her shoulder:1.25), strict side profile view of the face, dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, (silver hair clips, missing hair clip, hair ribbons, two ahoge, multiple antenna hairs:1.2), short hair, twintails, ponytail, braid, (pink skirt, magenta skirt, purple skirt, green skirt, pleated skirt, short skirt, miniskirt:1.25), strawberry print, floral print, polka dots, large print, plain skirt, school uniform, red vest, sweater vest, blazer, cardigan, sailor collar, short sleeves on the girl, kimono, yukata, apron, cleavage, large breasts, (large legible text, signboard text, text on the lanterns, latin alphabet lettering, japanese text, kanji text, hiragana text, price numbers, logo:1.3), (glowing lanterns, lit lanterns, night, night market, dusk, dark sky, neon lights:1.2), bright blue sky, thick smoke, fire, flames, elevator, sliding glass doors, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, dark underlit scene, desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_itsuki_tachado · Grieta
+
+**Protagonista:** fuera de cuadro.
+
+**Cambio respecto al comentario del .rpy:** pedía solo la mano y la libreta; se hizo con ella, como las otras Grietas,
+para que se vean las horquillas y el ahoge. La falda queda detrás de la mesa.
+
+**Del keeper:** la mirada baja y la libreta de tapa roja. Vista desde enfrente, la última línea queda arriba, lejos de
+la caja de texto.
+
+**Retoque:** la mesa, la libreta y las manos se subieron 145 px (en 1280×720) y toda la imagen bajó 38 px para que cupiera
+el ahoge, que se completó. Se pintaron las líneas de la página: todas tachadas menos una palabra corta, bajo la punta
+del lápiz; ninguna se puede leer.
+
+**Lo que se acepta:** las dos últimas líneas tachadas quedan bajo la caja; brazos algo cortos; encuadre simétrico.
+
+**Tandas:** la 2.ª, con la cámara más alta, se descartó entera (tumbada sobre la mesa). Los prompts son los de la 1.ª.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (view from across a small wooden table, the table top filling the lower part of the frame:1.25), (a small open notebook lying flat on the table in the center foreground, large in the frame:1.35), (medium close shot of the girl seated behind the table, from above her hair down to her waist:1.25), (clear margin above her hair, her head placed slightly lower in the frame:1.25), her body upright, horizon line roughly horizontal, she sits slightly right of the center of the frame, (she faces the viewer, her head bowed toward the notebook, her face clearly visible, both eyes visible below her bangs:1.25), 1girl, solo, only one person in the entire image, only one face in the image, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair falling behind her back, (golden yellow star hair clips on both sides of her bangs:1.2), blue eyes, (quiet hesitant expression, subdued wistful look, closed mouth, soft level eyebrows:1.25), (eyes lowered, looking down at the notebook page:1.3), (one hand holding a yellow wooden pencil above the page, the pencil tip hovering just over the paper:1.35), (her other hand resting flat on the table beside the notebook:1.2), (cream paper pages with several short rows of faint grey pencil scribbles, each row crossed out with one straight pencil line:1.2), writing too faint and small to read, (thin plain red cover edges visible around the pages:1.2), small pocket sized notebook, cream blouse with long puffed sleeves, high ruffled collar, wide dark red sash belt around her waist, outdoors, (seated at a tall round dark wooden table in a narrow lane of small wooden food stalls:1.15), warm honey brown wooden walls and counters behind her, deep red awning, indigo blue awning, a straight row of identical tall bright red paper lanterns with black caps hanging at the same height, plain red paper lanterns in daylight, background strongly out of focus, sharp focus on her face, her hand and the notebook, only two or three recognizable background elements, (low golden late afternoon sunlight falling on the notebook page and on her face:1.25), soft warm shade behind her, long soft pencil shadow on the paper, warm rim light along her hair and shoulders, quiet intimate moment, warm saturated colors, the cream page clearly the brightest area of the table, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(looking at viewer, eye contact, looking away to the side, looking up:1.3), (smile, grin, open mouth, laughing:1.25), (crying, tears, teary eyes, sobbing:1.25), angry, scowl, shouting, surprised, shocked, bored, sleepy, closed eyes, sweat drops, comic effects, (holding the notebook up, notebook in her hands, notebook in front of her face, closed notebook, paper held in both hands:1.35), (large book, textbook, thick book, magazine, loose sheets of paper, letter, scroll, menu, clipboard, tablet, smartphone, two notebooks:1.25), (large legible text, latin alphabet lettering, english text, japanese text, kanji text, hiragana text, numbers on the page, signboard text, text on the lanterns, logo:1.3), (drawing on the page, printed picture, heart shape, star shape, stamp, red ink, blood:1.2), (two pencils, pen, brush, chopsticks, skewer in her hand, eraser, pencil in her mouth:1.2), (food, plate, bowl, cup, drink, tray covering the notebook:1.2), (chin resting on her hand, hand on her cheek, head resting on the table, arms folded, lying down:1.25), school desk, classroom, library, bookshelf, indoors, cafe interior, (hand covering the notebook, notebook cut off by the frame edge, notebook at the bottom edge of the frame:1.25), (cropped head, hair cut off by the top edge, hand cut off by the frame edge:1.25), (full body, legs, feet, shoes:1.2), standing, (distant shot, wide shot, small figure, tiny figure:1.2), (extreme close-up, face only:1.15), (from behind, back view, back to the viewer, over the shoulder view:1.3), strict side profile view of the face, face hidden by her bangs, dutch angle, tilted camera, rotated composition, diagonal horizon, low angle, worm's eye view, bird's eye view, top down view, (silver hair clips, missing hair clip, hair ribbons, two ahoge, multiple antenna hairs:1.2), short hair, twintails, ponytail, braid, school uniform, red vest, sweater vest, blazer, cardigan, sailor collar, short sleeves, kimono, yukata, apron, cleavage, large breasts, (2girls, 3girls, multiple girls, duplicate character, twins:1.25), vendor, shopkeeper, customers, crowd, passersby, (male hand, male arm, third hand, extra hands, extra arms:1.3), male face, boy's face, second face, full male figure, (glowing lanterns, lit lanterns, night, night market, dusk, dark sky, neon lights:1.2), bright blue sky, thick smoke, fire, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, (dark underlit scene, face in shadow, silhouette:1.2), desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_itsuki_taburete · Decisión
+
+**Protagonista:** fuera de cuadro; la cámara es él. **Ningún taburete vacío a su lado:** en el texto solo quedaba uno
+libre.
+
+**Del keeper:** ahoge entero, libreta cerrada con el lápiz, falda y cerezas a la vista, un solo pincho en la bandeja.
+
+**Retoque:** la sonrisa se cambió por una boca neutra; al pincho se le separaron los trozos y se le añadió el palito por
+la izquierda (parecía un cruasán).
+
+**Lo que se acepta:** la cabeza ladeada; las manos tapan el lazo del fajín.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium shot of her seated, from above her hair down to her knees:1.3), her figure filling most of the frame height, (clear margin above her hair, her head placed slightly lower in the frame:1.25), camera at her eye level, her body upright and vertical in the frame, horizon line roughly horizontal, (she sits off center toward the right half of the frame:1.2), (she faces the viewer, her front fully visible, her face clearly visible:1.2), her body turned very slightly to one side, 1girl, solo, only one person in the entire image, only one face in the image, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair falling behind her back, (golden yellow star hair clips on both sides of her bangs:1.2), blue eyes, (earnest expectant expression, calm vulnerable look, closed mouth, soft level eyebrows:1.25), (looking straight at the viewer, waiting for an answer:1.25), (sitting upright on a tall wooden stool, straight back, knees together:1.25), formal composed posture, (holding a small closed pocket notebook with a plain red cover between both hands in front of her stomach:1.35), (a yellow wooden pencil resting against the notebook under her thumb:1.15), both hands fully inside the frame, cream blouse with long puffed sleeves, high ruffled collar, (long coral red flared maxi skirt with a small cherry print, small red cherries printed across the skirt, the skirt draped over her knees:1.25), high waisted skirt, wide dark red sash belt around her waist, outdoors, (a tall round dark wooden table beside her on the left side of the frame, its table top at the height of her elbows:1.25), (a small black rectangular tray on the table with one single grilled chicken skewer on it, glossy brown glaze:1.3), narrow lane of small wooden food stalls behind her, warm honey brown wooden walls and counters, deep red awning, indigo blue awning, (a straight row of identical tall bright red paper lanterns with black caps hanging at the same height:1.15), plain red paper lanterns in daylight, thin white steam, background softly out of focus, sharp focus on the girl, only two or three recognizable background elements, (low golden late afternoon sunlight from the side falling on her face and clothes:1.25), warm golden key light, long soft shadows, warm rim light along her hair and shoulders, quiet tense moment, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(smile, grin, open mouth, laughing:1.25), (crying, tears, teary eyes, sobbing:1.25), angry, scowl, pout, shouting, surprised, scared, bored, sleepy, closed eyes, sweat drops, comic effects, (looking away, looking down, looking to the side:1.25), (open notebook, notebook pages visible, reading, writing:1.3), (large book, textbook, thick book, two notebooks, clipboard, tablet, smartphone, letter, loose paper, title on the cover, picture on the cover:1.25), (two pencils, pen, brush, chopsticks:1.2), (many skewers, two skewers, three skewers, full tray of food, large plate, bowl, takoyaki, noodles, cup, drink:1.3), (skewer in her hand, eating, food in her hands, food in her mouth:1.3), (empty stool, second stool, empty chair, chair with a backrest, bench, sofa:1.25), (table in front of her, table covering her skirt, sitting behind a table:1.25), (aquarium, fish tank, glass wall, window, cafe interior, indoors, pendant lamps:1.25), (cropped head, hair cut off by the top edge, hand cut off by the frame edge:1.25), (feet, shoes:1.1), (distant shot, wide shot, small figure, tiny figure:1.2), (close-up, portrait, face focus, bust shot:1.2), standing, kneeling, sitting on the floor, crossed legs, legs apart, bare legs, leaning on the table, lying on the table, chin resting on her hand, (from behind, back view, back to the viewer, looking back over her shoulder:1.25), strict side profile view of the face, centered symmetrical composition, dutch angle, tilted camera, rotated composition, diagonal horizon, high angle, low angle, worm's eye view, bird's eye view, top down view, (silver hair clips, missing hair clip, hair ribbons, two ahoge, multiple antenna hairs:1.2), short hair, twintails, ponytail, braid, (pink skirt, magenta skirt, purple skirt, green skirt, pleated skirt, short skirt, miniskirt, skirt above the knees:1.25), strawberry print, floral print, polka dots, large print, plain skirt, school uniform, red vest, sweater vest, blazer, cardigan, sailor collar, short sleeves, kimono, yukata, apron, cleavage, large breasts, (2girls, 3girls, multiple girls, duplicate character, twins:1.25), vendor, shopkeeper, customers, crowd, passersby, (male hand, male arm, hand in the foreground, extra hands, extra arms:1.25), male face, boy's face, second face, full male figure, (large legible text, signboard text, text on the lanterns, latin alphabet lettering, japanese text, kanji text, hiragana text, price numbers, logo:1.3), (glowing lanterns, lit lanterns, night, night market, dusk, dark sky, neon lights:1.2), bright blue sky, thick smoke, fire, blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face, (dark underlit scene, face in shadow, silhouette:1.2), desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+---
+
+### cg_itsuki_pincho · momento cálido
+
+**Solo en la cálida.** De noche, con los farolillos encendidos a los dos lados. Distinto a propósito de `cg_miku_banco`:
+él está a la derecha, ella tiene los ojos abiertos y va erguida, y lo que cuenta la escena son las manos.
+
+**Protagonista:** solo el brazo, por el borde derecho. Es la muñeca **derecha**, la que no lleva reloj en ninguna rama.
+
+**Del keeper:** su mano sobre la de él y la libreta debajo, por encima de la caja de texto; el pincho de tres trozos en
+la otra mano; muy roja.
+
+**Retoque:** se añadieron los farolillos de la derecha (solo había tela azul), se completó el ahoge, se borró una mancha
+del codo de él y se amplió el lienzo por arriba y por la izquierda. El PNG retocado ya mide 1920×1080.
+
+**El texto se adaptó a la imagen:** «Los taburetes estaban tan juntos que nuestros hombros se tocaban.» → «… que nuestras
+rodillas se tocaban.» La mesa queda entre los dos.
+
+**Tandas:** la 1.ª se descartó por la ropa (falda crema, mangas cortas) y porque asomaba la barbilla de él. La 2.ª es la
+de abajo.
+
+**Lo que se acepta:** el fondo de la derecha es una tela azul; la libreta queda en parte bajo la caja.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (medium close shot of her seated at a small wooden table, from above her hair down to her hips:1.25), (clear margin above her hair, her head placed slightly lower in the frame:1.3), camera at her eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she sits near the center of the frame, (the table top reaching the height of her chest, the table edge crossing the middle of the frame:1.35), (her front visible, her body turned slightly toward the right edge of the frame:1.15), (both her arms reaching toward the right side of the frame:1.25), (her hand resting on top of a larger male hand, her fingers covering the back of his hand, both hands lying on a small closed notebook with a plain red cover on the table:1.45), (her other hand raised at chest height, holding out one grilled chicken skewer with three separate pieces of glazed chicken on a thin wooden stick:1.3), (sitting side by side on two stools, her shoulder touching his upper arm:1.3), (on the right edge of the frame only a male arm, short navy blue shirt sleeve on his upper arm, bare forearm resting on the table, the rest of him outside the frame beyond the right edge, slightly out of focus:1.4), (her face clearly visible in three quarter view:1.2), 1girl, solo, only one girl in the image, only one face in the image, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair falling behind her back, (golden yellow star hair clips on both sides of her bangs:1.2), blue eyes, (eyes open, glancing down and away toward the left side of the frame, too shy to look at him:1.3), (deep red blush across her cheeks and nose, blushing up to her ears:1.35), (flustered tender expression, small shy closed mouth, soft vulnerable eyebrows:1.2), (cream blouse with long puffed sleeves reaching her wrists, both forearms fully covered by cream fabric, ruffled cuffs at her wrists:1.4), high ruffled collar, (coral red skirt with a small cherry print, small red cherries printed across the coral red fabric:1.4), high waisted skirt, wide dark red sash belt around her waist, outdoors, (night scene, narrow lane of small wooden food stalls at night:1.25), (a straight row of glowing red paper lanterns with black caps, lit from inside with warm light, hanging at the same height behind them:1.3), dark brown wooden stall walls, deep red awning, indigo blue awning, dark indigo night sky, soft round lantern light bokeh, background strongly out of focus, sharp focus on her face and hands, only two or three recognizable background elements, (warm red and golden lantern light on her face, hair and clothes:1.3), her face clearly lit, glowing rim light along her hair and shoulders, soft light bloom, warm light reflected in her eyes, romantic atmosphere, quiet intimate moment, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
+```
+
+Negativo:
+```
+(short sleeves on the girl, puffy short sleeves, rolled up sleeves, elbow length sleeves, bare forearms on the girl:1.4), (white skirt, cream skirt, beige skirt, white dress, cream dress, one piece dress, plain skirt:1.4), (looking at viewer, eye contact, looking at him, looking up:1.3), (closed eyes, sleeping, head resting on his shoulder, leaning her head on him, lying on the table, leaning far forward:1.35), (male face, boy's face, second face, male eyes, male head, male neck, male hair, dark hair at the frame edge, male chin, male jaw, ear, cheek at the frame edge:1.4), (full male figure, male chest, white t-shirt, man in sharp focus, man in the center of the frame, male back:1.3), (his hand on her arm, his hand on top of her hand, man grabbing her:1.35), (hands near her own face, hand covering her mouth, hands on her own cheeks, hands clasped together, hands on her own chest, arms folded:1.35), (empty table, sitting apart, wide empty space between them:1.3), (open notebook, notebook pages visible, writing, large book, textbook, two notebooks, smartphone, letter:1.3), (table only at the bottom of the frame, hands cut off by the bottom edge, hands at the bottom of the frame:1.3), (many skewers, two skewers, meatball, single round piece of meat, fried chicken drumstick, eating, food in her mouth, skewer in his hand, plate, bowl, cup, drink, chopsticks:1.25), (broad smile, grin, open mouth, laughing, teeth:1.25), crying, tears, sad, angry, pout, scowl, scared, blank expression, bored, sweat drops, floating hearts, heart symbols, sparkles, comic effects, (kiss, kissing, hug:1.25), (third hand, extra hands, extra arms:1.3), (wristwatch, bracelet, ring, long sleeve on the male arm, necktie, jacket, hood:1.25), (cropped head, hair cut off by the top edge:1.3), (full body, knees, feet, shoes:1.2), (distant shot, wide shot, small figure:1.2), (extreme close-up, face only:1.15), (from behind, back view, back to the viewer, strict side profile view of the face:1.25), face hidden by her bangs, standing, dutch angle, tilted camera, rotated composition, diagonal horizon, high angle, low angle, worm's eye view, bird's eye view, top down view, (silver hair clips, missing hair clip, hair ribbons, two ahoge, multiple antenna hairs:1.2), short hair, twintails, ponytail, braid, (pink skirt, magenta skirt, purple skirt, green skirt, pleated skirt, miniskirt:1.2), school uniform, red vest, sweater vest, blazer, cardigan, sailor collar, kimono, yukata, apron, cleavage, large breasts, (2girls, 3girls, multiple girls, duplicate character, twins:1.25), vendor, shopkeeper, customers, crowd, passersby, (large legible text, signboard text, text on the lanterns, latin alphabet lettering, japanese text, kanji text, hiragana text, title on the cover, logo:1.3), (daytime, daylight, sunlight, blue sky, golden afternoon, unlit lanterns:1.3), fireworks, wooden bench, park, trees, indoors, cafe interior, thick smoke, fire, (dark underlit scene, face in shadow, silhouette:1.25), (blue color cast over the whole image, monochrome blue tint, cool blue lighting on her face:1.25), desaturated washed out colors, frame, border, decorative frame, multiple views, split panel, watermark, signature, speech bubble, letterboxing, handcuffs, jewelry, dark skin, extra fingers, deformed hands, fused fingers, blurry face
+```
+
+---
+
 ### cg_madre_foto · Rena con las cinco de niñas (A25, 24/12/2026)
 
 **Qué es:** la foto que guarda Maruo e imprime Isanari; premio de 3 de 3 beats cálidos (CAP2_DEFINICION §9).

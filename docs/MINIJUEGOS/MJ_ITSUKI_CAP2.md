@@ -14,8 +14,8 @@ el encargo de memoria. **Verbo: memoria.** Sin reloj.
 - La cálida de «La deuda» acaba con «¿Y lo vas a apuntar?» — «No. Esta vez me lo voy a acordar.»
 - **Propuesta para G12:** a media fiesta se acaba la comida (Itsuki), y ella sale con él a
   por la **segunda ronda** a la calle de puestos, **sin libreta**. Fondo:
-  `bg_calle_puestos_noche` (Transform de A10); mientras falte `calle_puestos.webp`, sale
-  `bg_departamento` (el código lo cambia solo).
+  `bg_calle_puestos_noche` (A10, ya en el juego: Transform de `calle_puestos.webp` más la capa
+  `calle_puestos_farolillos.webp`; si faltara el fondo, el código pone `bg_departamento`).
 - Solo se juega si la cita del Cap. 2 fue cálida. Clave: `it2`.
 
 ## 3. Qué ve y qué hace el jugador

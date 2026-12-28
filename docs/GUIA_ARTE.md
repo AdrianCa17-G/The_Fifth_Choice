@@ -76,7 +76,7 @@ que no caducan.
 - Nunca escribir `camera` en el positivo: dibuja cámaras. `sparkling eyes` dibuja destellos.
 - La coleta sale hacia cualquier lado aunque se pida: se voltea la imagen.
 - Iconos: Tsubaki.2 Standard, LoRA de serie a 0.3, 1:1 y fondo verde liso, porque el papel claro se pierde sobre blanco. No pedir títulos: inventa palabras.
-- La libreta de Itsuki es la del icono (tapa roja, espiral arriba, una página): es la referencia para los CG de su cita.
+- La libreta del icono de Itsuki (tapa roja, espiral arriba, una página) no cambia, pero no es la de los CG de su cita (A10): ahí es pequeña, de tapa roja lisa, sin espiral, y se abre como un libro.
 - El filo claro entre mechones no sale solo con `--tenir-borde`: en A13a se limpió además con un script
   de una sola vez (no está en `herramientas/`). Repetir los comandos no da el mismo PNG.
 
@@ -648,6 +648,9 @@ se puede feminizar.
 - **Lo que hay que leer en un CG va por encima de la caja de texto** (A09). La del Cap. 2 empieza
   hacia y = 805 en 1920×1080 y es translúcida. La mancha de `cg_nino_mancha` se subió cuatro
   renglones por esto: tenerlo en cuenta al componer y antes de dar el CG por aprobado.
+- **Un fondo con sol en el suelo no se vuelve noche con un Transform** (A10): necesita una capa de luces
+  encima, un PNG del mismo tamaño con transparencia (`calle_puestos_farolillos.webp`, con `Composite` sobre
+  el fondo oscurecido). La capa no pasa por `escalar_cgs.py`, que por defecto le quita el alfa.
 
 ### Corrección local en Gemini — flujo validado
 
