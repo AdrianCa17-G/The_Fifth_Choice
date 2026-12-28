@@ -569,7 +569,7 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Beat de Miku (C06, 28/12) | Sin silencios: `cotidiano`; `caos` desde el humo hasta probarlo; `tregua` en la Grieta; `miku_tema` desde la Decisión; `cotidiano` cuando llega Nino |
 | Víspera (C06, 28/12) | Sin silencios: `cena`; `caos` al entrar Yotsuba; `cotidiano` desde el trozo de papel; `cena` en el Mov. 4; `hogar` al explicar por qué gasta su sueldo; `cotidiano` con Isanari; `hogar` en la foto. Collage con cita: `cita_<hermana>` al abrir la página y `cena` al cerrarla; tras el de Yotsuba, `hogar` directamente. Sin cita o con `vispera_rapida`, sigue `cena` |
 | Apertura, variante `dormir` (27/12) | Abre sin música: el chat a oscuras, solo con `sfx_celular`; `hogar` al despertar |
-| Apertura, variante `promesa` (visto en C06, 28/12) | Al volver de la promesa, la charla con Raiha (unas 7 líneas) queda sin música hasta el acuario. Sin decidir si se cubre |
+| Apertura, variante `promesa` (28/12) | `hogar`; el tema de la hermana en su promesa; `hogar` otra vez al volver con Raiha, hasta salir al acuario |
 | Apertura en el acuario | `acuario`, sin cortes, desde que entran (`cap2_ap_yotsuba`) hasta que Raiha se duerme en el tren (`cap2_ap_foto`) |
 | Cumpleaños | `cumpleanos` |
 | Menú principal del Cap. 2 | `menu_cap2` (cover de «Day 1»); lo elige `menu_elegir_musica`. Suena sin cortes en los submenús y para al empezar la partida |

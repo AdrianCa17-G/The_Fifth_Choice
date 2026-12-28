@@ -480,6 +480,8 @@ label cap2_ap_domingo_promesa:
         scene bg_escuela
         with obturador
 
+    play music hogar fadein 2.0 volume 1.0
+
     show raiha regano at pj_habla(0.5)
     with dissolve
 
