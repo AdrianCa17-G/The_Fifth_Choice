@@ -8,7 +8,7 @@
 ##  MOV. 5 · Cierre               Isanari lee el papel y le toma una foto (CG). «Falta 1».
 ##  COLLAGES                      Su texto, en bloque propio al final. Los cinco.
 ##
-##  BORRADOR G10 (24/12/2026). Pulido: lunes 28.
+##  Pulido final G10 (28/12/2026).
 ##
 ##  Se llega desde cap2_beat_miku y se sale a cap2_cumpleanos.
 ##  Lugar: la sala de los Uesugi (el comedor, solo para el refrigerador), la noche del 4 de mayo. Falta 1 día.
@@ -23,6 +23,8 @@
 ##           tiempo_restante = "1 día" (Mov. 5).
 ##  Música:  cena → caos (entra Yotsuba) → cotidiano (el trozo de papel) → cena (Mov. 4)
 ##           → hogar (por qué gasta su sueldo) → cotidiano (Isanari) → hogar (la foto).
+##           Collage con cita: suena cita_<h> y al cerrar vuelve cena (el de Yotsuba entra
+##           directo con hogar). Sin cita o con vispera_rapida, sigue cena.
 ##           Sin silencios.
 ##  Guion:   docs/CAPITULO_2/CAP2_DEFINICION.md §3 (collages) y §8 (secundarios).
 ################################################################################
@@ -45,14 +47,14 @@ image cg_vispera_regalos = "images/cg/cap2_vispera/vispera_regalos.webp"
 ## el protagonista. No se ve ninguna caja ni ningún escondite: vale para los tres.
 image cg_vispera_invitacion = "images/cg/cap2_vispera/vispera_invitacion.webp"
 
-## CG · Mov. 4. Sostiene 25 líneas. Raiha de rodillas ante la mesa baja, indignada, con
+## CG · Mov. 4. Sostiene 24 líneas. Raiha de rodillas ante la mesa baja, indignada, con
 ## una entrada azul de acuario (un pez dibujado) en alto en una mano y el otro brazo
 ## alrededor de una caja envuelta en papel blanco con campanitas. En la mesa, las otras
 ## cuatro. Plano POV, sin el protagonista. La caja no enseña ningún daño (cambia con el
 ## escondite) y la entrada no lleva texto legible.
 image cg_vispera_entrada = "images/cg/cap2_vispera/vispera_entrada.webp"
 
-## CG · Mov. 5. Sostiene 21 líneas. Plano POV: Isanari, con una rodilla en el tatami y las
+## CG · Mov. 5. Sostiene 23 líneas. Plano POV: Isanari, con una rodilla en el tatami y las
 ## gafas de sol en la frente, apunta con su cámara directamente a quien mira; se le ve
 ## media sonrisa por debajo. A un lado, Raiha dormida sobre la mesa baja, con la mejilla
 ## encima de un sobre verde, junto a las cinco cajas de campanitas. Sin el protagonista.
@@ -82,7 +84,7 @@ label cap2_vispera:
 
     narrador "La noche del 4 de mayo, en mi casa se acabó la cinta adhesiva."
 
-    narrador "Había en la mesa, en el suelo y en la manga de mi única chaqueta."
+    narrador "Estaba en la mesa, en el suelo y en la manga de mi única chaqueta."
 
     ## --- De dónde viene: la tarde del 4 (beat de Ichika) -----------------------
 
@@ -90,7 +92,7 @@ label cap2_vispera:
 
         narrador "Yo venía de decorar el departamento. Todavía me pitaban los oídos."
 
-        mc_pensamiento "Yotsuba infla los globos hasta que explotan. Dice que así sabe cuánto aguantan."
+        mc_pensamiento "Yotsuba infla los globos hasta que explotan. Según ella, así sabe cuánto aguantan."
 
     else:
 
@@ -129,13 +131,13 @@ label cap2_vispera:
 
     raiha "Le sobró a papá de un trabajo. ¡Un rollo entero, gratis!"
 
-    mc "Dice «vivan los novios». Cinco veces."
+    mc "Dice «vivan los novios». Veinte veces."
 
     raiha "En los cumpleaños también se dice «viva»."
 
     mc "¿No había otro?"
 
-    raiha "Había uno que decía «¡Es un niño!»."
+    raiha "Había uno de «¡Es un niño!»."
 
     mc "...Este está bien."
 
@@ -179,13 +181,20 @@ label cap2_vispera:
 
     raiha "La que llevo puesta."
 
+    show raiha preocupada at pj_calla(0.5)
+    with disolucion_lenta
+
     narrador "Tenía un trozo en el pelo y otro en el codo."
+
+    narrador "Ya no podíamos abrirlos. Había que adivinar qué había en cada uno."
 
     ## --- La lista de Yotsuba y lo que compró él --------------------------------
 
-    narrador "En la lista de Yotsuba decía: dormir, un cuchillo japonés, un libro caro y un pastel."
+    narrador "La lista de Yotsuba era esta: dormir, un cuchillo japonés, un libro caro y un pastel."
 
-    mc_pensamiento "Mi sueldo no daba para tanto. Dio para algo que les hiciera compañía."
+    mc_pensamiento "De esa lista, yo solo podía pagar lo de dormir."
+
+    mc_pensamiento "Así que le compré a cada una algo pequeño que fuera con lo que pidió."
 
     show raiha hablando at pj_habla(0.5)
     with disolucion_lenta
@@ -204,11 +213,14 @@ label cap2_vispera:
     show raiha hablando at pj_habla(0.5)
     with disolucion_lenta
 
-    raiha "Hermanito, tú me dijiste que ellas no se parecen en nada."
+    raiha "Hermanito, tú me contaste que ellas no se parecen en nada."
 
     mc "Hablaba de ellas. No de cinco cajas."
 
     raiha "¡Pues es lo mismo! Cierra los ojos y adivina."
+
+    show raiha hablando at pj_calla(0.5)
+    with disolucion_lenta
 
     narrador "Me senté delante de la mesa. Faltaba 1 día para el cumpleaños."
 
@@ -240,11 +252,11 @@ label cap2_vispera_m2:
 
     mc "Quería un cuchillo. Cuesta lo que comemos nosotros en un mes."
 
-    mc "El suyo ya no corta ni el pan. Con esto, va a cortar."
+    mc "El suyo ya no corta ni el pan. Con esto vuelve a cortar."
 
-    raiha "¿Y si sus hermanas le regalan el nuevo?"
+    raiha "¿Y si sus hermanas le regalan uno nuevo?"
 
-    mc "Entonces va a tener dos que cortan."
+    mc "Entonces va a tener dos cuchillos que cortan."
 
     show raiha preocupada at pj_habla(0.5)
     with disolucion_lenta
@@ -256,7 +268,7 @@ label cap2_vispera_m2:
 
     mc_pensamiento "Hace dos meses, Nino quería echarme de su casa."
 
-    mc_pensamiento "Y yo le voy a regalar algo para afilar cuchillos."
+    mc_pensamiento "Y mañana le voy a regalar algo para afilar cuchillos."
 
     call vispera_collage_nino from _call_vispera_collage_nino
 
@@ -295,25 +307,28 @@ label cap2_vispera_m2:
 
     mc_pensamiento "Y sin saberlo, le compró el regalo perfecto."
 
-    mc "Pidió eso. Dormir hasta el mediodía, sin que nadie la despierte."
+    mc "Es lo que pidió: dormir hasta el mediodía, sin que nadie la despierte."
 
     show raiha hablando at pj_habla(0.5)
     with disolucion_lenta
 
     raiha "¿Eso se puede pedir de cumpleaños?"
 
-    mc "Se ve que sí."
+    mc "Parece que sí."
 
     show raiha regano at pj_habla(0.5)
     with disolucion_lenta
 
-    raiha "Pues pídelo tú en el tuyo. El lunes te dormiste encima del arroz."
+    raiha "Tú debiste pedir eso en el tuyo. Anoche te dormiste encima del arroz."
 
     mc "Estaba descansando los ojos."
 
-    raiha "¡Tenías un grano en la frente!"
+    raiha "¡Tenías un grano de arroz en la frente!"
 
-    narrador "No tenía respuesta para eso. Volví a mirar la caja, que no pesaba nada."
+    show raiha regano at pj_calla(0.5)
+    with disolucion_lenta
+
+    narrador "No tenía respuesta para eso. Volví a mirar la caja."
 
     call vispera_collage_ichika from _call_vispera_collage_ichika
 
@@ -321,7 +336,7 @@ label cap2_vispera_m2:
     show raiha hablando at pj_habla(0.5)
     with dissolve
 
-    raiha "¡Ichika, listo! ¡Van dos! ¡Te quedan tres!"
+    raiha "¡Listo, ya escribí «Ichika»! ¡Van dos! ¡Te quedan tres!"
 
     ## --- La puerta -----------------------------------------------------------------
 
@@ -358,7 +373,7 @@ default escondite_cap2 = None
 ## 20 sin que el jugador elija, salta a cap2_vispera_tarde. No quita puntos: es una rama
 ## más. Abrir el menú del juego la detiene; cargar una partida la empieza de nuevo. [NUEVA]
 ## No se vuelve atrás para ganarle segundos: block_rollback antes de la cuenta y al cerrarla.
-## Aspecto provisional: Code la viste de álbum.
+## Un papel del álbum con la washi de Yotsuba.
 screen vispera_cuenta():
 
     zorder 90
@@ -372,12 +387,17 @@ screen vispera_cuenta():
         SetScreenVariable("quedan", quedan - 1),
         [Hide("vispera_cuenta"), Jump("cap2_vispera_tarde")])
 
-    text "¡[numero]!":
-        xalign 0.5
-        ypos 60
-        size 110
-        color "#58D68D"
-        outlines [(5, "#FFFFFF", 0, 0)]
+    fixed:
+        xysize (320, 190)
+        at corcho_colocar((960, 150), -2, 1.0, 1.0)
+        add Tile("ui/album/papel.png", size=(320, 190)) pos (6, 9) matrixcolor TintMatrix("#000000") alpha 0.25
+        add Tile("ui/album/papel.png", size=(320, 190))
+        text _("¡[numero]!"):
+            align (0.5, 0.58)
+            font gui.libreta_font
+            size 110
+            color TARJETA_TONO["yotsuba"]
+        add "ui/album/washi_yotsuba.png" at corcho_colocar((160, 0), 3, 1.0, 1.0)
 
 
 label cap2_vispera_m3:
@@ -398,7 +418,7 @@ label cap2_vispera_m3:
     show raiha preocupada at pj_habla(0.5)
     with disolucion_lenta
 
-    raiha "¿Por qué hiciste que contara?"
+    raiha "¿Por qué la pusiste a contar?"
 
     mc "Yo no hice nada. Cuenta sola."
 
@@ -437,7 +457,7 @@ label cap2_vispera_m3:
 
             raiha "Eso fue el nabo."
 
-            mc_pensamiento "Ojalá fuera el nabo."
+            mc_pensamiento "Ojalá haya sido el nabo."
 
         "Debajo de la mesa.":
 
@@ -541,6 +561,17 @@ label cap2_vispera_entra:
 
     yotsuba "¡Buenas noches! ¡Permiso! ¡Qué bien huele aquí!"
 
+    if ichika_beat_cap2 == "tibia":
+
+        ## Esa tarde decoraron juntos el departamento (Mov. 1: los globos).
+        yotsuba "¿Ya se te pasó lo de los oídos?"
+
+        mc "¿Qué?"
+
+        yotsuba "¡¡QUE SI YA SE TE PASÓ LO DE LOS OÍDOS!!"
+
+        mc "...Casi."
+
     if marca_beat("yotsuba") == "calida":
 
         show yotsuba c2_sonrojada at pj_habla(0.72)
@@ -548,9 +579,12 @@ label cap2_vispera_entra:
 
         yotsuba "Hola."
 
-        narrador "Eso último me lo dijo solo a mí, y sin gritar. Se tocó el lazo, que estaba perfecto."
+        show yotsuba c2_sonrojada at pj_calla(0.72)
+        with disolucion_lenta
 
-        mc_pensamiento "Yo tenía un trozo de cinta en el codo. Lo escondí detrás de la espalda. Me pareció urgente."
+        narrador "Ese «hola» fue solo para mí, y sin gritar. Se tocó el lazo, aunque estaba perfecto."
+
+        mc_pensamiento "Yo tenía cinta pegada en la muñeca. Escondí la mano detrás de la espalda."
 
     elif marca_beat("yotsuba") == "tibia":
 
@@ -560,7 +594,7 @@ label cap2_vispera_entra:
 
         yotsuba "¡Hola! ¡Es raro verte en una casa que no es la mía!"
 
-        mc "Yo aquí vivo."
+        mc "Es que vivo aquí."
 
         yotsuba "¡Por eso es raro!"
 
@@ -586,7 +620,7 @@ label cap2_vispera_entra:
 
         yotsuba "¿Todos?"
 
-        mc "Por eso no los ves."
+        mc "Todos. El que casi no cabe soy yo."
 
     mc "¿Y cómo sabes dónde vivo?"
 
@@ -594,7 +628,7 @@ label cap2_vispera_entra:
     show raiha hablando at pj_habla(0.25)
     with disolucion_lenta
 
-    raiha "Se lo dije yo. Por tu celular."
+    raiha "Yo le di la dirección. Por tu celular."
 
     mc "Raiha."
 
@@ -653,9 +687,9 @@ label cap2_vispera_entra:
 
         yotsuba "Ay. Perdón, señor refrigerador."
 
-        narrador "Lo dijo en susurros. Y siguió hablando en susurros todo el resto de la visita."
+        narrador "Lo dijo susurrando. Aguantó así casi un minuto. Para ella, un récord."
 
-        narrador "Le di agua de la llave. En mi casa nadie había hablado nunca tan bajito."
+        narrador "Le di agua de la llave. Se la bebió sin hacer ruido."
 
     elif escondite_cap2 == "mesa":
 
@@ -665,7 +699,7 @@ label cap2_vispera_entra:
         show yotsuba c2_neutral at pj_habla(0.72)
         with disolucion_lenta
 
-        yotsuba "¡Ay! Le di a algo."
+        yotsuba "¡Ay! Choqué con algo."
 
         show yotsuba c2_neutral at pj_calla(0.72)
         show raiha preocupada at pj_habla(0.25)
@@ -673,7 +707,7 @@ label cap2_vispera_entra:
 
         raiha "¡Es mi pie!"
 
-        narrador "Raiha estaba de pie, al otro lado de la sala."
+        narrador "Raiha estaba al otro lado de la sala."
 
         show raiha preocupada at pj_calla(0.25)
         show yotsuba c2_neutral at pj_habla(0.72)
@@ -687,7 +721,7 @@ label cap2_vispera_entra:
 
         raiha "¡Me lo dejé ahí!"
 
-        narrador "Nadie dijo nada durante un momento largo."
+        narrador "Durante un buen rato, nadie habló."
 
         mc "Es una caja con herramientas de mi padre."
 
@@ -695,7 +729,7 @@ label cap2_vispera_entra:
         show yotsuba c2_sonriendo at pj_habla(0.72)
         with disolucion_lenta
 
-        yotsuba "¡Ah! ¡Pues dile que las herramientas llevan chaqueta!"
+        yotsuba "¡Ah! ¿Y tienen frío? ¡Llevan puesta tu chaqueta!"
 
         narrador "Raiha empujó la manga con el pie, el de verdad, hasta que dejó de verse."
 
@@ -712,9 +746,11 @@ label cap2_vispera_entra:
         show yotsuba c2_neutral at pj_calla(0.72)
         with disolucion_lenta
 
-        narrador "Raiha me miró. Yo miré a Raiha. Ninguno de los dos traía nada preparado."
+        narrador "Raiha me miró. Yo miré a Raiha. Ninguno de los dos tenía una excusa preparada."
 
         mc "Es... trabajo de mi padre."
+
+        narrador "Me puse delante de las dos cajas que ya tenían nombre."
 
         narrador "Yotsuba se agachó a leer el papel."
 
@@ -782,19 +818,24 @@ label cap2_vispera_entra:
 
         yotsuba "¿Tu rodilla? ¡Eso es grave! ¡Levántate, que te enseño a estirar!"
 
-        narrador "Me tuvo un minuto entero con una pierna agarrada por detrás."
+        show yotsuba c2_neutral at pj_calla(0.72)
+        with disolucion_lenta
 
-        mc_pensamiento "Me dejé. Mientras me estiraba a mí, no estaba sentada encima de los regalos."
+        narrador "Me tuvo un minuto entero parado en un solo pie, estirándome la otra pierna."
+
+        mc_pensamiento "Me dejé. Por lo menos ya no estaba sentada encima de los regalos."
 
     ## --- La invitación -----------------------------------------------------------------
 
     if escondite_cap2 == "refrigerador":
 
-        narrador "Después dejó el vaso y se puso muy seria."
+        narrador "Después dejó el vaso, volvió a la sala y se puso muy seria."
+
+        scene bg_sala
 
     else:
 
-        narrador "Después se levantó, se sacudió el overol y se puso muy seria."
+        narrador "Después se sacudió el overol y se puso muy seria."
 
     show raiha preocupada at pj_calla(0.25)
     show yotsuba c2_neutral at pj_habla(0.72)
@@ -815,7 +856,7 @@ label cap2_vispera_entra:
 
     yotsuba "Dice tu nombre."
 
-    narrador "Era verdad. Al lado había un dibujo gris, con ojos, muy hecho a mano."
+    narrador "Era verdad. Al lado había dibujado algo gris, alargado y con ojos."
 
     raiha "¿Es una berenjena?"
 
@@ -827,15 +868,15 @@ label cap2_vispera_entra:
 
     raiha "«Para Raiha. Invitada especial. Mañana es nuestro cumpleaños. Hay hamburguesas.»"
 
-    yotsuba "Lo de las hamburguesas lo hizo poner Itsuki."
+    yotsuba "Lo de las hamburguesas lo pidió Itsuki."
 
     raiha "...¿Invitada especial?"
 
     yotsuba "Te lo dije en la puerta del acuario. ¿Te acuerdas?"
 
-    raiha "Pensé que era de esas cosas que dicen los mayores."
+    raiha "Pensé que era de esas cosas que los mayores dicen por decir."
 
-    yotsuba "No. Era en serio. Lo apunté ese día."
+    yotsuba "No, era en serio. Lo anoté ese mismo día."
 
     narrador "Raiha volvió a leer la tarjeta. Después la guardó en el sobre y el sobre, debajo del brazo."
 
@@ -902,7 +943,7 @@ label cap2_vispera_entra:
 
     ## --- El llavero ---------------------------------------------------------------------
 
-    narrador "Al ponerse de pie, algo le sonó en el overol. El llavero de Raiha."
+    narrador "Cuando se puso de pie, algo le sonó en el overol: el llavero de Raiha."
 
     show yotsuba c2_sonriendo at pj_calla(0.72)
     show raiha hablando at pj_habla(0.25)
@@ -914,7 +955,7 @@ label cap2_vispera_entra:
     show yotsuba c2_neutral at pj_habla(0.72)
     with disolucion_lenta
 
-    yotsuba "Te dije que te lo devolvía cuando supiera qué quiero."
+    yotsuba "Quedamos en que te lo devolvía cuando supiera qué quiero."
 
     show yotsuba c2_neutral at pj_calla(0.72)
     show raiha hablando at pj_habla(0.25)
@@ -978,7 +1019,7 @@ label cap2_vispera_entra:
 
         yotsuba "¡Que tuve que irme corriendo! Pero lo estoy pensando, ¿eh?"
 
-        mc_pensamiento "Aquel día yo le cuidé el algodón de azúcar. De eso no hablamos ninguno de los dos."
+        mc_pensamiento "Ese día me quedé cuidándole el algodón de azúcar. Ninguno de los dos lo mencionó."
 
     else:
 
@@ -998,7 +1039,7 @@ label cap2_vispera_entra:
         show yotsuba c2_neutral at pj_habla(0.72)
         with disolucion_lenta
 
-        yotsuba "...Qué rápido lo haces."
+        yotsuba "...Qué fácil te sale."
 
     show yotsuba c2_neutral at pj_calla(0.72)
     show raiha hablando at pj_habla(0.25)
@@ -1039,7 +1080,7 @@ label cap2_vispera_entra:
 
     yotsuba "Tienes algo ahí."
 
-    narrador "Me despegó de la camisa un trozo de cinta. Pegado a la cinta venía un trozo de papel blanco."
+    narrador "Me despegó un trozo de cinta. En la cinta venía pegado un pedazo de papel blanco."
 
     narrador "Con una campanita. Y tres palabras."
 
@@ -1058,11 +1099,14 @@ label cap2_vispera_entra:
 
         mc "De ninguna. Sobró."
 
-        yotsuba "Entonces no la echa de menos nadie."
+        yotsuba "Entonces nadie la va a extrañar."
+
+        show yotsuba c2_sonrojada at pj_calla(0.72)
+        with disolucion_lenta
 
         narrador "La dobló por la mitad, muy despacio, y se la guardó en el bolsillo del overol."
 
-        mc_pensamiento "Fui a pedírsela. Y descubrí que prefería que la tuviera ella."
+        mc_pensamiento "Iba a pedírsela. Pero era un pedacito de boda, y me gustó que lo guardara ella."
 
     elif escondite_cap2 == "nada" and marca_beat("yotsuba") == "fria":
 
@@ -1115,9 +1159,12 @@ label cap2_vispera_entra:
 
         yotsuba "Ah. Qué... qué campanita tan bonita."
 
+        show yotsuba c2_sonrojada at pj_calla(0.72)
+        with disolucion_lenta
+
         narrador "La dobló por la mitad, muy despacio, y se la guardó en el bolsillo del overol."
 
-        mc_pensamiento "Fui a pedírsela. Y descubrí que prefería que la tuviera ella."
+        mc_pensamiento "Iba a pedírsela. Pero era un pedacito de boda, y me gustó que lo guardara ella."
 
     elif marca_beat("yotsuba") == "fria":
 
@@ -1199,14 +1246,14 @@ label cap2_vispera_entra:
         show yotsuba c2_neutral at pj_habla(0.72)
         with disolucion_lenta
 
-        yotsuba "¡Ah! Hoy es impar. Te toca a ti."
+        yotsuba "¡Ah! ¡El número de hoy te toca a ti!"
 
         mc "Falta 1."
 
         show yotsuba c2_sonriendo at pj_habla(0.72)
         with disolucion_lenta
 
-        yotsuba "¡Perfecto! Y mañana no le toca a nadie. ¡Mañana es!"
+        yotsuba "¡Perfecto! Y mañana no le toca a nadie. ¡Mañana es el día!"
 
     else:
 
@@ -1222,7 +1269,7 @@ label cap2_vispera_entra:
 
         raiha "¡Falta 1!"
 
-        mc_pensamiento "Ya eran dos contando en voz alta. Y a una la tenía viviendo en casa."
+        mc_pensamiento "Ya eran dos contando en voz alta. Y una de las dos vivía en mi casa."
 
     if escondite_cap2 == "refrigerador":
 
@@ -1268,9 +1315,9 @@ label cap2_vispera_entra:
 
     mc "De nada."
 
-    mc_pensamiento "Yotsuba sabe quién ha dormido mal con mirarle la cara. Claro que se dio cuenta."
+    mc_pensamiento "Yotsuba nota quién durmió mal con solo mirarle la cara. Claro que se dio cuenta."
 
-    mc_pensamiento "Y se fue corriendo para que no se le notara."
+    mc_pensamiento "Por eso se fue corriendo: para que no se le notara a ella."
 
     jump cap2_vispera_m4
 
@@ -1317,7 +1364,7 @@ label cap2_vispera_m4:
 
     elif escondite_cap2 == "mesa":
 
-        narrador "Recogimos las cajas de debajo de la mesa. Una tenía la marca de una zapatilla."
+        narrador "Recogimos las cajas de debajo de la mesa. Una tenía la marca de un pie."
 
         show raiha preocupada at pj_habla(0.5)
         with disolucion_lenta
@@ -1331,7 +1378,7 @@ label cap2_vispera_m4:
 
         raiha "¡Eso es peor!"
 
-        mc "Tranquila. Casi parece una campanita más."
+        mc "Tranquila. Casi parece parte del dibujo."
 
     elif escondite_cap2 == "nada":
 
@@ -1342,9 +1389,9 @@ label cap2_vispera_m4:
         show raiha regano at pj_habla(0.5)
         with disolucion_lenta
 
-        raiha "¡No se me ocurrió otra cosa! ¡Llevo toda la tarde envolviéndoles regalos!"
+        raiha "¡No se me ocurrió otra cosa! ¡Acabo de envolver cinco regalos para cinco hermanas!"
 
-        mc "Le pudiste decir cuatro."
+        mc "Pudiste decir cuatro."
 
         show raiha preocupada at pj_habla(0.5)
         with disolucion_lenta
@@ -1364,13 +1411,16 @@ label cap2_vispera_m4:
 
         mc "Déjala así. Que parezca a propósito."
 
-    narrador "Apartamos las de Nino e Ichika, que ya tenían nombre. Eran más de las nueve y media."
+    show raiha preocupada at pj_calla(0.5)
+    with disolucion_lenta
+
+    narrador "Apartamos las de Nino e Ichika, que ya tenían nombre. Eran más de las 9:30."
 
     menu:
 
         mc_pensamiento "Quedaban tres cajas. Y mañana había que madrugar."
 
-        "Con calma. Una por una.":
+        "Con calma, acordándome de cada una.":
 
             $ vispera_rapida = False
 
@@ -1408,7 +1458,7 @@ label cap2_vispera_m4:
 
     raiha "¡La del almuerzo! ¡Le va a encantar!"
 
-    narrador "Se quedó pensando. La sonrisa se le fue torciendo."
+    narrador "Se quedó pensando. La sonrisa se le fue borrando."
 
     show raiha preocupada at pj_habla(0.5)
     with disolucion_lenta
@@ -1430,19 +1480,19 @@ label cap2_vispera_m4:
 
     mc "Está envuelta."
 
-    narrador "Raiha miró la caja. Miró el tubo de cartón. Miró el trozo de cinta que llevaba en el codo."
+    narrador "Raiha miró la caja, el tubo vacío y el último trozo de cinta, el que llevaba en el codo."
 
     show raiha preocupada at pj_habla(0.5)
     with disolucion_lenta
 
-    raiha "...Le llevo la comida en la mía, y que la cambie ella de caja."
+    raiha "...Entonces le llevo la comida en mi caja, y ella la pasa a la suya."
 
-    mc "Itsuki no va a esperar a cambiarla de caja."
+    mc "Itsuki no va a esperar tanto."
 
     show raiha hablando at pj_habla(0.5)
     with disolucion_lenta
 
-    raiha "¡Pues que se la coma en la mía! ¡Mejor! ¡Así repite!"
+    raiha "¡Pues que se la coma en la mía! ¡Y en la suya, que repita!"
 
     call vispera_collage_itsuki from _call_vispera_collage_itsuki
 
@@ -1500,15 +1550,18 @@ label cap2_vispera_m4:
 
     raiha "¡Y queda la de la bolsita!"
 
+    show raiha hablando at pj_calla(0.5)
+    with disolucion_lenta
+
     if escondite_cap2 == "refrigerador":
 
         narrador "Era la que olía a nabo."
 
-        mc_pensamiento "De cinco cajas, el nabo tuvo que aplastarlo justo la de Yotsuba."
+        mc_pensamiento "De cinco cajas, justo la de Yotsuba terminó oliendo a nabo."
 
     elif escondite_cap2 == "mesa":
 
-        narrador "Era la de la marca de zapatilla."
+        narrador "Era la que tenía la marca del pie."
 
         mc_pensamiento "De cinco cajas, Yotsuba le dio la patada justo a la suya."
 
@@ -1592,13 +1645,13 @@ label cap2_vispera_m4:
 
     narrador "Raiha dejó de sacudir la caja. La abrazó, con mucho cuidado."
 
-    raiha "Entonces mañana ya puede devolverme el mío. Y tenemos las dos el mismo."
+    raiha "Entonces mañana ya puede devolverme el mío. ¡Y así las dos tenemos uno!"
 
     scene bg_sala
     show raiha hablando at pj_calla(0.5)
     with fade
 
-    narrador "Lo dijo muy contenta. Se le había olvidado que estaba enojada conmigo."
+    narrador "Ya sonreía otra vez. Se le había olvidado que estaba enojada conmigo."
 
     call vispera_collage_yotsuba from _call_vispera_collage_yotsuba
 
@@ -1633,7 +1686,7 @@ label cap2_vispera_m4:
 
     raiha "¿Y por qué te gastas el sueldo en ellas?"
 
-    narrador "No me estaba regañando. Lo quería saber."
+    narrador "No era un regaño. Quería saberlo de verdad."
 
     mc "Primero pagué lo del banco. Esto salió de lo que sobró."
 
@@ -1710,9 +1763,9 @@ label cap2_vispera_m4:
         show raiha hablando at pj_habla(0.5)
         with disolucion_lenta
 
-        raiha "O sea que hiciste trampa."
+        raiha "O sea que perdiste tres noches."
 
-        mc "Tres noches de trampa."
+        mc "Pero las columnas me quedaron muy rectas."
 
     else:
 
@@ -1723,17 +1776,17 @@ label cap2_vispera_m4:
 
         raiha "Se te notaba en la cara."
 
-        mc "Aquí el dinero siempre ha sido para tapar agujeros. El banco, la luz, tus zapatos."
+        mc "Aquí el dinero siempre se va en lo que falta. El banco, la luz, tus zapatos."
 
-        mc "Este mes sobró un poco. Y no me puse a buscar el siguiente agujero."
+        mc "Este mes sobró un poco. Y por una vez no me puse a buscar qué más faltaba."
 
         raiha "¿Y qué hiciste?"
 
         mc "Me acordé de que Nino no tenía con qué cortar el pan."
 
-        raiha "...Eso también es un agujero."
+        raiha "...Eso también es algo que falta."
 
-        mc "Sí. Pero este me dio gusto taparlo."
+        mc "Sí. Pero esto lo pagué con ganas."
 
     show raiha hablando at pj_habla(0.5)
     with disolucion_lenta
@@ -1773,9 +1826,9 @@ label cap2_vispera_m5:
 
     play music cotidiano fadeout 1.5 fadein 1.5
 
-    narrador "Mi padre se subió las gafas de sol a la frente para leer mejor. Eran casi las diez."
+    narrador "Mi padre se subió las gafas de sol a la frente para leer mejor. Eran casi las 10."
 
-    narrador "Leyó la primera caja. Leyó la segunda. Las leyó las cinco. Todas decían lo mismo."
+    narrador "Leyó la primera caja. Leyó la segunda. Al final leyó las cinco. Eran todas iguales."
 
     show isanari neutral at pj_habla(0.73)
     with disolucion_lenta
@@ -1821,9 +1874,9 @@ label cap2_vispera_m5:
     show isanari sonriendo at pj_habla(0.73)
     with disolucion_lenta
 
-    isanari "Entonces a esto venían tantas salidas."
+    isanari "Entonces por esto salías tanto."
 
-    mc "¿Qué salidas?"
+    mc "¿Salía tanto?"
 
     if contar_ramas_cap("calida", 2) > 0:
 
@@ -1838,7 +1891,7 @@ label cap2_vispera_m5:
 
         if nino_visitada_cap2 and nino_rama_cap2 == "calida":
 
-            isanari "El cuello de la camisa. Una tarde volviste con él perfecto. Tú no sabes doblarte el cuello."
+            isanari "Una tarde volviste con el cuello de la camisa perfecto. Y tú no sabes doblártelo."
 
         if miku_visitada_cap2 and miku_rama_cap2 == "calida":
 
@@ -1846,7 +1899,7 @@ label cap2_vispera_m5:
 
         if yotsuba_visitada_cap2 and yotsuba_rama_cap2 == "calida":
 
-            isanari "La semana que lavaste los platos con una sola mano."
+            isanari "Los cuatro días que lavaste los platos con una sola mano."
 
         if itsuki_visitada_cap2 and itsuki_rama_cap2 == "calida":
 
@@ -1866,7 +1919,7 @@ label cap2_vispera_m5:
 
         isanari "Claro. ¿Y de qué materia?"
 
-        narrador "Intenté decir algo. No se me ocurrió nada. Y me sé todas las materias."
+        narrador "Abrí la boca para contestar. No se me ocurrió nada. Y me sé todas las materias."
 
     else:
 
@@ -1900,7 +1953,7 @@ label cap2_vispera_m5:
     show isanari neutral at pj_habla(0.73)
     with disolucion_lenta
 
-    isanari "Limpiando los lentes. Mañana tengo un trabajo."
+    isanari "Limpiando la cámara. Mañana tengo un trabajo."
 
     mc "Mañana es festivo."
 
@@ -1920,8 +1973,6 @@ label cap2_vispera_m5:
 
     mc_pensamiento "A mi padre le debe favores medio instituto. No le di más vueltas."
 
-    mc_pensamiento "Tendría que habérselas dado."
-
     isanari "¿Y ustedes a qué hora salen?"
 
     show isanari sonriendo at pj_calla(0.73)
@@ -1934,9 +1985,13 @@ label cap2_vispera_m5:
     show isanari neutral at pj_habla(0.73)
     with disolucion_lenta
 
-    isanari "Qué horror. Yo salgo un poco después. A lo mejor nos cruzamos."
+    isanari "Qué horror. A esa hora yo todavía estoy roncando."
 
-    narrador "Lo dijo mirando al techo. Mi padre solo mira al techo cuando está muy contento con algo."
+    show isanari neutral at pj_calla(0.73)
+    show raiha hablando at pj_habla(0.25)
+    with disolucion_lenta
+
+    raiha "Ya lo sabemos. Se oye en toda la casa."
 
     if yotsuba_beat_cap2 == "calida" and ichika_beat_cap2 == "calida" and miku_beat_cap2 == "calida":
 
@@ -1987,21 +2042,21 @@ label cap2_vispera_m5:
 
     isanari "Ah. Claro. Eso iba a decir."
 
-    mc "Papá. ¿Tú dices que uno solo gasta dinero en la gente que quiere volver a ver?"
+    mc "Raiha dice que uno solo gasta dinero en la gente que quiere volver a ver."
+
+    mc "Y que eso lo dices tú."
 
     show isanari neutral at pj_habla(0.73)
     with disolucion_lenta
 
     isanari "¿Yo? Yo digo que no gastes dinero."
 
-    mc "Raiha dice que lo dices tú."
-
     narrador "Miró a Raiha. Después miró las cinco cajas, una por una."
 
     show isanari sonriendo at pj_habla(0.73)
     with disolucion_lenta
 
-    isanari "Entonces lo digo yo."
+    isanari "Bueno. Desde hoy lo digo yo."
 
     show isanari neutral at pj_habla(0.73)
     with disolucion_lenta
@@ -2015,7 +2070,7 @@ label cap2_vispera_m5:
     scene cg_vispera_camara
     with obturador
 
-    narrador "Volvió con la cámara. Pensé que iba a fotografiar los regalos. Me estaba apuntando a mí."
+    narrador "Volvió con la cámara. Pensé que era para los regalos, pero me apuntaba a mí."
 
     mc "¿Qué haces?"
 
@@ -2027,9 +2082,11 @@ label cap2_vispera_m5:
 
     narrador "Me toqué la oreja. Había cinta."
 
-    isanari "Cinco regalos de boda, una niña dormida y mi hijo con cinta en la oreja. Esto no lo paga nadie."
+    isanari "Cinco regalos de boda, una niña dormida y mi hijo con cinta en la oreja."
 
-    mc "Pues no la tomes."
+    isanari "Esto no me lo va a pagar nadie."
+
+    mc "Entonces no la tomes."
 
     isanari "Por eso la tomo."
 
@@ -2039,7 +2096,7 @@ label cap2_vispera_m5:
 
     mc "¿Cuál quieres?"
 
-    isanari "La que traes últimamente."
+    isanari "La que tienes últimamente."
 
     mc_pensamiento "No sabía de qué cara me hablaba."
 
@@ -2053,11 +2110,13 @@ label cap2_vispera_m5:
 
     mc_pensamiento "Hacía años que mi padre no me sacaba una foto que no fuera para un documento."
 
+    mc_pensamiento "Según él, los que toman la foto nunca salen en ella. Hoy me tocó salir."
+
     mc "¿Me cortaste la cabeza?"
 
     isanari "¿Por quién me tomas? Sales entero."
 
-    mc_pensamiento "Era más de lo que podía decir la del acuario."
+    mc_pensamiento "Ya era mejor que la del acuario. En esa salgo sin cabeza."
 
     ## --- Se van a dormir ------------------------------------------------------------------------------
 
@@ -2073,9 +2132,12 @@ label cap2_vispera_m5:
 
     isanari "Son cinco."
 
-    narrador "Se fue por el pasillo riéndose bajito, para no despertarla. Desde el fondo todavía se le oyó."
+    hide isanari
+    with dissolve
 
-    isanari "Buenas noches, señor encantador."
+    narrador "Se fue por el pasillo riéndose bajito, para no despertarla. Desde el fondo me llegó su voz."
+
+    isanari "Buenas noches. ¡Y que vivan los novios!"
 
     mc "Papá."
 
@@ -2090,15 +2152,13 @@ label cap2_vispera_m5:
 
     mc_pensamiento "Hace dos meses tuve que apuntar esos cinco nombres en una libreta para no confundirlas."
 
-    mc_pensamiento "Esta noche las reconocí con los ojos cerrados."
+    mc_pensamiento "Esta noche las reconocí casi con los ojos cerrados."
 
     narrador "Antes de acostarme abrí el cajón y saqué la copia del contrato. Busqué el 5 de mayo."
 
-    narrador "No decía nada. Ni horario, ni tarifa, ni obligación de ir."
+    narrador "Ese día estaba en blanco. Ni horario, ni tarifa, ni obligación de ir."
 
-    mc_pensamiento "Lo volví a guardar."
-
-    mc_pensamiento "Así que mañana iba porque quería."
+    narrador "Guardé el contrato y cerré el cajón."
 
     if ichika_visitada_cap2 and ichika_rama_cap2 == "calida":
 
@@ -2119,7 +2179,7 @@ label cap2_vispera_m5:
 
 
 ################################################################################
-##  TEXTO DE LOS COLLAGES (para U13)
+##  TEXTO DE LOS COLLAGES (07b_collage.rpy)
 ##
 ##  Un label por hermana, a la escala del beat de casa del Cap. 1. Unas líneas las ven
 ##  todos (acuario y beat). Con cita en el Cap. 2: 4 fotos fijas y la 5.ª solo en la
@@ -2133,6 +2193,11 @@ label cap2_vispera_m5:
 label vispera_collage_nino:
 
     ## U13: abrir la página de Nino. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
+    call collage_album_abrir("nino") from _call_collage_album_abrir_nino
+
+    if nino_visitada_cap2:
+
+        play music cita_nino fadeout 1.5 fadein 1.5
 
     if nino_rama_beat == "calida":
 
@@ -2146,10 +2211,11 @@ label vispera_collage_nino:
 
         mc_pensamiento "En su cocina no me ha dejado tocar nada. Y menos el cuchillo."
 
-    mc_pensamiento "Cocina para cinco todos los días. Lo justo es que el cuchillo también ponga algo de su parte."
+    mc_pensamiento "Cocina para cinco todos los días. Lo mínimo es que el cuchillo también ayude un poco."
 
     ## FOTO 1 · cg_nino_acuario
-    mc_pensamiento "La primera vez que la vi sin uniforme, estaba a oscuras, delante de un tanque de medusas."
+    $ collage_album_foto(1)
+    mc_pensamiento "La primera vez que la vi sin uniforme fue en el acuario, delante de un tanque de medusas."
 
     mc_pensamiento "Se arreglaba el pelo en el cristal. Me vio aparecer detrás y juró que miraba las medusas."
 
@@ -2160,11 +2226,12 @@ label vispera_collage_nino:
     if nino_visitada_cap2:
 
         ## FOTO 2 · cg_nino_regateo
+        $ collage_album_foto(2)
         mc_pensamiento "Después vino la calle comercial. Me dejó elegir dos tomates. Los dos volvieron a la caja."
 
-        mc_pensamiento "Al verdulero le sacó 70 yenes de descuento. El hombre todavía se estará preguntando cómo."
+        mc_pensamiento "Al verdulero le sacó 70 yenes de descuento. El hombre todavía no entiende cómo."
 
-        mc_pensamiento "Y ella tan contenta. Con las notas de los exámenes no se puso así."
+        mc_pensamiento "Estaba feliz. Ni con las notas de los exámenes se puso así."
 
         if gesto_cap2.get("nino") == "bolsas":
 
@@ -2172,42 +2239,47 @@ label vispera_collage_nino:
 
         elif gesto_cap2.get("nino") == "lista":
 
-            mc_pensamiento "Le fui tachando la lista de compras. Me dijo que tachaba torcido. Sigo practicando."
+            mc_pensamiento "Le fui tachando la lista de compras. Según ella, tacho torcido. Sigo practicando."
 
         elif gesto_cap2.get("nino") == "dulce":
 
-            mc_pensamiento "Le compré una manzana acaramelada. Dijo que le faltaba dulce. No dejó ni el palito."
+            mc_pensamiento "Le compré una manzana acaramelada. Se quejó de que le faltaba dulce. No dejó ni el palito."
 
         ## FOTO 3 · cg_nino_mancha
+        $ collage_album_foto(3)
         mc_pensamiento "Y entonces dejó de regañarme y me enseñó una tarjeta vieja, con la letra de su madre."
 
-        mc_pensamiento "La última línea no se podía leer. Encima había una mancha, y en la mancha, un dedo pequeño."
+        mc_pensamiento "La última línea no se podía leer. La tapaba una mancha, con la huella de un dedo pequeño."
 
-        mc_pensamiento "Cinco niñas metiendo la mano donde no debían. Cualquiera de las cinco pudo ser."
+        mc_pensamiento "Era la receta de las hamburguesas de sus cumpleaños. Quería que le quedaran exactamente igual."
 
         ## FOTO 4 · cg_nino_toldo
-        mc_pensamiento "Había regañado al tomate, al verdulero y a mí. A la tarjeta la agarraba con dos dedos."
+        $ collage_album_foto(4)
+        mc_pensamiento "Regañó al tomate, al verdulero y a mí. En cambio, la tarjeta la abrazaba con las dos manos."
 
-        mc_pensamiento "Me pidió una respuesta. «Eres el tutor.» Y yo de hamburguesas solo sé comerlas."
+        mc_pensamiento "Me pidió una solución. Para algo soy el tutor. Pero yo de hamburguesas solo sé comerlas."
 
         if nino_rama_cap2 == "calida":
 
-            mc_pensamiento "Así que le pregunté a qué sabían. Se puso a recordar y se le olvidó estar enojada."
+            mc_pensamiento "Así que le pregunté a qué sabían las de su madre. Se puso a recordar y se le olvidó el enojo."
+
+            mc_pensamiento "La huella podía ser de cualquiera de las cinco. «Es nuestra», me explicó."
 
             mc_pensamiento "«Dulces. Al final, no al principio.» Era miel. La encontró ella sola, frasco por frasco."
 
             mc_pensamiento "Escribió la receta detrás de la lista de compras: «Una cucharada de miel. La que me salga»."
 
             ## FOTO 5 · cg_nino_cuello
-            mc_pensamiento "En la puerta de su casa me agarró del cuello de la camisa. Pensé que me iba a pegar."
+            $ collage_album_foto(5)
+            mc_pensamiento "En la puerta de su casa me agarró de la camisa. Pensé que me iba a pegar."
 
-            mc_pensamiento "Me lo estaba arreglando. Y dijo que así me veía guapo."
+            mc_pensamiento "Pero solo quería arreglarme el cuello. Y dijo que así me veía guapo."
 
-            mc_pensamiento "Se puso roja. Yo también, pero ella estaba ocupada mirando para otro lado."
+            mc_pensamiento "Se puso roja. Yo también, pero ella ya no me estaba mirando."
 
-            mc_pensamiento "Desde entonces intento doblarme el cuello igual que ella. No me sale."
+            mc_pensamiento "Cada mañana intento doblarme el cuello como lo hizo ella. No me sale."
 
-            mc_pensamiento "Mañana me pongo esa camisa. Y espero que me salga fatal."
+            mc_pensamiento "Mañana me pongo esa misma camisa. Y ojalá el cuello me quede mal."
 
         elif nino_rama_cap2 == "tibia":
 
@@ -2217,41 +2289,46 @@ label vispera_collage_nino:
 
             mc_pensamiento "Iba tan contenta que empezó a contarme qué hacían las cinco mientras su madre cocinaba."
 
-            mc_pensamiento "Se calló a la mitad. «Olvídalo», dijo."
+            mc_pensamiento "Se calló a la mitad. «Olvídalo.»"
 
             mc_pensamiento "Con lo que me gusta discutirle, y justo ese día le hice caso."
 
-            mc_pensamiento "Mañana se lo pregunto. Si tengo la boca llena de su comida, no me puede echar."
+            mc_pensamiento "Mañana se lo pregunto. Si me ve comiendo lo que cocinó, no me va a echar."
 
         else:
 
-            mc_pensamiento "Así que le dije que comprara un sobre de condimento. De los que ya traen de todo."
+            mc_pensamiento "Así que le recomendé un sobre de condimento. De los que ya traen de todo."
 
             mc_pensamiento "Leyó los ingredientes en voz alta, en inglés, sin trabarse. Uno era miel."
 
             mc_pensamiento "Me dio las gracias. «Muy eficiente.» Nino nunca me ha dado las gracias sin insultarme antes."
 
-            mc_pensamiento "Tendría que haber sospechado ahí."
+            mc_pensamiento "Ahí debí sospechar."
 
             mc_pensamiento "La tarjeta de su madre se fue en una bolsa, entre la leche y los huevos."
 
-            mc_pensamiento "Desde ese día, los sobres de sopa de mi casa me caen mal."
+            mc_pensamiento "Ahora, en mi casa, hasta los sobres de sopa me caen mal."
 
     else:
 
-        mc_pensamiento "Cuando buscaba a alguien que le cargara las bolsas, le dije que no. A Nino. Y sigo vivo."
+        mc_pensamiento "Nino buscaba a alguien que le cargara las compras. Le dije que no. Y sigo vivo."
 
         mc_pensamiento "Ayer volvió de comprar, abrió el refrigerador y contó los huevos que faltaban. De un vistazo."
 
-        mc_pensamiento "No preguntó quién había sido. Dijo que no quería saber nada y abrió la ventana."
+        mc_pensamiento "No preguntó quién había sido. No quiso saber nada y abrió la ventana."
 
-        mc_pensamiento "La abrió para que las demás no lo olieran. Protestando, pero la abrió."
+        mc_pensamiento "La abrió para que las demás no notaran el olor. Protestando, pero la abrió."
 
         mc_pensamiento "Alguien así se merece por lo menos un cuchillo que corte."
 
-        mc_pensamiento "Mañana por fin pruebo su comida. Me voy a sentar lejos del cuchillo, por si acaso."
+        mc_pensamiento "Mañana cocina ella. Me voy a sentar lejos del cuchillo, por si acaso."
 
     ## U13: cerrar la página de Nino.
+    call collage_album_cerrar from _call_collage_album_cerrar_nino
+
+    if nino_visitada_cap2:
+
+        play music cena fadeout 1.5 fadein 1.5
 
     return
 
@@ -2259,30 +2336,61 @@ label vispera_collage_nino:
 label vispera_collage_ichika:
 
     ## U13: abrir la página de Ichika. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
+    call collage_album_abrir("ichika") from _call_collage_album_abrir_ichika
+
+    if ichika_visitada_cap2:
+
+        play music cita_ichika fadeout 1.5 fadein 1.5
 
     mc_pensamiento "La he visto dormida en tres sitios distintos del instituto. Ninguno era cómodo."
 
     ## FOTO 1 · cg_ichika_acuario
-    mc_pensamiento "Por eso en el acuario casi no la reconozco. Estaba en la última grada, sola y bien despierta."
+    $ collage_album_foto(1)
+    mc_pensamiento "Por eso en el acuario casi no la reconocí. Estaba en la última grada, sola y bien despierta."
 
-    mc_pensamiento "Miraba ensayar a los delfines. Había uno que fallaba el salto y le daban el pescado igual."
+    mc_pensamiento "Miraba ensayar a los delfines. Uno fallaba siempre el salto, y le daban el pescado igual."
 
-    mc_pensamiento "Dijo que en los ensayos premian por intentarlo. En la función, solo si sale."
+    mc_pensamiento "Me explicó que en los ensayos premian por intentarlo. En la función, solo si sale."
 
     mc_pensamiento "Hablaba del delfín. O eso quiso que creyera."
 
+    ## FOTO 2 · cg_ichika_cuadro (solo con cita)
+    $ collage_album_foto(2)
+    mc_pensamiento "El sábado del restaurante, yo llevaba tres servilletas intentando cuadrar el horario de las cinco."
+
+    mc_pensamiento "Ella llegó tarde y lo cuadró de cabeza en lo que tarda un postre. Seis días, sin calculadora."
+
+    mc_pensamiento "En medio escondió su única tarde libre, con letra pequeña. Cuando me di cuenta, la tapó con el dedo."
+
+    mc_pensamiento "Le pregunté si estaba cansada. «Dormí siete horas. Siete y media.»"
+
+    if ichika_beat_cap2 == "calida":
+
+        mc_pensamiento "Le taché el ensayo que se había inventado. Esa tarde era ayer. Ojalá no haya hecho nada de nada."
+
+    elif ichika_beat_cap2 == "tibia":
+
+        mc_pensamiento "Decorar le tocaba a ella. Lo hice yo para que descansara, y se puso otro ensayo."
+
+        mc_pensamiento "Hoy me acordé de eso con cada globo que se me explotaba."
+
+    else:
+
+        mc_pensamiento "Y yo copié ese horario cinco veces, con buena letra. Esa tarde era ayer. Le tocó ensayar sola."
+
     if ichika_visitada_cap2:
 
-        ## FOTO 2 · cg_ichika_escena
-        mc_pensamiento "Un día me escribió cuatro palabras, y media hora después yo estaba encima de un escenario."
+        ## FOTO 3 · cg_ichika_escena
+        $ collage_album_foto(3)
+        mc_pensamiento "Otro día me escribió cuatro palabras. Media hora después, yo estaba encima de un escenario."
 
         mc_pensamiento "Hice del que se queda cuidando un faro. Leí en voz alta hasta lo de «entra por la izquierda»."
 
-        mc_pensamiento "Me hizo repetir la entrada seis veces. Con dos bastaba. Se estaba divirtiendo."
+        mc_pensamiento "Me hizo repetir la entrada seis veces. A la quinta ya me salía. La sexta fue por diversión."
 
         if gesto_cap2.get("ichika") == "luz":
 
-            mc_pensamiento "Le apagué la sala entera y le dejé solo el foco. Dijo que me iba a robar la idea."
+            mc_pensamiento "Le apagué la sala entera y le dejé solo el foco. Me amenazó con robarme la idea."
 
         elif gesto_cap2.get("ichika") == "publico":
 
@@ -2292,60 +2400,41 @@ label vispera_collage_ichika:
 
             mc_pensamiento "Le anoté en el guion cuál era la toma buena. Lo leyó dos veces y dobló la esquina de la hoja."
 
-        ## FOTO 3 · cg_ichika_esperando
-        mc_pensamiento "Hasta que llegó a una frase que no le salía. No sabía si era del personaje o suya."
+        ## FOTO 4 · cg_ichika_esperando
+        $ collage_album_foto(4)
+        mc_pensamiento "Hasta que llegó a una frase que no le salía. No sabía si la sentía el personaje o ella."
 
-        mc_pensamiento "Se quedó debajo del foco y me pidió que dijera algo. Ella, que habla por los dos."
-
-    ## FOTO 4 · cg_ichika_cuadro (solo con cita)
-    mc_pensamiento "En el restaurante llegó tarde. Yo iba por la tercera servilleta y todavía no cuadraba nada."
-
-    mc_pensamiento "Seis días, cinco hermanas y ni una sola calculadora. Lo cuadró en lo que tarda un postre."
-
-    mc_pensamiento "Y en medio escondió su única tarde libre, con letra pequeña, para que nadie la viera."
-
-    mc_pensamiento "Le pregunté si estaba cansada. «Dormí siete», me dijo. «Siete y media.»"
-
-    if ichika_beat_cap2 == "calida":
-
-        mc_pensamiento "Esa tarde se la taché. Fue ayer. Ojalá no haya hecho absolutamente nada."
-
-    elif ichika_beat_cap2 == "tibia":
-
-        mc_pensamiento "Le quité lo de decorar, y en ese hueco puso otro ensayo. Hoy lo pensé con cada globo."
-
-    else:
-
-        mc_pensamiento "Se la pasé a limpio cinco veces, con buena letra. Fue ayer. Le tocó ensayar sola, claro."
-
-    if ichika_visitada_cap2:
+        mc_pensamiento "Se quedó debajo del foco, esperando a que yo hablara. Ella, que siempre habla por los dos."
 
         if ichika_rama_cap2 == "calida":
 
-            mc_pensamiento "Pero yo me quedo con la tarde del escenario. Le repetí mi línea, me callé y esperé."
+            mc_pensamiento "Le repetí mi línea, me callé y esperé."
 
-            mc_pensamiento "La dijo mal. Bajito, sin voz de actriz. De toda la tarde, fue la única que me creí."
+            mc_pensamiento "Le salió bajito y sin actuar. Fue la única vez en toda la tarde que le creí."
 
             ## FOTO 5 · cg_ichika_salon_vacio
-            mc_pensamiento "Y cuando ya no quedaba nadie, la volvió a decir. Mirándome a mí."
+            $ collage_album_foto(5)
+            mc_pensamiento "Después recogimos las sillas y repitió la frase. Esta vez, mirándome a mí."
 
             mc_pensamiento "«No me esperes despierto. Pero déjame la luz prendida.»"
 
-            mc_pensamiento "Le pregunté si eso era del guion. «Adivina», me dijo."
+            mc_pensamiento "Le pregunté si eso era del guion. «Adivina», me contestó."
 
-            mc_pensamiento "Ya lo adiviné. Lo que no sé es cómo se contesta a eso sin un guion en la mano."
+            mc_pensamiento "Ya lo adiviné. Lo que no sé es qué contestarle."
 
-            mc_pensamiento "Mientras tanto, dejo la lámpara encendida hasta tarde."
+            mc_pensamiento "Me dejó su otro guion, pero dudo que la respuesta venga ahí."
+
+            mc_pensamiento "Mientras tanto, dejo la lámpara prendida hasta tarde."
 
             mc_pensamiento "Papá ya preguntó por el recibo de la luz."
 
         elif ichika_rama_cap2 == "tibia":
 
-            mc_pensamiento "Aquella frase la salvamos riéndonos. Le dije que yo tampoco me creía la mía."
+            mc_pensamiento "Le confesé que yo tampoco me creía la mía. Se rió, y terminamos la escena con voz de telenovela."
 
-            mc_pensamiento "Hicimos la escena con voz de telenovela. Al día siguiente me dolía la cara."
+            mc_pensamiento "Al día siguiente todavía me dolía la cara de tanto reírme."
 
-            mc_pensamiento "A la salida quiso decirme algo de la frase. Le dio la risa y dijo que no era nada."
+            mc_pensamiento "A la salida quiso contarme algo de la frase. Le dio la risa y se quedó en «nada»."
 
             mc_pensamiento "Me invitó al estreno. «Si te acuerdas.» Lo apunté esa misma noche, en dos sitios."
 
@@ -2353,27 +2442,32 @@ label vispera_collage_ichika:
 
         else:
 
-            mc_pensamiento "Aquella frase la arreglé yo. Le dije que era un guion y que lo dijera como estaba escrito."
+            mc_pensamiento "Eso lo arreglé yo. Era un guion: solo había que leerla tal como estaba escrita."
 
-            mc_pensamiento "Le salió perfecta. Me lo dijo dos veces, por si no me había quedado claro."
+            mc_pensamiento "Le salió perfecta. Me lo repitió dos veces, por si no me había quedado claro."
 
             mc_pensamiento "Al despedirse me estrechó la mano. Hasta el conserje nos miró raro."
 
             mc_pensamiento "En la tienda había un cronómetro para ensayar. Lo tuve en la mano. Era justo mi estilo."
 
-            mc_pensamiento "Lo dejé en su sitio y volví por el antifaz."
+            mc_pensamiento "Lo dejé en su sitio. Raiha ya venía con el antifaz en la mano."
 
     else:
 
         mc_pensamiento "Me ofreció un papel libre en su obra y no fui. Seguro que para la obra fue una suerte."
 
-        mc_pensamiento "Así que no sé cómo actúa de verdad. Solo la he visto hacer de persona descansada."
+        mc_pensamiento "Aunque yo ya la he visto actuar: todos los días finge que no está cansada."
 
-        mc_pensamiento "Ese papel se lo sabe muy bien. Seguro que lleva años con él."
+        mc_pensamiento "Ese papel se lo sabe de memoria. Seguro que lleva años haciéndolo."
 
-        mc_pensamiento "A ver si con esto me perdona. Al mediodía."
+        mc_pensamiento "A ver si con el antifaz me perdona. Cuando se despierte, al mediodía."
 
     ## U13: cerrar la página de Ichika.
+    call collage_album_cerrar from _call_collage_album_cerrar_ichika
+
+    if ichika_visitada_cap2:
+
+        play music cena fadeout 1.5 fadein 1.5
 
     return
 
@@ -2384,39 +2478,54 @@ label vispera_collage_itsuki:
 
         return
 
+    if not itsuki_visitada_cap2:
+
+        ## Sin página abierta, Raiha sigue en pantalla y habla solo él.
+        show raiha hablando at pj_calla(0.5)
+        with disolucion_lenta
+
     ## U13: abrir la página de Itsuki. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
+    call collage_album_abrir("itsuki") from _call_collage_album_abrir_itsuki
+
+    if itsuki_visitada_cap2:
+
+        play music cita_itsuki fadeout 1.5 fadein 1.5
 
     if eco_almuerzo == "curry":
 
-        mc_pensamiento "La primera vez que comimos juntos fue en la azotea. Raiha puso curry. No dejó ni la salsa."
+        mc_pensamiento "La primera vez que comimos juntos fue en la azotea. Raiha puso curry. Itsuki no dejó ni la salsa."
 
     elif eco_almuerzo == "cafe":
 
-        mc_pensamiento "La primera vez que comimos juntos fue en la azotea. Yo solo quería un café. Raiha acertó."
+        mc_pensamiento "La primera vez que comimos juntos fue en la azotea."
+
+        mc_pensamiento "Yo solo había pedido un café. Menos mal que Raiha no me hizo caso."
 
     elif eco_almuerzo == "nada":
 
-        mc_pensamiento "La primera vez que comimos juntos fue en la azotea. Era doble porción. Me tocó media."
+        mc_pensamiento "La primera vez que comimos juntos fue en la azotea. Raiha puso doble porción. Me tocó media."
 
     else:
 
         mc_pensamiento "La primera vez que comimos juntos fue en la azotea, de la caja de Raiha. A mí me tocó mirar."
 
-    mc_pensamiento "«Un bocado», dijo. Fueron cuatro. Ninguno de los dos lo mencionó."
+    mc_pensamiento "Iba a ser un bocado. Fueron cuatro. Ninguno de los dos lo mencionó."
 
     ## FOTO 1 · cg_itsuki_acuario
-    mc_pensamiento "En el acuario estaba en la cafetería. Decía que era el mejor ángulo para ver los atunes."
+    $ collage_album_foto(1)
+    mc_pensamiento "En el acuario estaba en la cafetería. Juraba que era el mejor ángulo para ver los atunes."
 
-    mc_pensamiento "Tenía un plato vacío, otro empezado y la vista fija en los peces. Todo muy científico."
+    mc_pensamiento "Tenía un plato vacío y otro empezado. Observación científica, según ella."
 
-    mc_pensamiento "Quisimos decirnos algo a la vez y nos callamos a la vez. Así llevábamos dos meses."
+    mc_pensamiento "Empezamos a hablar a la vez y nos callamos a la vez. Así llevábamos desde el primer día."
 
     if itsuki_visitada_cap2:
 
         ## FOTO 2 · cg_itsuki_puestos
-        mc_pensamiento "Un sábado me citó para pagarme aquellos cuatro bocados. Cuatro. Ni uno más."
+        $ collage_album_foto(2)
+        mc_pensamiento "Un sábado quedamos para que me pagara aquellos cuatro bocados. Cuatro. Ni uno más."
 
-        mc_pensamiento "Paramos en seis puestos. Según sus cuentas, el resto fue investigación."
+        mc_pensamiento "Paramos en seis puestos. Según ella, casi todo fue investigación."
 
         mc_pensamiento "En el de las bolitas de pulpo la saludaron por su nombre. Ella se puso a mirar la plancha."
 
@@ -2430,48 +2539,51 @@ label vispera_collage_itsuki:
 
         elif gesto_cap2.get("itsuki") == "bandeja":
 
-            mc_pensamiento "Le sostuve una bandeja para que comiera tranquila. Me vigiló los fideos todo el rato."
+            mc_pensamiento "Le sostuve una bandeja para que comiera tranquila. Me vigiló por si le robaba los fideos."
 
         ## FOTO 3 · cg_itsuki_tachado
-        mc_pensamiento "Lo que debe, lo escribe en una libreta. Lo que paga, lo tacha. Esa noche estaba todo tachado."
+        $ collage_album_foto(3)
+        mc_pensamiento "Lo que debe, lo escribe en una libreta. Lo que paga, lo tacha. Esa tarde ya estaba todo tachado."
 
         mc_pensamiento "Todo menos una línea: «Disculpa». La del primer día. La nuestra."
 
         ## FOTO 4 · cg_itsuki_taburete
-        mc_pensamiento "No la tachaba porque, si la tachaba, se le acababan los motivos para volver a citarme."
+        $ collage_album_foto(4)
+        mc_pensamiento "No quería tacharla. Si la tachaba, se quedaba sin excusa para volver a verme."
 
-        mc_pensamiento "Eso no lo dijo. Se calló a la mitad. Y ella no deja nada a la mitad, ni siquiera lo mío."
+        mc_pensamiento "No terminó la frase. Y ella nunca deja nada a la mitad, ni siquiera mi almuerzo."
 
         if itsuki_rama_cap2 == "calida":
 
             mc_pensamiento "Así que empecé yo. Le pedí perdón por lo del asiento. Me costó más que el examen nacional."
 
-            mc_pensamiento "Ella también me pidió perdón, con reverencia. Taché yo la línea. Me salió torcida."
+            mc_pensamiento "Ella también me pidió perdón, con reverencia incluida. La línea la taché yo, y me salió torcida."
 
             mc_pensamiento "Ya no nos debíamos nada. Me quedé esperando a que se fuera. No se fue."
 
             ## FOTO 5 · cg_itsuki_pincho
+            $ collage_album_foto(5)
             mc_pensamiento "Me hizo sitio a su lado y me dio el último pincho. Estaba frío."
 
-            mc_pensamiento "Fui a apuntarlo por costumbre. Me cerró la libreta con su mano encima de la mía."
+            mc_pensamiento "Fui a apuntarlo por costumbre. Ella puso su mano encima de la mía y cerró la libreta."
 
             mc_pensamiento "«Esto no lo apuntes.» No lo apunté. No hizo falta: me lo sé de memoria."
 
-            mc_pensamiento "Raiha dice que, desde ese sábado, cada vez que huele a salsa pongo cara de tonto."
+            mc_pensamiento "Raiha ya notó que, cuando huele a salsa, pongo cara de tonto."
 
-            mc_pensamiento "Le he dicho que es hambre."
+            mc_pensamiento "Yo le digo que es hambre."
 
         elif itsuki_rama_cap2 == "tibia":
 
-            mc_pensamiento "Le ofrecí el último pincho a cambio de la disculpa. Se rió. La disculpa no se vende, dijo."
+            mc_pensamiento "Le ofrecí el último pincho a cambio de la disculpa. Se rió. «La disculpa no se vende.»"
 
             mc_pensamiento "El pincho se lo comió igual. En dos bocados."
 
-            mc_pensamiento "Después me dio un pastelito y no lo soltó. Yo tampoco. Terminamos hablando de farolillos."
+            mc_pensamiento "Después me dio un pastelito y tardó en soltarlo. Yo también tardé. Hablamos de farolillos."
 
-            mc_pensamiento "La línea sigue abierta. Dice que hasta que sepa con qué se paga."
+            mc_pensamiento "La línea sigue sin tachar. Itsuki todavía no sabe con qué se paga una disculpa."
 
-            mc_pensamiento "Espero que no le sirva una caja de almuerzo. Me gusta que todavía me deba algo."
+            mc_pensamiento "Ojalá tarde en averiguarlo. Me gusta que nos quede algo pendiente."
 
         else:
 
@@ -2479,25 +2591,30 @@ label vispera_collage_itsuki:
 
             mc_pensamiento "Me devolvió el precio exacto de cuatro pinchos. En monedas, puestas en fila."
 
-            mc_pensamiento "Y escribió «saldado» cruzando la página entera, con la disculpa debajo."
+            mc_pensamiento "Y escribió «saldado» en toda la página, también encima de la disculpa."
 
-            mc_pensamiento "Desde entonces es mi alumna más puntual. Llega a la hora, aprende y se va a la hora."
+            mc_pensamiento "Ahora es mi alumna más puntual. Llega a la hora, aprende y se va a la hora."
 
-            mc_pensamiento "La caja no es para quedar a mano. Al contrario. A ver si así me vuelve a deber algo."
+            mc_pensamiento "Este regalo no es para quedar a mano. Al contrario: quiero que me vuelva a deber algo."
 
     else:
 
-        mc_pensamiento "Me quiso devolver esos cuatro bocados y le dije que otro día. Todavía no ha llegado otro día."
+        mc_pensamiento "Me quiso devolver esos cuatro bocados y lo dejé para otro día. Ese día todavía no ha llegado."
 
-        mc_pensamiento "En el restaurante puso una sola condición: que nadie tocara las horas de comer."
+        mc_pensamiento "En el restaurante lo dejó muy claro: las horas de comer no se tocan."
 
         mc_pensamiento "Y de regalo pidió un pastel entero para ella sola. Nadie se rió. Sabíamos que iba en serio."
 
-        mc_pensamiento "Con caja propia, por lo menos, la mía va a estar a salvo."
+        mc_pensamiento "Ahora que va a tener su propia caja, la mía por fin va a estar a salvo."
 
         mc_pensamiento "Aunque ya me había acostumbrado a llevar cuatro bocados de más."
 
     ## U13: cerrar la página de Itsuki.
+    call collage_album_cerrar from _call_collage_album_cerrar_itsuki
+
+    if itsuki_visitada_cap2:
+
+        play music cena fadeout 1.5 fadein 1.5
 
     return
 
@@ -2508,110 +2625,133 @@ label vispera_collage_miku:
 
         return
 
+    if not miku_visitada_cap2:
+
+        ## Sin página abierta, Raiha sigue en pantalla y habla solo él.
+        show raiha hablando at pj_calla(0.5)
+        with disolucion_lenta
+
     ## U13: abrir la página de Miku. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
-
-    ## FOTO 1 · cg_miku_acuario
-    mc_pensamiento "En el acuario estaba sola con el pez más feo. Llevaba media hora leyendo el mismo cartel."
-
-    mc_pensamiento "Me contó que lo daban por extinguido y que al pez le daba igual. Por eso le cae bien."
-
-    mc_pensamiento "Raiha preguntó si era más viejo que papá. «Un poco más», dijo Miku. Y se tapó la risa."
+    call collage_album_abrir("miku") from _call_collage_album_abrir_miku
 
     if miku_visitada_cap2:
 
-        ## FOTO 2 · cg_miku_armadura
-        mc_pensamiento "Después me invitó al museo. Le sobraba una entrada. La había comprado para que sobrara."
+        play music cita_miku fadeout 1.5 fadein 1.5
 
-        mc_pensamiento "Alquilé una audioguía. Me duró un minuto. Miku la corrigió antes de que terminara la frase."
+    ## FOTO 1 · cg_miku_acuario
+    $ collage_album_foto(1)
+    mc_pensamiento "En el acuario estaba sola con el pez más feo. Llevaba media hora leyendo el mismo cartel."
 
-        mc_pensamiento "El pelo del casco es de yak. Nunca me va a servir para nada y no se me va a olvidar jamás."
+    mc_pensamiento "Me contó que todos lo creían extinguido y que a él le daba igual. Creo que por eso le cae bien."
 
-        if gesto_cap2.get("miku") == "silencio":
+    mc_pensamiento "Raiha preguntó si era más viejo que papá. «Un poco más.» Miku se tapó la boca para reírse."
 
-            mc_pensamiento "Leímos juntos una carta de hace más de 400 años. Yo no entendí ni una letra. Me quedé igual."
+    ## FOTO 2 · cg_miku_tenedor (solo con cita)
+    $ collage_album_foto(2)
+    mc_pensamiento "Ayer me sentó en su cocina, delante de un pastel quemado. «Pruébalo tú.»"
 
-        elif gesto_cap2.get("miku") == "mapa":
+    mc_pensamiento "Había dos frascos iguales, uno de azúcar y otro de sal. Estaba muy segura. Y le echó la sal."
 
-            mc_pensamiento "Le numeré en el mapa todo lo que me explicó. No lo guardó en el bolso. Fue al bolsillo."
-
-        elif gesto_cap2.get("miku") == "foto":
-
-            mc_pensamiento "Le saqué una foto hablando sola con una vitrina. Me pidió que la borrara. Solo una vez."
-
-        ## FOTO 3 · cg_miku_mirada
-        mc_pensamiento "Delante del estandarte se le juntó gente a escuchar. Vio tantas caras que se quedó sin voz."
-
-        mc_pensamiento "Le faltaba una palabra. No la buscó en el estandarte. Me buscó a mí."
-
-    ## FOTO 4 · cg_miku_tenedor (solo con cita)
-    mc_pensamiento "Y ayer me sentó en la cocina delante de un pastel negro. «Pruébalo tú.»"
-
-    mc_pensamiento "Había dos frascos iguales, uno de azúcar y otro de sal. Eligió con mucha seguridad."
+    mc_pensamiento "Ella no lo había probado. «Mientras no lo pruebe, todavía puede estar bueno.»"
 
     if miku_beat_cap2 == "calida":
 
         mc_pensamiento "Le puse un trozo delante y lo probó. Nunca había visto a nadie reírse así de algo tan malo."
 
+        mc_pensamiento "Después hizo otro pastel. Le quedó torcido, pero muy rico. Me dio a mí el primer trozo."
+
     elif miku_beat_cap2 == "tibia":
 
-        mc_pensamiento "Me comí el trozo entero sin decir nada. Hoy a mediodía todavía tenía sed."
+        mc_pensamiento "Me comí mi trozo entero y me callé lo de la sal. Hoy a mediodía todavía tenía sed."
 
     else:
 
-        mc_pensamiento "Le dije los grados y los minutos. El segundo le salió perfecto. No quiso probarlo."
+        mc_pensamiento "Le expliqué qué falló y cómo arreglarlo. El segundo le salió perfecto, pero no quiso probarlo."
 
     mc_pensamiento "No se lo he contado a nadie. Raiha me olió la camisa y me preguntó si me había quemado."
 
     if miku_visitada_cap2:
 
+        ## FOTO 3 · cg_miku_armadura
+        $ collage_album_foto(3)
+        mc_pensamiento "Antes de lo del pastel, me invitó a un museo. Según ella, le sobraba una entrada. No le creí."
+
+        mc_pensamiento "Alquilé una audioguía. Me duró un minuto. Miku la corrigió antes de que terminara la frase."
+
+        mc_pensamiento "El pelo del casco es de yak. No me sirve para nada saberlo, y no se me va a olvidar nunca."
+
+        if gesto_cap2.get("miku") == "silencio":
+
+            mc_pensamiento "Leímos juntos una carta de hace más de 400 años. No entendí ni una letra, pero me quedé a su lado."
+
+        elif gesto_cap2.get("miku") == "mapa":
+
+            mc_pensamiento "Le numeré en el mapa lo que me fue explicando. No lo guardó en el bolso: se lo llevó en el bolsillo."
+
+        elif gesto_cap2.get("miku") == "foto":
+
+            mc_pensamiento "Le saqué una foto hablando sola con una vitrina. Me pidió que la borrara. Solo una vez."
+
+        ## FOTO 4 · cg_miku_mirada
+        $ collage_album_foto(4)
+        mc_pensamiento "Delante del estandarte se le juntó gente a escuchar. Vio tantas caras que se quedó sin voz."
+
+        mc_pensamiento "Le faltaba una palabra. No la buscó en el estandarte. Me buscó a mí."
+
         if miku_rama_cap2 == "calida":
 
-            mc_pensamiento "En el museo le bajé la mano de los audífonos. La tenía helada. Tardé en soltársela."
+            mc_pensamiento "Le bajé la mano de los audífonos. La tenía helada. Tardé en soltársela."
 
-            mc_pensamiento "Le hice una pregunta y me contestó a mí. Después, a todos. Terminó de guía y con aplausos."
+            mc_pensamiento "Le hice una pregunta y me contestó solo a mí. Al rato ya era la guía de todo el grupo."
 
             ## FOTO 5 · cg_miku_banco
+            $ collage_album_foto(5)
             mc_pensamiento "Afuera se sentó en un banco, se puso los audífonos y apoyó la cabeza en mi hombro."
 
             mc_pensamiento "«No te muevas. Así se oye.» Sonaban tambores. No me moví en tres canciones."
 
             mc_pensamiento "Se me durmió el brazo entero. Ni se me ocurrió decírselo."
 
-            mc_pensamiento "Ahora pongo esa música para estudiar. No estudio nada."
+            mc_pensamiento "Ella la escucha para sentir que va a caballo. Ahora yo la pongo para estudiar."
 
-            mc_pensamiento "Pero voy a caballo."
+            mc_pensamiento "No estudio nada. Pero voy a caballo."
 
         elif miku_rama_cap2 == "tibia":
 
-            mc_pensamiento "En el museo me inventé que nos esperaban y la saqué de ahí. Nos esperaba una sala de platos."
+            mc_pensamiento "Me inventé que nos estaban esperando y la saqué de ahí. Acabamos en una sala llena de platos."
 
             mc_pensamiento "Estuvimos un buen rato mirando platos. A ninguno de los dos nos interesan los platos."
 
             mc_pensamiento "A la salida se quitó los audífonos y casi me los da. «Nada. Otro día.»"
 
-            mc_pensamiento "Desde entonces, cada vez que se los toca, dejo lo que esté haciendo. Por si hoy es otro día."
+            mc_pensamiento "Cada vez que se toca los audífonos, dejo lo que esté haciendo. A lo mejor ese día me los presta."
 
         else:
 
-            mc_pensamiento "En el museo contesté yo por ella. «En 1561.» Un señor lo apuntó, muy agradecido."
+            mc_pensamiento "Contesté yo por ella. «En 1561.» Un señor lo apuntó en su libreta, muy agradecido."
 
-            mc_pensamiento "El señor se fue contento. A mí Miku no volvió a contarme nada en toda la tarde."
+            mc_pensamiento "El señor se fue contento. Miku no volvió a contarme nada en toda la tarde."
 
             mc_pensamiento "Esa noche busqué lo del yak. Tenía razón ella. Me dieron ganas de llamar al museo."
 
-            mc_pensamiento "A ver si con la lupa vuelve a explicarme algo. Y esta vez no pienso saberme la fecha."
+            mc_pensamiento "Si con la lupa vuelve a explicarme algo, me callo."
 
     else:
 
-        mc_pensamiento "Le sobraba una entrada para el museo y no la acepté. No sé si fue sola. No me lo ha dicho."
+        mc_pensamiento "Le sobraba una entrada para el museo y no la acepté. No sé si fue sola. No me lo ha contado."
 
         mc_pensamiento "Pero ayer, con la cocina oliendo a quemado, me contó que la castella llegó en barco."
 
-        mc_pensamiento "Los portugueses, Takeda, 400 años. Y detrás, el horno empezando a echar humo."
+        mc_pensamiento "Los portugueses, Takeda, 400 años. Y detrás de ella, el horno ya echaba humo."
 
         mc_pensamiento "Me gustaría oírla hablar así de algo que no se esté quemando."
 
     ## U13: cerrar la página de Miku.
+    call collage_album_cerrar from _call_collage_album_cerrar_miku
+
+    if miku_visitada_cap2:
+
+        play music cena fadeout 1.5 fadein 1.5
 
     return
 
@@ -2622,109 +2762,130 @@ label vispera_collage_yotsuba:
 
         return
 
+    if not yotsuba_visitada_cap2:
+
+        ## Sin página abierta, Raiha sigue en pantalla y habla solo él.
+        show raiha hablando at pj_calla(0.5)
+        with disolucion_lenta
+
     ## U13: abrir la página de Yotsuba. Con cita, las 4 fotos (y la 5.ª); sin cita, no se abre: solo sus líneas.
-
-    ## FOTO 1 · cg_yotsuba_acuario
-    mc_pensamiento "Aquel domingo nos esperó 43 minutos en la puerta, para que no llegáramos y no hubiera nadie."
-
-    mc_pensamiento "No los contó a propósito. Dice que se cuentan solos."
-
-    mc_pensamiento "Diez minutos después, Raiha iba de su mano y a mí me habían dejado atrás a los dos."
+    call collage_album_abrir("yotsuba") from _call_collage_album_abrir_yotsuba
 
     if yotsuba_visitada_cap2:
 
-        ## FOTO 2 · cg_yotsuba_montana_rusa
-        mc_pensamiento "Otro día me llevó a un parque de diversiones. Yo no había ido nunca. Me lo notó en la cara."
+        play music cita_yotsuba fadeout 1.5 fadein 1.5
 
-        mc_pensamiento "Ella contaba los escalones, la fila y los «clac». Yo contaba las veces que la pillaba."
+    ## FOTO 1 · cg_yotsuba_acuario
+    $ collage_album_foto(1)
+    mc_pensamiento "El domingo del acuario nos esperó 43 minutos en la entrada, para que alguien nos recibiera."
 
-        mc_pensamiento "En la segunda curva dejé de contar. Y de ver. Me desperté en una banca. Ella me daba aire."
+    mc_pensamiento "No los contó a propósito. Según ella, se cuentan solos."
 
-        if gesto_cap2.get("yotsuba") == "aire":
+    mc_pensamiento "Diez minutos después iba de la mano de Raiha, y las dos me habían dejado atrás."
 
-            mc_pensamiento "Después le di aire yo a ella, con el mismo mapa. Protestó mucho y no se movió de ahí."
+    ## FOTO 2 · cg_yotsuba_lista (solo con cita)
+    $ collage_album_foto(2)
+    mc_pensamiento "Hace un mes hizo la lista de regalos de las cinco. Solo había cuatro nombres. Faltaba el suyo."
 
-        elif gesto_cap2.get("yotsuba") == "boleto":
+    mc_pensamiento "«Yo no voy en la lista. Yo voy en el calendario.»"
 
-            mc_pensamiento "Le apunté las tres veces detrás del boleto. «¡Guárdalo!», me dijo. Está en mi cajón."
-
-        elif gesto_cap2.get("yotsuba") == "reloj":
-
-            mc_pensamiento "Me quité el reloj y le dije que la hora la llevaba ella. No supo qué decir. Yotsuba."
-
-        ## FOTO 3 · cg_yotsuba_enviar
-        mc_pensamiento "Y entonces le escribió el club. Dijo que sí antes de terminar de leer el mensaje."
-
-        mc_pensamiento "Se quedó con el dedo encima de «Enviar» y me preguntó a mí si me parecía bien."
-
-    ## FOTO 4 · cg_yotsuba_lista (solo con cita)
-    mc_pensamiento "Hace un mes hizo la lista de los regalos. Cuatro nombres. El suyo no estaba."
-
-    mc_pensamiento "«Yo voy en el calendario», me dijo. Y me contó por qué había empezado a contar."
+    mc_pensamiento "Cuenta los días para que a ninguna se le vuelva a olvidar el cumpleaños."
 
     if yotsuba_beat_cap2 == "calida":
 
-        mc_pensamiento "Así que este año el calendario lo llevé yo. 29 números. Ella los revisó todos, uno por uno."
+        mc_pensamiento "Este año los días los conté yo. Escribí 29 números, y ella los revisó todos, uno por uno."
+
+        mc_pensamiento "También puse su nombre en la lista. Nino escribió al lado: «Esto es cosa nuestra»."
 
     elif yotsuba_beat_cap2 == "tibia":
 
-        mc_pensamiento "Nos repartimos los días. Se acordó siempre de los suyos. De los míos también."
+        mc_pensamiento "Nos repartimos los días. Ella se acordó de todos los suyos, y también de los míos."
 
     else:
 
-        mc_pensamiento "Yo le hice el presupuesto. Quedó muy bien. Lo del calendario lo siguió haciendo sola."
+        mc_pensamiento "Yo la ayudé con el presupuesto. Quedó perfecto. Pero los días los siguió contando ella sola."
 
     if yotsuba_visitada_cap2:
 
+        ## FOTO 3 · cg_yotsuba_montana_rusa
+        $ collage_album_foto(3)
+        mc_pensamiento "Otro día me llevó a un parque de diversiones. Yo no había ido nunca. Me lo notó en la cara."
+
+        mc_pensamiento "Ella contaba los escalones, la fila y los ruidos del carrito. Yo, las veces que la pillaba."
+
+        mc_pensamiento "En la segunda curva de la montaña rusa dejé de contar. Y de ver."
+
+        mc_pensamiento "Me desperté en una banca, con ella echándome aire."
+
+        if gesto_cap2.get("yotsuba") == "aire":
+
+            mc_pensamiento "Después le eché aire yo a ella, con el mismo mapa. Protestó mucho, pero no se movió de ahí."
+
+        elif gesto_cap2.get("yotsuba") == "boleto":
+
+            mc_pensamiento "Apunté las tres veces detrás de mi boleto. Me pidió que lo guardara. Sigue en mi cajón."
+
+        elif gesto_cap2.get("yotsuba") == "reloj":
+
+            mc_pensamiento "Me quité el reloj y le pedí que me avisara ella de la hora. Por una vez, se quedó sin palabras."
+
+        ## FOTO 4 · cg_yotsuba_enviar
+        $ collage_album_foto(4)
+        mc_pensamiento "El club le pidió ayuda para una carrera de relevos. Escribió «¡Yo voy!» sin terminar de leer."
+
+        mc_pensamiento "Ya estaba con el celular en alto, lista para irse. Pero antes me preguntó si me parecía bien."
+
         if yotsuba_rama_cap2 == "calida":
 
-            mc_pensamiento "En el parque le pregunté qué quería hacer ella. Se quedó sin saber dónde poner las manos."
+            mc_pensamiento "Le pregunté qué quería hacer ella. Resulta que eso nunca se lo pregunta."
 
-            mc_pensamiento "Quiso subir a la rueda de la fortuna. En toda la subida no dijo ni un número."
+            mc_pensamiento "Al final eligió la rueda de la fortuna. En toda la subida no contó nada."
 
             ## FOTO 5 · cg_yotsuba_rueda
-            mc_pensamiento "Arriba me pidió la muñeca y me dibujó un corazón. Era lo único que quería ese día para ella."
+            $ collage_album_foto(5)
+            mc_pensamiento "Arriba me pidió la muñeca y me dibujó un corazón. Era lo único que quería para ella."
 
-            mc_pensamiento "Me duró cuatro días. En esos cuatro días me lavé las manos de una manera muy rara."
+            mc_pensamiento "El corazón me duró cuatro días. Lavé los platos con una sola mano para no borrarlo."
 
-            mc_pensamiento "Cuando se borró, todavía me miraba la muñeca para saber la hora. Llevaba el reloj en la otra."
+            mc_pensamiento "Ya se borró, pero todavía me miro esa muñeca. Y el reloj lo llevo en la otra."
 
-            mc_pensamiento "Así que sí. Pagué una entrada entera para comprar un llavero."
+            mc_pensamiento "Así que sí: pagué una entrada del acuario solo para comprarle un llavero."
 
             mc_pensamiento "Habría pagado dos."
 
         elif yotsuba_rama_cap2 == "tibia":
 
-            mc_pensamiento "Le dije que fuera tranquila, y me dejó a cargo de un algodón de azúcar."
+            mc_pensamiento "Le dije que fuera tranquila. Se fue corriendo y me dejó cuidando su algodón de azúcar."
 
             mc_pensamiento "Lo cuidé una hora. Después me comí la mitad. Con mucho remordimiento."
 
-            mc_pensamiento "Volvió de noche, despeinada, sacó el rotulador y me pidió la muñeca. Y le vibró el celular."
+            mc_pensamiento "Volvió al atardecer, despeinada. Sacó el rotulador y me pidió la muñeca. Y le vibró el celular."
 
-            mc_pensamiento "«Mejor otro día.» Me tapó el rotulador en la cara."
+            mc_pensamiento "Miró la pantalla, tapó el rotulador y me soltó la mano. «Mejor otro día.»"
 
-            mc_pensamiento "Desde entonces, cuando saca un rotulador, me remango. Por ahora solo ha escrito fechas."
+            mc_pensamiento "Cuando saca el rotulador, yo me subo la manga. Por ahora, solo lo usa para hacer listas."
 
         else:
 
-            mc_pensamiento "Le busqué el bus más rápido. Ocho minutos. Se me dan muy bien los buses."
+            mc_pensamiento "Le busqué el bus más rápido. Salía en ocho minutos. Soy muy bueno buscando buses."
 
-            mc_pensamiento "Ella corrió, quedó segunda y me escribió para darme las gracias por el bus."
+            mc_pensamiento "Corrió, quedaron segundas y me escribió para darme las gracias. Por el bus."
 
-            mc_pensamiento "Yo volví a casa con un boleto que era suyo y que casi no usé."
+            mc_pensamiento "Yo volví a casa con el boleto que ella me había regalado. Casi no lo usé."
 
-            mc_pensamiento "Esta vez hice yo el viaje. Y ni miré a qué hora salía el tren."
+            mc_pensamiento "Para comprarle el llavero, el viaje lo hice yo. Y ni miré el horario del tren."
 
     else:
 
         mc_pensamiento "Me ofreció una entrada para el parque. Le dije que no. Me dio las gracias por contestar."
 
-        mc_pensamiento "Y siguió sonriendo. Con el llavero hizo exactamente lo mismo."
+        mc_pensamiento "Y siguió sonriendo. Igual que cuando le dio a Raiha el último llavero."
 
-        mc_pensamiento "Yotsuba sonríe igual cuando algo le da igual que cuando no. Tardé dos meses en verlo."
+        mc_pensamiento "Yotsuba también sonríe cuando se queda con las ganas de algo. Tardé dos meses en notarlo."
 
         mc_pensamiento "Por eso esta vez no le voy a preguntar si lo quiere. Se lo doy y ya."
 
-    ## U13: cerrar la página de Yotsuba.
+    ## U13: cerrar la página de Yotsuba. Aquí no vuelve «cena»: el Mov. 4 entra directo con «hogar».
+    call collage_album_cerrar from _call_collage_album_cerrar_yotsuba
 
     return

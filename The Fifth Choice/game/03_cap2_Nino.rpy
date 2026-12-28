@@ -73,9 +73,9 @@ image cg_nino_mancha = "images/cg/cap2_citas/nino_mancha.webp"
 image cg_nino_toldo = "images/cg/cap2_citas/nino_toldo.webp"
 
 ## CG 5 · Momento cálido (sección de Nino). Solo en la rama cálida. Tono romántico.
-## En la puerta de su edificio, al atardecer. De lado, los dos de pie: Nino le
-## arregla la camisa al MC con las dos manos, roja y con la mirada baja. Él entra
-## por el borde izquierdo (cuello, hombro y pecho), sin barbilla ni pelo.
+## En la puerta de su edificio, al atardecer. De lado, los dos de pie: Nino agarra
+## al MC de la pechera de la camisa con una mano, roja y con la mirada baja. Él
+## entra por el borde izquierdo (cuello, hombro y pecho), sin barbilla ni pelo.
 image cg_nino_cuello = "images/cg/cap2_citas/nino_cuello.webp"
 
 ## Pista nueva de la cita: suena de la Llegada a la Grieta (CAP2_DEFINICION §10).
@@ -1001,7 +1001,7 @@ label cap2_nino_m6:
         scene cg_nino_cuello
         with dissolve
 
-        narrador "De pronto tenía las manos en el cuello de mi camisa."
+        narrador "De pronto me agarró de la camisa, tiró de mí y empezó a arreglarme el cuello."
 
         nino "No vas a venir así al cumpleaños."
 

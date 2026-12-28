@@ -766,9 +766,15 @@ define CORT2_MURAL = [
 init python:
     def cort2_mural(visitadas):
         """[(hermana, n de su foto)] en el orden de CORT2_MURAL. Solo CG que esta partida ya
-        vio: los del acuario (1) salen siempre, y los dos de cada cita elegida (2 y 3), en
-        cualquier rama. La 4 y la 5 no: dependen del beat o de la rama."""
-        citas = [(h, n) for n in (2, 3) for h in visitadas]
+        vio: los del acuario (1) salen siempre, y dos de cada cita elegida, en cualquier
+        rama: la 2 y la 3 o, si la 2 es la de su beat, la 3 y la 4. La 5 no: depende de la rama."""
+        citas = []
+        for k in (2, 3):
+            for h in visitadas:
+                if h in ("nino", "itsuki"):
+                    citas.append((h, k))
+                else:
+                    citas.append((h, k + 1))
         acuario = [(h, 1) for h in PETALO_ORDEN]
         return citas[3:5] + acuario[:2] + citas[:1] + acuario[2:3] + citas[1:2] + acuario[3:4] + citas[2:3] + acuario[4:]
 

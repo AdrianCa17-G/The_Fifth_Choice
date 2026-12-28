@@ -29,8 +29,7 @@
 ##           fría, el segundo: perfecto y entero (él solo probó un borde); parece
 ##                 comprado y ella no los corrige.
 ##  Música:  cotidiano → caos (desde el humo hasta probarlo) → tregua (CG 2) → tema
-##           de Miku (Mov. 3) → cotidiano (llega Nino). Sin silencios. Provisional
-##           hasta la sesión de audio con Code.
+##           de Miku (Mov. 3) → cotidiano (llega Nino). Sin silencios.
 ##  Voz:     las líneas de Miku van con miku_c2, sin «...» delante: lo añade el
 ##           hablante. Los silencios puros, con miku "...".
 ##  Guion:   docs/CAPITULO_2/CAP2_DEFINICION.md §4 (Beat 3) y §7 (celos).

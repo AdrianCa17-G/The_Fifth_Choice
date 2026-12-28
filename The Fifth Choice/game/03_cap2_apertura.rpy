@@ -723,13 +723,14 @@ label cap2_ap_yotsuba:
     scene bg_acuario
     with fade_dia
 
+    ## Suena sin cortes todo el acuario, hasta que Raiha se duerme en el tren (cap2_ap_foto).
+    play music acuario fadein 2.0
+
     narrador "Un domingo de vacaciones, el vestíbulo estaba lleno de familias."
 
     narrador "Raiha se quedó quieta delante del cartel del tiburón ballena. Sin decir nada."
 
     mc_pensamiento "«Ya soy grande», me dijo una vez. Le duró hasta la puerta."
-
-    play music yotsuba fadein 2.0
 
     yotsuba "¡¡Aquíííí!!"
 
@@ -978,8 +979,6 @@ label cap2_ap_ichika:
 
     narrador "Porque arriba, en la última grada, había alguien sentada sola."
 
-    play music ichika fadein 2.0
-
     scene cg_ichika_acuario
     with dissolve
 
@@ -1144,8 +1143,6 @@ label cap2_ap_ichika:
     hide ichika
     with dissolve
 
-    stop music fadeout 1.5
-
     return
 
 
@@ -1161,8 +1158,6 @@ label cap2_ap_nino:
     narrador "Raiha se pegó al primero con la boca abierta. Yotsuba, a su lado, igual."
 
     narrador "Nino estaba al fondo, delante del tanque más grande."
-
-    play music nino fadein 2.0
 
     if e6_domingo == "promesa" and e6_domingo_hermana == "nino":
 
@@ -1334,8 +1329,6 @@ label cap2_ap_nino:
     hide nino
     with dissolve
 
-    stop music fadeout 1.5
-
     return
 
 
@@ -1352,8 +1345,6 @@ label cap2_ap_miku:
     narrador "Enfrente estaba la tienda de recuerdos. Raiha arrastró a Yotsuba hacia dentro."
 
     narrador "Entré solo."
-
-    play music miku fadein 2.0
 
     scene cg_miku_acuario
     with dissolve
@@ -1518,8 +1509,6 @@ label cap2_ap_miku:
     hide miku
     with dissolve
 
-    stop music fadeout 1.5
-
     return
 
 
@@ -1534,8 +1523,6 @@ label cap2_ap_itsuki:
     narrador "La cafetería del acuario tenía una pared de cristal que daba al tanque de los atunes."
 
     narrador "Raiha y Yotsuba se quedaron en la barandilla contando atunes. Se perdieron en el doce."
-
-    play music itsuki fadein 2.0
 
     scene cg_itsuki_acuario
     with dissolve
@@ -1703,8 +1690,6 @@ label cap2_ap_itsuki:
 
     yotsuba "¡¡Al tanque grande, todas!!"
 
-    stop music fadeout 1.5
-
     return
 
 
@@ -1729,9 +1714,6 @@ label cap2_ap_gran_tanque:
     narrador "El tanque grande ocupaba una pared entera, del suelo al techo."
 
     narrador "Raiha llegó primera. Y se quedó quieta delante del cristal."
-
-    ## [PROVISIONAL] Música del acuario pendiente de decidir.
-    play music main_theme fadein 2.0 volume 1.0
 
     scene cg_raiha_tanque
     with dissolve
@@ -2000,8 +1982,6 @@ label cap2_ap_gran_tanque:
     hide itsuki
     with dissolve
 
-    stop music fadeout 1.5
-
     return
 
 
@@ -2024,8 +2004,6 @@ label cap2_ap_yotsuba_raiha:
     narrador "Las demás se adelantaron hacia los pingüinos. Raiha no se movió del cristal."
 
     narrador "Yotsuba tampoco. Se sentó en el suelo a su lado, sin pensarlo."
-
-    play music yotsuba fadein 2.0
 
     scene cg_yotsuba_raiha
     with dissolve
@@ -2105,8 +2083,6 @@ label cap2_ap_yotsuba_raiha:
 
     narrador "Salieron corriendo las dos. Otra vez sin esperarme."
 
-    stop music fadeout 1.5
-
     return
 
 
@@ -2125,8 +2101,6 @@ label cap2_ap_foto:
 
     scene bg_acuario
     with obturador
-
-    play music main_theme fadein 2.0 volume 1.0
 
     narrador "A la salida, el tiburón ballena volvió a pasar por el tanque grande."
 

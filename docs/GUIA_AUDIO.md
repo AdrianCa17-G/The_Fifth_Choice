@@ -554,7 +554,7 @@ Una pista de 60-75 s (`cena`, `cotidiano`, `hub`, `ichika_tema`, el viento) no d
 dar más de unas tres vueltas seguidas, a 4 s por línea de diálogo. Quedan apenas por
 encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 
-### Capítulo 2 (regla de CAP2_DEFINICION, «Música»; beats de Yotsuba e Ichika integrados en C05, el resto en C06)
+### Capítulo 2 (regla de CAP2_DEFINICION, «Música»; beats de Yotsuba e Ichika integrados en C05; el de Miku, la víspera y el acuario, en C06)
 
 | Situación | Música |
 |---|---|
@@ -566,9 +566,10 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Cualquier cita | `descubrimiento` no suena |
 | Beat de Yotsuba (C05, 22/12) | `cotidiano`; en la Grieta solo `amb_reloj`; `yotsuba_tema` desde la Decisión hasta el fundido a negro (en la cálida, `descubrimiento` cuando habla Ichika); `cotidiano` al día siguiente |
 | Beat de Ichika (C05, 22/12) | `cotidiano`; `descubrimiento` a 0.6 en la Grieta; `ichika_tema` desde la Decisión hasta «11 días» |
-| Víspera (G10, borrador 24/12) | Sin silencios: `cena`; `caos` al entrar Yotsuba; `cotidiano` desde el trozo de papel; `cena` en el Mov. 4; `hogar` al explicar por qué gasta su sueldo; `cotidiano` con Isanari; `hogar` en la foto. Los collages heredan la pista que suena |
+| Beat de Miku (C06, 28/12) | Sin silencios: `cotidiano`; `caos` desde el humo hasta probarlo; `tregua` en la Grieta; `miku_tema` desde la Decisión; `cotidiano` cuando llega Nino |
+| Víspera (C06, 28/12) | Sin silencios: `cena`; `caos` al entrar Yotsuba; `cotidiano` desde el trozo de papel; `cena` en el Mov. 4; `hogar` al explicar por qué gasta su sueldo; `cotidiano` con Isanari; `hogar` en la foto. Collage con cita: `cita_<hermana>` al abrir la página y `cena` al cerrarla; tras el de Yotsuba, `hogar` directamente. Sin cita o con `vispera_rapida`, sigue `cena` |
 | Apertura, variante `dormir` (27/12) | Abre sin música: el chat a oscuras, solo con `sfx_celular`; `hogar` al despertar |
-| Apertura en el acuario | `acuario` (hoy suenan `main_theme` y los temas de hermana, provisionales) |
+| Apertura en el acuario | `acuario`, sin cortes, desde que entran (`cap2_ap_yotsuba`) hasta que Raiha se duerme en el tren (`cap2_ap_foto`) |
 | Cumpleaños | `cumpleanos` |
 | Menú principal del Cap. 2 | `menu_cap2` (cover de «Day 1»); lo elige `menu_elegir_musica`. Suena sin cortes en los submenús y para al empezar la partida |
 

@@ -171,7 +171,7 @@ label collage_cerrar:
 ##  su nota a mano y sus fotos, pegadas una a una con washi de su color. Solo se abre si
 ##  tuvo cita en el Cap. 2: sin cita, abrir, foto y cerrar no hacen nada y quedan sus líneas.
 ##
-##  Uso (lo engancha C06 en las marcas «## U13» y «## FOTO n» de 03_cap2_vispera.rpy):
+##  Uso (en los vispera_collage_<h> de 03_cap2_vispera.rpy):
 ##      call collage_album_abrir("nino")
 ##      $ collage_album_foto(1)              # delante de la línea con la que entra
 ##      ...pensamientos...
@@ -180,12 +180,13 @@ label collage_cerrar:
 ##  Prueba: consola (Shift+O) → jump collage_album_prueba
 ################################################################################
 
-## Las fotos en orden (CAP2_DEFINICION §3). La 5.ª, solo en la cálida.
+## Las fotos en orden (CAP2_DEFINICION §3): acuario, beat, cita y, solo en la cálida, la 5.ª.
+## Nino e Itsuki no tienen beat: tres de la cita. Si cambia el orden, mirar cort2_mural.
 define COLLAGE_ALBUM_CG = {
-    "ichika":  ["cg_ichika_acuario", "cg_ichika_escena", "cg_ichika_esperando", "cg_ichika_cuadro", "cg_ichika_salon_vacio"],
+    "ichika":  ["cg_ichika_acuario", "cg_ichika_cuadro", "cg_ichika_escena", "cg_ichika_esperando", "cg_ichika_salon_vacio"],
     "nino":    ["cg_nino_acuario", "cg_nino_regateo", "cg_nino_mancha", "cg_nino_toldo", "cg_nino_cuello"],
-    "miku":    ["cg_miku_acuario", "cg_miku_armadura", "cg_miku_mirada", "cg_miku_tenedor", "cg_miku_banco"],
-    "yotsuba": ["cg_yotsuba_acuario", "cg_yotsuba_montana_rusa", "cg_yotsuba_enviar", "cg_yotsuba_lista", "cg_yotsuba_rueda"],
+    "miku":    ["cg_miku_acuario", "cg_miku_tenedor", "cg_miku_armadura", "cg_miku_mirada", "cg_miku_banco"],
+    "yotsuba": ["cg_yotsuba_acuario", "cg_yotsuba_lista", "cg_yotsuba_montana_rusa", "cg_yotsuba_enviar", "cg_yotsuba_rueda"],
     "itsuki":  ["cg_itsuki_acuario", "cg_itsuki_puestos", "cg_itsuki_tachado", "cg_itsuki_taburete", "cg_itsuki_pincho"],
 }
 

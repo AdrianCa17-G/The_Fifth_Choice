@@ -194,13 +194,17 @@ al preparar el regalo de cada hermana, él la recuerda y se abre su página del 
 - **Fotos:** 4, y la 5.ª en la cálida.
 - **Se pueden saltar:** los de Itsuki, Miku y Yotsuba, con `vispera_rapida` (menú del Mov. 4).
 
-  | Hermana | Acuario | Cita | Beat | 5.ª (cálida) |
+  | Hermana | Acuario | Beat | Cita | 5.ª (cálida) |
   |---|---|---|---|---|
-  | Yotsuba | `cg_yotsuba_acuario` | `_montana_rusa`, `_enviar` | `_lista` | `_rueda` |
-  | Ichika | `cg_ichika_acuario` | `_escena`, `_esperando` | `_cuadro` | `_salon_vacio` |
-  | Miku | `cg_miku_acuario` | `_armadura`, `_mirada` | `_tenedor` | `_banco` |
-  | Nino | `cg_nino_acuario` | `_regateo`, `_mancha`, `_toldo` | — | `_cuello` |
-  | Itsuki | `cg_itsuki_acuario` | `_puestos`, `_tachado`, `_taburete` | — | `_pincho` |
+  | Yotsuba | `cg_yotsuba_acuario` | `_lista` | `_montana_rusa`, `_enviar` | `_rueda` |
+  | Ichika | `cg_ichika_acuario` | `_cuadro` | `_escena`, `_esperando` | `_salon_vacio` |
+  | Miku | `cg_miku_acuario` | `_tenedor` | `_armadura`, `_mirada` | `_banco` |
+  | Nino | `cg_nino_acuario` | — | `_regateo`, `_mancha`, `_toldo` | `_cuello` |
+  | Itsuki | `cg_itsuki_acuario` | — | `_puestos`, `_tachado`, `_taburete` | `_pincho` |
+
+  Orden de las fotos (28/12): acuario → beat → cita (2) → cálida. Nino e Itsuki, sin beat, no cambian.
+
+  Música: con cita, la pista de esa cita al abrir la página y cena al cerrarla; tras la de Yotsuba, hogar.
 
   El reparto (acuario, beat, cita y cálida) es de Adrian; qué CG de cada cita y de cada beat es
   propuesta, cambiable. De la cita: «la cita» y la Decisión, y en Nino e Itsuki también la Grieta.
@@ -215,7 +219,7 @@ al preparar el regalo de cada hermana, él la recuerda y se abre su página del 
 - **Nota a mano, que es también su título en la Galería (Adrian, 24/12):** «Dormir hasta el mediodía», «Un cuchillo que
   corte», «Quién inventó la lupa», «Se cuentan solos» y «Todo menos una línea». Para Itsuki se descartó «Cuatro bocados»:
   esa frase ya sale demasiado en su cita y en la víspera.
-- **Código:** U13, hecho el 24/12 en `07b_collage.rpy` (`collage_album_*`; GUIA_UI §4). C06 lo engancha en la víspera. Los del Cap. 1 no cambian.
+- **Código:** U13, hecho el 24/12 en `07b_collage.rpy` (`collage_album_*`; GUIA_UI §4). Enganchado en la víspera en C06 (28/12). Los del Cap. 1 no cambian.
 - **Galería:** ya están, uno por hermana, como los del Cap. 1 (U08) y en la página del Cap. 2. Se desbloquean al verlos en la víspera; la 5.ª foto sale solo si ya se vio ese CG.
 
 ---
@@ -849,11 +853,13 @@ sale en 3 tandas, v1.3).
 | Siembra | Valores | Qué se cobra |
 |---|---|---|
 | Los cinco regalos en papel de boda (`escondite_cap2`) | refrigerador / mesa / cojines / nada | Las cajas iguales y la de Yotsuba, dañada según el escondite |
-| La comida para Itsuki | — | Raiha la lleva aparte y ella la cambia de caja |
+| La comida para Itsuki | — | Raiha la lleva en su propia caja; Itsuki se la come ahí y repite en la suya |
 | La campanita (trozo del papel) | marca cálida de Yotsuba | Se la guardó en el bolsillo |
 | El llavero prestado de Raiha | — | Con el suyo propio, él ya puede devolverlo |
 | El trabajo de Isanari | — | Aparece de fotógrafo en la fiesta |
 | Lo que Isanari tapa con el trapo | 3 de 3 | La foto vieja de la madre, restaurada |
+| El cumpleaños de él ya pasó (lo deja caer Raiha) | — | Las cinco se enteran |
+| La camisa con el cuello mal doblado | cálida de Nino | Ella se lo vuelve a arreglar |
 
 **Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
 lo que no está escrito ahí queda para G12:
@@ -979,8 +985,8 @@ lo que no está escrito ahí queda para G12:
 - En los tres beats, el tema de la hermana entra en la Decisión.
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
 - **AU01 (19/12/2026):** la pista del acuario es la 7.ª (`audio.acuario`, Aqua Blue) y el
-  cumpleaños tiene la suya (`audio.cumpleanos`). Hoy siguen sonando `main_theme` y los
-  temas de cada hermana en el acuario hasta C06. Fuentes y bucles: GUIA_AUDIO §3.
+  cumpleaños tiene la suya (`audio.cumpleanos`). Desde C06 (28/12), `acuario` suena sin
+  cortes en toda la visita, también al encontrar a cada hermana. Fuentes y bucles: GUIA_AUDIO §3.
 
 ### Interfaz y estilo: «Álbum de primavera»
 - **Se mantiene la identidad transversal** (GUIA_UI §1): los cinco motivos, el color
@@ -1070,15 +1076,15 @@ Estimación (palabras de diálogo, todas las ramas):
 | 5 citas (~2.500 cada una) | 12.700 |
 | 3 beats (medido: Yotsuba 1.554, Ichika 2.001, Miku 1.918) | 5.473 |
 | 6 interconexiones | 7.000 |
-| Víspera (medido, borrador; con los collages, ~3.000) | 7.422 |
+| Víspera (final, 28/12; con los collages, ~3.000) | 7.625 |
 | Cumpleaños (con los 5 minijuegos) | 8.000 |
 | Chat | 600 |
 | Final malo (A + B + cierre común) | 1.800 |
 | Escena de la madre (solo 3 de 3) | 1.000 |
-| **Total** | **~46.500** |
+| **Total** | **~46.700** |
 
 **Aviso (24/12/2026):** la apertura medida tiene ~4.300 palabras, no 2.500; con ella el total
-rondaría las 48.300, a ~1.700 del tope.
+rondaría las 48.500, a ~1.500 del tope.
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -1188,7 +1194,7 @@ desenfocado o cortado).
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`: Transform más la capa `calle_puestos_farolillos.webp`) | Cita de Itsuki |
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
-| Sala de los Uesugi (`bg_sala`, `images/bg/sala.webp`; hasta que llegue, `comedor.webp`) [NUEVO] (A28) | Víspera y, desde C06, dos escenas del Cap. 1 |
+| Sala de los Uesugi (`bg_sala`, `images/bg/sala.webp`; hasta que llegue, `comedor.webp`) [NUEVO] (A28) | Víspera y, cuando llegue, dos escenas del Cap. 1 |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
 | Fondo de primavera con cerezos para la foto del menú [NUEVO] (A23; hoy, el parque) | Menú principal del Cap. 2 |
