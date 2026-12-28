@@ -651,6 +651,7 @@ se puede feminizar.
 - **Un fondo con sol en el suelo no se vuelve noche con un Transform** (A10): necesita una capa de luces
   encima, un PNG del mismo tamaño con transparencia (`calle_puestos_farolillos.webp`, con `Composite` sobre
   el fondo oscurecido). La capa no pasa por `escalar_cgs.py`, que por defecto le quita el alfa.
+  Los farolillos de la capa llevan las costillas del papel: lisos, parecen óvalos pegados.
 
 ### Corrección local en Gemini — flujo validado
 

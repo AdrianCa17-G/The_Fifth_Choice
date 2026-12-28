@@ -1859,6 +1859,7 @@ Negativo (el de la tercera tanda):
 | `cg_itsuki_pincho` | 2 | Tanda 2, render 3 | 2094103888562446319 | Farolillos a la derecha, ahoge completado, mancha del codo borrada y lienzo ampliado. Ya mide 1920×1080 |
 
 **Lecciones nuevas de A10 (valen para los CG de los beats y del cumpleaños):**
+- **Un brazo que entra por el borde necesita el arranque del hombro**, o parece una pierna (CG 2).
 - **La ropa se describe entera aunque la vaya a tapar una mesa.** Sin la falda en el prompt, los cuatro
   renders del CG 5 salieron con falda crema, y dos con la blusa de manga corta.
 - **Sentada a la mesa y de frente, lo que hay sobre la mesa cae bajo la caja de texto** (4 de 4 en el CG 3).
