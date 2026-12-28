@@ -1851,9 +1851,9 @@ Negativo (el de la tercera tanda):
 
 | Imagen | Tandas | Keeper | Semilla | Retoque |
 |---|---|---|---|---|
-| `bg_calle_puestos` | 1 | Render 1 | 2093973998564219231 | Ninguno; la noche lleva una capa de farolillos encendidos |
+| `bg_calle_puestos` | 1 | Render 1 | 2093973998564219231 | Ninguno; la noche lleva una capa de farolillos encendidos, con las costillas del papel |
 | `cg_itsuki_libreta` | 1 | Render 4 | 2093975613241150187 | Manos, por Adrian |
-| `cg_itsuki_puestos` | 1 | Render 3 | 2094094384526369602 | Manos, por Adrian |
+| `cg_itsuki_puestos` | 1 | Render 3 | 2094094384526369602 | Manos, por Adrian. Se dibujó el arranque del hombro de él, porque el brazo parecía una pierna |
 | `cg_itsuki_tachado` | 2 | Tanda 1, render 3 | 2094096561236617550 | Mesa, libreta y manos subidas; líneas de la página pintadas; ahoge completado. Manos, por Adrian |
 | `cg_itsuki_taburete` | 1 | Render 1 | 2094100377105346472 | Boca neutra y pincho con trozos. Manos, por Adrian |
 | `cg_itsuki_pincho` | 2 | Tanda 2, render 3 | 2094103888562446319 | Farolillos a la derecha, ahoge completado, mancha del codo borrada y lienzo ampliado. Ya mide 1920×1080 |
@@ -1892,7 +1892,8 @@ del minijuego (espiral arriba) se queda como está. El lápiz es amarillo. La ba
 
 **Contenido:** puesto de bolitas de pulpo a la izquierda, vaporeras de bambú a la derecha, farolillos rojos en fila a
 los dos lados y dos mesas altas al fondo. `bg_calle_puestos_noche` es el mismo fondo con un Transform y la capa
-`calle_puestos_farolillos.webp`. También es el fondo de la polaroid de Itsuki en el corcho y de su minijuego.
+`calle_puestos_farolillos.webp`; la capa lleva las
+costillas del papel. También es el fondo de la polaroid de Itsuki en el corcho y de su minijuego.
 
 **Del keeper:** el único de frente y centrado, con los farolillos a la misma altura («Todos a la misma altura»). Rojos,
 por «la cara tan roja como los farolillos».
@@ -1945,6 +1946,11 @@ Negativo:
 **Lo que se acepta:** el ahoge roza el borde de arriba; el cuello de volante, más abierto que en el sprite; la bandeja
 parece un cuenco.
 
+**Retoque:** se dibujó el arranque del hombro de él, porque el brazo parecía una pierna.
+
+**El texto se adaptó a la imagen:** «Sopló la segunda y se la comió despacio, con los ojos cerrados.» → «… despacio,
+muy concentrada.»
+
 Positivo:
 ```
 single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style, wide horizontal composition, cinematic close framing, (cowboy shot:1.3), medium shot from her head down to her upper thighs, her figure filling most of the frame height, (clear margin above her hair, her head placed slightly lower in the frame:1.25), camera at eye level, her body upright and vertical in the frame, horizon line roughly horizontal, she stands slightly right of the center of the frame, (her body turned three quarters toward the left side of the frame:1.15), (her face in three quarter view, her face clearly visible:1.2), 1girl, solo, only one girl in the image, only one face in the image, nakano itsuki, very long bright red hair, deep crimson red hair, vivid red hair reaching past her waist, long flowing hair falling behind her back, (golden yellow star hair clips on both sides of her bangs:1.2), blue eyes, (both cheeks round and full of food, stuffed cheeks, chewing with her mouth closed:1.35), (small closed mouth, serious dignified expression:1.2), (wide open shining blue eyes, delighted bright gaze, relaxed level eyebrows:1.2), light blush on her cheeks, looking toward the left edge of the frame, standing upright, (holding a small boat shaped wooden tray of round octopus balls in one hand at chest height, takoyaki covered in glossy brown sauce and green seaweed powder:1.3), (a thin wooden toothpick held upright in her other hand near her shoulder:1.25), both hands fully inside the frame, cream blouse with long puffed sleeves, high ruffled collar, (long coral red flared maxi skirt with a small cherry print, small red cherries printed across the skirt:1.2), high waisted skirt, wide dark red sash belt tied in a bow at the front of her waist, (on the far left edge of the frame a blurred male arm, short sleeved navy blue shirt sleeve on his upper arm, bare forearm hanging down, the rest of him cut off by the left frame edge, out of focus:1.25), sharp focus on the girl, outdoors, (standing next to a small wooden street food stall on the right side of the frame, an iron griddle full of round golden octopus balls on its counter behind her:1.2), (thin white steam rising from the griddle:1.2), mustard yellow and cream striped awning crossing the top right of the frame, warm honey brown wooden walls and counters, (narrow lane of wooden food stalls stretching into the distance on the left side of the frame:1.15), deep red awning, indigo blue awning, a straight row of identical tall bright red paper lanterns with black caps hanging at the same height, plain red paper lanterns in daylight, warm beige stone paving, background softly out of focus, only two or three recognizable background elements, warm late afternoon sunlight from the front, (saturated golden sunlight on her face and clothes:1.15), warm golden key light, warm rim light along her hair and shoulders, warm saturated colors, strong horizontal highlight bands in her hair, soft shading, clean lineart, natural hands with five fingers, anime background art
@@ -1972,6 +1978,8 @@ el ahoge, que se completó. Se pintaron las líneas de la página: todas tachada
 del lápiz; ninguna se puede leer.
 
 **Lo que se acepta:** las dos últimas líneas tachadas quedan bajo la caja; brazos algo cortos; encuadre simétrico.
+
+**El texto se adaptó a la imagen:** «Todo menos una línea, al final.» → «Todo menos una línea.»
 
 **Tandas:** la 2.ª, con la cámara más alta, se descartó entera (tumbada sobre la mesa). Los prompts son los de la 1.ª.
 

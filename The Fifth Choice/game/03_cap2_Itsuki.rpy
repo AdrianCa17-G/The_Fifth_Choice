@@ -59,7 +59,7 @@ image bg_calle_puestos_noche = Composite(
     (1920, 1080),
     (0, 0), Transform(
         "images/bg/cap2_citas/calle_puestos.webp",
-        matrixcolor = BrightnessMatrix(-0.13) * SaturationMatrix(0.80) * TintMatrix("#b898b0")
+        matrixcolor = BrightnessMatrix(-0.10) * SaturationMatrix(0.78) * TintMatrix("#b4a0c8")
     ),
     (0, 0), "images/bg/cap2_citas/calle_puestos_farolillos.webp"
 )
@@ -368,7 +368,7 @@ label cap2_itsuki_m2:
 
     itsuki "Comer no es saborear. Son cosas distintas."
 
-    narrador "Sopló la segunda y se la comió despacio, con los ojos cerrados."
+    narrador "Sopló la segunda y se la comió despacio, muy concentrada."
 
     itsuki "Uno. Este sí."
 
@@ -610,7 +610,7 @@ label cap2_itsuki_m3:
 
     narrador "Todo estaba tachado. Sus hermanas, el libro de química y ahora la mía."
 
-    narrador "Todo menos una línea, al final."
+    narrador "Todo menos una línea."
 
     mc_pensamiento "«Disculpa.» Sin cantidad. Sin fecha."
 
