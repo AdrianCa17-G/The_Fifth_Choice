@@ -147,8 +147,11 @@ los días.
 - Entran **30.000 al día, a las 19:00**. Un CG que sale a la primera cuesta **12.600** (7.800 la
   tanda + 4.800 las manos); con 1,5 tandas de media (como Miku y Nino), unos **16.500**. Una tanda
   de sprites, **3.200**.
-- **Falta:** lo imprescindible, 373.000–482.000 (alcanza entre el 7 y el 11 de enero); todo el
-  arte, 493.000–602.000 (entre el 11 y el 15). Supone reclamarlos a diario y que se acumulan.
+- **Saldo (27/12, noche):** **84.200** entre las tres cuentas (28.800 + 50.900 + 4.500), tras la promo de
+  30.000 por cuenta y el arte del día. No se pasan de una cuenta a otra.
+- **Falta** (ya descontado lo de A10): lo imprescindible, 318.000–411.000 (alcanza entre el 4 y el 7 de
+  enero); todo el arte, 438.000–531.000 (entre el 8 y el 11). Supone reclamar a diario desde el 28 y
+  que los tokens no caducan.
 - **Orden de gasto:** A28, A14a, A14b + A22, A19, A13b, A24, A16, A15b, A20 y los cinco
   sprites de A23. Al final: chibis (A11, A12), iconos de Ichika (A26) y el fondo con cerezos.
 - Si entre el 3 y el 6 de enero sobran tokens, se adelanta primero **A14b + A22** (sus beats ya
