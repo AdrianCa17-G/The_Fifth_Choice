@@ -315,6 +315,12 @@ label cap2_nino_m2:
     scene cg_nino_regateo
     with dissolve
 
+    verdulero "¡Ah, eres tú! Todavía no me acostumbro a verte con el pelo corto."
+
+    nino "Pues ya va siendo hora. ¿Cuánto es?"
+
+    mc_pensamiento "¿Corto? Yo siempre la había visto así."
+
     verdulero "Un kilo de tomates y otro de cebollas. Son 480."
 
     nino "400."
