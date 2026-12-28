@@ -249,7 +249,8 @@ Una sola cara aprobada por adulto, usada en todo:
 - **Maruo:** la de sus sprites (A13b), salvo que `cg_maruo_reunion` (A17) salga antes: entonces la
   fija ese CG y los sprites la copian.
 
-A17 se puede adelantar en ChatGPT cuando Adrian tenga un rato (27/12/2026). Siguen siendo 2
+A17 se adelanta en ChatGPT el mar 5 de enero, con límite el mié 13, antes de A13b (27/12/2026); si
+no sale, se queda el dom 17. Siguen siendo 2
 sprites; si hace falta un tercero, se decide al terminar G13.
 
 Una edición por cara, siempre desde el original y pegada con máscara. Vale para A13, A17, A20 y A25.
@@ -380,14 +381,14 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 | **Mié 30** | G12 · Pulido. **RV1 · Revisión narrativa de Yotsuba (día propio)**. **A28 · Arte de la víspera** [NUEVO]: `bg_sala` primero y después los 4 CG (`regalos`, `invitacion`, `entrada`, `camara`); lo que no salga, sáb 2 · *Code:* M06b · Pulir el de Ichika | Chat + Manual + Code |
 | Jue 31 – Vie 1 | **Familia (Año Nuevo).** R05 · Post programado | — |
 | Sáb 2 | G13 · Cumpleaños 3: Maruo, Isanari, la pregunta (en un tramo `[NUEVO]` de 10-11 líneas) y la foto (2 climas) + chat (~2.600): borrador → corrección. A14a · CG del beat de Yotsuba (2). A28 · Lo que quede del arte de la víspera · *Code:* C07 · Cumpleaños + chat + `clima_cap2` + `cumple_mj` | Chat + Manual + Code |
-| **Dom 3** | G13 · Pulido. **RV2 · Revisión narrativa de Ichika** · *Code:* libre de T-UI (adelantada el vie 25; lo que falta va a TB-4) · **Punto de control 2 + decisión de la §7 bis**. Por decidir en el PC2: `cg_regalos_abiertos` (G11; si entra, arte sáb 2) y `cg_maruo_pregunta` (G13; si entra, su día se elige en el PC2, no el dom 17). Si no caben, v1.3 | Chat + Code |
+| **Dom 3** | G13 · Pulido. **RV2 · Revisión narrativa de Ichika** · *Code:* libre de T-UI (adelantada el vie 25; lo que falta va a TB-4) · **Punto de control 2 + decisión de la §7 bis**. Por decidir en el PC2: `cg_regalos_abiertos` (G11; si entra, arte sáb 2) y `cg_maruo_pregunta` (G13; si entra, su día se elige en el PC2, no el dom 17). Si no caben, v1.3. **En el PC2 se decide A29** (sprites de Isanari, §8 ter) | Chat + Code |
 
 ### S6 · lun 4 – dom 10 ene · semana 5 (~20 h) · guion completo y arranque del inglés
 
 | Día | Tarea | Herramienta |
 |---|---|---|
 | Lun 4 (descanso) | **G17 · Final malo del Cap. 2 (~1.800):** borrador → corrección; el pulido, mar 5. Ocupa el lunes de descanso (confirmado por Adrian el 22/12) | Chat |
-| Mar 5 | G14 · Interconexiones 1–3 (celos de Yotsuba en la 2): borrador → corrección · *Code:* libre de M07a (adelantada el vie 25) | Chat + Code |
+| Mar 5 | G14 · Interconexiones 1–3 (celos de Yotsuba en la 2): borrador → corrección · *Code:* libre de M07a (adelantada el vie 25). **A17 · `cg_maruo_reunion`: adelanto en ChatGPT** (límite el mié 13, §3) | Chat + Manual + Code |
 | Mié 6 | G14 · Pulido. G15 · Interconexiones 4–6 (celos de Ichika y Miku): borrador → corrección · *Code:* libre de M07b (adelantada el vie 25). **U14 · Los CG del Cap. 2 en la Galería, con sus títulos** [NUEVO] | Chat + Code |
 | **Jue 7** | G15 · Pulido → **guion completo**. A14b · CG de los beats de Ichika y Miku (4). A22 · Fondo del restaurante familiar (beat de Ichika). · *Code:* C08 · Interconexiones + celos + eco de la fría | Chat + Manual + Code |
 | **Vie 8** | R06 · Reel + devlog (lugares nuevos + minijuego). **A26 · Iconos del minijuego de Ichika** [NUEVO] (por la tarde; la castella de Miku, hecha el vie 25). **Corte para colaboradores.** **RV6 · Revisión narrativa del MC y los secundarios** (la que toca todo el capítulo) · *Code:* **C09 · Continuidad: `CAP2_DISPONIBLE`, `cap2_desde_menu`, partidas de la v1.1 (old-game), `cap3_inicio` provisional**. **C10 · Final malo + premios de los beats** (antes de C09) | Chat + Code |
@@ -399,7 +400,7 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 | Día | Tarea | Herramienta |
 |---|---|---|
 | **Mar 12** | **RV5 · Revisión narrativa de Itsuki** (última) · *Code:* **TB-1 · Inglés: citas de Miku y Nino + beat de Miku**. **A24 · CG 46** | Chat + Manual + Code |
-| **Mié 13** | **G16 · Cierre: aplicar los cambios de las seis revisiones, palabras ≤ 50.000 y líneas ≤ 100 caracteres → ESPAÑOL CONGELADO (PC3)** · *Code:* **TB-2 · Inglés: cita de Itsuki + collages de la víspera + cumpleaños 1** | Chat + Code |
+| **Mié 13** | **G16 · Cierre: aplicar los cambios de las seis revisiones, palabras ≤ 50.000 y líneas ≤ 100 caracteres → ESPAÑOL CONGELADO (PC3)**. Límite del adelanto de A17 (si no sale, dom 17) · *Code:* **TB-2 · Inglés: cita de Itsuki + collages de la víspera + cumpleaños 1** | Chat + Code |
 | **Jue 14** | A12 · Chibis de Ichika y Miku (10). A13 · Maruo, 2 sprites (PixAI + una edición de cara en ChatGPT); Raiha y los iconos, adelantados al jue 24 · *Code:* **TB-3 · Inglés: cumpleaños 2 y 3 + chat**. **AU02 · Pase de música y SFX del Cap. 2** (primero la tabla; nada cambia sin aprobarla; prompt en §10) | Manual + Code |
 | **Vie 15** | R07 · **Anuncio de la fecha + tráiler corto**. Por la tarde, A23 · Sprites del menú del Cap. 2 (5), **de cuerpo completo, obligatorios** + fondo con cerezos [NUEVO] · *Code:* **TB-4 · Inglés: interconexiones + final malo + huérfanas + interfaz y minijuegos nuevos + revisor → INGLÉS COMPLETO** | Chat + Code |
 | **Sáb 16** | A16 · CG del cumpleaños: la mesa + la foto ×3 (misma semilla). A15b · Departamento decorado. **T07 · Pase de lectura del inglés** (no solo el revisor: es la fuente del ruso y del turco) · *Code:* P01 · Checklist de rutas en ES y EN + pruebas automáticas (lint, revisor, saltos de depuración por clima) + integrar A23 en el menú y **U10 · fotos de perfil del chat con los chibis del Cap. 2** [NUEVO] + casos de prueba en Android real | Manual + Chat + Code |
@@ -427,6 +428,7 @@ primeras cifras).
 - Si no: X04 · paquetes de traducción del Cap. 2 (desde el inglés de la v1.2; el
   italiano, desde el español), lectura de la encuesta bilingüe, arranque de la v1.3
   (§11) y definición del Cap. 3 en paralelo.
+- Al definir el Cap. 3 **se deciden los logros** (§8 ter).
 
 ---
 
@@ -595,9 +597,9 @@ ruso, turco y guion de fandub); un 6.º minijuego; empezar el Cap. 3.
 - **A29 · Sprites de Isanari en ChatGPT, sin PixAI.** Sus dos siluetas (`neutral` y `sonrisa`)
   coinciden en un 95 %, y la regla pide que se distingan al 30 % de tamaño (GUIA_ARTE). Cambiar
   «sonriendo» (mano en la nuca) y añadir uno serio (brazos cruzados, mirada baja). La cara no
-  cambia.
+  cambia. **Se decide el dom 3 de enero, en el PC2.**
 - **Logros:** sección en Extras y aviso en pantalla, con el Cap. 3. El final secreto sigue saliendo
-  al completar las cinco rutas, no al reunir los logros.
+  al completar las cinco rutas, no al reunir los logros. **Se deciden al definir el Cap. 3, en la S10 (1-7 de febrero).**
 
 ---
 
@@ -717,7 +719,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | T07 | Pase de lectura del inglés | F4 | TB-4 | S7 | ⬜ | Sáb 16. Es la fuente del ruso y del turco |
 | P01 | Checklist de rutas + pruebas automáticas | F5 | C09, TB-4 | S7 | ⬜ | Sáb 16. Incluye integrar A23 en el menú y comprobar que se ven los zapatos de las cinco (rutas y medidas de `06b_menu_cap2.rpy`, GUIA_ARTE §10). Pulsar la cinta «Capítulo 2» del menú del Cap. 1 y ver salir el álbum al volver tras la apertura (27/12, solo visto en pantalla). Revisar en el juego los tres fondos por Transform pendientes (`una_luz`, atardecer del parque y `_cierre` del museo; CAP2_DEFINICION §13) **Adelanto (§5 bis), sáb 2:** solo las pruebas automáticas de rutas de lo que ya existe. |
 | A20 | CG del reencuentro de Maruo e Isanari + `cg_tres_foto` [NUEVO] | F3 | G13, A25 y la cara de Maruo (A17 o A13b) | S7 | ⬜ | Dom 17. Los CG de la víspera pasan a A28. **`cg_tres_foto`:** foto vieja de Maruo e Isanari de estudiantes, con su profesora (la madre de las quintillizas) en medio. Compuesta por figuras, como `foto_familiar` del Cap. 1. Va la última, con las tres caras ya aprobadas (§3). Si no sale en 3 tandas, v1.3 |
-| A17 | `cg_maruo_reunion` rehecho | F5 | — (A13 solo si no se adelanta) | S7 | ⬜ | Dom 17. Conservar el encuadre (sale en escenas ya publicadas) y corbata azul lisa. La cara, la de sus sprites; si se adelanta (ChatGPT, 27/12), la fija este CG (§3) |
+| A17 | `cg_maruo_reunion` rehecho | F5 | — (A13 solo si no se adelanta) | S7 | ⬜ | Dom 17. Conservar el encuadre (sale en escenas ya publicadas) y corbata azul lisa. La cara, la de sus sprites; si se adelanta, la fija este CG (§3). **Adelanto el mar 5 de enero, en ChatGPT, con límite el mié 13, antes de A13b**; si no sale, se queda el dom 17 |
 | P06 | Beta cerrada (build privado + guía de prueba) | F5 | P01, T07, A16, A20, A28 | S7 | ⬜ | Dom 17 → beta del 17 al 19 (§8). **Sale con el juego completo, sin placeholders** |
 | P02 | Reportes de la beta + checklist jugada | F5 | P06 | S8 | ⬜ | 19 y 20 de enero, con su inglés |
 | X02 | Integrar ruso, turco y voces del Cap. 1 recibidos | F5 | Corte 08/01 | S8 | ⬜ | **Movido al mar 19** (antes sáb 16). **Ruso:** primera pasada adelantada al 23/12; queda la segunda entrega y la build privada (PLAN_TRADUCCION, R4). **Turco:** 3 archivos ya integrados según llegan (T2, T2b, T2c); faltan los demás |
