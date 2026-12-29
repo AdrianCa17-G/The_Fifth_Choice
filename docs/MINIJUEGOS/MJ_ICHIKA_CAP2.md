@@ -6,7 +6,7 @@ coinciden, manda el código.**
 
 ## 1. En una línea
 
-Todas quieren hacer algo a la vez y el jugador coloca las actividades por hora y lugar sin que
+Todas quieren hacer algo a la vez y el jugador coloca las actividades por media hora y lugar sin que
 nadie tenga que estar en dos sitios. **Verbo: lógica.** Sin reloj.
 
 ## 2. De dónde sale
@@ -24,7 +24,7 @@ nadie tenga que estar en dos sitios. **Verbo: lógica.** Sin reloj.
 
 - **Arriba, las frases** de las hermanas (2, 3 o 4), en dos columnas y siempre a la vista. Cada
   una lleva delante el motivo de quien la dice.
-- **En el centro, el horario:** una columna por hora y dos filas, SALA y COCINA.
+- **En el centro, el horario:** una columna por media hora y dos filas, SALA y COCINA.
 - **Abajo, las tarjetas** por colocar. Cada una dice la actividad, su lugar y quién va, con el
   motivo y la inicial en su color: **Ic, Ni, Mi, Yo, It** (dos letras: Ichika e Itsuki empiezan
   igual). Sin chibis en el tablero.
@@ -35,7 +35,7 @@ Si estaba ocupada, se intercambian. Todo se puede mover las veces que se quiera,
 tarjetas ya puestas (media) van sujetas con washi y no se mueven.
 
 **Las reglas, en una línea cada una** (intro):
-1. «Cada cosa dura una hora y va en su lugar.»
+1. «Cada cosa dura media hora y va en su lugar.»
 2. «Nadie puede estar en dos sitios a la vez.»
 3. «Y lo que ellas pidan, se cumple.»
 
@@ -45,8 +45,8 @@ HUD: HORARIO n / N (tarjetas colocadas) y OPORTUNIDADES (destellos). Sin recurso
 
 - **Acierto:** al pulsar «Así queda» no hay choques y se cumplen todas las frases.
 - **Fallo:** se pierde una oportunidad e Ichika señala **una sola cosa**, en este orden:
-  1. el primer choque de personas, por hora: «Itsuki está en la sala y en la cocina. A las 6.»;
-  2. si no hay, la primera frase sin cumplir, de arriba abajo: «Nino pidió los platos a las 5.»
+  1. el primer choque de personas, por orden de hora: «Itsuki está en la sala y en la cocina. A las 5:00.»;
+  2. si no hay, la primera frase sin cumplir, de arriba abajo: «Nino pidió los platos a las 4:30.»
 
   El tablero se queda como estaba.
 - Sin oportunidades se pierde el intento; el siguiente trae otro horario del mismo nivel, nunca
@@ -59,7 +59,7 @@ HUD: HORARIO n / N (tarjetas colocadas) y OPORTUNIDADES (destellos). Sin recurso
 | `MJ_PARAMS["i2"]` | Asistida | Media | Difícil |
 |---|---|---|---|
 | `horario` (número: 0, 1, 2) | 0 | 1 | 2 |
-| Horas | 3 (de 4 a 6) | 4 (de 4 a 7) | 4 (de 4 a 7) |
+| Horas | 3 (4:00, 4:30 y 5:00) | 4 (de 4:00 a 5:30) | 4 (de 4:00 a 5:30) |
 | Tarjetas por colocar | 5 | 5, más 2 ya puestas | 7 |
 | Frases | 2 | 3 | 4 |
 | `marcar`: choques en rojo y frases cumplidas con ✓, al momento | sí | no | no |
@@ -89,29 +89,29 @@ cumpleaños.
 
 📌 = ya puesta. El hueco es la casilla que sobra.
 
-**Asistida (4, 5 y 6)**
+**Asistida (4:00, 4:30 y 5:00)**
 
 | | Frases | Solución · Sala | Solución · Cocina | Hueco |
 |---|---|---|---|---|
-| A1 | Miku: «La trivia, antes que los platos.» · Yotsuba: «¡La limonada, a las 5!» | 4 trivia, 6 karaoke | 4 bocadillos, 5 limonada, 6 platos | Sala, 5 |
-| A2 | Yotsuba: «¡El karaoke, justo después del baile!» · Itsuki: «A las 5 no cuenten conmigo.» | 5 baile, 6 karaoke | 4 limonada, 5 té, 6 bocadillos | Sala, 4 |
-| A3 | Yotsuba: «¡La trivia, justo después de la limonada!» · Miku: «La trivia, antes que el baile.» | 5 trivia, 6 baile | 4 limonada, 5 bocadillos, 6 palomitas | Sala, 4 |
+| A1 | Miku: «La trivia, antes que los platos.» · Yotsuba: «¡La limonada, a las 4:30!» | 4:00 trivia, 5:00 karaoke | 4:00 bocadillos, 4:30 limonada, 5:00 platos | Sala, 4:30 |
+| A2 | Yotsuba: «¡El karaoke, justo después del baile!» · Itsuki: «A las 4:30 no cuenten conmigo.» | 4:30 baile, 5:00 karaoke | 4:00 limonada, 4:30 té, 5:00 bocadillos | Sala, 4:00 |
+| A3 | Yotsuba: «¡La trivia, justo después de la limonada!» · Miku: «La trivia, antes que el baile.» | 4:30 trivia, 5:00 baile | 4:00 limonada, 4:30 bocadillos, 5:00 palomitas | Sala, 4:00 |
 
-**Media (4, 5, 6 y 7)**
+**Media (4:00, 4:30, 5:00 y 5:30)**
 
 | | Frases | Solución · Sala | Solución · Cocina | Hueco |
 |---|---|---|---|---|
-| M1 | Nino: «Los platos, a las 5.» · Ichika: «El karaoke, antes que el baile.» · Yotsuba: «¡A las 5 no cuenten conmigo!» | 4 mímica 📌, 6 karaoke, 7 baile | 4 té 📌, 5 platos, 6 bocadillos, 7 palomitas | Sala, 5 |
-| M2 | Ichika: «Las palomitas, justo después de los platos.» · Itsuki: «Los bocadillos, antes que la limonada.» · Miku: «A las 6 no cuenten conmigo.» | 4 karaoke 📌, 5 trivia, 7 mímica | 4 platos 📌, 5 palomitas, 6 bocadillos, 7 limonada | Sala, 6 |
-| M3 | Miku: «Los platos, justo después de las palomitas.» · Nino: «El baile, a las 5.» · Yotsuba: «¡A las 7 no cuenten conmigo!» | 4 mímica 📌, 5 baile, 6 karaoke | 4 limonada 📌, 5 palomitas, 6 platos, 7 bocadillos | Sala, 7 |
+| M1 | Nino: «Los platos, a las 4:30.» · Ichika: «El karaoke, antes que el baile.» · Yotsuba: «¡A las 4:30 no cuenten conmigo!» | 4:00 mímica 📌, 5:00 karaoke, 5:30 baile | 4:00 té 📌, 4:30 platos, 5:00 bocadillos, 5:30 palomitas | Sala, 4:30 |
+| M2 | Ichika: «Las palomitas, justo después de los platos.» · Itsuki: «Los bocadillos, antes que la limonada.» · Miku: «A las 5:00 no cuenten conmigo.» | 4:00 karaoke 📌, 4:30 trivia, 5:30 mímica | 4:00 platos 📌, 4:30 palomitas, 5:00 bocadillos, 5:30 limonada | Sala, 5:00 |
+| M3 | Miku: «Los platos, justo después de las palomitas.» · Nino: «El baile, a las 4:30.» · Yotsuba: «¡A las 5:30 no cuenten conmigo!» | 4:00 mímica 📌, 4:30 baile, 5:00 karaoke | 4:00 limonada 📌, 4:30 palomitas, 5:00 platos, 5:30 bocadillos | Sala, 5:30 |
 
-**Difícil (4, 5, 6 y 7), con el cambio**
+**Difícil (4:00, 4:30, 5:00 y 5:30), con el cambio**
 
 | | Frases | Solución | El cambio | Solución nueva (en negrita, lo que se mueve) | Hueco |
 |---|---|---|---|---|---|
-| D1 | Itsuki: «A las 7 no cuenten conmigo.» · Yotsuba: «¡El karaoke, a las 6 no!» · Nino: «La mímica, a las 4.» · Ichika: «El karaoke y los bocadillos, a la vez.» | Sala: 4 mímica, 5 karaoke, 6 trivia. Cocina: 4 limonada, 5 bocadillos, 6 palomitas, 7 té | Nino: «La mímica no es a las 4. Es a las 5.» | Sala: **4 karaoke, 5 mímica**, 6 trivia. Cocina: **4 bocadillos, 5 limonada**, 6 palomitas, 7 té | Sala, 7 (igual tras el cambio) |
-| D2 | Nino: «A las 5 no cuenten conmigo.» · Ichika: «El karaoke y el té, a la vez.» · Itsuki: «Las cartas, antes que las palomitas.» · Miku: «El té, a las 7.» | Sala: 4 trivia, 5 cartas, 6 baile, 7 karaoke. Cocina: 4 bocadillos, 6 palomitas, 7 té | Miku: «El té no es a las 7. Es a las 6.» | Sala: 4 trivia, 5 cartas, **6 karaoke, 7 baile**. Cocina: 4 bocadillos, **6 té, 7 palomitas** | Cocina, 5 (igual tras el cambio) |
-| D3 | Nino: «Los platos, a las 7.» · Ichika: «La mímica, antes que las palomitas.» · Yotsuba: «¡El baile, antes que la trivia!» · Itsuki: «El baile y las palomitas, a la vez.» | Sala: 4 mímica, 5 baile, 6 trivia, 7 karaoke. Cocina: 4 té, 5 palomitas, 7 platos | Nino: «Los platos no son a las 7. Son a las 6.» | Sala: 4 mímica, 5 baile, **6 karaoke, 7 trivia**. Cocina: 4 té, 5 palomitas, **6 platos** | Cocina, 6 → 7 |
+| D1 | Itsuki: «A las 5:30 no cuenten conmigo.» · Yotsuba: «¡El karaoke, a las 5:00 no!» · Nino: «La mímica, a las 4:00.» · Ichika: «El karaoke y los bocadillos, a la vez.» | Sala: 4:00 mímica, 4:30 karaoke, 5:00 trivia. Cocina: 4:00 limonada, 4:30 bocadillos, 5:00 palomitas, 5:30 té | Nino: «La mímica no es a las 4:00. Es a las 4:30.» | Sala: **4:00 karaoke, 4:30 mímica**, 5:00 trivia. Cocina: **4:00 bocadillos, 4:30 limonada**, 5:00 palomitas, 5:30 té | Sala, 5:30 (igual tras el cambio) |
+| D2 | Nino: «A las 4:30 no cuenten conmigo.» · Ichika: «El karaoke y el té, a la vez.» · Itsuki: «Las cartas, antes que las palomitas.» · Miku: «El té, a las 5:30.» | Sala: 4:00 trivia, 4:30 cartas, 5:00 baile, 5:30 karaoke. Cocina: 4:00 bocadillos, 5:00 palomitas, 5:30 té | Miku: «El té no es a las 5:30. Es a las 5:00.» | Sala: 4:00 trivia, 4:30 cartas, **5:00 karaoke, 5:30 baile**. Cocina: 4:00 bocadillos, **5:00 té, 5:30 palomitas** | Cocina, 4:30 (igual tras el cambio) |
+| D3 | Nino: «Los platos, a las 5:30.» · Ichika: «La mímica, antes que las palomitas.» · Yotsuba: «¡El baile, antes que la trivia!» · Itsuki: «El baile y las palomitas, a la vez.» | Sala: 4:00 mímica, 4:30 baile, 5:00 trivia, 5:30 karaoke. Cocina: 4:00 té, 4:30 palomitas, 5:30 platos | Nino: «Los platos no son a las 5:30. Son a las 5:00.» | Sala: 4:00 mímica, 4:30 baile, **5:00 karaoke, 5:30 trivia**. Cocina: 4:00 té, 4:30 palomitas, **5:00 platos** | Cocina, 5:00 → 5:30 |
 
 ### Solución y pistas, comprobadas (23/12/2026)
 
@@ -126,12 +126,12 @@ Con dos buscadores independientes que prueban todas las colocaciones posibles:
 
 | Forma | Significado exacto |
 |---|---|
-| «X, a las 5» | En esa casilla |
-| «X, a las 6 no» | En cualquier otra |
-| «X, antes que Y» | En una hora anterior; a la misma hora no vale |
-| «X, justo después de Y» | En la hora siguiente |
+| «X, a las 4:30» | En esa casilla |
+| «X, a las 5:00 no» | En cualquier otra |
+| «X, antes que Y» | En una media hora anterior; a la misma hora no vale |
+| «X, justo después de Y» | En la media hora siguiente |
 | «X y Y, a la vez» | A la misma hora, una en cada lugar |
-| «A las 5 no cuenten conmigo» | Ninguna tarjeta de quien lo dice va a esa hora |
+| «A las 4:30 no cuenten conmigo» | Ninguna tarjeta de quien lo dice va a esa hora |
 
 No usar «temprano», «al final», «cerca de» ni «cuando acabe»: valen para varias horas. Ichika nunca
 dice «no cuenten conmigo»: descubriría el hueco antes del cierre.
