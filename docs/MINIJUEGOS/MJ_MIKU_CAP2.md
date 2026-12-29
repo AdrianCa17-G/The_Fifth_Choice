@@ -233,8 +233,8 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 - **Antes, según `miku_beat_cap2`** (el pastel de la mesa ya se sirvió):
   - `calida`: se acabó y quiere repetirlo. «Otra. Pero esta vez no me ayudes con el horno.»;
   - `tibia`: todas beben mucha agua. Ella lo ve y por fin pregunta a qué sabía. Es la primera vez que
-    prueba algo suyo. **G12 decide si se entera de lo de la sal:** hoy la siembra dice «nadie lo sabe»
-    (CAP2_DEFINICION §9), y si juega este minijuego ya lo sabe ella;
+    prueba algo suyo. En G11 confesó que el pastel lo hizo ella y nadie le dijo lo malo que estaba. Aquí se
+    entera;
   - `fria`: todas preguntan dónde lo compró. «Quedó mejor que el mío.» Quiere uno suyo, y esta vez no
     le pide a él la receta.
 - **En los tres:** por qué el museo, en una línea: «Las piezas no se tiran. Se examinan.»

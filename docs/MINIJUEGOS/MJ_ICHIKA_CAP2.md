@@ -139,7 +139,8 @@ dice «no cuenten conmigo»: descubriría el hueco antes del cierre.
 `i2_autocomprobar()` (como `y3_autocomprobar`) repite estas comprobaciones en el juego: si alguien
 cambia una frase o una hora, avisa.
 
-Las horas son provisionales hasta que G11 fije a qué hora empieza la fiesta. Si cambian, se suma lo
+Horas confirmadas (G11, 28/12/2026): la fiesta empieza a las 3 y G11 acaba casi a las 4.
+Si cambian, se suma lo
 mismo a todas y las soluciones no varían.
 
 ## 6. Cierre (sin respuesta mala)

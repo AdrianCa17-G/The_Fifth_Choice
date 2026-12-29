@@ -16,7 +16,8 @@ con dos fuegos. **Verbo: secuencia.** Sin reloj: va por turnos.
   final, no al principio. La salsa brillaba») y reescribió la receta con su letra, detrás de
   la lista: «Una cucharada de miel. La que me salga.»
 - El minijuego es esa receta, cocinada el 5 en la cocina (`bg_cocina`, del Cap. 1); la intro se lee todavía en la calle
-  comercial de su cita (§13). Es la única cocina que se ve: el plato llega a la mesa del cumpleaños.
+  comercial de su cita (§13). Es la única cocina que se ve: el plato llega a la mesa del cumpleaños
+  en la cena, no en la merienda de G11.
 - «Calcula cinco solo para Itsuki»: en difícil, la última tanda es la suya.
 - Solo se juega si la cita del Cap. 2 fue cálida. Clave: `n2`.
 

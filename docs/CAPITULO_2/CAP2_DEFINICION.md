@@ -35,8 +35,7 @@ Cada hermana la responde según su rama del capítulo:
 **Edades (27/12/2026), como en el canon:** en el Cap. 1 (febrero-marzo, segundo año) las
 cinco tienen 17. El curso nuevo empieza en abril (tercero) y el **5 de mayo cumplen 18**.
 La graduación es en marzo del año siguiente. El protagonista tiene la misma edad y cumplió
-18 el 15 de abril. El juego no lo dice en ningún sitio: se dice **una sola vez, en el
-cumpleaños** (§9).
+18 el 15 de abril. Se dice una sola vez, en el Mov. 7 del cumpleaños (G11): él los cumplió hace 20 días.
 
 **Calendario:**
 
@@ -94,7 +93,7 @@ reglas que el clima del Cap. 1:
 | Clima | Cuándo | Qué es él en el cumpleaños |
 |---|---|---|
 | `invitado` | 0 frías y al menos 2 cálidas (la «buena» del Cap. 1) | Lo invitan ellas. Se sienta a la mesa, da sus regalos y sale en medio de la foto |
-| `amigo` | Todo lo demás (la «mixta» del Cap. 1) | Lo invita el grupo (Yotsuba, por el chat). Está, pero en un borde |
+| `amigo` | Todo lo demás (la «mixta» del Cap. 1) | Lo invitó Yotsuba hace un mes, como en todas las rutas. Esa mañana ella avisa de la hora por el chat del grupo. Hay seis sillas y él elige el banquito: está, pero en un borde |
 | Final malo | 2 o más frías (la «mala» del Cap. 1) | No llega al cumpleaños (ver abajo) |
 
 - **El clima `tutor` desaparece (21/12/2026).** Con dos frías ya no se llega al
@@ -429,9 +428,8 @@ corta.
     (U13), los dos ya en la Galería, serán 16 cuadros por hermana: los collages no son CG nuevos.
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
-- **La sección «Capítulo 2» tiene 16 CG** (18 si entran los dos por decidir, §11): los 4 de la apertura, los 4 de la víspera, el
-  reencuentro de Maruo e Isanari, `cg_tres_foto`, la mesa del cumpleaños, las 3 fotos, el
-  CG 46 y la madre. Se reutiliza `cg_cinco_aprobadas`.
+- **La sección «Capítulo 2» tiene 22 CG**, con sitio hasta 27 (§11). Uno por uno, con su
+  movimiento, en `LISTA_CG.md`. Se reutiliza `cg_cinco_aprobadas`.
 - **Nunca seis personajes en un solo prompt de PixAI.**
 - **Duración en pantalla:** los CG individuales de hermana duran 11-23 líneas; los
   demás, al menos 10.
@@ -746,7 +744,9 @@ Son color, no tramas (§7.5).
 
 **Orden:**
 1. Llegada (según el clima).
-2. La mesa: el plato de Nino, el pastel de Miku y los regalos.
+2. La merienda, el álbum de los cumpleaños, el pastel de Miku, los regalos y los 18 (G11). El plato
+   de Nino llega en la cocina, con su minijuego (G12). Llegan a las 3; G11 acaba casi a las 4 y la
+   cena es a las 7.
 3. Los momentos de cada hermana, con los minijuegos.
 4. Maruo e Isanari.
 5. **Solo con 3 de 3 beats cálidos:** la escena de la madre (ver abajo).
@@ -756,9 +756,7 @@ Son color, no tramas (§7.5).
 9. Barra con leyenda.
 10. Créditos, «Continuará» y `cap3_inicio`.
 
-**Los 18 (27/12/2026):** la edad se dice una vez y con naturalidad (§1). Idea, por
-escribir: él suelta «Yo los cumplí hace tres semanas. No se lo dije a nadie.» y las cinco
-se indignan.
+**Los 18:** hecho en G11, Mov. 7. G12 y G13 no repiten la edad.
 
 ### El pelo de Nino (decidido el 27/12/2026)
 
@@ -783,6 +781,9 @@ se indignan.
   nino "Mentira. Dijiste: «Por fin vas a tardar menos en el baño»."
   ```
 
+  Hecho (G11, Mov. 3), con variante si se jugó su cita. El texto definitivo es el del .rpy. El álbum
+  ya no es solo texto: es la animación U21, con cinco fotos (A32) y un hueco vacío que se llena en G13.
+
 - **Cuidado en G11:** si se jugó la cita de Nino, él ya oyó al verdulero. Las preguntas de él
   necesitan una variante en la que ya lo sabe.
 - **G12, la cocina.** Solo en la cálida. Texto aprobado:
@@ -798,8 +799,7 @@ se indignan.
   nino "Estos los usaba cuando lo tenía largo. No fui capaz de guardarlos."
   ```
 
-- Quien escriba G11 y G12 puede ajustar cómo entran y salen estas líneas, no el motivo. El álbum es
-  solo texto: no pide arte nuevo.
+- Quien escriba G11 y G12 puede ajustar cómo entran y salen estas líneas, no el motivo.
 
 ### La madre (premio de 3 de 3, decidido el 21/12/2026)
 
@@ -860,6 +860,17 @@ sale en 3 tandas, v1.3).
 | Lo que Isanari tapa con el trapo | 3 de 3 | La foto vieja de la madre, restaurada |
 | El cumpleaños de él ya pasó (lo deja caer Raiha) | — | Las cinco se enteran |
 | La camisa con el cuello mal doblado | cálida de Nino | Ella se lo vuelve a arreglar |
+
+**Cobradas en G11:** los cinco regalos y el daño según `escondite_cap2`, la comida de Itsuki, la
+campanita, el llavero de Raiha, el cumpleaños de él y el cuello de la camisa. En la tibia de su
+beat, Miku ya confesó que el pastel lo hizo ella; nadie le dijo lo malo que estaba.
+
+**Para G12:** el quinto renglón de la lista, los gestos de las citas, la ropa (`atuendo_cap2`), el
+motivo del pelo de Nino, «la primera es tuya», el beat de Ichika y el «te la debo» de Yotsuba. Punto
+de partida: cada hermana le debe a él un regalo «antes de que se acabe el día».
+
+**Para G13:** Maruo (los regalos de papá; su plato no está en la mesa), Isanari («¡Nos vemos
+luego!»), la foto que llena el hueco del álbum, la madre, `mc_motivo` y `chat_opcion`.
 
 **Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
 lo que no está escrito ahí queda para G12:
@@ -935,8 +946,7 @@ lo que no está escrito ahí queda para G12:
   `libreta` y **tres líneas de fallo nuevas** (las de `MJ_FALLOS` son del examen;
   van en `MJ_FALLOS_CAP2["itsuki"]`, hoy con tres provisionales); Ichika, la línea de `hueco`
   según su beat y **tres líneas de fallo nuevas** (`MJ_FALLOS_CAP2["ichika"]`); Miku, por qué hace otra
-  castella según su beat, la línea de `cartel` y si en la tibia se entera de lo de la sal (hoy, «nadie
-  lo sabe»).
+  castella según su beat, la línea de `cartel` y, en la tibia, que aquí se entera de lo de la sal.
 
 ---
 
@@ -1066,25 +1076,26 @@ jugador con cada hermana, con la misma escala que la barra de fin de capítulo.
 - Sprites con fondo blanco liso o de croma, recorte propio y
   `normalizar_sprite.py`.
 
-### Tope de palabras: 50.000
+### Extensión: unas 60.000 (orientativo)
 
-Estimación (palabras de diálogo, todas las ramas):
+**28/12/2026 (Adrian):** 60.000 es una estimación, no un límite. No se recorta una escena para
+cumplirla: primero la calidad.
 
-| Parte | Estimación |
+Palabras de diálogo, todas las ramas:
+
+| Parte | Palabras |
 |---|---|
-| Apertura | 2.500 |
-| 5 citas (~2.500 cada una) | 12.700 |
-| 3 beats (medido: Yotsuba 1.554, Ichika 2.001, Miku 1.918) | 5.473 |
+| Apertura (medida, aprox.) | 4.300 |
+| 5 citas (medidas) | 12.549 |
+| 3 beats (medidos) | 5.473 |
 | 6 interconexiones | 7.000 |
-| Víspera (final, 28/12; con los collages, ~3.000) | 7.625 |
-| Cumpleaños (con los 5 minijuegos) | 8.000 |
-| Chat | 600 |
-| Final malo (A + B + cierre común) | 1.800 |
-| Escena de la madre (solo 3 de 3) | 1.000 |
-| **Total** | **~46.700** |
-
-**Aviso (24/12/2026):** la apertura medida tiene ~4.300 palabras, no 2.500; con ella el total
-rondaría las 48.500, a ~1.500 del tope.
+| Víspera (medida) | 7.625 |
+| Cumpleaños 1, G11 (medido) | 6.705 |
+| Cumpleaños 2, G12 | 3.500 |
+| Cumpleaños 3 y chat, G13 | 2.600 |
+| Final malo | 1.800 |
+| Escena de la madre | 1.000 |
+| **Total** | **~52.500** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -1103,8 +1114,7 @@ rondaría las 48.500, a ~1.500 del tope.
 - **Actualizado el 05/12/2026 (G03):** la cita de Ichika cerró en 2.642 palabras sumando ramas. Las citas suben de 9.500 a 13.000 por el menú de gesto, las seis líneas de la obra en tres versiones y las cinco Llegadas. Ichika es el techo: es la única con cinco Llegadas y con texto de una obra dentro.
 
 - **Actualizado el 01/12/2026 (G01):** la apertura tiene ~4.500 palabras sumando
-  ramas (~3.000 por partida), no las 2.500 previstas. El tope del capítulo sube a
-  **50.000**. Las interconexiones no se recortan por adelantado.
+  ramas (~3.000 por partida), no las 2.500 previstas. Las interconexiones no se recortan por adelantado.
 - Como referencia, el Cap. 1 tiene unas 37.000 sin prólogo ni final malo. Las
   interconexiones son el primer sitio donde recortar.
 - Ninguna línea supera los ~100 caracteres. Las líneas importantes funcionan sin
@@ -1147,12 +1157,18 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | `cg_tres_foto`, la foto vieja con su profesora (A20, compuesto) [NUEVO] | 1 |
 | CG 46, premio de 2 de 3 beats (contenido en G12/G13) | 1 |
 | La madre, premio de 3 de 3 (`cg_madre_foto`, compuesto) | 1 |
-| **Total del Cap. 2** | **52** |
+| Cumpleaños, G11: `cg_cumple_puerta` (solo `invitado`), `cg_cumple_banquito` (solo `amigo`), `cg_cumple_velas` y `cg_cumple_llaveros` [NUEVO] | 4 |
+| Cumpleaños, G11: `cg_regalos_abiertos` [NUEVO] | 1 |
+| Cumpleaños, G13: `cg_maruo_pregunta` [NUEVO] | 1 |
+| Cumpleaños, G12: 5 individuales, `cg_<h>_cumple`, antes de cada minijuego [NUEVO] | 5 |
+| **Total del Cap. 2** | **hasta 63, provisional** |
 
-La sección «Capítulo 2» de la Galería tiene 16 de ellos.
+Reparto (Adrian, 28/12/2026): 41 en las secciones de las hermanas y 22 en la sección «Capítulo 2»,
+con sitio hasta 27. Los 5 huecos solo se llenan con escenas ya escritas. Uno por uno, con su
+movimiento, en `LISTA_CG.md`.
 
-**Por decidir el dom 3 ene (PC2), sin contar en el total:** `cg_regalos_abiertos` (G11) y
-`cg_maruo_pregunta` (G13). Si entran los dos: sección 18, total 54. Si no caben, v1.3.
+**Los del cumpleaños son provisionales:** la lista definitiva se cierra en el PC2 (dom 3), con G11, G12
+y G13 escritos. Hasta entonces no se genera ninguno.
 
 CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y

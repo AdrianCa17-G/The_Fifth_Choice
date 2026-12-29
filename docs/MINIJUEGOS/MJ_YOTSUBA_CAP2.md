@@ -130,8 +130,8 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
   - ganado sin errores: «¡Nos conoces a todas!»;
   - ganado con errores: se ríe de lo que más se parece;
   - saltado: ella las dice todas de corrido.
-- **Si `datos["raiha"] > 0`:** Raiha reclama su llavero. Es un buen sitio para cobrar la
-  siembra del llavero (CAP2_DEFINICION §9).
+- **Si `datos["raiha"] > 0`:** Raiha ya recuperó su llavero en G11 (Mov. 6) y Yotsuba lleva uno igual. Raiha
+  solo puede bromear con que son idénticos.
 - **El corazón** es la última foto: G12 no tiene que explicarlo, pero no debe repetirlo justo después.
 - Líneas de fallo: las de `MJ_FALLOS["yotsuba"]` («¡Otra vez!») sirven tal cual.
 
