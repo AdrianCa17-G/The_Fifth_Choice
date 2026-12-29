@@ -868,6 +868,8 @@ sale en 3 tandas, v1.3).
 campanita, el llavero de Raiha, el cumpleaños de él y el cuello de la camisa. En la tibia de su
 beat, Miku ya confesó que el pastel lo hizo ella; nadie le dijo lo malo que estaba.
 
+Del beat frío de Ichika, G11 ya enseña que no se sienta ni come.
+
 **Para G12:** el quinto renglón de la lista, los gestos de las citas, la ropa (`atuendo_cap2`), el
 motivo del pelo de Nino, «la primera es tuya», el beat de Ichika y el «te la debo» de Yotsuba. Punto
 de partida: cada hermana le debe a él un regalo «antes de que se acabe el día».
@@ -908,7 +910,7 @@ lo que no está escrito ahí queda para G12:
 
   | Hermana | Minijuego (propuesta) | Verbo | Cap. 1, para no repetir |
   |---|---|---|---|
-  | Ichika | El horario de la fiesta (actividades por hora y lugar, sin que nadie esté en dos sitios) | Lógica | La máscara se cansa |
+  | Ichika | El horario de la fiesta (actividades por media hora y lugar, sin que nadie esté en dos sitios) | Lógica | La máscara se cansa |
   | Nino | Los pasos de la receta (ordenar con varios fuegos a la vez) | Secuencia | Compras para seis |
   | Miku | ¿Qué le pasó al pastel? (deducir qué falló por las señales) | Deducción | El compás |
   | Yotsuba | El juego de las cinco (reconocer a cada hermana por un detalle) | Observación | Relevo de las cinco |
@@ -926,7 +928,7 @@ lo que no está escrito ahí queda para G12:
   memoria; terminado en M04b, 23/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
   (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
 - **Diseño de M01b (23/12/2026):** fichas `MJ_ICHIKA_CAP2.md` (I2 · «El horario de la fiesta»: rejilla
-  de horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora) y
+  de medias horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora) y
   `MJ_MIKU_CAP2.md` (M4 · «¿Qué le pasó al pastel?»: cada error deja sus señales y se buscan los
   culpables; en difícil, una castella sale tapada con azúcar; programado en M07a, 25/12/2026: `m4` en
   `10_mj_miku_cap2.rpy`). Sin reloj. Acaban con una elección sin
@@ -1101,12 +1103,12 @@ Palabras de diálogo, todas las ramas:
 | 3 beats (medidos) | 5.473 |
 | 6 interconexiones | 7.000 |
 | Víspera (medida) | 7.625 |
-| Cumpleaños 1, G11 (medido) | 6.705 |
+| Cumpleaños 1, G11 (con el pulido del 29/12) | 7.465 |
 | Cumpleaños 2, G12 | 3.500 |
 | Cumpleaños 3 y chat, G13 | 2.600 |
 | Final malo | 1.800 |
 | Escena de la madre | 1.000 |
-| **Total** | **~52.500** |
+| **Total** | **~53.300** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
