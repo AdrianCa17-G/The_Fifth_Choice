@@ -46,12 +46,13 @@ define E6_MJ_JUEGO = {
 }
 
 ## Minijuegos del cumpleaños (Cap. 2), por hermana. Extras → Minijuegos →
-## Capítulo 2 los lee de aquí; M06 añade la de Ichika.
+## Capítulo 2 los lee de aquí.
 define CUMPLE_MJ_JUEGO = {
     "yotsuba": "y3",
     "nino": "n2",
     "itsuki": "it2",
     "miku": "m4",
+    "ichika": "i2",
 }
 
 define MJ_NIVELES = ["dificil", "media", "asistida"]
@@ -115,6 +116,14 @@ define MJ_PARAMS = {
         "media":    {"tandas": 2, "margen": 1, "extra": 3,    "oportunidades": 4, "ayuda": "tarjeta", "puntos_control": []},
         "asistida": {"tandas": 1, "margen": 2, "extra": None, "oportunidades": 5, "ayuda": "viva",    "puntos_control": []},
     },
+    ## Cap. 2 · El horario de la fiesta (10_mj_ichika_cap2.rpy). horario = nivel de
+    ## I2_HORARIOS (número, para que mj_mezclar dé el medio camino); marcar = choques en rojo
+    ## y frases cumplidas con ✓, al momento. Sin puntos de control: otro horario.
+    "i2": {
+        "dificil":  {"horario": 2, "oportunidades": 3, "marcar": False, "puntos_control": []},
+        "media":    {"horario": 1, "oportunidades": 4, "marcar": False, "puntos_control": []},
+        "asistida": {"horario": 0, "oportunidades": 5, "marcar": True,  "puntos_control": []},
+    },
     "i1": {
         "dificil":  {"lineas": 12, "mascara_ini": 25, "energia_ini": 90,  "mascara_actuada": 32, "mascara_sincera": 20, "energia_actuada": 6,  "energia_sincera": 26, "peso_mascara": 1.0, "mantener": 0.70, "tiempo_linea": 2.6, "puntos_control": [6]},
         "media":    {"lineas": 10, "mascara_ini": 25, "energia_ini": 90,  "mascara_actuada": 16, "mascara_sincera": 22, "energia_actuada": 9,  "energia_sincera": 22, "peso_mascara": 0.7, "mantener": 0.50, "tiempo_linea": 3.4, "puntos_control": [4, 8]},
@@ -158,11 +167,14 @@ define MJ_FALLOS = {
 }
 
 ## Líneas de fallo propias del cumpleaños (solo con cap=2). La hermana que no esté
-## aquí usa las de MJ_FALLOS. PROVISIONALES: las de Itsuki las escribe G12 (entonces, con _()).
+## aquí usa las de MJ_FALLOS. PROVISIONALES: las escribe G12 (entonces, con _()).
 define MJ_FALLOS_CAP2 = {
     "itsuki": [("int", "[[CAP2 · pendiente G12] El encargo no coincide. Empiezo otra vez."),
                ("int", "[[CAP2 · pendiente G12] Sin libreta es más difícil. Otra vez."),
                ("int", "[[CAP2 · pendiente G12] Despacio. Un puesto y después el siguiente.")],
+    "ichika": [("int", "[[CAP2 · pendiente G12] Alguien quedó en dos sitios. Otra vez."),
+               ("int", "[[CAP2 · pendiente G12] Horario nuevo. Sin prisa."),
+               ("int", "[[CAP2 · pendiente G12] Primero la sala. Después, la cocina.")],
 }
 
 ################################################################################

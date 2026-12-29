@@ -1,8 +1,8 @@
 # I2 · El horario de la fiesta (Ichika, Cap. 2)
 
-Diseño de M01b (23/12/2026). Se programa en M06a (mar 29) y se pule en M06b (mié 30).
-Marco: `MARCO_COMUN.md`. Cuando exista el código, **si este documento y el código no
-coinciden, manda el código.**
+Diseño de M01b (23/12/2026). Programado en M06a (29/12/2026: `i2`, `game/10_mj_ichika_cap2.rpy`). Se pule en
+M06b (mié 30). Marco: `MARCO_COMUN.md`. **Si este documento y el código no coinciden, manda el
+código.**
 
 ## 1. En una línea
 
@@ -39,16 +39,21 @@ tarjetas ya puestas (media) van sujetas con washi y no se mueven.
 2. «Nadie puede estar en dos sitios a la vez.»
 3. «Y lo que ellas pidan, se cumple.»
 
+**Las horas:** en las columnas, siempre 4:00 y 5:00; en las frases, los cambios y los avisos, la hora
+en punto va corta («a las 4», «a las 5»). Por dentro son números de columna (0 a 3): el texto sale de
+`I2_HORAS`, el único sitio que se toca si cambia la hora de la fiesta.
+
 HUD: HORARIO n / N (tarjetas colocadas) y OPORTUNIDADES (destellos). Sin recurso.
 
 ## 4. Acierto y fallo
 
 - **Acierto:** al pulsar «Así queda» no hay choques y se cumplen todas las frases.
 - **Fallo:** se pierde una oportunidad e Ichika señala **una sola cosa**, en este orden:
-  1. el primer choque de personas, por orden de hora: «Itsuki está en la sala y en la cocina. A las 5:00.»;
+  1. el primer choque de personas, por orden de hora: «Itsuki está en la sala y en la cocina. A las 5.»;
   2. si no hay, la primera frase sin cumplir, de arriba abajo: «Nino pidió los platos a las 4:30.»
 
-  El tablero se queda como estaba.
+  El tablero se queda como estaba. «Así queda» no responde hasta que se mueve algo: un doble clic no
+  cuesta otra oportunidad.
 - Sin oportunidades se pierde el intento; el siguiente trae otro horario del mismo nivel, nunca
   el que se acaba de perder. Sin puntos de control.
 - **El cambio (difícil):** al acertar, una hermana cambia su hora. Su frase se tacha y sale la
@@ -102,16 +107,16 @@ cumpleaños.
 | | Frases | Solución · Sala | Solución · Cocina | Hueco |
 |---|---|---|---|---|
 | M1 | Nino: «Los platos, a las 4:30.» · Ichika: «El karaoke, antes que el baile.» · Yotsuba: «¡A las 4:30 no cuenten conmigo!» | 4:00 mímica 📌, 5:00 karaoke, 5:30 baile | 4:00 té 📌, 4:30 platos, 5:00 bocadillos, 5:30 palomitas | Sala, 4:30 |
-| M2 | Ichika: «Las palomitas, justo después de los platos.» · Itsuki: «Los bocadillos, antes que la limonada.» · Miku: «A las 5:00 no cuenten conmigo.» | 4:00 karaoke 📌, 4:30 trivia, 5:30 mímica | 4:00 platos 📌, 4:30 palomitas, 5:00 bocadillos, 5:30 limonada | Sala, 5:00 |
+| M2 | Ichika: «Las palomitas, justo después de los platos.» · Itsuki: «Los bocadillos, antes que la limonada.» · Miku: «A las 5 no cuenten conmigo.» | 4:00 karaoke 📌, 4:30 trivia, 5:30 mímica | 4:00 platos 📌, 4:30 palomitas, 5:00 bocadillos, 5:30 limonada | Sala, 5:00 |
 | M3 | Miku: «Los platos, justo después de las palomitas.» · Nino: «El baile, a las 4:30.» · Yotsuba: «¡A las 5:30 no cuenten conmigo!» | 4:00 mímica 📌, 4:30 baile, 5:00 karaoke | 4:00 limonada 📌, 4:30 palomitas, 5:00 platos, 5:30 bocadillos | Sala, 5:30 |
 
 **Difícil (4:00, 4:30, 5:00 y 5:30), con el cambio**
 
 | | Frases | Solución | El cambio | Solución nueva (en negrita, lo que se mueve) | Hueco |
 |---|---|---|---|---|---|
-| D1 | Itsuki: «A las 5:30 no cuenten conmigo.» · Yotsuba: «¡El karaoke, a las 5:00 no!» · Nino: «La mímica, a las 4:00.» · Ichika: «El karaoke y los bocadillos, a la vez.» | Sala: 4:00 mímica, 4:30 karaoke, 5:00 trivia. Cocina: 4:00 limonada, 4:30 bocadillos, 5:00 palomitas, 5:30 té | Nino: «La mímica no es a las 4:00. Es a las 4:30.» | Sala: **4:00 karaoke, 4:30 mímica**, 5:00 trivia. Cocina: **4:00 bocadillos, 4:30 limonada**, 5:00 palomitas, 5:30 té | Sala, 5:30 (igual tras el cambio) |
-| D2 | Nino: «A las 4:30 no cuenten conmigo.» · Ichika: «El karaoke y el té, a la vez.» · Itsuki: «Las cartas, antes que las palomitas.» · Miku: «El té, a las 5:30.» | Sala: 4:00 trivia, 4:30 cartas, 5:00 baile, 5:30 karaoke. Cocina: 4:00 bocadillos, 5:00 palomitas, 5:30 té | Miku: «El té no es a las 5:30. Es a las 5:00.» | Sala: 4:00 trivia, 4:30 cartas, **5:00 karaoke, 5:30 baile**. Cocina: 4:00 bocadillos, **5:00 té, 5:30 palomitas** | Cocina, 4:30 (igual tras el cambio) |
-| D3 | Nino: «Los platos, a las 5:30.» · Ichika: «La mímica, antes que las palomitas.» · Yotsuba: «¡El baile, antes que la trivia!» · Itsuki: «El baile y las palomitas, a la vez.» | Sala: 4:00 mímica, 4:30 baile, 5:00 trivia, 5:30 karaoke. Cocina: 4:00 té, 4:30 palomitas, 5:30 platos | Nino: «Los platos no son a las 5:30. Son a las 5:00.» | Sala: 4:00 mímica, 4:30 baile, **5:00 karaoke, 5:30 trivia**. Cocina: 4:00 té, 4:30 palomitas, **5:00 platos** | Cocina, 5:00 → 5:30 |
+| D1 | Itsuki: «A las 5:30 no cuenten conmigo.» · Yotsuba: «¡El karaoke, a las 5 no!» · Nino: «La mímica, a las 4.» · Ichika: «El karaoke y los bocadillos, a la vez.» | Sala: 4:00 mímica, 4:30 karaoke, 5:00 trivia. Cocina: 4:00 limonada, 4:30 bocadillos, 5:00 palomitas, 5:30 té | Nino: «La mímica no es a las 4. Es a las 4:30.» | Sala: **4:00 karaoke, 4:30 mímica**, 5:00 trivia. Cocina: **4:00 bocadillos, 4:30 limonada**, 5:00 palomitas, 5:30 té | Sala, 5:30 (igual tras el cambio) |
+| D2 | Nino: «A las 4:30 no cuenten conmigo.» · Ichika: «El karaoke y el té, a la vez.» · Itsuki: «Las cartas, antes que las palomitas.» · Miku: «El té, a las 5:30.» | Sala: 4:00 trivia, 4:30 cartas, 5:00 baile, 5:30 karaoke. Cocina: 4:00 bocadillos, 5:00 palomitas, 5:30 té | Miku: «El té no es a las 5:30. Es a las 5.» | Sala: 4:00 trivia, 4:30 cartas, **5:00 karaoke, 5:30 baile**. Cocina: 4:00 bocadillos, **5:00 té, 5:30 palomitas** | Cocina, 4:30 (igual tras el cambio) |
+| D3 | Nino: «Los platos, a las 5:30.» · Ichika: «La mímica, antes que las palomitas.» · Yotsuba: «¡El baile, antes que la trivia!» · Itsuki: «El baile y las palomitas, a la vez.» | Sala: 4:00 mímica, 4:30 baile, 5:00 trivia, 5:30 karaoke. Cocina: 4:00 té, 4:30 palomitas, 5:30 platos | Nino: «Los platos no son a las 5:30. Son a las 5.» | Sala: 4:00 mímica, 4:30 baile, **5:00 karaoke, 5:30 trivia**. Cocina: 4:00 té, 4:30 palomitas, **5:00 platos** | Cocina, 5:00 → 5:30 |
 
 ### Solución y pistas, comprobadas (23/12/2026)
 
@@ -127,7 +132,7 @@ Con dos buscadores independientes que prueban todas las colocaciones posibles:
 | Forma | Significado exacto |
 |---|---|
 | «X, a las 4:30» | En esa casilla |
-| «X, a las 5:00 no» | En cualquier otra |
+| «X, a las 5 no» | En cualquier otra |
 | «X, antes que Y» | En una media hora anterior; a la misma hora no vale |
 | «X, justo después de Y» | En la media hora siguiente |
 | «X y Y, a la vez» | A la misma hora, una en cada lugar |
@@ -196,11 +201,12 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   `platos`, `te` y `bocadillos`. Ayudan a leer la tarjeta de un vistazo en el celular. Mientras falten,
   solo sale el nombre; el código usa cada icono en cuanto existe (`renpy.loadable`), sin otra sesión.
 - Chibi de calle de Ichika para la columna (A11–A12).
-- **Medidas orientativas** (área de 1440×820): frases, y 112–210; horas, y 220–256; sala, y 260–400;
-  cocina, y 412–552; tarjetas por colocar, dos filas, y 580–832; botón, y 848–928. Casillas de unos
-  300×140, cómodas para el dedo.
-- **Texto nuevo** (para traducir): 10 actividades, 27 frases más 3 cambios, 3 reglas, los avisos y
-  el cierre.
+- **Medidas** (área de 1440×820): frases, y 112–234 (dos por fila; la tercera fila es para el cambio);
+  horas, y 256; sala, y 276–408; cocina, y 416–548; tarjetas por colocar, dos filas, y 576–828; botón, y
+  846–926. Casillas de 316×132 y tarjetas de abajo de 316×120. En la tarjeta, el icono va a 76×76.
+- **Texto nuevo** (para traducir): 86 cadenas de `10_mj_ichika_cap2.rpy` (10 actividades, las frases y
+  sus avisos, 3 cambios, 3 reglas, la intro, las pistas y el cierre), cuando se revisen en M06b. Las
+  frases con hora llevan `{}`; las de cambio, dos: la hora de antes y la nueva.
 
 ## 12. Ecos y texto que necesita G12
 
@@ -225,4 +231,16 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 `jump mj_probar_ichika_cap2` (consola, Shift+O), con la misma forma que el de Itsuki: primero
 `i2_autocomprobar()` y después el minijuego con el álbum y la cita cálida; se elige el nivel, el
-horario (los nueve) y el beat de Ichika.
+horario (uno de los tres de ese nivel, o al azar), el beat de Ichika y si él le apuntó la toma.
+
+**Probado en M06a (29/12/2026, testcases en una copia, PC):** `i2_autocomprobar()` pasa, y se queja si se
+cambia una hora, se quita una frase o se toca una solución; colocaciones sin choques: 6 en asistida, 12
+en media y 96, 48 y 72 en difícil. Los nueve horarios ganados tocando tarjeta y casilla, los tres cambios
+y los tres cierres; perder, reintentar con otro horario, 2 fallos (media con choques marcados y 4
+oportunidades), 4 (asistida) y 6 («Que lo haga ella»); desde media, 2 fallos (asistida con 4). Soltar,
+intercambiar, tarjetas fijas y doble clic; atrás y saltar bloqueados; guardar y cargar a mitad
+(el intento empieza otra vez desde la intro, como en los demás, y el horario puede ser otro); con y sin
+Transiciones; modos asistido y saltar; «Saltarlo»; Extras y volver; variante táctil; iconos de prueba en
+cuatro de las diez actividades. `cumple_mj["ichika"]` bien escrito y `e6_mj` intacto. Lint sin avisos de
+este archivo.
+**Sin comprobar:** un teléfono real y el sonido de oído.

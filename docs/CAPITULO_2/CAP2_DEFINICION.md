@@ -928,7 +928,7 @@ lo que no está escrito ahí queda para G12:
   memoria; terminado en M04b, 23/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
   (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
 - **Diseño de M01b (23/12/2026):** fichas `MJ_ICHIKA_CAP2.md` (I2 · «El horario de la fiesta»: rejilla
-  de medias horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora) y
+  de medias horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora; programado en M06a, 29/12/2026: `i2` en `10_mj_ichika_cap2.rpy`) y
   `MJ_MIKU_CAP2.md` (M4 · «¿Qué le pasó al pastel?»: cada error deja sus señales y se buscan los
   culpables; en difícil, una castella sale tapada con azúcar; programado en M07a, 25/12/2026: `m4` en
   `10_mj_miku_cap2.rpy`). Sin reloj. Acaban con una elección sin
@@ -951,7 +951,7 @@ lo que no está escrito ahí queda para G12:
     «Que lo haga ella»). En el Cap. 1 iba un solo escalón y desde difícil no se llegaba a
     asistida; el Cap. 1 no cambia.
   - **Extras:** pestaña «Capítulo 2» en Minijuegos con el selector siempre visible (empieza en media).
-  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki) y M07a (Miku); M05a (Nino) y M06 nacen así.
+  - Se aplica desde M03b (Yotsuba) y M04a (Itsuki) y M07a (Miku); M05a (Nino) y M06a (Ichika) nacen así.
 - **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
   la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el
   llavero si se tocó a Raiha; Nino, quién se come la última y «la primera hamburguesa es
