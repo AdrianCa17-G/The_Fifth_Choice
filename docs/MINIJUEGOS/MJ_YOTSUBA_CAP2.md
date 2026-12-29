@@ -29,7 +29,7 @@ Yotsuba enseña una foto de cerca y el jugador toca de quién es. **Verbo: obser
   menos dos.
 - **Un objeto por cita que se hizo** (`hub_visitadas_cap2`): el guion (Ichika), la tarjeta
   de receta (Nino), la entrada del museo (Miku), la libreta (Itsuki).
-- **En difícil, el llavero del tiburón ballena:** lo lleva Yotsuba, aunque es de Raiha (A5).
+- **En difícil, el llavero del tiburón ballena:** lo lleva Yotsuba, idéntico al de Raiha (G11, Mov. 6).
   La foto es un recorte de `cg_yotsuba_entradas` (el llavero en el peto del overol).
 - **La última, siempre:** el corazón de la muñeca, recortado de `cg_yotsuba_rueda`.
   «Me encontraste.»
@@ -42,7 +42,7 @@ Yotsuba enseña una foto de cerca y el jugador toca de quién es. **Verbo: obser
   («Es de Nino: el lazo de la blusa.»). Chibi `feliz` + salto.
 - **Fallo:** se pierde una oportunidad, esa hermana queda tachada para esa foto y la foto se
   abre ×1,5 (`Y3_ABRE`). El aviso explica el fallo y, si es un objeto, da la pista de dónde
-  salió («Salió en el museo.»). Con Raiha y el llavero: «Es de Raiha, pero no lo lleva ella.»
+  salió («Salió en el museo.»). Con Raiha y el llavero: «El de Raiha es idéntico, pero no es este.»
 - **Sin oportunidades:** el intento se pierde y se vuelve al punto de control.
 - Las oportunidades son **por intento**, no por foto.
 

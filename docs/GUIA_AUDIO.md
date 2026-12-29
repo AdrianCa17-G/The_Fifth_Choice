@@ -571,7 +571,7 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Apertura, variante `dormir` (27/12) | Abre sin música: el chat a oscuras, solo con `sfx_celular`; `hogar` al despertar |
 | Apertura, variante `promesa` (28/12) | `hogar`; el tema de la hermana en su promesa; `hogar` otra vez al volver con Raiha, hasta salir al acuario |
 | Apertura en el acuario | `acuario`, sin cortes, desde que entran (`cap2_ap_yotsuba`) hasta que Raiha se duerme en el tren (`cap2_ap_foto`) |
-| Cumpleaños 1 (C07a, 28/12) | `cotidiano` en casa; `cumpleanos` al abrirse la puerta. Solo calla durante la tarjeta «Cinco deseos» (`cort2_tarjeta` para la música); después vuelve con `if_changed`, así que no se reinicia si la tarjeta no sale |
+| Cumpleaños 1 (C07a, 28/12; pulido 29/12) | `cotidiano` en casa; `cumpleanos` al abrirse la puerta (calla solo en la tarjeta «Cinco deseos» y vuelve con `if_changed`); `hogar` desde la foto de Nino hasta que Miku cierra el álbum; `caos` solo con el pastel tibio; `yotsuba` al abrir su caja; `cumpleanos` desde «¡Falta una cosa!» |
 | Menú principal del Cap. 2 | `menu_cap2` (cover de «Day 1»); lo elige `menu_elegir_musica`. Suena sin cortes en los submenús y para al empezar la partida |
 
 Falta medir cuántas líneas cubre cada pista en su cita (§8), con el guion ya integrado.

@@ -7,6 +7,7 @@
 - El acuario del Capítulo 2 tiene su propia música.
 - Empieza el cumpleaños del Capítulo 2: la llegada (distinta según cómo fueron las citas), la merienda, el pastel y los dieciocho, con su música.
 - En el cumpleaños se abre el álbum de los cumpleaños y los cinco regalos salen de su caja, cada uno a su manera. La de Yotsuba llega según dónde se escondió la víspera.
+- En el cumpleaños, las cinco saludan en cualquier partida, hay más diálogo y la música cambia con la escena.
 - En la cita de Nino del Capítulo 2, el verdulero comenta que ahora lleva el pelo corto.
 - Al terminar el Capítulo 1, antes del rol de créditos, la partida guarda una copia de las decisiones que leerá el Capítulo 2 (puntos, ramas, promesas, domingo, chat, motivo y ecos). Repetir el Capítulo 1 desde Extras no la toca.
 - Cinco menús del prólogo y del Capítulo 1 recuerdan qué se eligió (la azotea, «¿Por qué no me rindo?», la cena, el almuerzo de Raiha y las cinco fechas). No cambia ningún texto.

@@ -11,7 +11,7 @@
 ##  La última foto siempre es el corazón de la rueda de la fortuna (solo existe
 ##  en la cálida, y el minijuego solo se activa en la cálida).
 ##  Difícil: fotos en blanco y negro y Raiha como sexta opción. El llavero del
-##  tiburón ballena lo lleva Yotsuba: Raiha se lo prestó en la apertura (A5).
+##  tiburón ballena lo lleva Yotsuba: el suyo, idéntico al de Raiha (G11, Mov. 6).
 ##
 ##  Uso:     call mj_ejecutar("y3", "yotsuba")  →  cumple_mj["yotsuba"]
 ##  Prueba:  jump mj_probar_yotsuba_cap2  (consola Shift+O)
@@ -298,7 +298,7 @@ init python:
             if not self.p["color"]:
                 res.append(_("Las fotos van en blanco y negro: fíjate en la forma, no en el color."))
             if self.p["senuelo"]:
-                res.append(_("Raiha también juega. Ojo: no todo lo que alguien lleva es suyo."))
+                res.append(_("Raiha también juega. Ojo: hay cosas que son idénticas."))
             return res
 
         ## --- textos de los avisos ---
@@ -308,7 +308,7 @@ init python:
             if r["tipo"] == "detalle":
                 return __("Es de {}: {}.").format(nombre, __(Y3_DETALLES[r["detalle"]][4]))
             if r["tipo"] == "llavero":
-                return __("Lo lleva Yotsuba. Raiha se lo prestó.")
+                return __("Lo lleva Yotsuba. Cuelga de su overol.")
             if r["tipo"] == "corazon":
                 return __("Lo dibujó Yotsuba.")
             return __("Es de {}.").format(nombre)
@@ -318,7 +318,7 @@ init python:
             if r["tipo"] == "detalle":
                 return __("No es de {}. La foto se abre un poco.").format(nombre)
             if r["tipo"] == "llavero" and h == "raiha":
-                return __("Es de Raiha, pero no lo lleva ella. {}").format(__(r["obj"][2]))
+                return __("El de Raiha es idéntico, pero no es este. {}").format(__(r["obj"][2]))
             if r["tipo"] == "corazon":
                 return __("No fue {}. {}").format(nombre, __(r["obj"][2]))
             return __("No es de {}. {}").format(nombre, __(r["obj"][2]))

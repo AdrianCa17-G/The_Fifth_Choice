@@ -157,16 +157,16 @@
     new "The photos are in black and white: look at the shape, not the color."
 
     # game/10_mj_yotsuba_cap2.rpy:301
-    old "Raiha también juega. Ojo: no todo lo que alguien lleva es suyo."
-    new "Raiha's playing too. Careful: not everything someone wears is theirs."
+    old "Raiha también juega. Ojo: hay cosas que son idénticas."
+    new "Raiha's playing too. Careful: some things are identical."
 
     # game/10_mj_yotsuba_cap2.rpy:309
     old "Es de {}: {}."
     new "It's {}'s: {}."
 
     # game/10_mj_yotsuba_cap2.rpy:311
-    old "Lo lleva Yotsuba. Raiha se lo prestó."
-    new "Yotsuba's wearing it. Raiha lent it to her."
+    old "Lo lleva Yotsuba. Cuelga de su overol."
+    new "Yotsuba's wearing it. It's hanging from her overalls."
 
     # game/10_mj_yotsuba_cap2.rpy:313
     old "Lo dibujó Yotsuba."
@@ -181,8 +181,8 @@
     new "It's not {}'s. The photo zooms out a little."
 
     # game/10_mj_yotsuba_cap2.rpy:321
-    old "Es de Raiha, pero no lo lleva ella. {}"
-    new "It's Raiha's, but she's not the one wearing it. {}"
+    old "El de Raiha es idéntico, pero no es este. {}"
+    new "Raiha's is identical, but it's not this one. {}"
 
     # game/10_mj_yotsuba_cap2.rpy:323
     old "No fue {}. {}"

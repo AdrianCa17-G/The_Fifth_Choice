@@ -747,8 +747,9 @@ Son color, no tramas (§7.5).
 **Orden:**
 1. Llegada (según el clima).
 2. La merienda, el álbum de los cumpleaños, el pastel de Miku, los regalos y los 18 (G11). El plato
-   de Nino llega en la cocina, con su minijuego (G12). Llegan a las 3; G11 acaba casi a las 4 y la
-   cena es a las 7.
+   de Nino llega en la cocina, con su minijuego (G12). Llegan a las 3; G11 acaba casi a las 4. El horario de Ichika va de 4:00 a 6:00, en medias horas; Nino sale a
+   comprar a las 6:30 y cocina a las 7, y se come según van saliendo, cerca de las 8. Ninguna de
+   estas horas de la noche se nombra en pantalla.
 3. Los momentos de cada hermana, con los minijuegos.
 4. Maruo e Isanari.
 5. **Solo con 3 de 3 beats cálidos:** la escena de la madre (ver abajo).
@@ -870,6 +871,14 @@ beat, Miku ya confesó que el pastel lo hizo ella; nadie le dijo lo malo que est
 **Para G12:** el quinto renglón de la lista, los gestos de las citas, la ropa (`atuendo_cap2`), el
 motivo del pelo de Nino, «la primera es tuya», el beat de Ichika y el «te la debo» de Yotsuba. Punto
 de partida: cada hermana le debe a él un regalo «antes de que se acabe el día».
+
+**Decidido el 29/12/2026.** Orden: Ichika, Miku, Yotsuba, Nino, Itsuki. Nino e Itsuki solo
+salen a la calle con cita cálida. Regalos: Ichika, media hora sin hacer nada; Miku, una
+castella para él; Yotsuba, un renglón con su nombre en la lista; Nino, la primera hamburguesa
+o una con huevo frito; Itsuki, comida sin apuntarla. Cada una rompe la regla de «no ayudar» con
+su excusa y Raiha hace de árbitro, con el silbato que le da Yotsuba en G11 (Mov. 7).
+**CG 46:** al final de G12, las cinco le tienden un pudín con cucharita de plástico; sin velas
+y sin volver a contar la historia de los pudines.
 
 **Para G13:** Maruo (los regalos de papá; su plato no está en la mesa), Isanari («¡Nos vemos
 luego!»), la foto que llena el hueco del álbum, la madre, `mc_motivo` y `chat_opcion`.
