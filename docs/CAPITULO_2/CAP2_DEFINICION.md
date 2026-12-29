@@ -219,7 +219,7 @@ al preparar el regalo de cada hermana, él la recuerda y se abre su página del 
   corte», «Quién inventó la lupa», «Se cuentan solos» y «Todo menos una línea». Para Itsuki se descartó «Cuatro bocados»:
   esa frase ya sale demasiado en su cita y en la víspera.
 - **Código:** U13, hecho el 24/12 en `07b_collage.rpy` (`collage_album_*`; GUIA_UI §4). Enganchado en la víspera en C06 (28/12). Los del Cap. 1 no cambian.
-- **Galería:** ya están, uno por hermana, como los del Cap. 1 (U08) y en la página del Cap. 2. Se desbloquean al verlos en la víspera; la 5.ª foto sale solo si ya se vio ese CG.
+- **Galería:** ya están, en «Capítulo 2 · Escenas animadas» (U14, 29/12). Se desbloquean al verlos en la víspera; la 5.ª foto sale solo si ya se vio ese CG.
 
 ---
 
@@ -424,8 +424,9 @@ corta.
   | Nino, Itsuki | 8 | 5 | 1 | 14 |
 - **La apertura tiene 8 CG nuevos.**
   - **5 individuales**, `cg_<hermana>_acuario`, en la sección de cada hermana de la
-    Galería. Cada una pasa de 13 a 14 CG. Con los collages del beat de casa (U08) y de la víspera
-    (U13), los dos ya en la Galería, serán 16 cuadros por hermana: los collages no son CG nuevos.
+    Galería. Cada una pasa de 13 a 14 CG. Con el collage del beat de casa (U08) y el CG
+    individual del cumpleaños (provisional, §11) son 16 cuadros por hermana. Los collages de la víspera
+    (U13) van en «Escenas animadas».
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
 - **La sección «Capítulo 2» tiene 22 CG**, con sitio hasta 27 (§11). Uno por uno, con su

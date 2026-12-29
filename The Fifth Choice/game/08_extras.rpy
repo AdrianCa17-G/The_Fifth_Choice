@@ -9,8 +9,10 @@ default persistent.final_malo_temprano_b_visto = False
 ## --- DATOS: al añadir CG nuevos, agrégalos aquí (el % se recalcula solo) ---
 ## (clave, título de la pestaña, hermana o None, [(imagen, nombre), ...])
 ## Un None en la lista empieza página nueva (el Cap. 2 de cada hermana).
-## "collage_fondo_<h>" es su collage del beat de casa y "collage_album_<h>", el de la
-## víspera: se componen solos.
+## "collage_fondo_<h>" es su collage del beat de casa: se compone solo.
+## Cap. 2: el reparto está en docs/CAPITULO_2/LISTA_CG.md. Los CG sin dibujar llevan "???"
+## de título y salen bloqueados aunque su escena ya se haya visto (galeria_vista): al
+## llegar el arte se les pone el título, y nada más.
 define GALERIA = [
     ("prologo", _("Prólogo"), None, [
         ("cg_familia", _("Retrato familiar")),
@@ -33,6 +35,42 @@ define GALERIA = [
         ("cg_cinco_aula", _("Cinco miradas antes del examen")),
         ("cg_cinco_aprobadas", _("Un final feliz")),
     ]),
+    ("cap2", _("Capítulo 2"), None, [
+        ("cg_raiha_tanque", "???"),
+        ("cg_yotsuba_raiha", "???"),
+        ("cg_foto_acuario", "???"),
+        ("cg_tren_acuario", "???"),
+        ("cg_vispera_regalos", "???"),
+        ("cg_vispera_invitacion", "???"),
+        ("cg_vispera_entrada", "???"),
+        ("cg_vispera_camara", "???"),
+        ("cg_cumple_puerta", "???"),
+        ("cg_cumple_banquito", "???"),
+        ("cg_cumple_mesa", "???"),
+        ("cg_cumple_velas", "???"),
+        ("cg_regalos_abiertos", "???"),
+        ("cg_cumple_llaveros", "???"),
+        ("cg_reencuentro", "???"),
+        ("cg_tres_foto", "???"),
+        ("cg_madre_foto", _("Cinco de mayo")),
+        ("cg_maruo_pregunta", "???"),
+        ("cg_cap2_46", "???"),
+        ("cg_cumple_foto_invitado", "???"),
+        ("cg_cumple_foto_amigo", "???"),
+        ("cg_cumple_foto_malo", "???"),
+    ]),
+    ## Las escenas animadas no son CG: tienen su botón y no cuentan en el total.
+    ("cap2_anim", _("Escenas animadas"), None, [
+        ("cap2_opening", "???"),
+        ("collage_album_ichika", COLLAGE_ALBUM_NOTA["ichika"]),
+        ("collage_album_nino", COLLAGE_ALBUM_NOTA["nino"]),
+        ("collage_album_miku", COLLAGE_ALBUM_NOTA["miku"]),
+        ("collage_album_yotsuba", COLLAGE_ALBUM_NOTA["yotsuba"]),
+        ("collage_album_itsuki", COLLAGE_ALBUM_NOTA["itsuki"]),
+        ("album_cumple_libro", _("El álbum de los cumpleaños")),
+        ("regalo", _("¡Vivan los novios!")),
+        ("cap2_album_cierre", "???"),
+    ]),
     ("ichika", _("Ichika"), "ichika", [
         ("cg_ichika_puerta", _("Bienvenido")),
         ("cg_ichika_ensayo", _("Sala de ensayo")),
@@ -43,7 +81,14 @@ define GALERIA = [
         ("cg_ichika_examen", _("Las cuentas sí salieron")),
         None,
         ("cg_ichika_acuario", _("El delfín de la izquierda")),
-        ("collage_album_ichika", COLLAGE_ALBUM_NOTA["ichika"]),
+        ("cg_ichika_guiones", _("Le sobran dos papeles")),
+        ("cg_ichika_escena", _("Un papel extra")),
+        ("cg_ichika_blanco", _("Esta frase no la escribí yo")),
+        ("cg_ichika_esperando", _("Dime algo")),
+        ("cg_ichika_salon_vacio", _("Déjame la luz prendida")),
+        ("cg_ichika_mantel", "???"),
+        ("cg_ichika_cuadro", "???"),
+        ("cg_ichika_cumple", "???"),
     ]),
     ("nino", _("Nino"), "nino", [
         ("cg_nino_pasillo", _("Ni una semana")),
@@ -56,8 +101,13 @@ define GALERIA = [
         ("collage_fondo_nino", _("Yo sí tengo la cabeza fría")),
         ("cg_nino_examen", _("No te lo diré dos veces")),
         None,
-        ("cg_nino_acuario", _("No me estaba mirando")),
-        ("collage_album_nino", COLLAGE_ALBUM_NOTA["nino"]),
+        ("cg_nino_acuario", _("Esta luz le queda bien")),
+        ("cg_nino_bolsas", _("¿Para qué tantas bolsas?")),
+        ("cg_nino_regateo", _("Mi última palabra")),
+        ("cg_nino_mancha", _("Una cucharada de...")),
+        ("cg_nino_toldo", _("No me mires así")),
+        ("cg_nino_cuello", _("Así te ves guapo")),
+        ("cg_nino_cumple", "???"),
     ]),
     ("miku", _("Miku"), "miku", [
         ("cg_miku_sofa", _("¿Hablando de Sengoku?")),
@@ -69,7 +119,14 @@ define GALERIA = [
         ("cg_miku_examen", _("Mi propia historia")),
         None,
         ("cg_miku_acuario", _("El celacanto")),
-        ("collage_album_miku", COLLAGE_ALBUM_NOTA["miku"]),
+        ("cg_miku_vestibulo", _("Me sobraba una entrada")),
+        ("cg_miku_armadura", _("El Tigre de Kai")),
+        ("cg_miku_estandarte", _("Inmóvil como la...")),
+        ("cg_miku_mirada", _("Me están mirando")),
+        ("cg_miku_banco", _("Inmóviles, como la montaña")),
+        ("cg_miku_quemado", "???"),
+        ("cg_miku_tenedor", "???"),
+        ("cg_miku_cumple", "???"),
     ]),
     ("yotsuba", _("Yotsuba"), "yotsuba", [
         ("cg_yotsuba_corriendo", _("Bienvenido")),
@@ -80,8 +137,15 @@ define GALERIA = [
         ("collage_fondo_yotsuba", _("La vuelta que no cuento")),
         ("cg_yotsuba_examen", _("Esta vez no me rendí")),
         None,
-        ("cg_yotsuba_acuario", _("Cuarenta y tres minutos")),
-        ("collage_album_yotsuba", COLLAGE_ALBUM_NOTA["yotsuba"]),
+        ("cg_yotsuba_acuario", _("Hoy vienes porque sí")),
+        ("cg_yotsuba_entradas", _("¡Mira! ¡Dos! ¡De verdad!")),
+        ("cg_yotsuba_montana_rusa", _("¡¡Quiero otra vez!!")),
+        ("cg_yotsuba_celular", _("Para eso estoy, ¿no?")),
+        ("cg_yotsuba_enviar", _("...¿Te parece bien?")),
+        ("cg_yotsuba_rueda", _("Esta vez, recto")),
+        ("cg_yotsuba_calendario", "???"),
+        ("cg_yotsuba_lista", "???"),
+        ("cg_yotsuba_cumple", "???"),
     ]),
     ("itsuki", _("Itsuki"), "itsuki", [
         ("cg_itsuki_discusion", _("¿Otra vez tú?")),
@@ -95,7 +159,12 @@ define GALERIA = [
         ("cg_itsuki_examen", _("Una hipótesis comprobada")),
         None,
         ("cg_itsuki_acuario", _("El mejor ángulo de observación")),
-        ("collage_album_itsuki", COLLAGE_ALBUM_NOTA["itsuki"]),
+        ("cg_itsuki_libreta", _("La cuenta la llevo yo")),
+        ("cg_itsuki_puestos", _("Una bandeja de prueba")),
+        ("cg_itsuki_tachado", _("Nunca la taché")),
+        ("cg_itsuki_taburete", _("Una disculpa no tiene precio")),
+        ("cg_itsuki_pincho", _("Esto no lo apuntes")),
+        ("cg_itsuki_cumple", "???"),
     ]),
 ]
 
@@ -161,11 +230,20 @@ init python:
                 return s
         return GALERIA[0]
 
+    def galeria_vista(nombre):
+        """True si se enseña: ya se vio y, si es un CG, su dibujo existe (no una provisional)."""
+        if not renpy.seen_image(nombre):
+            return False
+        if not nombre.startswith("cg_"):
+            return True
+        archivo = getattr(renpy.get_registered_image(nombre), "filename", None)
+        return archivo is not None and "cg/" in archivo and renpy.loadable(archivo, directory="images")
+
     def galeria_conteo(clave):
         items = [i for i in galeria_seccion(clave)[3] if i is not None]
         vistos = 0
         for item in items:
-            if renpy.seen_image(item[0]):
+            if galeria_vista(item[0]):
                 vistos = vistos + 1
         return (vistos, len(items))
 
@@ -197,6 +275,10 @@ init python:
         if nombre.startswith("collage_album_"):
             h = nombre[len("collage_album_"):]
             return Transform(Fixed(collage_album_base(h), collage_album_fotos(h), xysize=(1920, 1080)), crop=(0, 0, 1920, 1080))
+        if nombre == "album_cumple_libro":
+            return Fixed("ui/album/album_cumple_libro.webp", album_cumple_lamina(), xysize=(1920, 1080))
+        if nombre == "regalo":
+            return regalo_miniatura()
         h = galeria_collage(nombre)
         if h is None:
             return nombre
@@ -210,30 +292,48 @@ init python:
     def galeria_visor(nombre, rotulo):
         if nombre.startswith("collage_album_"):
             return Show("visor_collage", h=nombre[len("collage_album_"):], rotulo=rotulo, album=True)
+        if nombre in ("album_cumple_libro", "regalo"):
+            return Show("visor_escena", nombre=nombre, rotulo=rotulo)
         h = galeria_collage(nombre)
         if h is None:
             return Show("visor_cg", img=nombre, rotulo=rotulo)
         return Show("visor_collage", h=h, rotulo=rotulo)
 
+    def galeria_pasos(nombre):
+        """Lo que enseña visor_escena: (fondo, animada, quieta, segundos) por cada clic."""
+        if nombre == "album_cumple_libro":
+            return [("album_cumple_libro", album_cumple_lamina(0.6), album_cumple_lamina(), 6.4)]
+        pasos = []
+        for h in ("ichika", "nino", "miku", "itsuki", "yotsuba"):
+            pasos.append(("bg_departamento_cumple", regalo_lamina(h, True), regalo_lamina(h), regalo_dura(h)))
+        return pasos
+
     def galeria_autocomprobar():
         """Consola: $ galeria_autocomprobar()"""
-        for h, n in (("ichika", 7), ("nino", 9), ("miku", 7), ("yotsuba", 7), ("itsuki", 9)):
+        for h, n, n2 in (("ichika", 7, 9), ("nino", 9, 7), ("miku", 7, 9), ("yotsuba", 7, 9), ("itsuki", 9, 7)):
             pags = galeria_paginas(h)
             nombres = [i[0] for i in pags[0]]
             assert len(nombres) == n, h + ": " + str(len(nombres)) + " en la primera página"
             assert nombres[-3:] == ["cg_" + h + "_fracaso", "collage_fondo_" + h, "cg_" + h + "_examen"], nombres
+            assert len(pags[1]) == n2, h + ": " + str(len(pags[1])) + " en la segunda página"
             assert pags[1][0][0] == "cg_" + h + "_acuario", pags[1]
-            assert pags[1][-1][0] == "collage_album_" + h, pags[1]
+            assert pags[1][-1][0] == "cg_" + h + "_cumple", pags[1]
+        assert 22 <= galeria_conteo("cap2")[1] <= 27, "Capítulo 2"
+        assert galeria_conteo("cap2_anim")[1] == 9, "Escenas animadas"
         for s in GALERIA:
             pags = galeria_paginas(s[0])
             assert all(0 < len(p) <= 9 for p in pags), s[0]
             assert sum(len(p) for p in pags) == galeria_conteo(s[0])[1], s[0]
+            for i in s[3]:
+                assert i is None or i[1] != "???" or not galeria_vista(i[0]), i[0] + ": ya tiene arte, falta su título"
         return True
 
     def galeria_total():
         vistos = 0
         total = 0
         for s in GALERIA:
+            if s[0] == "cap2_anim":
+                continue
             c = galeria_conteo(s[0])
             vistos = vistos + c[0]
             total = total + c[1]
@@ -422,8 +522,10 @@ screen galeria():
 
     default seccion = "prologo"
     default pagina = 0
+    default abierto = False
 
     $ sec = galeria_seccion(seccion)
+    $ en_cap2 = seccion in ("cap2", "cap2_anim")
     $ color_sec = "#E8E0F2"
     $ ico_sec = "flor"
     if sec[2] is not None:
@@ -454,9 +556,10 @@ screen galeria():
     vbox:
         xpos 70
         ypos 175
-        spacing 35
+        spacing 10
 
-        for s in GALERIA:
+        ## «Capítulo 2» se despliega en dos botones; las escenas animadas salen ahí.
+        for s in [x for x in GALERIA if x[0] != "cap2_anim"]:
 
             $ c = galeria_conteo(s[0])
             $ col = "#E8E0F2"
@@ -465,11 +568,16 @@ screen galeria():
                 $ col = PETALO_COLOR[s[2]]
                 $ ico = s[2]
             $ osc = ui_mezclar(col, "#000000", 0.72)
+            $ activa = (seccion == s[0])
+            $ al_pulsar = [SetScreenVariable("seccion", s[0]), SetScreenVariable("pagina", 0), SetScreenVariable("abierto", s[0] == "cap2")]
+            if s[0] == "cap2" and en_cap2:
+                $ activa = True
+                $ al_pulsar = ToggleScreenVariable("abierto")
 
             button:
                 xysize (440, 68)
-                action [SetScreenVariable("seccion", s[0]), SetScreenVariable("pagina", 0)]
-                selected (seccion == s[0])
+                action al_pulsar
+                selected activa
                 hover_sound audio.sfx_hover
                 activate_sound audio.sfx_click
                 background ui_cinta_menu(col, ico, False)
@@ -494,6 +602,55 @@ screen galeria():
                     color "#F2EDF5"
                     hover_color osc
                     selected_color osc
+
+                if s[0] == "cap2":
+                    $ flecha = "▼"
+                    if abierto:
+                        $ flecha = "▲"
+                    text flecha:
+                        xpos 300
+                        yalign 0.5
+                        font gui.name_text_font
+                        size 20
+                        color "#F2EDF5"
+                        hover_color osc
+                        selected_color osc
+
+            if s[0] == "cap2" and abierto:
+
+                for clave, letrero in (("cap2", _("CG")), ("cap2_anim", _("Escenas animadas"))):
+
+                    $ c = galeria_conteo(clave)
+
+                    button:
+                        xpos 60
+                        xysize (380, 56)
+                        action [SetScreenVariable("seccion", clave), SetScreenVariable("pagina", 0)]
+                        selected (seccion == clave)
+                        hover_sound audio.sfx_hover
+                        activate_sound audio.sfx_click
+                        background Transform(Fixed(ui_cinta_menu(col, None, False), xysize=(440, 68)), xysize=(380, 56), fit="fill")
+                        hover_background Transform(Fixed(ui_cinta_menu(col, None, True), xysize=(440, 68)), xysize=(380, 56), fit="fill")
+                        selected_background Transform(Fixed(ui_cinta_menu(col, None, True), xysize=(440, 68)), xysize=(380, 56), fit="fill")
+                        at boton_slide
+
+                        text letrero:
+                            xpos 36
+                            yalign 0.5
+                            font gui.name_text_font
+                            size 24
+                            kerning 1
+                            color "#F2EDF5"
+                            hover_color osc
+                            selected_color osc
+
+                        text (str(c[0]) + "/" + str(c[1])):
+                            xalign 0.93
+                            yalign 0.5
+                            size 22
+                            color "#F2EDF5"
+                            hover_color osc
+                            selected_color osc
 
     ## --- Progreso total ---
     vbox:
@@ -534,7 +691,7 @@ screen galeria():
                         $ nombre_img = visibles[idx][0]
                         $ rotulo = visibles[idx][1]
 
-                        if renpy.seen_image(nombre_img):
+                        if galeria_vista(nombre_img):
 
                             button:
                                 xysize (322, 181)
@@ -703,6 +860,47 @@ screen visor_collage(h, rotulo, album=False):
 
     key "dismiss" action al_clic
     key "game_menu" action Hide("visor_collage")
+
+
+## Revive el álbum de los cumpleaños (U21) y los regalos (U22): galeria_pasos. Un clic
+## completa la animación y otro pasa al siguiente regalo o cierra; Esc cierra siempre.
+screen visor_escena(nombre, rotulo):
+
+    modal True
+    zorder 300
+
+    default pasos = galeria_pasos(nombre)
+    default n = 0
+    default quieta = (preferences.transitions == 0)
+    default lista = False
+
+    ## index: cada paso estrena su reloj y su animación.
+    for k index k in [n]:
+
+        add pasos[k][0]
+
+        if quieta:
+            add pasos[k][2]
+        else:
+            add pasos[k][1]
+            timer pasos[k][3] action SetScreenVariable("lista", True)
+
+    text rotulo xalign 0.5 yalign 0.975 size 28 color "#FFFFFF" outlines [(4, "#000000CC", 0, 0)]
+
+    if not quieta and not lista:
+        $ al_clic = SetScreenVariable("quieta", True)
+    elif n + 1 < len(pasos):
+        $ al_clic = [SetScreenVariable("n", n + 1), SetScreenVariable("lista", False), SetScreenVariable("quieta", preferences.transitions == 0)]
+    else:
+        $ al_clic = Hide("visor_escena")
+
+    button:
+        xysize (1920, 1080)
+        background None
+        action al_clic
+
+    key "dismiss" action al_clic
+    key "game_menu" action Hide("visor_escena")
 
 
 ## --- FINALES ------------------------------------------------------------------

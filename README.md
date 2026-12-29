@@ -123,7 +123,7 @@ evaluaciones de sprites, las revisiones de personaje, `superpowers/` y
 | `06_main_menu.rpy` | Menú principal del Cap. 1 (con la cinta «Capítulo 2» cuando ya se puede empezar) y elección entre los dos menús |
 | `06b_menu_cap2.rpy` | Menú principal del Cap. 2 «El álbum abierto» (desde que se termina la apertura), su música, sus easter eggs y la tarjeta «Seguir al Capítulo 2» |
 | `07_ui.rpy`, `07b_collage.rpy` | HUD, cinta del lugar, decisiones con peso; collages del beat casa y de la víspera |
-| `08_extras.rpy` | Galería (con los collages del beat casa y de la víspera), Finales y Extras (minijuegos, animaciones, repetir) |
+| `08_extras.rpy` | Galería (con la sección del Cap. 2, sus CG y sus escenas animadas), Finales y Extras (minijuegos, animaciones, repetir) |
 | `09_menus_sistema.rpy` | Guardar, Cargar, Opciones, Historial, Acerca de |
 | `09b_idioma_y_guia.rpy` | Selector de idioma con banderas, ocultar la interfaz y la Guía (sustituye a «Ayuda») |
 | `hub_mapa.rpy` | Pantalla del mapa de hubs y animación de tarde completada |

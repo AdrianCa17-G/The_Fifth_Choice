@@ -180,8 +180,9 @@ init 600 python:
         _capas.append(SnowBlossom("ui/caida_" + _h + "_flor.png", count=2, border=50, yspeed=(35, 70), xspeed=(-20, 20)))
     renpy.image("album_cumple_libro", Fixed(*_capas, xysize=(1920, 1080)))
 
-    def album_cumple_polaroid(n, animada):
-        """La foto n en su sitio, con su marco, su sombra y una washi."""
+    def album_cumple_polaroid(n, espera=None):
+        """La foto n en su sitio, con su marco, su sombra y una washi. espera = segundos
+        hasta que cae; None = ya pegada."""
         h, xy, giro, z, nota = ALBUM_CUMPLE_FOTOS[n - 1]
         w, alto = ALBUM_CUMPLE_VENTANA
         pw = w + 2 * POLAROID_BORDE
@@ -191,8 +192,8 @@ init 600 python:
         if n % 2:
             giro_tira = -4
         tira = corcho_colocar((pw // 2, -7), giro_tira, CITAC_WASHI, 1.0)
-        if animada:
-            tira = citac_pega((pw // 2, -7), giro_tira, 0.30)
+        if espera is not None:
+            tira = citac_pega((pw // 2, -7), giro_tira, espera + 0.30)
         foto = Fixed(
             Transform(marco, xysize=(pw, ph), pos=(5, 8), matrixcolor=TintMatrix("#000000"), alpha=0.18),
             Transform("album_cumple_f" + str(n), pos=(POLAROID_BORDE, POLAROID_BORDE)),
@@ -201,15 +202,21 @@ init 600 python:
             At("ui/album/washi_" + h + ".png", tira),
             xysize=(pw, ph))
         pagina_foto = Fixed(At(foto, corcho_colocar(xy, giro, z, 1.0)), xysize=(1920, 1080))
-        if animada:
-            return At(pagina_foto, citac_cae(0))
+        if espera is not None:
+            return At(pagina_foto, citac_cae(espera))
         return pagina_foto
+
+    def album_cumple_espera():
+        """0 si hay animaciones; None si están apagadas."""
+        if citac_animar():
+            return 0
+        return None
 
     def album_cumple_foto(n):
         """Pega la foto n (1-5)."""
         renpy.sound.play("audio/sfx/pagina.mp3")
         etiqueta = "album_cumple_foto_" + str(n)
-        renpy.show(etiqueta, what=album_cumple_polaroid(n, citac_animar()), tag=etiqueta)
+        renpy.show(etiqueta, what=album_cumple_polaroid(n, album_cumple_espera()), tag=etiqueta)
 
     def album_cumple_hueco():
         """El marco de encaje de la foto de hoy, con sus cuatro esquinas y sin foto."""
@@ -219,23 +226,37 @@ init 600 python:
         renpy.sound.play("audio/sfx/pagina.mp3")
         renpy.show("album_cumple_hueco", what=lamina, tag="album_cumple_hueco")
 
-    def album_cumple_nombres():
+    def album_cumple_lista(nombre_mc, espera=None):
         """Los siete nombres bajo el hueco, uno a uno. El suyo, el cuarto: en el medio."""
-        filas = [("Ichika", "Nino", "Miku"), (nombre_jugador,), ("Yotsuba", "Itsuki", "Raiha")]
+        filas = [("Ichika", "Nino", "Miku"), (nombre_mc,), ("Yotsuba", "Itsuki", "Raiha")]
         x0, y0 = ALBUM_CUMPLE_HUECO
-        animada = citac_animar()
         capas = []
         k = 0
         for f, fila in enumerate(filas):
             for c, nombre in enumerate(fila):
                 x = x0 + 170 * c - 85 * (len(fila) - 1)
                 t = corcho_colocar((x, y0 + 180 + 38 * f), 0, 1.0, 1.0)
-                if animada:
-                    t = album_cumple_escrito((x, y0 + 180 + 38 * f), 0.30 * k)
+                if espera is not None:
+                    t = album_cumple_escrito((x, y0 + 180 + 38 * f), espera + 0.30 * k)
                 ## substitute=False: un nombre con corchetes no rompe nada.
                 capas.append(At(Text(nombre, font=gui.libreta_font, size=36, color=CORCHO_TINTA, substitute=False), t))
                 k += 1
-        renpy.show("album_cumple_nombres", what=Fixed(*capas, xysize=(1920, 1080)), tag="album_cumple_nombres")
+        return Fixed(*capas, xysize=(1920, 1080))
+
+    def album_cumple_nombres():
+        renpy.show("album_cumple_nombres", what=album_cumple_lista(nombre_jugador, album_cumple_espera()), tag="album_cumple_nombres")
+
+    def album_cumple_lamina(espera=None):
+        """Las cinco fotos, el hueco y los nombres juntos, para la Galería (U14)."""
+        hueco = Fixed("ui/album/album_cumple_hueco.png", xysize=(1920, 1080))
+        esperas = [None] * 7
+        if espera is not None:
+            esperas = [espera + 0.55 * k for k in range(7)]
+            hueco = At(hueco, citac_cae(esperas[5]))
+        capas = [album_cumple_polaroid(n, esperas[n - 1]) for n in range(1, 6)]
+        capas.append(hueco)
+        capas.append(album_cumple_lista(persistent.nombre_jugador or nombre_jugador, esperas[6]))
+        return Fixed(*capas, xysize=(1920, 1080))
 
 
 ## Un nombre que se escribe en su sitio.
@@ -385,8 +406,8 @@ init 600 python:
     def regalo_dura(h):
         return sum(REGALO_RITMO[h]) + 0.35
 
-    def regalo_mostrar(quien, animada=False):
-        """El regalo de `quien` en pantalla. animada = la caja cae y se abre."""
+    def regalo_lamina(quien, animada=False):
+        """El regalo de `quien`. animada = la caja cae y se abre."""
         h = quien.split("_")[0]
         color = hub_claro(PETALO_COLOR[h], 0.30)
         rayos = Transform(regalo_archivo("regalo_rayos"), matrixcolor=TintMatrix(color))
@@ -418,7 +439,17 @@ init 600 python:
                 At(frente, regalo_cae(caja, giro, t_cae)),
                 At(regalo_archivo(a_tapa), regalo_tapa_sale(caja, giro, t_cae, t_espera, t_tapa)),
             ]
-        renpy.show("regalo", what=Fixed(*capas, xysize=(1920, 1080)), tag="regalo", zorder=90)
+        return Fixed(*capas, xysize=(1920, 1080))
+
+    def regalo_mostrar(quien, animada=False):
+        renpy.show("regalo", what=regalo_lamina(quien, animada), tag="regalo", zorder=90)
+
+    def regalo_miniatura():
+        """Los cinco regalos juntos, para su cuadro de la Galería."""
+        capas = ["bg_departamento_cumple", Transform(Solid("#1B1220"), alpha=0.62)]
+        for h, x, y in (("ichika", 400, 330), ("miku", 960, 300), ("itsuki", 1520, 330), ("nino", 680, 720), ("yotsuba", 1240, 720)):
+            capas.append(At(regalo_archivo("regalo_" + h), regalo_quieto((x, y), 0, 1.1, 1.0)))
+        return Fixed(*capas, xysize=(1920, 1080))
 
     def regalo_sonidos(h):
         """El golpe de la caja, el papel y el destello, a su tiempo."""

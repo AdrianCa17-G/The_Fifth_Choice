@@ -3,6 +3,11 @@
 Al día el 28/12/2026, sacada del código. **Hecho** = el archivo está en `images/cg/`. Los nombres van
 sin `cg_`. Los collages, el álbum y las cajas de regalo no son CG: van en «Escenas animadas».
 
+**En la Galería (U14, 29/12):** ya están todos, en `GALERIA` (`08_extras.rpy`), con este reparto. El que no
+tiene dibujo sale como «???» aunque se haya visto su escena. Al llegar el arte: declarar la imagen con el
+nombre de esta lista y cambiar su `"???"` por el título. Nombres provisionales de los que aún no lo tenían:
+`cg_reencuentro`, `cg_cap2_46` y `cg_cumple_foto_invitado`, `_amigo` y `_malo`.
+
 ## Resumen
 
 | | CG | Hechos | Faltan |

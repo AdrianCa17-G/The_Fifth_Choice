@@ -17,7 +17,7 @@
 - Puntos de control automáticos: el juego guarda solo en momentos clave y lo avisa en una esquina.
 - «Continuar» en el menú principal cuando hay alguna partida: sigue desde la más reciente o abre «Cargar».
 - Galería: el collage de pensamientos de cada hermana, con su animación. Quien ya lo vio en la v1.1 lo tiene desbloqueado sin rejugar.
-- Galería: un hueco más por hermana para su página del álbum de la víspera del Capítulo 2.
+- Galería: los CG del Capítulo 2 en la sección de cada hermana, y una sección «Capítulo 2» con sus CG y sus escenas animadas (las páginas del álbum, el álbum de los cumpleaños y los regalos), que se pueden volver a ver. Lo desbloqueado en la v1.1 se conserva.
 - El chat del grupo guarda su historial: se puede subir con el dedo o la rueda para releer todo lo anterior, separado por capítulos. Las partidas de la v1.1 también lo tienen.
 - En el chat del sábado, el jugador escribe y envía su mensaje.
 - En el Capítulo 2, incluidas las citas, el nombre del lugar aparece unos segundos al llegar, sin tapar las ilustraciones.
