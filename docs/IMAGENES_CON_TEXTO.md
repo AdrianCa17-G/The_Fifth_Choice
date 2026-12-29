@@ -26,10 +26,12 @@ no muestra texto en español dentro de ninguna imagen. **Lista de imágenes para
 | `images/cg/cap1_apertura/libreta.webp` | Apuntes a mano en kanji (ilegibles) | Decorado. No se traduce. |
 | `images/cg/examen.webp`, `cg/cap1_mov6/*`, `cg/cap1_final_malo/*` | Garabatos y números en hojas de examen | Sin palabras legibles. No se traduce. |
 | `images/cg/cap1_hubs/nino_*.webp` | Envases y una lista de la compra con pseudo-japonés | Decorado. No se traduce. |
+| `ui/album/album_cumple_libro.webp` (Cap. 2, 28/12/2026) | «zzz» dibujado junto a la foto de Ichika | Símbolo universal. No se traduce. |
 | `ui/ico_info.png`, `ui/ico_ayuda.png` | «i» y «?» (generados por `herramientas/generar_ui.py`) | Símbolos universales. No se traducen. |
 
 Las demás piezas de U05 (`ui/album/menu2_pagina.png`, `ui/album/cal_*.png`) no llevan texto: los rótulos se
-dibujan con `Text`. El resto de imágenes del Cap. 2 se revisa cuando el arte esté cerrado.
+dibujan con `Text`. Tampoco el álbum de los cumpleaños ni las cajas de regalo (`album_cumple_*`, `regalo_*`): el título,
+las notas, los nombres y «¡Vivan los novios!» los escribe Ren'Py. El resto de imágenes del Cap. 2 se revisa cuando el arte esté cerrado.
 
 ## Cómo se reemplazaría una imagen si hiciera falta
 

@@ -409,6 +409,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | `recortar_menu.py` | Quita el fondo y recorta al contenido un sprite del menú (cuerpo completo) |
 | `quitar_fondo_ia.py` |	Quita el fondo de un render con rembg (modelo de anime). Flujo: este → `normalizar_sprite.py` → `limpiar_halo.py --solo-halo` |
 | `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90; con `album`, los de la víspera del Cap. 2 |
+| `generar_album_cumple.py`, `generar_regalos_cumple.py` | Álbum de los cumpleaños y cajas de regalo del Cap. 2 (`game/ui/album/album_cumple_*` y `regalo_*`). Con playwright y pillow; los dos, en la misma carpeta |
 | `ajustar_transiciones.py` |	Cambia `fade` por `dissolve` en BG↔CG y escenas seguidas. Solo informa; `--aplicar escribe` |
 
 ```

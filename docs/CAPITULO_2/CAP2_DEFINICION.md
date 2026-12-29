@@ -87,7 +87,7 @@ Isanari (de fotógrafo) y Raiha.
 ### Clima del capítulo: la lista de invitados
 
 El final malo se comprueba al terminar la cita 2 (variante A) y la cita 3 (variante B).
-`clima_cap2` se calcula al llegar al cumpleaños (C07), no en la víspera, con las mismas
+`clima_cap2` se calcula al llegar al cumpleaños (hecho en C07a), no en la víspera, con las mismas
 reglas que el clima del Cap. 1:
 
 | Clima | Cuándo | Qué es él en el cumpleaños |
@@ -417,7 +417,8 @@ corta.
   momento de la decisión.
 - **1 CG más, el 5.º, solo en la cálida.** Es de tono romántico.
 - Con 2 CG por beat y el CG individual del acuario (G01), al cerrar el Cap. 2 las
-  cinco hermanas suman **14 CG** cada una en la Galería (antes 13):
+  cinco hermanas suman **14 CG** cada una en la Galería (antes 13), 15 si entra el individual del
+  cumpleaños (A31, se decide en el PC2):
   | | Cap. 1 | Cap. 2 (citas y beats) | Acuario | Total |
   |---|---|---|---|---|
   | Ichika, Miku, Yotsuba | 6 | 7 | 1 | 14 |
@@ -1014,7 +1015,7 @@ lo que no está escrito ahí queda para G12:
 | Tarjeta de capítulo | `cortinilla_cap2_inicio`: «La lista de invitados», cinta «Primavera». **Hecha (U05)**; sale al final de la apertura (27/12) (GUIA_UI §4) |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4), con las cinco fotos de PixAI (A21) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
-| Otras tarjetas (como las del Cap. 1) | Encuentro con cada hermana, «5 de mayo» (la del inicio, cuya cinta cambia: abre el cumpleaños), «Cinco deseos» (al sentarse a la mesa), fin del capítulo y final malo: **hechas (U15)** (GUIA_UI §4). Encuentro ya sale en `cap2_hub`; las demás se enganchan en C07 y C10 |
+| Otras tarjetas (como las del Cap. 1) | Encuentro con cada hermana, «5 de mayo» (la del inicio, cuya cinta cambia: abre el cumpleaños), «Cinco deseos» (al sentarse a la mesa), fin del capítulo y final malo: **hechas (U15)** (GUIA_UI §4). Encuentro ya sale en `cap2_hub`, y «5 de mayo» y «Cinco deseos», en el cumpleaños (C07a); fin y final malo se enganchan en C07 y C10 |
 | Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel teñido de su color, washi en dos esquinas), como las polaroids: **hecha (U03)**. Las cajas de diálogo se quedan como en el Cap. 1 |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
@@ -1022,7 +1023,7 @@ lo que no está escrito ahí queda para G12:
 | Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha: **hecho (M02)**, con entrada y salida de paso de página (MARCO_COMUN §8 ter) |
 | Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan: **hecho (U05)**, `call calendario_hoja(30, 29)` (GUIA_UI §4) |
 | Barra de progreso | Las páginas del álbum: cinco polaroids con la barra de washi de cada una, flores a lápiz en 30/60/90/100 y la leyenda «Para llegar a su final, ella necesita el 90 %». Techo del 60 % en el Cap. 2 (U06 ✅, 20/12; GUIA_UI §4) |
-| Chat y «Continuará» | El chat es una captura impresa pegada con washi (papel, tinta, globos de papel teñido); el «Continuará» es una página con la polaroid de cierre y los capítulos en washi, el 3 sin color (U06 ✅, 20/12). El chat del Cap. 2 aún no está escrito (G13/C07) |
+| Chat y «Continuará» | El chat es una captura impresa pegada con washi (papel, tinta, globos de papel teñido); el «Continuará» es una página con la polaroid de cierre y los capítulos en washi, el 3 sin color (U06 ✅, 20/12). Los mensajes del 5 de mayo ya están (G11); falta el chat de G13 (C07) y la pantalla del chat individual (U20) |
 | Tarjetas de Finales (Extras) | La silueta se va aclarando con el progreso hasta el sprite de boda (U07 ✅, 20/12, ver abajo) |
 
 #### Tarjetas de Finales que crecen con el progreso (U07)

@@ -1,6 +1,6 @@
 # Lista de CG del juego
 
-Al día el 28/12/2026, sacada del código. **Hecho** = el archivo está en `images/cg/`. Los nombres van
+Al día el 29/12/2026, sacada del código. **Hecho** = el archivo está en `images/cg/`. Los nombres van
 sin `cg_`. Los collages, el álbum y las cajas de regalo no son CG: van en «Escenas animadas».
 
 **En la Galería (U14, 29/12):** ya están todos, en `GALERIA` (`08_extras.rpy`), con este reparto. El que no
