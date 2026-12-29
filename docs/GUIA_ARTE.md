@@ -829,4 +829,6 @@ pone de repuesto la flor de su color con la inicial.
   `.webp`, 512×512, RGB, con su fondo, sin recortar ni retocar. `sarten_carne_lista`, `olla_salsa` y
   `plato_ultima` son renders de PixAI; las otras ocho, ediciones sobre ellos (`sarten_cebolla_lista`
   se editó sobre `sarten_cebolla`). Las ediciones encajan con su base (menos de 1 px): no se alinean.
-- **Pendiente (A26):** los iconos de Ichika; lista en la §11 de su ficha.
+- **Pendiente (A26):** los diez iconos de Ichika, `game/images/mj_i2/<clave>.png`, 256×256, transparentes; lista en
+  la §11 de su ficha. El minijuego ya está programado (M06a) y usa cada uno en cuanto existe. En la tarjeta se ven a
+  **76×76**, sobre papel claro: siluetas simples y con contraste. `recortar_icono.py` los saca a 512×512: reducirlos.

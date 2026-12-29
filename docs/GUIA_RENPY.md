@@ -332,6 +332,15 @@ letra, el primer clic solo lo completa: hace falta otro para cerrar la línea.
 `setup`. Si la suite corre entera pero el proceso no se cierra, `timeout` la corta antes del resumen:
 eso no cuenta como aprobada; repetirla en grupos de dos o tres casos.
 
+**Testcases: arrancar con `persistent` limpio y tocar donde haga falta** (M06a). En una copia sin
+`game/saves`, el selector de idioma y el aviso inicial paran la suite antes del menú: en el arnés,
+`persistent.idioma_preguntado = True` y `persistent.aviso_visto = True`. `click pos` admite una función
+que devuelva `(x, y)`: así se toca una tarjeta que cambia de sitio. Repartir la suite en grupos de menos
+de un minuto y lanzarlos a la vez, cada uno en su copia.
+
+**Un símbolo suelto («✓») puede no estar en la fuente del estilo** (M06a) y sale un cuadro. El lint no lo
+avisa: mirarlo en una captura. Lo tienen M PLUS Rounded y Noto Sans JP; Klee One, Shippori y Noto Serif, no.
+
 **Testcases y arneses: los `menu:` no pasan por `renpy.display_menu`** (A09). Van por `menu` del
 store: para contestarlos solos hay que sustituir `menu`; con sustituir solo `renpy.display_menu`, la
 prueba se queda parada en el primer menú. Además, `renpy.show_screen("galeria", seccion="nino")` da

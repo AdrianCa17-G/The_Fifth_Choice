@@ -68,7 +68,7 @@ Orden de dibujo: velo → columna → cinta → HUD → **contenido del minijueg
 Dos familias:
 - **Shippori Mincho B1** (`gui.name_text_font`): mayúsculas espaciadas, cifras y botones.
 - **M PLUS Rounded** (fuente por defecto): frases.
-- Klee One solo como contenido dentro del cuaderno de Itsuki; no forma parte del marco.
+- Klee One solo como contenido, en lo escrito a mano: el cuaderno de Itsuki y, en el Cap. 2, los papeles de It2, M4 e I2. No forma parte del marco. **Ni Klee One ni Shippori tienen el «✓»** (sale un cuadro): ponerlo con un estilo de M PLUS (`mj_aviso_texto`, en I2).
 
 | Estilo | Familia | Tamaño | Color | Contorno | Uso |
 |---|---|---|---|---|---|
@@ -224,7 +224,8 @@ Para añadir piezas al álbum: **polaroid** (U03) `Frame("ui/album/polaroid.png"
 - Registrarse con `mj_registrar(clave, pantalla, titulo, True, cap=2)` (M03a, 15/12/2026). Con `cap=2`, `mj_ejecutar` comprueba la rama del Cap. 2 (`rama_cap(h, 2)`), guarda el resultado en `cumple_mj[h]` y usa `persistent.mj_ganado_<clave>` para «Ya superaste este minijuego». Sin eso, pisaría el `e6_mj` del Cap. 1 y el I3 miraría la rama del Cap. 1. Primer caso: `y3` (`10_mj_yotsuba_cap2.rpy`).
 - Nivel base y caída tras un fallo: la regla A del Cap. 2 (M01a, `CAP2_DEFINICION` §9 y `MJ_YOTSUBA_CAP2.md` §6), en el marco desde M03b solo con `cap=2`: `mj_nivel(cap)` cuenta `mj_beats_calidos()` y `mj_hasta` lleva la asistencia hasta asistida desde cualquier base. `cumple_mj[h]` guarda además `beats`.
 - Entrada y salidas: `mj_ejecutar` pasa `mj_estado["cap"]` a `mj_transicion` (cuarto argumento, por defecto 1); con 2 el antetítulo dice «MINIJUEGO · CUMPLEAÑOS».
-- Líneas de fallo propias del cumpleaños: `MJ_FALLOS_CAP2[h]` (M04a), solo con `cap=2`; la hermana que no esté ahí usa las de `MJ_FALLOS`.
+- Líneas de fallo propias del cumpleaños: `MJ_FALLOS_CAP2[h]` (M04a), solo con `cap=2`; la hermana que no esté ahí usa las de `MJ_FALLOS`. Hoy están las de Itsuki y las de Ichika (M06a), provisionales hasta G12.
+- Un botón que juzga la respuesta (`«Fue eso»` en M4, `«Así queda»` en I2) no responde otra vez hasta que el jugador cambia algo: si no, un doble toque cuesta dos oportunidades.
 - Botones que aparecen solos o donde antes había otra cosa que se tocaba: apagados el primer medio segundo (séptimo argumento de `cinta_boton`; en It2, `IT2_T_GUARDA` y `en_guarda()`, M04b). Y al perder, la corrección espera a «Seguir», no a un reloj.
 - Fondo: el de la cita de cada hermana (23/12/2026, `CAP2_DEFINICION` §9).
 - Extras: un minijuego nuevo del Cap. 2 se apunta en `CUMPLE_MJ_JUEGO[h]` y sale solo en la pestaña «Capítulo 2» (`MJ_YOTSUBA_CAP2.md` §9).
