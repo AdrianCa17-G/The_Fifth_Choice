@@ -230,6 +230,8 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 ## 12. Ecos y texto que necesita G12
 
+**Hecho el 29/12/2026 (G12, Mov. 9).** El texto definitivo es el del .rpy.
+
 - **Antes, según `miku_beat_cap2`** (el pastel de la mesa ya se sirvió):
   - `calida`: se acabó y quiere repetirlo. «Otra. Pero esta vez no me ayudes con el horno.»;
   - `tibia`: todas beben mucha agua. Ella lo ve y por fin pregunta a qué sabía. Es la primera vez que

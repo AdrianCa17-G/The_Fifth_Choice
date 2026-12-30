@@ -165,6 +165,8 @@ Hecho: su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_C
 
 ## 12. Ecos y texto que necesita G12
 
+**Hecho el 29/12/2026 (G12, Mov. 12).** El texto definitivo es el del .rpy.
+
 - **Antes:** la comida se acaba y Itsuki se levanta con dignidad: «Esto es una emergencia.»
 - **Después, según `cumple_mj["itsuki"]`:**
   - ganado: vuelven con todo;
@@ -172,8 +174,8 @@ Hecho: su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_C
   - saltado: ella se acordó de todo y él cargó.
 - **`libreta`:** una línea en la mesa.
 - **Líneas de fallo:** las de `MJ_FALLOS["itsuki"]` («Revisaré desde el principio») son del
-  examen. **G12 escribe tres nuevas** en `MJ_FALLOS_CAP2["itsuki"]` (`10_minijuegos.rpy`), que
-  solo se usan con `cap=2`. Hoy hay tres provisionales con el marcador `[CAP2 · pendiente G12]`.
+  examen. Las tres nuevas están en `MJ_FALLOS_CAP2["itsuki"]` (`10_minijuegos.rpy`, C07b), que
+  solo se usan con `cap=2`.
 
 ## 13. Cómo probar
 

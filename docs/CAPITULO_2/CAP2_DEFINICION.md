@@ -242,7 +242,8 @@ Reglas comunes:
 
 - Los tres beats son fijos, así que el 3 de 3 se puede sacar con cualquier ruta que
   llegue al cumpleaños.
-- **CG 46 [NUEVO]:** su contenido se define en G12/G13.
+- **CG 46 [NUEVO]:** `cg_cumple_pudin`, al final de G12 (Mov. 13). Con 0 o 1 beats cálidos, ese
+  movimiento tiene otro final: lo envuelven a él (§9).
 - Eligiendo al azar, el CG 46 lo vería ~26 % y la madre ~4 %. Por eso su hueco en la
   Galería se ve bloqueado, para que se sepa que existe.
 - Hecho (G09, 22/12/2026): `miku_beat_cap2` se guarda con `calida` / `tibia` / `fria`.
@@ -802,7 +803,7 @@ Son color, no tramas (§7.5).
   nino "Estos los usaba cuando lo tenía largo. No fui capaz de guardarlos."
   ```
 
-- Quien escriba G11 y G12 puede ajustar cómo entran y salen estas líneas, no el motivo.
+  Hecho (G12, Mov. 11). El texto definitivo es el del .rpy.
 
 ### La madre (premio de 3 de 3, decidido el 21/12/2026)
 
@@ -870,7 +871,7 @@ beat, Miku ya confesó que el pastel lo hizo ella; nadie le dijo lo malo que est
 
 Del beat frío de Ichika, G11 ya enseña que no se sienta ni come.
 
-**Para G12:** el quinto renglón de la lista, los gestos de las citas, la ropa (`atuendo_cap2`), el
+**Cobrado en G12 (29/12):** el quinto renglón de la lista, los gestos de las citas, la ropa (`atuendo_cap2`), el
 motivo del pelo de Nino, «la primera es tuya», el beat de Ichika y el «te la debo» de Yotsuba. Punto
 de partida: cada hermana le debe a él un regalo «antes de que se acabe el día».
 
@@ -879,14 +880,32 @@ salen a la calle con cita cálida. Regalos: Ichika, media hora sin hacer nada; M
 castella para él; Yotsuba, un renglón con su nombre en la lista; Nino, la primera hamburguesa
 o una con huevo frito; Itsuki, comida sin apuntarla. Cada una rompe la regla de «no ayudar» con
 su excusa y Raiha hace de árbitro, con el silbato que le da Yotsuba en G11 (Mov. 7).
-**CG 46:** al final de G12, las cinco le tienden un pudín con cucharita de plástico; sin velas
-y sin volver a contar la historia de los pudines.
+**G12, movimiento a movimiento (`03_cap2_cumpleanos.rpy`):**
+
+| Mov. | Label | Qué pasa | Excusa para saltarse la regla |
+|---|---|---|---|
+| 8 | `cap2_cumple_g12` | Cinco horarios que chocan y media hora sin hacer nada (Ichika). El final cambia con su beat | «Esto no es ayudar. Es un ensayo.» |
+| 9 | `cap2_cumple_m9` | «Las piezas no se tiran» y una castella para él (Miku). En la tibia de su beat se entera de lo de la sal | Las 57 leyes de Takeda no prohíben mirar castellas |
+| 10 | `cap2_cumple_m10` | El juego de las cinco y el renglón (Yotsuba). En la cálida de su beat, sus hermanas contarán los 30 días el año que viene | No se le ocurre ninguna: Raiha le sopla «Es un juego» |
+| 11 | `cap2_cumple_m11` | La primera hamburguesa, o una con huevo frito (Nino). En la cálida, el pelo | «Las bolsas se sostienen solas. Él solo pasa por debajo.» |
+| 12 | `cap2_cumple_m12` | «Esto es una emergencia» (Itsuki). En la cálida, los puestos y su caja de almuerzo; en lo demás, la cocina a oscuras | Se la aprueba la árbitra dormida; en lo demás, «Él comió. Yo miré.» |
+| 13 | `cap2_cumple_m13` | El sexto regalo, de las cinco juntas | — |
+
+**Mov. 13, según los beats cálidos (`mj_beats_calidos()`):**
+- **2 o 3, CG 46 (`cg_cumple_pudin`):** las cinco corren a la tienda y le tienden un pudín con cucharita de
+  plástico. Ichika suelta que aquel fue su mejor cumpleaños en esa casa. Sin velas y sin contar entera la
+  historia de los pudines. Que Ichika también lo sabía sigue sin revelarse. Él se guarda la cucharita.
+- **0 o 1:** lo envuelven con el papel de «¡Vivan los novios!» y le escriben encima. El letrero de Nino,
+  «No se admiten devoluciones», lo firman las cinco. Él se guarda el papel.
 
 **Para G13:** Maruo (los regalos de papá; su plato no está en la mesa), Isanari («¡Nos vemos
-luego!»), la foto que llena el hueco del álbum, la madre, `mc_motivo` y `chat_opcion`.
+luego!»), la foto que llena el hueco del álbum, la madre, `mc_motivo` y `chat_opcion`. De G12 le llegan
+la cucharita o el papel firmado, el vale por una rueda (cita tibia de Yotsuba) y la caja que tiene que
+devolverle a Itsuki (cita cálida). Si no los cobra, pueden esperar al Cap. 3.
+Con el beat frío de Ichika, ella sale en la foto con un plato.
 
 **Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
-lo que no está escrito ahí queda para G12:
+cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
 
 | Siembra | Valores | Dónde se cobra |
 |---|---|---|
@@ -897,7 +916,7 @@ lo que no está escrito ahí queda para G12:
 | | tibia | Tiene libre lo que él le cubrió y lo llena con otra cosa |
 | | fria | Pasa la fiesta de pie, repartiendo, y sale en la foto con un plato |
 | `miku_beat_cap2` | calida | El segundo pastel, torcido y bueno; ella dice que lo hizo |
-| | tibia | El primero, quemado, crudo y salado bajo el azúcar; nadie lo sabe |
+| | tibia | El primero, quemado, crudo y salado bajo el azúcar; en G11 nadie se lo cuenta y en G12 se entera |
 | | fria | Perfecto, parece comprado y ella no los corrige |
 
 **Minijuegos: cinco, uno por hermana, con la misma fórmula que el E6.**
@@ -952,12 +971,12 @@ lo que no está escrito ahí queda para G12:
     asistida; el Cap. 1 no cambia.
   - **Extras:** pestaña «Capítulo 2» en Minijuegos con el selector siempre visible (empieza en media).
   - Se aplica desde M03b (Yotsuba) y M04a (Itsuki) y M07a (Miku); M05a (Nino) y M06a (Ichika) nacen así.
-- **Texto de minijuego que necesita G12** (detalle en la §12 de cada ficha): la entrada y
+- **Texto de minijuego de G12, escrito el 29/12** (detalle en la §12 de cada ficha): la entrada y
   la salida de cada uno según `cumple_mj[h]` (ganado, con errores, saltado); Yotsuba, el
   llavero si se tocó a Raiha; Nino, quién se come la última y «la primera hamburguesa es
   tuya»; Itsuki, la «segunda ronda» que la lleva a los puestos (propuesta), la línea de
   `libreta` y **tres líneas de fallo nuevas** (las de `MJ_FALLOS` son del examen;
-  van en `MJ_FALLOS_CAP2["itsuki"]`, hoy con tres provisionales); Ichika, la línea de `hueco`
+  están en `MJ_FALLOS_CAP2["itsuki"]`); Ichika, la línea de `hueco`
   según su beat y **tres líneas de fallo nuevas** (`MJ_FALLOS_CAP2["ichika"]`); Miku, por qué hace otra
   castella según su beat, la línea de `cartel` y, en la tibia, que aquí se entera de lo de la sal.
 
@@ -1104,11 +1123,11 @@ Palabras de diálogo, todas las ramas:
 | 6 interconexiones | 7.000 |
 | Víspera (medida) | 7.625 |
 | Cumpleaños 1, G11 (con el pulido del 29/12) | 7.465 |
-| Cumpleaños 2, G12 | 3.500 |
+| Cumpleaños 2, G12 (medida) | 9.755 |
 | Cumpleaños 3 y chat, G13 | 2.600 |
 | Final malo | 1.800 |
 | Escena de la madre | 1.000 |
-| **Total** | **~53.300** |
+| **Total** | **~59.500** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -1168,7 +1187,7 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Víspera: `cg_vispera_regalos`, `_invitacion`, `_entrada` y `_camara` (A28) | 4 |
 | Reencuentro de Maruo e Isanari (A20) | 1 |
 | `cg_tres_foto`, la foto vieja con su profesora (A20, compuesto) [NUEVO] | 1 |
-| CG 46, premio de 2 de 3 beats (contenido en G12/G13) | 1 |
+| CG 46, `cg_cumple_pudin`, premio de 2 de 3 beats (G12, Mov. 13) | 1 |
 | La madre, premio de 3 de 3 (`cg_madre_foto`, compuesto) | 1 |
 | Cumpleaños, G11: `cg_cumple_puerta` (solo `invitado`), `cg_cumple_banquito` (solo `amigo`), `cg_cumple_velas` y `cg_cumple_llaveros` [NUEVO] | 4 |
 | Cumpleaños, G11: `cg_regalos_abiertos` [NUEVO] | 1 |
@@ -1225,6 +1244,8 @@ desenfocado o cortado).
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
 | Sala de los Uesugi (`bg_sala`, `images/bg/sala.webp`; hasta que llegue, `comedor.webp`) [NUEVO] (A28) | Víspera y, cuando llegue, dos escenas del Cap. 1 |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
+| Departamento decorado, de noche y con las lámparas prendidas (`bg_departamento_cumple_noche`; hoy, `departamento_anochecer.webp`) [NUEVO] (A15b) | Cumpleaños, desde G12 Mov. 12 |
+| Cocina con la luz apagada (`bg_cocina_oscuras`, por Transform; sin arte nuevo) | Cumpleaños, G12 Mov. 12 sin cita cálida |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
 | Fondo de primavera con cerezos para la foto del menú [NUEVO] (A23; hoy, el parque) | Menú principal del Cap. 2 |
 
@@ -1289,6 +1310,7 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
 | `vispera_rapida` (`True` / `False`) | Salta los collages de Itsuki, Miku y Yotsuba. `default` en `03_cap2_vispera.rpy` |
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
+| `cumple_res`, `cumple_datos`, `cumple_ganado`, `cumple_limpio`, `cumple_hueco`, `cumple_cartel`, `cumple_ultima`, `cumple_libreta`, `cumple_eco` | Auxiliares de G12: el resultado de cada minijuego y el eco que toca. Solo se usan en sus escenas; no las lee nadie más. `default` en `03_cap2_cumpleanos.rpy` |
 | `persistent.cap1_estado`, `persistent.cap2_completado`, `persistent.cap2_estado` | Continuidad entre capítulos. `cap2_estado` (C09): la copia del Cap. 2 que leerá el Cap. 3; tiene que salir ya en la v1.2 |
 | `persistent.prog_mejor` (dict `{h: pct}`, `default {}`) | Mejor % por hermana para las tarjetas de Finales (U07). Lo escribe `progreso_chicas` (`14_progreso_chicas.rpy`) al cerrar cada capítulo; solo sube |
 | `atuendo_cap2` (dict, `default {}`; `detalle` / `bonito` / `practico`) | Menús de atuendo de la apertura; eco en el cumpleaños (G12) |

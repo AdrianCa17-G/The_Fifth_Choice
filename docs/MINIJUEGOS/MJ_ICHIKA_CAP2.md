@@ -210,6 +210,8 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 ## 12. Ecos y texto que necesita G12
 
+**Hecho el 29/12/2026 (G12, Mov. 8).** El texto definitivo es el del .rpy.
+
 - **Antes:** todas hablan a la vez y nadie sabe qué toca. Ichika le pone un papel delante: «Hoy lo
   cuadras tú. Yo solo te digo quién choca.» Y para el fondo: «Imagínate un escenario.» **No decir
   que ella lo sacaría de cabeza:** en la cálida del beat le pidió que no lo contara.
@@ -223,8 +225,7 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   - beat tibio: alarga la mano hacia el bolígrafo para llenarlo, como siempre;
   - beat frío: es el único rato de la fiesta en que deja el plato.
 - **Líneas de fallo:** las de `MJ_FALLOS["ichika"]` («Se quedó en blanco. Sonrió…») son de la máscara
-  del Cap. 1. **G12 escribe tres nuevas** en `MJ_FALLOS_CAP2["ichika"]`; M06a pone provisionales con
-  el marcador `[CAP2 · pendiente G12]`.
+  del Cap. 1. Las tres nuevas están en `MJ_FALLOS_CAP2["ichika"]` (C07b).
 - Las frases y los avisos de esta ficha son propuesta: los revisa Adrian al pulir M06b.
 
 ## 13. Cómo probar

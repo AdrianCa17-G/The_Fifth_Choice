@@ -35,7 +35,9 @@ init -5 python:
         "bg_departamento": _("Departamento Nakano"),
         "bg_departamento_anochecer": _("Departamento Nakano · Anochecer"),
         "bg_departamento_cumple": _("Departamento Nakano"),
+        "bg_departamento_cumple_noche": _("Departamento Nakano · Noche"),
         "bg_cocina": _("Cocina de las Nakano"),
+        "bg_cocina_oscuras": _("Cocina de las Nakano"),
         "bg_sala_ensayo": _("Sala de ensayo"),
         "bg_sala_ensayo_anochecer": _("Sala de ensayo · Anochecer"),
         "bg_centro_comercial": _("Centro comercial"),
@@ -71,7 +73,8 @@ init -5 python:
 
     ## Fondos del mismo sitio: al pasar de uno a otro, el aviso no se repite.
     BG_MISMO = [("bg_comedor", "bg_sala"),
-                ("bg_salon_actos", "bg_salon_actos_una_luz")]
+                ("bg_salon_actos", "bg_salon_actos_una_luz"),
+                ("bg_cocina", "bg_cocina_oscuras")]
 
     def ui_fondo_visible():
         """False con un CG (u otra cosa que no es un lugar) en pantalla."""

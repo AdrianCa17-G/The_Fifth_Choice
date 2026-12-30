@@ -167,14 +167,14 @@ define MJ_FALLOS = {
 }
 
 ## Líneas de fallo propias del cumpleaños (solo con cap=2). La hermana que no esté
-## aquí usa las de MJ_FALLOS. PROVISIONALES: las escribe G12 (entonces, con _()).
+## aquí usa las de MJ_FALLOS.
 define MJ_FALLOS_CAP2 = {
-    "itsuki": [("int", "[[CAP2 · pendiente G12] El encargo no coincide. Empiezo otra vez."),
-               ("int", "[[CAP2 · pendiente G12] Sin libreta es más difícil. Otra vez."),
-               ("int", "[[CAP2 · pendiente G12] Despacio. Un puesto y después el siguiente.")],
-    "ichika": [("int", "[[CAP2 · pendiente G12] Alguien quedó en dos sitios. Otra vez."),
-               ("int", "[[CAP2 · pendiente G12] Horario nuevo. Sin prisa."),
-               ("int", "[[CAP2 · pendiente G12] Primero la sala. Después, la cocina.")],
+    "ichika": [("int", _("Choque en la cocina. Tranquilo, no hay heridos.")),
+               ("int", _("Corten. Esa toma no cuenta.")),
+               ("int", _("Sin prisa. Primero la sala. Después, la cocina."))],
+    "itsuki": [("int", _("Me salté un puesto. Que no se entere nadie.")),
+               ("int", _("La memoria no falla. Falla el hambre.")),
+               ("int", _("Volvamos a la entrada. Esta vez, sin oler nada."))],
 }
 
 ################################################################################

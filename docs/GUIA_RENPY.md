@@ -461,7 +461,7 @@ activa, y al avanzar sigue la misma rama.
   Evento 6 (tras `e6_iniciar`), cierre del Cap. 1 (`cap1_continuara`, antes del rol),
   fin de la apertura del Cap. 2 y tras cada cita (`cap2_hub`, después de
   `cita_completada`, antes de la comprobación del final malo). Desde C07a, también al
-  inicio del cumpleaños. El cierre del Cap. 2 tiene `## U11: punto_control()` para C08.
+  inicio del cumpleaños y, desde C07b, al de su segunda parte (`cap2_cumple_g12`). El cierre del Cap. 2 tiene `## U11: punto_control()` para C08.
   Nunca dentro de un final malo, un minijuego o una animación.
 - **El punto del cierre del Cap. 1, al cargarlo, va directo a «Continuará»:** después
   de cargar, Ren'Py no repite las pausas con tiempo (`config.pause_after_rollback`), y el

@@ -54,7 +54,7 @@ define GALERIA = [
         ("cg_tres_foto", "???"),
         ("cg_madre_foto", _("Cinco de mayo")),
         ("cg_maruo_pregunta", "???"),
-        ("cg_cap2_46", "???"),
+        ("cg_cumple_pudin", "???"),
         ("cg_cumple_foto_invitado", "???"),
         ("cg_cumple_foto_amigo", "???"),
         ("cg_cumple_foto_malo", "???"),

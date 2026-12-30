@@ -125,6 +125,8 @@ Vale para los minijuegos del cumpleaños (`cap=2`); el Cap. 1 no cambia.
 
 ## 12. Ecos y texto que necesita G12
 
+**Hecho el 29/12/2026 (G12, Mov. 10).** El texto definitivo es el del .rpy.
+
 - **Antes:** Yotsuba propone el juego en la fiesta (1–2 líneas).
 - **Después, según `cumple_mj["yotsuba"]`:**
   - ganado sin errores: «¡Nos conoces a todas!»;

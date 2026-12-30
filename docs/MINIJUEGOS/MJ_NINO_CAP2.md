@@ -168,6 +168,9 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 ## 14. Ecos y texto que necesita G12
 
+**Hecho el 29/12/2026 (G12, Mov. 11).** El texto definitivo es el del .rpy. Este juego no guarda
+`errores`: G12 lee `quemados`.
+
 - **Llegada (23/12/2026):** la escena empieza en la calle comercial de su cita
   (`bg_calle_comercial_tarde`, A09): falta algo y Nino se lo lleva a comprarlo. Una o dos líneas y
   **pasa al minijuego sin cortar antes a la cocina**: la intro se juega sobre la calle y es el propio

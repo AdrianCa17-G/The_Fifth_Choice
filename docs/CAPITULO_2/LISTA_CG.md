@@ -6,7 +6,7 @@ sin `cg_`. Los collages, el álbum y las cajas de regalo no son CG: van en «Esc
 **En la Galería (U14, 29/12):** ya están todos, en `GALERIA` (`08_extras.rpy`), con este reparto. El que no
 tiene dibujo sale como «???» aunque se haya visto su escena. Al llegar el arte: declarar la imagen con el
 nombre de esta lista y cambiar su `"???"` por el título. Nombres provisionales de los que aún no lo tenían:
-`cg_reencuentro`, `cg_cap2_46` y `cg_cumple_foto_invitado`, `_amigo` y `_malo`.
+`cg_reencuentro` y `cg_cumple_foto_invitado`, `_amigo` y `_malo`.
 
 ## Resumen
 
@@ -33,7 +33,7 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | `ichika_salon_vacio` | Su cita | 6 · Despedida | Cálida | ✅ |
 | `ichika_mantel` | Su beat, restaurante | 1 · Llegada | Siempre | Falta |
 | `ichika_cuadro` | Su beat | 2 · Grieta | Siempre | Falta |
-| `ichika_cumple` | Cumpleaños, G12 | Antes de su minijuego | Cita cálida | Falta (sin escena) |
+| `ichika_cumple` | Cumpleaños, G12 | 8 · Media hora sin hacer nada | Cita cálida | Falta |
 
 ### Miku (9)
 | CG | Dónde | Movimiento | Sale | Estado |
@@ -46,7 +46,7 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | `miku_banco` | Su cita | 6 · Despedida | Cálida | ✅ |
 | `miku_quemado` | Su beat, la cocina | 1 · Llegada | Siempre | Falta |
 | `miku_tenedor` | Su beat | 2 · Grieta | Siempre | Falta |
-| `miku_cumple` | Cumpleaños, G12 | Antes de su minijuego | Cita cálida | Falta (sin escena) |
+| `miku_cumple` | Cumpleaños, G12 | 9 · Las piezas no se tiran | Cita cálida | Falta |
 
 ### Yotsuba (9)
 | CG | Dónde | Movimiento | Sale | Estado |
@@ -59,7 +59,7 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | `yotsuba_rueda` | Su cita | 6 · Despedida | Cálida | ✅ |
 | `yotsuba_calendario` | Su beat, la sala | 1 · Llegada | Siempre | Falta |
 | `yotsuba_lista` | Su beat | 2 · Grieta | Siempre | Falta |
-| `yotsuba_cumple` | Cumpleaños, G12 | Antes de su minijuego | Cita cálida | Falta (sin escena) |
+| `yotsuba_cumple` | Cumpleaños, G12 | 10 · El renglón | Cita cálida | Falta |
 
 ### Nino (7)
 | CG | Dónde | Movimiento | Sale | Estado |
@@ -70,7 +70,7 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | `nino_mancha` | Su cita | 3 · La Grieta | Con cita | ✅ |
 | `nino_toldo` | Su cita | 4 · La Decisión | Con cita | ✅ |
 | `nino_cuello` | Su cita | 6 · Despedida | Cálida | ✅ |
-| `nino_cumple` | Cumpleaños, G12 | Antes de su minijuego | Cita cálida | Falta (sin escena) |
+| `nino_cumple` | Cumpleaños, G12 | 11 · La primera | Cita cálida | Falta |
 
 ### Itsuki (7)
 | CG | Dónde | Movimiento | Sale | Estado |
@@ -81,7 +81,7 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | `itsuki_tachado` | Su cita | 3 · La Grieta | Con cita | ✅ |
 | `itsuki_taburete` | Su cita | 4 · La Decisión | Con cita | ✅ |
 | `itsuki_pincho` | Su cita | 6 · Despedida | Cálida | ✅ |
-| `itsuki_cumple` | Cumpleaños, G12 | Antes de su minijuego | Cita cálida | Falta (sin escena) |
+| `itsuki_cumple` | Cumpleaños, G12 | 12 · Esto es una emergencia | Cita cálida | Falta |
 
 ## Capítulo 2 · Sección propia (22)
 
@@ -105,7 +105,7 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | 16 | `tres_foto` | Cumpleaños, G13 | Sin escribir | Siempre | Falta |
 | 17 | `madre_foto` | Cumpleaños, G13 | Sin escribir | 3 de 3 beats cálidos | ✅ |
 | 18 | `maruo_pregunta` | Cumpleaños, G13 | Sin escribir | Siempre | Falta |
-| 19 | CG 46 | Cumpleaños, G12 o G13 | Sin decidir | 2 de 3 beats cálidos | Falta |
+| 19 | `cumple_pudin` (CG 46) | Cumpleaños, G12 | 13 · El sexto | 2 o 3 beats cálidos | Falta |
 | 20 | La foto, invitado | Cumpleaños, G13 | La foto | Clima invitado | Falta |
 | 21 | La foto, amigo | Cumpleaños, G13 | La foto | Clima amigo | Falta |
 | 22 | La foto, final malo | Final malo, G17 | La foto | Dos citas frías | Falta |
