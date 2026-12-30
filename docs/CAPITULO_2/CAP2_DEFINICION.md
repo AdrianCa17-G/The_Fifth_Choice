@@ -1121,17 +1121,17 @@ Palabras de diálogo, todas las ramas:
 
 | Parte | Palabras |
 |---|---|
-| Apertura (medida, aprox.) | 4.300 |
-| 5 citas (medidas) | 12.549 |
-| 3 beats (medidos) | 5.473 |
+| Apertura (medida, aprox.) | 4.250 |
+| 5 citas (medidas) | 12.495 |
+| 3 beats (medidos) | 5.426 |
 | 6 interconexiones | 7.000 |
-| Víspera (medida) | 7.625 |
-| Cumpleaños 1, G11 (con el pulido del 29/12) | 7.465 |
+| Víspera (medida) | 7.585 |
+| Cumpleaños 1, G11 (tras RV1, 30/12) | 7.428 |
 | Cumpleaños 2, G12 (medida) | 10.040 |
 | Cumpleaños 3 y chat, G13 | 2.600 |
 | Final malo | 1.800 |
 | Escena de la madre | 1.000 |
-| **Total** | **~59.900** |
+| **Total** | **~59.600** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
