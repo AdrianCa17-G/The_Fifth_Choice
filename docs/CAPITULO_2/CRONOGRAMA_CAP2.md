@@ -381,7 +381,7 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 | Día | Tarea | Herramienta |
 |---|---|---|
 | Lun 28 | G10 ✅ · Víspera: pulido. G11 ✅ · Cumpleaños 1: llegada (2 climas), mesa, álbum, pastel, regalos y los 18 (6.705) · *Code:* **C06 ✅ · Integrar el beat de Miku + la víspera**. **C07a ✅ · Integrar G11** | Chat + Code |
-| Mar 29 | G11 · Pulido ✅. **G12 · Cumpleaños 2: el momento de cada hermana y el texto de los minijuegos**: escrito y corregido movimiento a movimiento (9.755 palabras); falta el pulido · *Code:* **U14 ✅ · La Galería del Cap. 2**. **M06a ✅** · Minijuego de Ichika (lógica) | Chat + Code |
+| Mar 29 | G11 · Pulido ✅. **G12 · Cumpleaños 2: el momento de cada hermana y el texto de los minijuegos**: escrito y corregido movimiento a movimiento (9.755 palabras); pulido el mié 30 ✅ (10.040) · *Code:* **U14 ✅ · La Galería del Cap. 2**. **M06a ✅** · Minijuego de Ichika (lógica) | Chat + Code |
 | **Mié 30** | G12 · Pulido ✅. **RV1 · Revisión narrativa de Yotsuba (día propio)**. **A28 · Arte de la víspera** [NUEVO]: `bg_sala` primero y después los 4 CG (`regalos`, `invitacion`, `entrada`, `camara`); lo que no salga, sáb 2 · *Code:* **C07b ✅ · Integrar G12** (adelantada al mar 29). M06b · Pulir el de Ichika | Chat + Manual + Code |
 | Jue 31 – Vie 1 | **Familia (Año Nuevo).** R05 · Post programado | — |
 | Sáb 2 | G13 · Cumpleaños 3: Maruo, Isanari, la pregunta (en un tramo `[NUEVO]` de 10-11 líneas) y la foto (2 climas) + chat (~2.600): borrador → corrección. A14a · CG del beat de Yotsuba (2). A28 · Lo que quede del arte de la víspera · *Code:* C07 · Cumpleaños 3 + chat | Chat + Manual + Code |
