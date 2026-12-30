@@ -65,6 +65,11 @@ La cita 3 no puede ser el 1 de mayo: el corazón de la muñeca dura cuatro días
 se borró. **Para RV5:** el collage de Itsuki dice «Un sábado quedamos» (víspera, 2511) y no vale si su cita
 es la tercera.
 
+### Yotsuba: no cansar con la cuenta (RV1)
+- Contar ya sale en casi todas sus escenas. En las interconexiones, el número del día va en una línea y sin
+  chiste, salvo que la escena trate de eso (el 15 de abril y el torneo).
+- Fuera del número del día, no cuenta nada más.
+
 ---
 
 ## 2. Interconexión 1 · Del acuario al primer mapa (G14)
@@ -243,6 +248,9 @@ reclamo va después de la carrera.
 - Llamarlo «tutor»: lo tachó en el Mov. 10 (cumple, 8003).
 - **Pendiente de Adrian (PC2):** CRONOGRAMA §8 bis propone una línea de reclamo por cada hermana sin cita en
   este chat. RV1 recomienda no hacerlo, porque el reclamo ya va en la interconexión 6.
+- Buscar la lágrima con ella en la foto, en la escena de la madre y en el chat. Sus cierres ya están en
+  G11 y G12 (el llavero, la lista y los 30 días). Con uno basta.
+- Hablar mucho en la escena de la madre: un gesto y, como mucho, una o dos líneas.
 
 ---
 
