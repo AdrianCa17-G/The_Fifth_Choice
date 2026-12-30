@@ -1240,7 +1240,7 @@ desenfocado o cortado).
 | Entrada del edificio al atardecer (`bg_entrada_edificio_tarde`, por Transform sobre el fondo del Cap. 1) | Despedida cálida de Nino |
 | Museo de historia, sala del Sengoku (`bg_museo_sengoku` + versión de cierre, `bg_museo_sengoku_cierre`, por Transform) | Cita de Miku |
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
-| Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`: Transform más la capa `calle_puestos_farolillos.webp`) | Cita de Itsuki |
+| Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`: Transform más la capa `calle_puestos_farolillos.webp`) | Cita de Itsuki y cumpleaños, G12 Mov. 12 |
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
 | Sala de los Uesugi (`bg_sala`, `images/bg/sala.webp`; hasta que llegue, `comedor.webp`) [NUEVO] (A28) | Víspera y, cuando llegue, dos escenas del Cap. 1 |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
