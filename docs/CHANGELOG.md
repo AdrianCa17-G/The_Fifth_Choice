@@ -4,6 +4,8 @@
 
 ### Nuevo
 - En la víspera del Capítulo 2 se abre la página del álbum de cada hermana con la que hubo cita, con sus fotos y su música.
+- La víspera del Capítulo 2 tiene sus cuatro ilustraciones, que también están en la Galería, y su propio fondo: la sala de los Uesugi.
+- Dos escenas del Capítulo 1 en casa de los Uesugi (el sobre del banco y la llegada tras el despido temprano) pasan ahora en la sala. El texto no cambia.
 - El acuario del Capítulo 2 tiene su propia música.
 - Empieza el cumpleaños del Capítulo 2: la llegada (distinta según cómo fueron las citas), la merienda, el pastel y los dieciocho, con su música.
 - En el cumpleaños se abre el álbum de los cumpleaños y los cinco regalos salen de su caja, cada uno a su manera. La de Yotsuba llega según dónde se escondió la víspera.

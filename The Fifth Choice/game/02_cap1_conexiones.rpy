@@ -2514,7 +2514,7 @@ label cap1_interconexion_5:
 
     narrador "Esperé a oír su puerta y bajé con el sobre."
 
-    scene bg_comedor
+    scene bg_sala
     with fade
 
     narrador "Mi padre estaba en la mesa, con la cámara desarmada sobre un trapo."

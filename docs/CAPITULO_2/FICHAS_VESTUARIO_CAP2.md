@@ -27,6 +27,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 24/12/2026 (A25, `cg_madre_foto`):** prompts, keepers, composición y lecciones del CG de Rena con las cinco de niñas, al final de §2bis.
 
+**Revisión del 30/12/2026 (A28, arte de la víspera):** prompts, keepers, composición y lecciones de `bg_sala` y de los 4 CG de la víspera, al final de §2bis.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -2136,6 +2138,197 @@ Negativo:
 ```
 (from above, high angle, bird's eye view, top down view, looking down at her, foreshortening, leaning forward, bowing, head lowered:1.35), (head cut off by the top edge, cropped head, hair touching the top edge:1.3), (hard shadows, strong sunlight, dramatic lighting, backlight, rim light, face in shadow, high contrast:1.25), (hair across her nose, hair strand over her face, hair between the eyes, one eye hidden behind hair:1.25), (teenager, young girl, child, high school student, round childish face, big round eyes:1.3), (star hair clips, hair ornament, hair ribbon, hair bow, hairband, ahoge, one strand of hair sticking up, headphones:1.3), (straight blunt bangs, even fringe, hime cut, straight hair, short hair, ponytail, twintails, braid, bun:1.25), (pink hair, orange hair, brown hair, bright scarlet hair:1.2), (broad smile, grin, open mouth, teeth, laughing:1.25), crying, tears, sad, angry, frowning, blushing, heavy blush, sleepy, half closed eyes, closed eyes, glasses, heavy makeup, bright red lipstick, (cleavage, open collar, unbuttoned shirt, tight shirt, huge breasts:1.3), school uniform, sweater vest, blazer, jacket, necktie, neck ribbon, apron, short sleeves, kimono, necklace, (2girls, multiple girls, twins, duplicate character:1.25), 1boy, second face, extreme close-up, room, furniture, window, scenery, patterned background, gradient background, profile view, three quarter view, from behind, looking away, dutch angle, tilted camera, low angle, from below, (cool blue lighting, blue color cast over the whole image:1.15), desaturated washed out colors, frame, border, multiple views, split panel, text, watermark, signature, speech bubble, letterboxing, extra arms, extra hands, extra fingers, deformed hands, fused fingers
 ```
+
+### Arte de la víspera: fondo de la sala y 4 CG (A28, 30/12/2026)
+
+**Qué es:** `bg_sala` (la sala de los Uesugi, de noche) y `cg_vispera_regalos`, `_invitacion`, `_entrada` y
+`_camara`. El fondo es un render con dos retoques. Los cuatro CG se componen por piezas a 1920×1080: cada
+personaje se genera solo y la sala, la mesa y las cajas se ponen después.
+
+**Composición:** `herramientas/componer_vispera/componer.py`. Con los mismos renders da el mismo resultado,
+píxel a píxel (comprobado). Los renders no están en el repo: los tiene Adrian.
+
+| Pieza | Modelo | LoRA | Tandas | Keeper | Semilla o ID de PixAI | Coste |
+|---|---|---|---|---|---|---|
+| `bg_sala` | Tsubaki.2 Pro | Serie 0.3 | 1 | Render 4 | 2095111716714811315 | 7.800 |
+| `regalos` · Raiha | Haruka v2 | Raiha 0.85 | 1 | Render 1 | 2095114165019699751 | 3.600 |
+| `entrada` · Raiha | Haruka v2 | Raiha 0.85 | 1 | Render 1 | 2095116153053669485 | 3.600 |
+| `invitacion` · Yotsuba | Tsubaki.2 Pro | Yotsuba 0.8 + serie 0.3 | 1 | Render 4 | 2095117372792465897 | 7.800 |
+| `invitacion` · Raiha | Haruka v2 | Raiha 0.85 | 1 | Render 1 | 2095118673021684067 | 3.600 |
+| `camara` · Isanari | Tsubaki.2 Pro | Serie 0.1 | 1 | Render 2 | 2095121242509240587 | 7.800 |
+| `camara` · Raiha dormida | Haruka v2 | Raiha 0.85 | 1 | Render 4 | 2095122930071133964 | 3.600 |
+
+Total: 37.800 tokens. Ningún arreglo de manos. Todo a 1280×720 y en tandas de 4. Haruka v2 con los ajustes
+por defecto (28 pasos, Euler a, CFG 5); el campo negativo va incluido en los 3.600.
+
+**Retoques:**
+- `bg_sala`: saturación de 175 a 121 (el comedor mide 103) y reloj a las 8:54, por «Eran casi las 9».
+- `camara`: una edición de ChatGPT sobre el render 2 de Isanari, con `isanari_neutral.png` de referencia. Salió
+  alineada, a 1672×941, y se usó entera, sin máscara. El reloj del fondo marca las 9:55, por «Eran casi las 10».
+- `entrada`: la tarjeta que dibujó el modelo se cambió por la entrada azul con el pez.
+- `invitacion`: sobre redibujado (sin solapa, con el garabato del nombre y el tiburón) y llavero pasado del sobre a
+  la hebilla del overol.
+- Dibujado a mano: las cajas, la mesa, la cinta de los dedos y del pelo, el tubo de cartón, la entrada y los dos
+  sobres.
+
+**Las cajas:** mismo papel y misma cinta que `ui/album/regalo_frente.png` y `regalo_tapa.png`, sobre una caja más
+plana. Miden 12×16×3,6 cm en el espacio de la mesa. Las dibuja `caja()` en `comun.py`, que sirve para cualquier otro
+CG con los mismos regalos.
+
+**Lo que se acepta:**
+- En `regalos` y `entrada` el fondo está visto desde algo más abajo que la mesa. Se probó a igualarlo y Adrian
+  prefirió la primera versión (30/12).
+- En `regalos` y en `invitacion` la coleta sale cortada por arriba, como en `cg_raiha_correccion`.
+- En `invitacion` la caja de texto tapa medio llavero.
+- En `invitacion` el fondo no lleva la mesa baja: según el escondite tendría cajas encima, debajo o ninguna.
+- En `camara` no se ve la rodilla de Isanari en el tatami: la tapa la mesa. La quinta caja roza el borde derecho.
+- La caja del cumpleaños (`regalo_frente.png`) es más alta que las de los CG.
+
+**Lecciones nuevas de A28:**
+- **Generar al personaje solo, sobre gris liso, y poner el cuarto después.** Siete piezas, siete tandas. El picado,
+  el suelo inventado o los muebles del render dejan de estropear la tanda.
+- **`slightly from above` y `low table` dan picado de 45° en Haruka** (4 de 4) y suelo de madera. Con
+  `straight front view, eye level` y `from above, high angle` en el negativo a 1.4, ninguno.
+- **Igualar el horizonte del fondo con el de las figuras.** Si el cuarto se ve desde más abajo que ellas, la
+  perspectiva no cuadra aunque el recorte sea perfecto (primera versión de `invitacion`). En `bg_sala`, el
+  horizonte está hacia y = 540.
+- **Con dos personajes de distinta edad, comparar el ancho de las cabezas.** La de Raiha va algo por debajo de la de
+  Yotsuba.
+- **Un objeto que el modelo no dibuja se puede poner detrás de una mano.** La caja abrazada de `entrada` no salió en
+  ninguno de los cuatro; el brazo cruzado sobre el pecho, sí.
+- **Haruka ignora `blank card`:** dibuja a Raiha o texto en la tarjeta (4 de 4).
+- **El llavero se cuelga de lo que ella tenga en las manos** (4 de 4), igual que con el celular en A06.
+- **`sleeping` da sonrisa con los ojos en arco** en 3 de 4: parece que se ríe. Se elige el de los párpados caídos.
+- **Isanari de frente con la cámara:** a 0.1 la LoRA de serie da la pose en 4 de 4, con un sombreado más duro y
+  anaranjado que el del juego. Se corrige en la misma edición de ChatGPT, pidiendo el sombreado del sprite.
+- **El fondo gris de Tsubaki.2 trae textura.** Se recorta por color neutro, no por relleno.
+
+#### bg_sala
+
+Positivo:
+```
+masterpiece, best quality, absurdres, scenery, indoors, (no humans, empty room, unoccupied, scenery only:1.2), small old japanese apartment living room at night, (straight frontal view of the back wall, back wall parallel to the frame:1.25), camera at eye level, horizon line roughly horizontal, medium distance view, (a low rectangular honey brown wooden table in the center of the room, bare empty tabletop:1.25), (two flat square purple floor cushions on the tatami beside the table:1.25), golden green tatami mats with dark green cloth borders, (an open doorway in the back wall slightly right of the center, a small kitchen visible through it, a silver refrigerator standing in the kitchen:1.3), (a round wall clock with a plain white face hanging high on the back wall:1.2), (a plain brown wooden front door on the left side wall, a small lowered entryway with a few shoes in front of it:1.2), (closed plain cream fusuma panels with dark wooden frames and round black door pulls on the right side wall:1.2), a low wooden cabinet with a small old television against the back wall on the left, a small window above the cabinet showing dark navy night sky, a few tiny photo frames on the wall, (a square japanese ceiling lamp with a wooden frame and glowing cream paper shade hanging at the top center:1.2), warm honey brown wooden pillars and beams, cream plaster walls, open empty floor on the left and right sides of the table, humble home, few belongings, old but clean and cared for, (warm golden lamp light filling the room at night:1.2), soft warm shadows, warm saturated colors, soft shading, clean lineart, detailed background, go-toubun no hanayome style, anime background art, wide shot
+```
+
+Negativo:
+```
+(1girl, 1boy, people, person, child, crowd, character, human figure, silhouette, doll, mannequin:1.3), face, large portrait on the wall, family altar, (daylight, sunlight, sunbeams, bright window, blue daytime sky, sunset, orange sky:1.3), (food, cups, plates, books on the table, objects on the table, gift boxes, flowers:1.2), (many cushions, red cushions, blue cushions, chairs, sofa, bed, futon, high dining table, table legs taller than the cushions:1.2), (refrigerator inside the living room, stove in the living room, kitchen counter in the foreground, range hood:1.2), (corner of the room in the center, diagonal walls, two point perspective:1.2), elevator, elevator doors, metal door, glass door, luxurious room, large traditional mansion, ryokan, temple, tea room, japanese garden, tokonoma alcove, hanging scroll, painted fusuma, floral pattern on the panels, modern apartment, flat screen television, computer, air conditioner, clutter, trash, broken walls, torn paper, (large legible text, calendar, poster, signboard text, kanji text, latin alphabet lettering, logo:1.2), (two clocks, many clocks:1.2), (dark underlit room, horror atmosphere:1.2), (cool blue lighting, blue color cast over the whole image, monochrome blue tint:1.15), desaturated washed out colors, sepia, dutch angle, tilted camera, rotated composition, diagonal horizon, fisheye, bird's eye view, top down view, aerial view, low angle, worm's eye view, ceiling filling the frame, frame, border, decorative frame, multiple views, split panel, letterboxing, watermark, signature, blurry
+```
+
+#### cg_vispera_regalos · Raiha
+
+Salió en picado y con suelo de madera. Se usó recortada. Para repetirla, mejor la base de `entrada`.
+
+Positivo:
+```
+single seamless illustration, one continuous frame, widescreen visual novel CG, masterpiece, best quality, official anime screencap, go-toubun no hanayome style,
+medium shot, waist up, seen from across a low table, eye level, slightly from above, (her head in the upper half of the frame, whole ponytail inside the frame, empty margin above her hair:1.2), centered figure,
+single character, raihau, 1girl, solo, only one person in the entire image, Raiha Uesugi, young girl, child, very long straight black hair with a faint dark navy blue tint, blue black hair, black eyebrows, hair reaching past her waist, straight blunt bangs across the forehead, high ponytail rising straight up from the top of her head and curving over to one side, small light lavender ribbon bow at the base of the ponytail, teal eyes, turquoise eyes, aqua eyes, light skin, pale skin,
+(proud happy expression, big open mouth smile, raised eyebrows, chin slightly up:1.2), light blush, looking at the viewer,
+kneeling on the floor behind the low table, back straight, (both hands raised at shoulder height beside her face, open palms facing the viewer, fingers spread:1.25), elbows bent, arms above the table,
+striped shirt, loose short sleeves, white and salmon pink horizontal stripes, blue denim overalls,
+(a wide low honey brown wooden table filling the lower half of the frame, bare empty tabletop, large clear wooden surface in front of her:1.3),
+indoors, small old japanese living room at night, plain cream plaster wall behind her, warm brown wooden pillar, a small window with dark navy night sky on the left, an open doorway with a silver refrigerator in the kitchen beyond on the right, background softly out of focus, warm golden ceiling light from above, soft warm shadows, warm saturated colors, clean lineart
+```
+
+Negativo:
+```
+handcuffs, chains, shackles, cuffs, restraints, bondage, wrist cuffs, bracelet, jewelry, frame, border, multiple views, split screen, 2girls, 3girls, multiple girls, clones, duplicate, side by side, twins, 1boy, male face, dark skin, tan skin, text, bad hands, extra fingers, extra arms, pink hair, red hair, orange hair, salmon hair, brown hair, light brown hair, pink eyebrows, red eyebrows, brown eyes, hair down without ponytail, twintails, (objects on the table, food, cup, plate, book, notebook, pencil, paper, table lamp, gift box, present:1.3), (hands on the table, arms resting on the table, leaning on the table, arms crossed, hands together, hands on hips:1.2), closed eyes, frown, crying, tears, sad, standing, full body, legs, feet, chair, high dining table, (pov hands, hand in the foreground:1.2), close-up, face only, from behind, side view, profile, dutch angle, tilted, from below, bird's eye view, daylight, sunlight, blue daytime sky, dark underlit room, blue color cast, sparkles, stars, hearts, motion lines, watermark, signature, blurry face
+```
+
+#### cg_vispera_entrada · Raiha
+
+Positivo:
+```
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style,
+medium shot, waist up, (straight front view, eye level, facing the viewer:1.3), body upright and vertical, centered figure, (her head in the upper half of the frame, whole ponytail inside the frame, wide empty margin above her hair:1.25),
+single character, raihau, 1girl, solo, only one person in the entire image, Raiha Uesugi, young girl, child, very long straight black hair with a faint dark navy blue tint, blue black hair, black eyebrows, hair reaching past her waist, straight blunt bangs across the forehead, high ponytail rising straight up from the top of her head and curving over to one side, small light lavender ribbon bow at the base of the ponytail, teal eyes, turquoise eyes, aqua eyes, light skin, pale skin,
+(indignant pouting expression, puffed cheeks, closed mouth pout, furrowed eyebrows, offended:1.3), light blush, looking at the viewer,
+(one arm raised, holding up a small plain light blue paper card next to her head, card held between her fingers, blank card facing the viewer:1.3), (other arm hugging a plain white flat rectangular box tightly against her chest:1.3), box held high just below her chin,
+striped shirt, loose short sleeves, white and salmon pink horizontal stripes, blue denim overalls,
+(plain flat medium grey background, empty solid background:1.3), warm soft lighting from above, flat anime coloring, clean lineart
+```
+
+Negativo:
+```
+handcuffs, chains, shackles, cuffs, restraints, bondage, wrist cuffs, bracelet, jewelry, frame, border, multiple views, character sheet, split screen, 2girls, 3girls, multiple girls, clones, duplicate, side by side, twins, 1boy, male face, dark skin, tan skin, text, letters, bad hands, extra fingers, extra arms, third arm, pink hair, red hair, orange hair, salmon hair, brown hair, light brown hair, pink eyebrows, red eyebrows, brown eyes, hair down without ponytail, twintails, (smile, happy, grin, laughing:1.3), crying, tears, closed eyes, one eye closed, scared, (from above, high angle, looking down, bird's eye view, wooden floor, tatami:1.4), from below, from behind, side view, profile, dutch angle, tilted, leaning forward, full body, legs, feet, close-up, face only, (table, furniture, room, window, scenery, patterned background, gradient background:1.3), (ribbon on the box, gift bow, patterned box, colored box, open box, book, phone, envelope:1.25), (both hands on the box, card covering her face, box covering her face:1.2), sparkles, stars, hearts, motion lines, speech bubble, watermark, signature, blurry
+```
+
+#### cg_vispera_invitacion · Yotsuba
+
+Positivo:
+```
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, (cowboy shot:1.2), medium shot from her head down to her upper thighs, (camera at eye level, her body upright and vertical in the frame:1.25), (her whole head and ribbon inside the frame, wide empty margin above her ribbon:1.25), (her body turned three quarters toward the left side of the frame:1.3), she is on the right half of the frame, wide empty space on the left half of the frame, 1girl, solo, only one person in the entire image, only one face in the image, nakano yotsuba, short orange hair, bob cut, large green rabbit ear hair ribbon on top of her head, green hair bow, blue eyes, (very serious solemn expression, closed mouth, determined eyebrows, formal and earnest:1.25), light blush, (looking to the left, eyes looking toward the left side of the frame:1.25), kneeling upright, straight back, (both arms stretched forward toward the left, offering a green paper envelope with both hands:1.35), (one plain bright green rectangular envelope held flat by its edges in both hands at chest height, the front of the envelope facing the viewer:1.25), blank envelope, (small plush whale shark keychain dangling from the strap buckle of her overalls:1.15), dark navy blue whale shark plush with a white belly, loose fit overall shorts, baggy short dungarees in fresh mint green, green shoulder straps with buttons, (completely flat bib panel, wide stiff boxy bib, flat rectangular chest panel:1.2), one rectangular front pocket on the bib, loose white long sleeve t-shirt worn under the green bib, (sleeves pushed up to mid forearm, cuffed rolled sleeves bunched at the elbow, bare forearms:1.25), (plain flat medium grey background, empty solid background:1.35), warm soft light from above, strong horizontal highlight bands in her hair, warm colors, soft shading, clean lineart, natural hands with five fingers
+```
+
+Negativo:
+```
+(2girls, multiple girls, duplicate character, twins, second person, child:1.3), 1boy, male hand, extra hands, extra arms, third arm, (looking at viewer, eye contact, facing the viewer, straight front view:1.25), (back view, face turned away, strict side profile, face hidden by her bangs:1.2), (smile, grin, open mouth, laughing, happy:1.3), crying, tears, sad, angry, sweat drops, (from above, high angle, bird's eye view, top down view, low angle, dutch angle, tilted camera, leaning forward, bowing:1.3), (ribbon cut off by the top edge, head cut off, hands cut off by the frame edge:1.25), (full body, feet, shoes, socks:1.2), (close-up, portrait, face focus:1.2), (heart seal, wax seal, stamp, writing on the envelope, legible text, latin alphabet lettering, white envelope, stack of envelopes, many envelopes, letter paper:1.25), gift box, present, smartphone, phone, stopwatch, lanyard, bag, (room, furniture, window, floor, table, scenery, patterned background, gradient background, white background:1.3), (long sleeves covering her wrists, sleeves past her wrists:1.2), (breasts, large breasts, cleavage, chest curve under the bib, rounded bib, curved fitted bib:1.25), tight clothing, school uniform, blazer, sailor collar, yellow vest, neck ribbon, blue denim overalls, dark olive green overalls, bare midriff, (hard shadows, dramatic lighting, backlight:1.2), blue color cast over the whole image, desaturated washed out colors, frame, border, multiple views, split panel, speech bubble, watermark, signature, handcuffs, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+#### cg_vispera_invitacion · Raiha
+
+Positivo:
+```
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style,
+medium shot, from her head down to her hips, eye level, body upright and vertical, (three quarter view, her body and face turned toward the right side of the frame:1.35), (her head in the upper half of the frame, whole ponytail inside the frame, wide empty margin above her hair:1.25), wide empty space on the right side of the frame,
+single character, raihau, 1girl, solo, only one person in the entire image, Raiha Uesugi, young girl, child, very long straight black hair with a faint dark navy blue tint, blue black hair, black eyebrows, hair reaching past her waist, straight blunt bangs across the forehead, high ponytail rising straight up from the top of her head and curving over to one side, small light lavender ribbon bow at the base of the ponytail, teal eyes, turquoise eyes, aqua eyes, light skin, pale skin,
+(amazed happy surprise, small open mouth, wide eyes, raised eyebrows:1.25), light blush, (looking to the right and slightly down, eyes looking toward the right side of the frame:1.3), both eyes visible,
+standing, straight back, (both hands closed into small loose fists held close against her chest:1.2), elbows bent and tucked in close to her body,
+striped shirt, loose short sleeves, white and salmon pink horizontal stripes, blue denim overalls,
+(plain flat medium grey background, empty solid background:1.3), warm soft lighting from above, flat anime coloring, clean lineart
+```
+
+Negativo:
+```
+handcuffs, chains, shackles, cuffs, restraints, bondage, wrist cuffs, bracelet, jewelry, frame, border, multiple views, character sheet, split screen, 2girls, 3girls, multiple girls, clones, duplicate, side by side, twins, 1boy, male face, dark skin, tan skin, text, letters, bad hands, extra fingers, extra arms, third arm, pink hair, red hair, orange hair, salmon hair, brown hair, light brown hair, pink eyebrows, red eyebrows, brown eyes, hair down without ponytail, twintails, (looking at viewer, eye contact, straight front view, facing the viewer:1.35), (strict side profile, from behind, back view, one eye hidden:1.25), (facing left, looking left:1.3), closed eyes, one eye closed, frown, angry, pout, crying, tears, scared, (from above, high angle, bird's eye view, wooden floor, tatami:1.35), from below, dutch angle, tilted, leaning forward, full body, legs, feet, close-up, face only, (holding an object, card, envelope, paper, box, book, phone:1.3), arms stretched out, reaching, waving, hands on hips, hands covering her mouth, (table, furniture, room, window, scenery, patterned background, gradient background:1.3), sparkles, stars, hearts, motion lines, speech bubble, watermark, signature, blurry
+```
+
+#### cg_vispera_camara · Isanari
+
+Positivo:
+```
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style, (medium shot from his head down to his waist:1.25), (straight front view, eye level, facing the viewer:1.3), his body upright and vertical in the frame, (his whole head inside the frame, wide empty margin above his hair:1.25), centered figure, 1boy, solo, only one person in the entire image, only one face in the image, adult man in his late thirties, slim athletic build, narrow face, (messy dull sandy blond hair, short spiky hair, bangs falling over his forehead:1.2), (dark sunglasses pushed up on top of his head, resting in his hair:1.3), (narrow green eyes, small green eyes:1.25), thin eyebrows, (holding a black vintage film camera with both hands in front of one eye, taking a photo of the viewer, camera lens pointing straight at the viewer:1.35), (the other eye open and visible beside the camera:1.25), (warm crooked half smile visible below the camera, closed mouth, gentle teasing smile:1.25), elbows bent and close to his body, (dark charcoal grey short sleeve t-shirt, plain t-shirt, round neckline:1.25), bare forearms, muscular arms, brown leather belt, beige trousers, (plain flat medium grey background, empty solid background:1.35), warm soft light from above, warm colors, flat anime shading, clean lineart, natural hands with five fingers
+```
+
+Negativo:
+```
+(2boys, multiple boys, second person, duplicate character, 1girl, girl, child:1.3), extra hands, extra arms, third arm, (both eyes hidden, face completely covered by the camera, camera covering his mouth:1.3), (sunglasses over his eyes, wearing sunglasses on his face, eyeglasses, two pairs of glasses:1.3), (blue eyes, brown eyes, large round eyes, sparkling eyes, feminine face, androgynous, long eyelashes:1.25), (teenager, young boy, high school student, school uniform:1.25), (old man, grey hair, wrinkles, thick beard, mustache:1.2), long hair, ponytail, black hair, bright yellow hair, orange hair, (wide open mouth grin, laughing, teeth, angry, sad, serious:1.2), (smartphone, digital screen, tripod, video camera, camera strap across his face, flash of light, lens flare:1.2), (looking away, profile, side view, three quarter view, from behind:1.25), (from above, high angle, low angle, from below, dutch angle, tilted camera, leaning forward, foreshortening:1.3), (head cut off, hair cut off by the top edge:1.25), full body, legs, feet, close-up, face only, jacket, shirt collar, long sleeves, tank top, bare chest, necklace, earrings, (room, furniture, window, floor, table, scenery, patterned background, gradient background, white background:1.3), (hard shadows, dramatic lighting, backlight:1.2), blue color cast over the whole image, desaturated washed out colors, (text, brand name, logo, letters:1.2), frame, border, multiple views, split panel, speech bubble, watermark, signature, dark skin, extra fingers, deformed hands, fused fingers
+```
+
+Edición de ChatGPT (IMAGE 1, el render 2; IMAGE 2, `isanari_neutral.png`):
+```
+Edit IMAGE 1. IMAGE 2 is only a reference for the man's identity and drawing style.
+
+CHANGE 1 - HAIR: replace his hair with the hair of the man in IMAGE 2: short, spiky, dull sandy brown-blond, same volume and same fringe. Complete the top of the hair so it is not cut off by the edge.
+CHANGE 2 - FACE: redraw the visible part of his face as the same man in IMAGE 2: same face shape, jaw, nose, eyebrow and small narrow green eye. Only one eye is visible beside the camera. Keep a small closed-mouth half smile, no teeth.
+CHANGE 3 - SUNGLASSES: replace them with the ones in IMAGE 2: thick black rectangular frames with dark grey lenses, resting in his hair above the forehead, straight and level.
+CHANGE 4 - SHADING: use the flat, soft anime shading of IMAGE 2. Remove the hard orange light and the dark brown shadows. Skin tone like IMAGE 2. T-shirt dark charcoal grey like IMAGE 2, without the bright patch on the shoulder.
+
+KEEP EXACTLY THE SAME: the pose, the size and position of the body and head, both hands and every finger, the camera and its lens, the arms, the belt, the framing, and the plain flat grey background.
+
+Same line thickness everywhere, as if it had been painted in a single pass. Return the full image, horizontal 16:9, same framing as IMAGE 1. No text.
+```
+
+#### cg_vispera_camara · Raiha dormida
+
+Positivo:
+```
+masterpiece, best quality, official anime screencap, go-toubun no hanayome style,
+medium shot, eye level, front view, (whole head and ponytail inside the frame, wide empty margin around her:1.25), centered figure,
+single character, raihau, 1girl, solo, only one person in the entire image, Raiha Uesugi, young girl, child, very long straight black hair with a faint dark navy blue tint, blue black hair, black eyebrows, straight blunt bangs across the forehead, high ponytail rising from the top of her head and falling to one side, small light lavender ribbon bow at the base of the ponytail, light skin, pale skin,
+(sleeping peacefully, both eyes closed, relaxed face, tiny contented smile:1.35), light blush,
+(sitting behind a table, slumped forward asleep, her head lying sideways on the tabletop, one cheek resting flat on the table:1.4), (her face turned toward the viewer, whole face visible:1.3), (both arms folded on the table around her head:1.2), long hair spreading over her shoulders and onto the table,
+striped shirt, loose short sleeves, white and salmon pink horizontal stripes, blue denim overalls,
+(plain empty light grey tabletop, plain flat medium grey background:1.3), warm soft lighting from above, flat anime coloring, clean lineart
+```
+
+Negativo:
+```
+handcuffs, chains, shackles, cuffs, restraints, bondage, wrist cuffs, bracelet, jewelry, frame, border, multiple views, character sheet, split screen, 2girls, 3girls, multiple girls, clones, duplicate, side by side, twins, 1boy, male face, dark skin, tan skin, text, letters, bad hands, extra fingers, extra arms, third arm, pink hair, red hair, orange hair, salmon hair, brown hair, light brown hair, pink eyebrows, red eyebrows, hair down without ponytail, twintails, (open eyes, half open eyes, one eye open, looking at viewer:1.4), crying, tears, sad, sick, unconscious, drooling, open mouth, (sitting upright, head up, chin on hands, head propped on her hand:1.35), (face hidden, face buried in her arms, from behind, back view:1.35), (from above, high angle, bird's eye view, top down view, wooden floor, tatami:1.35), from below, dutch angle, lying in bed, pillow, blanket, futon, full body, legs, feet, (food, cup, plate, book, notebook, paper, envelope, box, lamp:1.3), (room, furniture, window, scenery, patterned background, gradient background:1.25), zzz, sleep bubble, sparkles, stars, hearts, motion lines, speech bubble, watermark, signature, blurry
+```
+
+Salió con silla y pupitre de colegio en 2 de 4. Se quitan al componer.
 
 ---
 

@@ -54,6 +54,8 @@ que no caducan.
   PixAI autoselecciona **Haruka v2** (SDXL) al cargarlos: no es coincidencia
   exacta pero sí compatible, aunque el LoRA rinde por debajo de su valor nominal.
   Por eso el de Raiha se usó a 0.85 y no a 0.75.
+- **Haruka v2 cuesta 3.600 por tanda de 4 a 1280×720, con el campo negativo incluido** (A28, 30/12/2026;
+  28 pasos, Euler a, CFG 5): menos de la mitad que un CG en Tsubaki.2 Pro.
 - **Al cambiar de base se pierde el LoRA de serie**, que es de Tsubaki. Con un
   LoRA de personaje Illustrious se va sin LoRA de serie; el de personaje ya trae
   su estilo dentro.
@@ -410,6 +412,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | `quitar_fondo_ia.py` |	Quita el fondo de un render con rembg (modelo de anime). Flujo: este → `normalizar_sprite.py` → `limpiar_halo.py --solo-halo` |
 | `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90; con `album`, los de la víspera del Cap. 2 |
 | `generar_album_cumple.py`, `generar_regalos_cumple.py` | Álbum de los cumpleaños y cajas de regalo del Cap. 2 (`game/ui/album/album_cumple_*` y `regalo_*`). Con playwright y pillow; los dos, en la misma carpeta |
+| `componer_vispera/` | Compone `bg_sala` y los 4 CG de la víspera (A28) con los renders de `renders_crudos/a28/`, que no están en el repo: `python componer.py`. Con `opencv-python`, `numpy`, `pillow`, `scipy` y `cairosvg`. En `comun.py`, `caja()` dibuja los regalos de campanitas en perspectiva: sirve para otros CG con los mismos regalos |
 | `ajustar_transiciones.py` |	Cambia `fade` por `dissolve` en BG↔CG y escenas seguidas. Solo informa; `--aplicar escribe` |
 
 ```
@@ -570,6 +573,16 @@ Todos los CG comparten este lenguaje. Cualquier CG nuevo debe cumplirlo:
   misma profundidad**. Es la disposición que mejor tolera el modelo, porque cada
   cara ocupa su propio espacio horizontal. Las composiciones a distintas
   profundidades son más cinematográficas y mucho más frágiles.
+
+### CG compuestos por piezas (A28)
+
+- **Generar a cada personaje solo, sobre gris liso, y poner el cuarto después:** el picado, el suelo inventado o
+  los muebles del render dejan de estropear la tanda (siete piezas, siete tandas).
+- **Igualar el horizonte del fondo con el de las figuras**, o la perspectiva no cuadra aunque el recorte sea
+  perfecto. En `bg_sala` está hacia y = 540.
+
+El resto de las lecciones, con los prompts: `docs/CAPITULO_2/FICHAS_VESTUARIO_CAP2.md` §2bis, «Arte de la víspera».
+Se compone con `herramientas/componer_vispera/` (§5).
 
 ### CG con Futaro en cuadro — el POV
 

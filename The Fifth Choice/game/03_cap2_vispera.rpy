@@ -29,46 +29,44 @@
 ##  Guion:   docs/CAPITULO_2/CAP2_DEFINICION.md §3 (collages) y §8 (secundarios).
 ################################################################################
 
-## --- [NUEVO] Assets de la víspera (rutas propuestas; Code las confirma) -------
+## --- Assets de la víspera (A28, 30/12/2026; prompts y composición en FICHAS §2bis) ---
 
-## CG · Mov. 1 (sección «Capítulo 2» de la Galería, A28). Sostiene 22 líneas.
-## Raiha de rodillas ante la mesa baja de la sala, orgullosa, con trozos de cinta
-## adhesiva en los dedos y uno en el pelo. Delante de ella, cinco cajas idénticas,
-## planas, en fila, envueltas en papel blanco con campanitas plateadas y demasiada
-## cinta. A un lado, el tubo de cartón del rollo, vacío. Sin texto legible en el
-## papel. Plano POV: del protagonista, como mucho, una mano en el borde. Luz de noche,
-## la lámpara de la sala.
+## CG · Mov. 1 (sección «Capítulo 2» de la Galería). Sostiene 22 líneas.
+## Raiha detrás de la mesa de la sala, sonriendo con la boca abierta y las palmas en alto,
+## con trozos de cinta adhesiva en tres dedos y uno en el pelo. Delante, cinco cajas
+## idénticas, planas, en fila, envueltas en papel blanco con campanitas plateadas y mucha
+## cinta. A la derecha, el tubo de cartón del rollo, vacío. El papel no lleva letras. Plano
+## POV, sin el protagonista. Al fondo, la ventana de noche y la cocina.
 image cg_vispera_regalos = "images/cg/cap2_vispera/vispera_regalos.webp"
 
-## CG · Mov. 3. Sostiene 16 líneas. Yotsuba arrodillada en el tatami, a la altura de
-## Raiha, le entrega un sobre verde con las dos manos, muy seria; Raiha lo mira con la
-## boca abierta. Yotsuba, ropa de calle (overol verde, camiseta blanca, lazo verde) y el
-## llavero del tiburón ballena colgando del overol. Sala de los Uesugi, de noche. Sin
-## el protagonista. No se ve ninguna caja ni ningún escondite: vale para los tres.
+## CG · Mov. 3. Sostiene 16 líneas. A la derecha, Yotsuba le tiende a Raiha un sobre verde
+## con las dos manos, muy seria; en el sobre, un garabato (el nombre) y el tiburón ballena.
+## Raiha, a la izquierda, con la boca abierta y un puño en el pecho. Yotsuba, ropa de calle
+## (overol verde, camiseta blanca, lazo verde) y el llavero del tiburón ballena colgando de
+## la hebilla. Sin el protagonista. No se ve la mesa, ninguna caja ni ningún escondite: vale
+## para los tres y para la cuenta agotada.
 image cg_vispera_invitacion = "images/cg/cap2_vispera/vispera_invitacion.webp"
 
-## CG · Mov. 4. Sostiene 24 líneas. Raiha de rodillas ante la mesa baja, indignada, con
-## una entrada azul de acuario (un pez dibujado) en alto en una mano y el otro brazo
-## alrededor de una caja envuelta en papel blanco con campanitas. En la mesa, las otras
-## cuatro. Plano POV, sin el protagonista. La caja no enseña ningún daño (cambia con el
-## escondite) y la entrada no lleva texto legible.
+## CG · Mov. 4. Sostiene 24 líneas. Raiha detrás de la mesa, indignada, con los cachetes
+## inflados, una entrada azul de acuario (un pez dibujado) en alto en una mano y el otro
+## brazo alrededor de una caja de campanitas. En la mesa, las otras cuatro, dos a cada lado.
+## Plano POV, sin el protagonista. La caja no enseña ningún daño (cambia con el escondite) y
+## la entrada no lleva texto legible.
 image cg_vispera_entrada = "images/cg/cap2_vispera/vispera_entrada.webp"
 
-## CG · Mov. 5. Sostiene 23 líneas. Plano POV: Isanari, con una rodilla en el tatami y las
-## gafas de sol en la frente, apunta con su cámara directamente a quien mira; se le ve
-## media sonrisa por debajo. A un lado, Raiha dormida sobre la mesa baja, con la mejilla
-## encima de un sobre verde, junto a las cinco cajas de campanitas. Sin el protagonista.
-## Isanari no tiene LoRA: misma fórmula que en sus sprites (GUIA_ARTE).
+## CG · Mov. 5. Sostiene 23 líneas. Plano POV: Isanari, detrás de la mesa y con las gafas de
+## sol en la frente, apunta con su cámara directamente a quien mira; se le ven un ojo y media
+## sonrisa. A la izquierda, Raiha dormida sobre la mesa, con la mejilla encima del sobre
+## verde; delante de Isanari, las cinco cajas en fila. El reloj marca las 9:55. Sin el
+## protagonista.
 image cg_vispera_camara = "images/cg/cap2_vispera/vispera_camara.webp"
 
-## FONDO · la sala de los Uesugi, de noche. Pegada al comedor y de la misma casa: tatami,
-## puertas correderas y madera cálida. Mesa baja en el centro con dos cojines morados (los
-## del comedor), una tele pequeña y vieja, un mueble con la cámara y los rollos de papel de
-## Isanari, fotos pequeñas en la pared sin caras legibles. A un lado, la puerta de la calle;
-## al otro, una puerta corredera abierta por la que se adivina el comedor. Sin personas.
-## Hueco libre a izquierda y derecha para dos sprites. 1920×1080.
-## PROVISIONAL: el comedor, hasta que exista images/bg/sala.webp (A28); entonces, esa ruta.
-image bg_sala = "images/bg/comedor.webp"
+## FONDO · la sala de los Uesugi, de noche. Tatami y madera cálida. Mesa baja en el centro
+## con dos cojines morados, una tele pequeña y vieja sobre un mueble, la ventana de noche,
+## tres fotos pequeñas en la pared y un reloj a las 8:54. A la izquierda, la puerta de la
+## calle con los zapatos; al fondo, la cocina con el refrigerador; a la derecha, dos puertas
+## correderas cerradas. Sin personas. También sale en dos escenas del Cap. 1.
+image bg_sala = "images/bg/sala.webp"
 
 
 ################################################################################

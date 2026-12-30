@@ -1,6 +1,6 @@
 # Lista de CG del juego
 
-Al día el 29/12/2026, sacada del código. **Hecho** = el archivo está en `images/cg/`. Los nombres van
+Al día el 30/12/2026, sacada del código. **Hecho** = el archivo está en `images/cg/`. Los nombres van
 sin `cg_`. Los collages, el álbum y las cajas de regalo no son CG: van en «Escenas animadas».
 
 **En la Galería (U14, 29/12):** ya están todos, en `GALERIA` (`08_extras.rpy`), con este reparto. El que no
@@ -14,8 +14,8 @@ nombre de esta lista y cambiar su `"???"` por el título. Nombres provisionales 
 |---|---|---|---|
 | Prólogo y Capítulo 1 | 51 | 51 | 0 |
 | Capítulo 2 · secciones de las hermanas | 41 | 30 | 11 |
-| Capítulo 2 · sección propia | 22 | 1 | 21 |
-| **Capítulo 2, total** | **63** | **31** | **32** |
+| Capítulo 2 · sección propia | 22 | 5 | 17 |
+| **Capítulo 2, total** | **63** | **35** | **28** |
 
 **Provisional:** los CG del cumpleaños que faltan se confirman, cambian o caen en el PC2 (dom 3 de enero),
 con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
@@ -91,10 +91,10 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | 2 | `yotsuba_raiha` | Apertura | A5 · Yotsuba y Raiha | Siempre | Falta |
 | 3 | `foto_acuario` | Apertura | A6 · La foto | Siempre | Falta |
 | 4 | `tren_acuario` | Apertura | A6 · El tren de vuelta | Siempre | Falta |
-| 5 | `vispera_regalos` | Víspera | 1 · El papel de boda | Siempre | Falta |
-| 6 | `vispera_invitacion` | Víspera | 3 · La visita | Siempre | Falta |
-| 7 | `vispera_entrada` | Víspera | 4 · Los tres que faltan | Siempre | Falta |
-| 8 | `vispera_camara` | Víspera | 5 · Cierre | Siempre | Falta |
+| 5 | `vispera_regalos` | Víspera | 1 · El papel de boda | Siempre | ✅ |
+| 6 | `vispera_invitacion` | Víspera | 3 · La visita | Siempre | ✅ |
+| 7 | `vispera_entrada` | Víspera | 4 · Los tres que faltan | Siempre | ✅ |
+| 8 | `vispera_camara` | Víspera | 5 · Cierre | Siempre | ✅ |
 | 9 | `cumple_puerta` | Cumpleaños, G11 | 1 · La puerta | Clima invitado | Falta (nuevo) |
 | 10 | `cumple_banquito` | Cumpleaños, G11 | 2 · Siete personas, seis sillas | Clima amigo | Falta (nuevo) |
 | 11 | `cumple_mesa` | Cumpleaños, G11 | 2 · Siete personas, seis sillas | Siempre | Falta |
