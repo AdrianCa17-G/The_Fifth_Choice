@@ -888,8 +888,8 @@ su excusa y Raiha hace de árbitro, con el silbato que le da Yotsuba en G11 (Mov
 | 9 | `cap2_cumple_m9` | «Las piezas no se tiran» y una castella para él (Miku). En la tibia de su beat se entera de lo de la sal | Las 57 leyes de Takeda no prohíben mirar castellas |
 | 10 | `cap2_cumple_m10` | El juego de las cinco y el renglón (Yotsuba). En la cálida de su beat, sus hermanas contarán los 30 días el año que viene | No se le ocurre ninguna: Raiha le sopla «Es un juego» |
 | 11 | `cap2_cumple_m11` | La primera hamburguesa, o una con huevo frito (Nino). En la cálida, el pelo | «Las bolsas se sostienen solas. Él solo pasa por debajo.» |
-| 12 | `cap2_cumple_m12` | «Esto es una emergencia» (Itsuki). En la cálida, los puestos y su caja de almuerzo; en lo demás, la cocina a oscuras | Se la aprueba la árbitra dormida; en lo demás, «Él comió. Yo miré.» |
-| 13 | `cap2_cumple_m13` | El sexto regalo, de las cinco juntas | — |
+| 12 | `cap2_cumple_m12` | «Esto es una emergencia» (Itsuki). En la cálida, los puestos y su caja de almuerzo; en lo demás, la cocina a oscuras. En todas las ramas, asamblea de emergencia; en la cálida, vuelven despacio con la bolsa entre los dos | Se la aprueba la árbitra dormida; en lo demás, «Él comió. Yo miré.» |
+| 13 | `cap2_cumple_m13` | El sexto regalo, de las cinco juntas. Con el beat frío de Ichika, sus hermanas la sientan lo que dura el pudín; en la foto de G13 vuelve a estar de pie | — |
 
 **Mov. 13, según los beats cálidos (`mj_beats_calidos()`):**
 - **2 o 3, CG 46 (`cg_cumple_pudin`):** las cinco corren a la tienda y le tienden un pudín con cucharita de
@@ -1123,11 +1123,11 @@ Palabras de diálogo, todas las ramas:
 | 6 interconexiones | 7.000 |
 | Víspera (medida) | 7.625 |
 | Cumpleaños 1, G11 (con el pulido del 29/12) | 7.465 |
-| Cumpleaños 2, G12 (medida) | 9.755 |
+| Cumpleaños 2, G12 (medida) | 10.040 |
 | Cumpleaños 3 y chat, G13 | 2.600 |
 | Final malo | 1.800 |
 | Escena de la madre | 1.000 |
-| **Total** | **~59.500** |
+| **Total** | **~59.900** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;

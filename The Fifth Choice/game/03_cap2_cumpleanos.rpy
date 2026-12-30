@@ -5015,18 +5015,18 @@ label cap2_cumple_g12:
     raiha "¡Empieza la segunda parte de la fiesta!"
 
     show raiha emocionada at pj_calla(0.10)
-    show yotsuba c2_radiante at pj_habla(0.75)
+    show yotsuba c2_sonriendo at pj_habla(0.75)
     with disolucion_lenta
 
-    yotsuba "¡Con horario y todo! ¡Lo hice yo!"
+    yotsuba "¡Con horario y todo! ¡Aquí está!"
 
-    show yotsuba c2_radiante at pj_calla(0.75)
-    show nino c2_neutral at pj_habla(0.45)
+    show yotsuba c2_sonriendo at pj_calla(0.75)
+    show nino c2_arreglandose at pj_habla(0.45)
     with disolucion_lenta
 
-    nino "Lo hice yo."
+    nino "Ese no vale. El bueno es el mío."
 
-    show nino c2_neutral at pj_calla(0.45)
+    show nino c2_arreglandose at pj_calla(0.45)
     show itsuki c2_orgullosa at pj_habla(0.90)
     with disolucion_lenta
 
@@ -5041,12 +5041,12 @@ label cap2_cumple_g12:
     ichika "Qué trabajadoras. Yo el mío lo hice en dos segundos."
 
     show ichika c2_sonriendo at pj_calla(0.30)
-    show yotsuba c2_radiante at pj_habla(0.75)
+    show yotsuba c2_sonriendo at pj_habla(0.75)
     with disolucion_lenta
 
     yotsuba "¡El mío tiene 43 actividades! ¡Casi una cada tres minutos!"
 
-    show yotsuba c2_radiante at pj_calla(0.75)
+    show yotsuba c2_sonriendo at pj_calla(0.75)
     show miku c2_neutral at pj_habla(0.60)
     with disolucion_lenta
 
@@ -5104,13 +5104,13 @@ label cap2_cumple_g12:
     show nino c2_neutral at pj_habla(0.45)
     with disolucion_lenta
 
-    nino "A las 4 no entra nadie en la cocina."
+    nino "A las 4 yo ya estoy cocinando."
 
     show nino c2_neutral at pj_calla(0.45)
     show itsuki c2_neutral at pj_habla(0.90)
     with disolucion_lenta
 
-    itsuki "A las 4 yo ya estoy en la cocina."
+    itsuki "Y yo, a las 4, ya estoy probando."
 
     show itsuki c2_neutral at pj_calla(0.90)
     show yotsuba c2_saludando at pj_habla(0.75)
@@ -5685,7 +5685,7 @@ label cap2_cumple_g12:
         show ichika c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
 
-        ichika "Espalda recta y manos en las rodillas. Pareces mi escenario el primer día."
+        ichika "Espalda recta y manos en las rodillas. Así te sentaste en mi escenario el primer día."
 
         mc "Es mi postura de no hacer nada."
 
@@ -5739,16 +5739,16 @@ label cap2_cumple_g12:
         show ichika c2_sonriendo at pj_calla(0.70)
         with mover
 
-        show raiha regano at pj_habla(0.30)
+        show raiha hablando at pj_habla(0.30)
         with dissolve
 
-        raiha "¡Falta! ¡Está trabajando!"
+        raiha "¿Eso no es trabajar?"
 
-        show raiha regano at pj_calla(0.30)
+        show raiha hablando at pj_calla(0.30)
         show ichika c2_guino at pj_habla(0.70)
         with disolucion_lenta
 
-        ichika "Esto no es trabajar, Raiha. Es actuar."
+        ichika "No, Raiha. Es actuar."
 
         show ichika c2_guino at pj_calla(0.70)
         show raiha hablando at pj_habla(0.30)
@@ -5771,10 +5771,10 @@ label cap2_cumple_g12:
         hide raiha
         with dissolve
 
-        show ichika c2_sonriendo at pj_calla(0.5)
+        show ichika c2_sonriendo at pj_habla(0.5)
         with mover
 
-        narrador "A la sexta toma se me fue la cabeza para atrás yo solo. Ichika no gritó «corten»."
+        narrador "A la sexta toma se me fue la cabeza para atrás. Ichika no gritó «corten»."
 
         narrador "Abrí un ojo. Se había agachado para verme de cerca."
 
@@ -5843,7 +5843,7 @@ label cap2_cumple_g12:
         hide raiha
         with dissolve
 
-        show ichika c2_neutral at pj_calla(0.5)
+        show ichika c2_radiante at pj_habla(0.5)
         with mover
 
         narrador "A Ichika se le escapó la risa. La de verdad. Se tapó la boca enseguida."
@@ -5924,7 +5924,7 @@ label cap2_cumple_g12:
         show ichika c2_sonriendo at pj_habla(0.30)
         with disolucion_lenta
 
-        ichika "No fue ayudar, Raiha. El globo se rindió y él aceptó la rendición."
+        ichika "No fue ayudar, Raiha. El globo quería descansar y él le hizo sitio."
 
         show ichika c2_sonriendo at pj_calla(0.30)
         show raiha regano at pj_habla(0.10)
@@ -5985,7 +5985,7 @@ label cap2_cumple_g12:
         show itsuki c2_neutral at pj_habla(0.90)
         with disolucion_lenta
 
-        itsuki "Hay que comprobarlo. Ichika, hay que lavar los platos."
+        itsuki "Hay que comprobarlo. Ichika, te toca lavar los platos."
 
         narrador "No se movió."
 
@@ -5994,18 +5994,18 @@ label cap2_cumple_g12:
         narrador "Yotsuba le acercó la oreja a la boca y esperó."
 
         show itsuki c2_neutral at pj_calla(0.90)
-        show yotsuba c2_sonriendo at pj_habla(0.70)
+        show yotsuba c2_radiante at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "Está roncando. Bajito y bonito."
 
         narrador "Raiha fue a pitar el final de la media hora. Nino le tapó el silbato con el dedo."
 
-        show yotsuba c2_sonriendo at pj_calla(0.70)
+        show yotsuba c2_radiante at pj_calla(0.70)
         show nino c2_sonrojada at pj_habla(0.30)
         with disolucion_lenta
 
-        nino "Ni se te ocurra."
+        nino "Si la despiertas, te quedas sin hamburguesa."
 
         show nino c2_sonrojada at pj_calla(0.30)
         with disolucion_lenta
@@ -6077,12 +6077,12 @@ label cap2_cumple_g12:
         ichika "¡Con descansos!"
 
         show ichika c2_guino at pj_calla(0.10)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_saludando at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¿¡Puedo no hacer nada con ustedes!?"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_saludando at pj_calla(0.70)
         show ichika c2_sonriendo at pj_habla(0.10)
         with disolucion_lenta
 
@@ -6102,7 +6102,7 @@ label cap2_cumple_g12:
             show ichika c2_guino at pj_habla(0.10)
             with disolucion_lenta
 
-            ichika "Tú y yo vamos en el primero. Para dar ejemplo."
+            ichika "Tú vas en el primero. Yo dirijo. Así seguimos siendo dos."
 
         elif cumple_hueco == "vacio":
 
@@ -6379,7 +6379,7 @@ label cap2_cumple_m9:
 
         miku_c2 "Esta vez no me ayudes con el horno."
 
-        mc_pensamiento "Anteayer me pidió que no la dejara ponerlo a 230. Hoy ya se vigilaba sola."
+        mc_pensamiento "Anteayer me pidió que no la dejara ponerlo a 230. Ya no me necesitaba."
 
     elif miku_beat_cap2 == "tibia":
 
@@ -6420,16 +6420,16 @@ label cap2_cumple_m9:
         miku_c2 "Tú nunca dices eso."
 
         show miku c2_neutral at pj_calla(0.50)
-        show itsuki c2_neutral at pj_habla(0.90)
+        show itsuki c2_sonrojada at pj_habla(0.90)
         with disolucion_lenta
 
         itsuki "..."
 
-        show itsuki c2_neutral at pj_calla(0.90)
+        show itsuki c2_sonrojada at pj_calla(0.90)
         show miku c2_neutral at pj_habla(0.50)
         with disolucion_lenta
 
-        miku_c2 "Y se acabaron dos jarras de agua. Las conté."
+        miku_c2 "Y se acabaron dos jarras de agua."
 
         narrador "Su trozo de la merienda seguía en un plato, entero. Miku se levantó y agarró un tenedor."
 
@@ -6659,7 +6659,7 @@ label cap2_cumple_m9:
     show miku c2_neutral at pj_habla(0.60)
     with disolucion_lenta
 
-    miku_c2 "No va a ayudar. Va a mirar."
+    miku_c2 "Solo va a mirar."
 
     show miku c2_neutral at pj_calla(0.60)
     show raiha regano at pj_habla(0.10)
@@ -6698,13 +6698,13 @@ label cap2_cumple_m9:
     show raiha hablando at pj_habla(0.10)
     with disolucion_lenta
 
-    raiha "¿Y qué dice de ayudar?"
+    raiha "¿Y habla de ayudar?"
 
     show raiha hablando at pj_calla(0.10)
     show miku c2_sonriendo at pj_habla(0.60)
     with disolucion_lenta
 
-    miku_c2 "Dice que, si quien manda rompe una ley, cualquiera puede reclamarle."
+    miku_c2 "Habla de mandar. Si quien manda rompe una ley, cualquiera puede reclamarle."
 
     show miku c2_sonriendo at pj_calla(0.60)
     show raiha hablando at pj_habla(0.10)
@@ -6718,7 +6718,7 @@ label cap2_cumple_m9:
 
     miku_c2 "Tú tienes el silbato."
 
-    narrador "Raiha se puso derecha. Creo que creció dos centímetros."
+    narrador "Raiha se puso derecha. Creció dos centímetros de golpe."
 
     show miku c2_neutral at pj_calla(0.60)
     show raiha emocionada at pj_habla(0.10)
@@ -6742,13 +6742,10 @@ label cap2_cumple_m9:
         ## en la mesa y la luz de tarde en la ventana. Sin el protagonista.
         ## Mientras no exista, la escena va con sprites, tal como está.
 
-        show miku c2_neutral at pj_calla(0.5)
+        show miku c2_neutral at pj_habla(0.5)
         with dissolve
 
         narrador "Miku levantó la castella más hundida con las dos manos, como si fuera de porcelana."
-
-        show miku c2_neutral at pj_habla(0.5)
-        with disolucion_lenta
 
         miku_c2 "Siglo XXI. Autora desconocida."
 
@@ -6795,7 +6792,7 @@ label cap2_cumple_m9:
 
         mc "Está justo donde tiene que estar."
 
-        narrador "No se apartó. Pero le temblaron las manos, y a la castella se le hundió otro poco."
+        narrador "Le temblaron las manos, y a la castella se le hundió otro poco."
 
         show miku c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
@@ -6886,18 +6883,15 @@ label cap2_cumple_m9:
 
     elif miku_visitada_cap2 and miku_rama_cap2 == "tibia":
 
-        ## Cobra «Luego. Cuando haya menos ruido.» (G11, Mov. 1) y corta otro «casi».
+        ## Cobra «Luego. Cuando haya menos ruido.» (G11, Mov. 1) y deja otro «casi»: ella termina la frase, pero la tapa la música.
 
         scene bg_cocina
         with dissolve
 
-        show miku c2_neutral at pj_calla(0.5)
+        show miku c2_neutral at pj_habla(0.5)
         with dissolve
 
         narrador "Metió una castella nueva en el horno y se sentó en el suelo. Me hizo sitio a su lado."
-
-        show miku c2_neutral at pj_habla(0.5)
-        with disolucion_lenta
 
         miku_c2 "Ahora sí hay menos ruido."
 
@@ -6906,7 +6900,7 @@ label cap2_cumple_m9:
 
         narrador "Se descolgó los audífonos, me puso un lado y se quedó con el otro."
 
-        narrador "Volvieron los tambores de antes. Esta vez, después de los tambores, entró una orquesta."
+        narrador "Volvieron los tambores de antes. Esta vez nadie gritaba por encima."
 
         mc "¿Qué es?"
 
@@ -6931,25 +6925,25 @@ label cap2_cumple_m9:
         show miku c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
 
-        miku_c2 "Pero contigo..."
+        miku_c2 "Pero contigo—"
 
-        show miku c2_sonrojada at pj_calla(0.30)
-        with mover
-
-        show yotsuba c2_radiante at pj_habla(0.70)
-        with dissolve
-
-        yotsuba "¿¡YA ESTÁ!?"
-
-        narrador "Yotsuba asomaba la cabeza por la puerta. Debajo asomaba la de Itsuki."
-
-        show yotsuba c2_radiante at pj_calla(0.70)
-        show miku c2_escondida at pj_habla(0.30)
+        show miku c2_sonrojada at pj_calla(0.5)
         with disolucion_lenta
 
-        miku_c2 "Ya casi."
+        narrador "Entró la orquesta. Entera. El resto de la frase se quedó debajo de los violines."
+
+        narrador "Abrí los ojos. Miku todavía movía los labios. Terminó y se me quedó mirando."
+
+        mc "No te oí. ¿Qué era?"
+
+        show miku c2_escondida at pj_habla(0.5)
+        with disolucion_lenta
+
+        miku_c2 "Que ya casi está."
 
         mc_pensamiento "No supe si hablaba de la castella."
+
+        mc_pensamiento "Esperó toda la tarde a que hubiera menos ruido. Y la música la había puesto ella."
 
         scene bg_cocina
         with dissolve
@@ -7020,12 +7014,12 @@ label cap2_cumple_m9:
 
         narrador "Itsuki y Yotsuba se sentaron delante del horno. Ninguna parpadeaba."
 
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Está subiendo!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show itsuki c2_radiante at pj_habla(0.90)
         with disolucion_lenta
 
@@ -7057,7 +7051,7 @@ label cap2_cumple_m9:
 
         if miku_beat_cap2 == "calida":
 
-            mc_pensamiento "Esa pregunta la hizo ella anteayer. Hoy defendía el horno como un castillo."
+            mc_pensamiento "Esa pregunta era suya. Ahora defendía el horno como un castillo."
 
         show miku c2_neutral at pj_calla(0.50)
         show itsuki c2_neutral at pj_habla(0.90)
@@ -7066,12 +7060,12 @@ label cap2_cumple_m9:
         itsuki "Pido una rebanada."
 
         show itsuki c2_neutral at pj_calla(0.90)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_saludando at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Yo otra!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_saludando at pj_calla(0.70)
         show ichika c2_guino at pj_habla(0.10)
         with disolucion_lenta
 
@@ -7120,19 +7114,19 @@ label cap2_cumple_m9:
 
         narrador "Miku llevó la castella a la mesa con su cartel delante."
 
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡¡«Hecha por Miku»!!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show miku c2_escondida at pj_habla(0.50)
         with disolucion_lenta
 
         miku_c2 "Más bajo."
 
         show miku c2_escondida at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_saludando at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡¡PERO SI ES VERDAD!!"
@@ -7180,12 +7174,12 @@ label cap2_cumple_m9:
 
         narrador "Miku llevó la castella a la mesa con su cartel delante: «Se ruega tocar»."
 
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Ya la toqué!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show nino c2_neutral at pj_habla(0.30)
         with disolucion_lenta
 
@@ -7263,7 +7257,7 @@ label cap2_cumple_m9:
 
         miku_c2 "Es mejor que la otra."
 
-        mc "Todavía no he dicho nada."
+        mc "Todavía estoy masticando."
 
         show miku c2_sonriendo at pj_habla(0.50)
         with disolucion_lenta
@@ -7454,12 +7448,12 @@ label cap2_cumple_m9:
     nino "Se acabó el museo. Todos fuera."
 
     show nino c2_neutral at pj_calla(0.30)
-    show yotsuba c2_radiante at pj_habla(0.70)
+    show yotsuba c2_saludando at pj_habla(0.70)
     with disolucion_lenta
 
     yotsuba "¡Eso! ¡Fuera! ¡Que ahora me toca a mí!"
 
-    narrador "Yotsuba escondía algo detrás de la espalda. Lo tapaba tan mal que se veía por los dos lados."
+    narrador "Yotsuba escondía algo detrás de la espalda. Era la única que creía que no se veía."
 
     jump cap2_cumple_m10
 
@@ -7502,12 +7496,12 @@ label cap2_cumple_m10:
     ichika "Yo soy la mayor. Me toca ir delante."
 
     show ichika c2_sonriendo at pj_calla(0.30)
-    show yotsuba c2_radiante at pj_habla(0.75)
+    show yotsuba c2_sonriendo at pj_habla(0.75)
     with disolucion_lenta
 
     yotsuba "¡Mi regalo es el mejor de todos! ¡Pero primero tienes que ganártelo!"
 
-    show yotsuba c2_radiante at pj_calla(0.75)
+    show yotsuba c2_sonriendo at pj_calla(0.75)
     show miku c2_neutral at pj_habla(0.60)
     with disolucion_lenta
 
@@ -7569,12 +7563,12 @@ label cap2_cumple_m10:
     raiha "Di que es un juego."
 
     show raiha hablando at pj_calla(0.10)
-    show yotsuba c2_radiante at pj_habla(0.75)
+    show yotsuba c2_saludando at pj_habla(0.75)
     with disolucion_lenta
 
     yotsuba "¡Es un juego!"
 
-    show yotsuba c2_radiante at pj_calla(0.75)
+    show yotsuba c2_saludando at pj_calla(0.75)
     show raiha emocionada at pj_habla(0.10)
     with disolucion_lenta
 
@@ -7614,7 +7608,7 @@ label cap2_cumple_m10:
         ## Overol y camiseta remangada. Luz de tarde y globos desenfocados. Sin el protagonista.
         ## Mientras no exista, la escena va con sprites, tal como está. Raiha, fuera de cuadro.
 
-        show yotsuba c2_neutral at pj_calla(0.5)
+        show yotsuba c2_neutral at pj_habla(0.5)
         with dissolve
 
         narrador "Yotsuba abrió un abanico de fotos y se tapó la cara. Solo se le veían los ojos y el lazo."
@@ -7628,19 +7622,13 @@ label cap2_cumple_m10:
 
         yotsuba "¡Las saqué de muy cerca! ¡Y nos parecemos muchísimo!"
 
-        mc "¿Cuántas son?"
+        mc "¿Y cuándo las sacaste?"
 
-        show yotsuba c2_sonrojada at pj_habla(0.5)
-        with disolucion_lenta
+        yotsuba "¡Toda la semana! ¡A Ichika, dormida! ¡Y a Itsuki, comiendo!"
 
-        yotsuba "No sé. Empecé a contarlas y me quedé mirándolas."
-
-        mc_pensamiento "Yotsuba, sin contar algo. Eso solo lo había visto en una rueda de la fortuna."
+        mc_pensamiento "Con esas dos no tuvo que esperar mucho."
 
         raiha "¿Yo salgo?"
-
-        show yotsuba c2_sonriendo at pj_habla(0.5)
-        with disolucion_lenta
 
         yotsuba "¡Es sorpresa!"
 
@@ -7657,7 +7645,7 @@ label cap2_cumple_m10:
 
         mc "El acuario estaba lleno de gente. Te vi a ti primero."
 
-        narrador "El abanico empezó a temblar. Se le cayó una foto. No la recogió ninguno de los dos."
+        narrador "Yotsuba se quedó quieta. En las fotos siempre sale movida. En esa habría salido perfecta."
 
         show yotsuba c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
@@ -7764,12 +7752,12 @@ label cap2_cumple_m10:
 
             narrador "No me dio tiempo ni a mirar. Yotsuba fue pasando las fotos y las contestó ella sola."
 
-            show yotsuba c2_radiante at pj_habla(0.70)
+            show yotsuba c2_sonriendo at pj_habla(0.70)
             with disolucion_lenta
 
             yotsuba "¡Nino! ¡Itsuki! ¡Miku! ¡Ichika! ¡Itsuki otra vez!"
 
-            show yotsuba c2_radiante at pj_calla(0.70)
+            show yotsuba c2_sonriendo at pj_calla(0.70)
             show miku c2_neutral at pj_habla(0.50)
             with disolucion_lenta
 
@@ -7814,13 +7802,13 @@ label cap2_cumple_m10:
         show ichika c2_neutral at pj_calla(0.10)
         show nino c2_neutral at pj_calla(0.30)
         show miku c2_neutral at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
         show itsuki c2_neutral at pj_calla(0.90)
         with dissolve
 
         yotsuba "¡El juego de las cinco! ¡Te tapas los ojos, te damos la mano y adivinas de quién es!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show miku c2_neutral at pj_habla(0.50)
         with disolucion_lenta
 
@@ -7922,13 +7910,10 @@ label cap2_cumple_m10:
             scene bg_departamento_cumple
             with dissolve
 
-            show yotsuba c2_sonrojada at pj_calla(0.5)
+            show yotsuba c2_sonrojada at pj_habla(0.5)
             with dissolve
 
             narrador "Me quité el antifaz. En la muñeca decía: «Vale por una rueda»."
-
-            show yotsuba c2_sonrojada at pj_habla(0.5)
-            with disolucion_lenta
 
             yotsuba "La de la fortuna. Te la debo desde aquel día."
 
@@ -7957,19 +7942,19 @@ label cap2_cumple_m10:
             show ichika c2_neutral at pj_calla(0.10)
             show nino c2_neutral at pj_calla(0.30)
             show miku c2_neutral at pj_calla(0.50)
-            show yotsuba c2_radiante at pj_habla(0.70)
+            show yotsuba c2_saludando at pj_habla(0.70)
             show itsuki c2_neutral at pj_calla(0.90)
             with dissolve
 
             yotsuba "¡Cinco de cinco! ¡Muy bien, tutor!"
 
-            show yotsuba c2_radiante at pj_calla(0.70)
+            show yotsuba c2_saludando at pj_calla(0.70)
             show itsuki c2_orgullosa at pj_habla(0.90)
             with disolucion_lenta
 
             itsuki "Aprobado. Y sin apuntes."
 
-            mc_pensamiento "Dos meses corrigiéndole las sumas. Hoy la nota me la ponía ella."
+            mc_pensamiento "Siempre le corrijo yo las sumas. Hoy la nota me la ponía ella."
 
             scene bg_departamento_cumple
             with dissolve
@@ -8022,7 +8007,7 @@ label cap2_cumple_m10:
     show ichika c2_neutral at pj_calla(0.10)
     show nino c2_neutral at pj_calla(0.30)
     show miku c2_neutral at pj_calla(0.50)
-    show yotsuba c2_radiante at pj_habla(0.70)
+    show yotsuba c2_saludando at pj_habla(0.70)
     show itsuki c2_neutral at pj_calla(0.90)
     with dissolve
 
@@ -8050,13 +8035,13 @@ label cap2_cumple_m10:
 
         yotsuba "No. Aquí van nombres."
 
-        narrador "Al lado escribió el mío."
+        narrador "Al lado escribió: «[mc]»."
 
         mc_pensamiento "Llevaba dos meses siendo un puesto de trabajo. Me lo acababan de tachar."
 
     else:
 
-        narrador "Era mi nombre. Le salió enorme y un poco torcido."
+        narrador "Puso «[mc]». Le salió enorme y un poco torcido."
 
     show yotsuba c2_radiante at pj_habla(0.70)
     with disolucion_lenta
@@ -8107,26 +8092,26 @@ label cap2_cumple_m10:
     miku_c2 "Eso es para ti."
 
     show miku c2_neutral at pj_calla(0.50)
-    show yotsuba c2_radiante at pj_habla(0.70)
+    show yotsuba c2_sonriendo at pj_habla(0.70)
     with disolucion_lenta
 
     yotsuba "¡Una bicicleta! ¡Un perro! ¡Un abrazo!"
 
-    show yotsuba c2_radiante at pj_calla(0.70)
+    show yotsuba c2_sonriendo at pj_calla(0.70)
     show ichika c2_sonriendo at pj_habla(0.10)
     with disolucion_lenta
 
-    ichika "Con lo tacaño que es, va a elegir lo último. Es gratis."
+    ichika "Va a elegir lo último. Es gratis."
 
     mc "Todavía no lo sé."
 
     show ichika c2_sonriendo at pj_calla(0.10)
-    show yotsuba c2_radiante at pj_habla(0.70)
+    show yotsuba c2_saludando at pj_habla(0.70)
     with disolucion_lenta
 
     yotsuba "¡Pues tienes tiempo de sobra! ¡Faltan 345 días!"
 
-    show yotsuba c2_radiante at pj_calla(0.70)
+    show yotsuba c2_saludando at pj_calla(0.70)
     with disolucion_lenta
 
     narrador "Ni siquiera había movido los labios. Ya lo traía contado."
@@ -8291,7 +8276,7 @@ label cap2_cumple_m10:
 
         narrador "Ichika pasó por detrás de mí y se llevó un dedo a los labios. Solo la vi yo."
 
-        mc_pensamiento "Ninguna preguntó por qué cuenta. Y yo cumplí: de aquello no dije ni una palabra."
+        mc_pensamiento "Ninguna preguntó por qué cuenta. Y yo cumplí: el secreto no salió de mí."
 
         mc_pensamiento "La lista ya tenía seis renglones. El quinto era el suyo. El sexto, el mío."
 
@@ -8347,7 +8332,7 @@ label cap2_cumple_m10:
 
         mc "Mucho."
 
-        narrador "Dobló la hoja y se la guardó, feliz. Me quedé sin decir el resto de la frase."
+        narrador "Dobló la hoja y se la guardó, feliz. No le señalé lo que faltaba."
 
         scene bg_departamento_cumple
         with dissolve
@@ -8434,7 +8419,7 @@ label cap2_cumple_m10:
 
         mc "El llavero te queda bien con el overol."
 
-        show yotsuba c2_radiante at pj_habla(0.5)
+        show yotsuba c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
 
         yotsuba "¡Y este no lo eligió Ichika! ¡Lo elegiste tú!"
@@ -8448,7 +8433,7 @@ label cap2_cumple_m10:
 
     elif cumple_eco == "ropa" and atuendo_cap2.get("yotsuba") == "practico":
 
-        show yotsuba c2_radiante at pj_habla(0.5)
+        show yotsuba c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
 
         yotsuba "¡Tenías razón con la ropa! ¡Hoy le di diez vueltas a la casa!"
@@ -8479,7 +8464,7 @@ label cap2_cumple_m10:
 
     itsuki "En la cocina. Por fin."
 
-    narrador "Itsuki ya tenía puesto el plato. Creo que desde la merienda."
+    narrador "Itsuki ya tenía el plato en la mano. No lo había soltado desde la merienda."
 
     jump cap2_cumple_m11
 
@@ -8570,31 +8555,19 @@ label cap2_cumple_m11:
         show nino c2_sonrojada at pj_habla(0.30)
         with disolucion_lenta
 
-        nino "...Fui yo. Estuve probando."
-
-        show nino c2_sonrojada at pj_calla(0.30)
-        show ichika c2_guino at pj_habla(0.10)
-        with disolucion_lenta
-
-        ichika "¿Catorce veces?"
-
-        show ichika c2_guino at pj_calla(0.10)
-        show nino c2_sonrojada at pj_habla(0.30)
-        with disolucion_lenta
-
-        nino "La primera tiene que salir bien."
+        nino "...Fui yo. La primera tiene que salir bien."
 
         narrador "Se le fueron los ojos hacia mí. Sus hermanas hicieron como que no se daban cuenta."
 
-        show nino c2_neutral at pj_habla(0.30)
+        show nino c2_arreglandose at pj_habla(0.30)
         with disolucion_lenta
 
-        nino "Hay tiempo. Voy y vuelvo. Y tú vienes conmigo."
+        nino "Hay tiempo. Voy y vuelvo. Y tú vienes a llevarme las bolsas."
 
         ## --- La excusa: la peor de las cinco ---
 
-        show ichika c2_guino at pj_calla(0.30)
-        show nino c2_neutral at pj_calla(0.45)
+        show ichika c2_neutral at pj_calla(0.30)
+        show nino c2_arreglandose at pj_calla(0.45)
         show miku c2_neutral at pj_calla(0.60)
         show yotsuba c2_sonriendo at pj_calla(0.75)
         with mover
@@ -8602,19 +8575,7 @@ label cap2_cumple_m11:
         show raiha regano at pj_habla(0.10)
         with dissolve
 
-        raiha "¡Alto! ¿Él a qué va?"
-
-        show raiha regano at pj_calla(0.10)
-        show nino c2_neutral at pj_habla(0.45)
-        with disolucion_lenta
-
-        nino "A llevar las bolsas."
-
-        show nino c2_neutral at pj_calla(0.45)
-        show raiha regano at pj_habla(0.10)
-        with disolucion_lenta
-
-        raiha "¡Eso es ayudar!"
+        raiha "¡Alto! ¡Eso es ayudar!"
 
         show raiha regano at pj_calla(0.10)
         show nino c2_neutral at pj_habla(0.45)
@@ -8634,16 +8595,12 @@ label cap2_cumple_m11:
         show raiha preocupada at pj_habla(0.10)
         with disolucion_lenta
 
-        raiha "No sé ni qué pitar."
-
-        narrador "Raiha se lo pensó. Después se quitó el silbato y me lo colgó a mí."
+        narrador "Raiha no supo ni qué pitar. Se quitó el silbato y me lo colgó a mí."
 
         show raiha regano at pj_habla(0.10)
         with disolucion_lenta
 
-        raiha "Yo me quedo vigilando las papas. Si ayudas, te pitas tú. ¿Prometido?"
-
-        mc "Prometido."
+        raiha "Yo me quedo vigilando las papas. ¡Y si ayudas, te pitas tú!"
 
         show raiha regano at pj_calla(0.10)
         show itsuki c2_neutral at pj_habla(0.90)
@@ -8658,15 +8615,12 @@ label cap2_cumple_m11:
         scene bg_calle_comercial_tarde
         with dissolve
 
-        show nino c2_neutral at pj_calla(0.5)
+        show nino c2_neutral at pj_habla(0.5)
         with dissolve
 
         narrador "En la calle comercial ya estaban recogiendo. Nino se acordó de tres cosas más por el camino."
 
         narrador "Me colgó una bolsa del brazo. Pité."
-
-        show nino c2_neutral at pj_habla(0.5)
-        with disolucion_lenta
 
         nino "¿Qué haces?"
 
@@ -8684,13 +8638,9 @@ label cap2_cumple_m11:
         show nino c2_sonrojada at pj_calla(0.5)
         with disolucion_lenta
 
-        mc "Se lo prometí a mi hermana."
-
         narrador "El verdulero nos vio venir y bajó la persiana hasta la mitad. Por si acaso."
 
-        narrador "En la tiendita de importados quedaba un solo frasco de miel. Nino lo pagó sin regatear."
-
-        mc_pensamiento "Eso no se lo había visto hacer nunca."
+        narrador "En la tiendita de importados quedaba un solo frasco de miel. Nino lo pagó sin regatear. Ni un yen."
 
         ## --- CG [NUEVO] · cg_nino_cumple (A31, sección de Nino). Solo cita cálida: sostiene unas 20 líneas ---
         ## Plano POV, de cerca. Nino sola, bajo el toldo de una tiendita de la calle comercial, al final de la tarde:
@@ -8731,12 +8681,12 @@ label cap2_cumple_m11:
 
         mc "Te lo digo."
 
-        nino "¡Idiota! ¡Ahí tenías que decir que me va a quedar bien!"
-
-        mc "Te va a quedar bien."
-
         show nino c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
+
+        nino "¡Idiota! ¡La respuesta era «te va a quedar bien»!"
+
+        mc "Te va a quedar bien."
 
         nino "Ahora ya no vale."
 
@@ -8790,11 +8740,7 @@ label cap2_cumple_m11:
             show nino c2_radiante at pj_habla(0.5)
             with disolucion_lenta
 
-            nino "Ni una quemada."
-
-            mc "Ni una."
-
-            nino "Repítelo."
+            nino "Ni una quemada. Repítelo."
 
             mc "Ni una quemada."
 
@@ -8850,7 +8796,7 @@ label cap2_cumple_m11:
         show nino c2_neutral at pj_calla(0.5)
         with disolucion_lenta
 
-        narrador "Algo arañó la puerta por el otro lado. Creo que era Itsuki."
+        narrador "Algo arañó la puerta por el otro lado. Itsuki, seguro."
 
         narrador "La probé. Nino se cruzó de brazos y dejó de respirar."
 
@@ -8868,9 +8814,9 @@ label cap2_cumple_m11:
         show nino c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
 
-        nino "¿Lo dices porque te lo pedí?"
+        nino "¿De verdad? ¿O porque te lo pedí?"
 
-        mc "Lo digo porque no pienso darle ni un trozo a Itsuki."
+        mc "De verdad. No pienso darle ni un trozo a Itsuki."
 
         show nino c2_radiante at pj_habla(0.5)
         with disolucion_lenta
@@ -8906,16 +8852,19 @@ label cap2_cumple_m11:
 
         nino "...No."
 
+        show nino c2_arreglandose at pj_habla(0.5)
+        with disolucion_lenta
+
         narrador "Se tocó uno de los lazos."
 
         show nino c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
 
-        nino "Estos los usaba cuando tenía el cabello largo. No fui capaz de guardarlos."
+        nino "Estos los usaba cuando tenía el pelo largo. No fui capaz de guardarlos."
 
         mc "Entonces no lo cortaste todo."
 
-        narrador "Iba a contestarme. Le tembló el cuerpo y se puso a picar cebolla. Ya no hacía falta cebolla."
+        narrador "Iba a contestarme. Le tembló la barbilla y se puso a picar cebolla. Ya no hacía falta cebolla."
 
         show nino c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
@@ -8984,12 +8933,6 @@ label cap2_cumple_m11:
         nino "Es la cebolla."
 
         show nino c2_sonrojada at pj_calla(0.30)
-        show yotsuba c2_sonriendo at pj_habla(0.70)
-        with disolucion_lenta
-
-        yotsuba "¡A mí también me hace llorar!"
-
-        show yotsuba c2_sonriendo at pj_calla(0.70)
         show ichika c2_sonriendo at pj_habla(0.10)
         with disolucion_lenta
 
@@ -9020,7 +8963,7 @@ label cap2_cumple_m11:
         show raiha regano at pj_habla(0.10)
         with dissolve
 
-        raiha "¡Falta! ¡Está ayudando!"
+        raiha "¡Alto! ¡Eso es ayudar!"
 
         show raiha regano at pj_calla(0.10)
         show nino c2_neutral at pj_habla(0.45)
@@ -9063,17 +9006,17 @@ label cap2_cumple_m11:
         show raiha emocionada at pj_habla(0.10)
         with disolucion_lenta
 
-        raiha "¡Permitido! ¡Pero si habla, le pito!"
+        raiha "¡Mesa aprobada! ¡Pero si habla, le pito!"
 
         show raiha emocionada at pj_calla(0.10)
-        show yotsuba c2_radiante at pj_habla(0.75)
+        show yotsuba c2_sonriendo at pj_habla(0.75)
         with disolucion_lenta
 
         yotsuba "¡Qué mesa tan alta!"
 
         mc_pensamiento "Quise protestar. Las mesas no protestan."
 
-        show yotsuba c2_radiante at pj_calla(0.75)
+        show yotsuba c2_sonriendo at pj_calla(0.75)
         show itsuki c2_neutral at pj_habla(0.90)
         with disolucion_lenta
 
@@ -9204,7 +9147,7 @@ label cap2_cumple_m11:
     ichika "Miku, todas tienen forma de casco."
 
     show ichika c2_sonriendo at pj_calla(0.10)
-    show yotsuba c2_radiante at pj_habla(0.70)
+    show yotsuba c2_sonriendo at pj_habla(0.70)
     with disolucion_lenta
 
     yotsuba "¡La mía es un sol!"
@@ -9212,7 +9155,7 @@ label cap2_cumple_m11:
     show ichika c2_sonriendo at pj_calla(0.30)
     show nino c2_neutral at pj_calla(0.45)
     show miku c2_neutral at pj_calla(0.60)
-    show yotsuba c2_radiante at pj_calla(0.75)
+    show yotsuba c2_sonriendo at pj_calla(0.75)
     with mover
 
     show raiha emocionada at pj_habla(0.10)
@@ -9253,7 +9196,7 @@ label cap2_cumple_m11:
     show ichika c2_sonriendo at pj_calla(0.10)
     show nino c2_sonriendo at pj_calla(0.30)
     show miku c2_neutral at pj_calla(0.50)
-    show yotsuba c2_radiante at pj_calla(0.70)
+    show yotsuba c2_sonriendo at pj_calla(0.70)
     with mover
 
     if nino_visitada_cap2 and nino_rama_cap2 == "calida":
@@ -9278,14 +9221,14 @@ label cap2_cumple_m11:
         miku_c2 "Al final."
 
         show miku c2_neutral at pj_calla(0.50)
-        show yotsuba c2_sonriendo at pj_habla(0.70)
+        show yotsuba c2_radiante at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "Yo... ya sé a qué sabe."
 
         narrador "Ninguna lo explicó. Nino se dio la vuelta y removió una olla vacía."
 
-        show yotsuba c2_sonriendo at pj_calla(0.70)
+        show yotsuba c2_radiante at pj_calla(0.70)
         show nino c2_sonrojada at pj_habla(0.30)
         with disolucion_lenta
 
@@ -9302,8 +9245,6 @@ label cap2_cumple_m11:
 
             nino "Igual que siempre."
 
-            mc_pensamiento "Así me lo había contado en la calle comercial. Una repetía y la otra se manchaba entera."
-
         ## --- La última: datos["ultima"] ---
 
         if cumple_ultima == "itsuki":
@@ -9313,7 +9254,7 @@ label cap2_cumple_m11:
             show nino c2_neutral at pj_habla(0.30)
             with disolucion_lenta
 
-            nino "Dice él que tú siempre repites."
+            nino "Según él, tú siempre repites."
 
             show nino c2_neutral at pj_calla(0.30)
             show itsuki c2_orgullosa at pj_habla(0.90)
@@ -9331,7 +9272,7 @@ label cap2_cumple_m11:
             nino "¿Qué hacen?"
 
             show nino c2_neutral at pj_calla(0.30)
-            show yotsuba c2_radiante at pj_habla(0.70)
+            show yotsuba c2_saludando at pj_habla(0.70)
             with disolucion_lenta
 
             yotsuba "¡Es la tuya! ¡Siéntate!"
@@ -9379,12 +9320,12 @@ label cap2_cumple_m11:
 
         if nino_visitada_cap2 and nino_rama_cap2 == "tibia":
 
-            show yotsuba c2_radiante at pj_habla(0.70)
+            show yotsuba c2_sonriendo at pj_habla(0.70)
             with disolucion_lenta
 
             yotsuba "¡Saben igual! ¡Igual, igual que antes!"
 
-            show yotsuba c2_radiante at pj_calla(0.70)
+            show yotsuba c2_sonriendo at pj_calla(0.70)
             show nino c2_sonriendo at pj_habla(0.30)
             with disolucion_lenta
 
@@ -9480,13 +9421,10 @@ label cap2_cumple_m11:
 
             narrador "Esperé a que las demás se fueran con sus platos. Nino fregaba la olla de la salsa."
 
-            show nino c2_neutral at pj_calla(0.5)
+            show nino c2_neutral at pj_habla(0.5)
             with dissolve
 
             mc "El otro día, en la calle comercial, dejaste una frase a la mitad."
-
-            show nino c2_neutral at pj_habla(0.5)
-            with disolucion_lenta
 
             nino "Te pedí que la olvidaras."
 
@@ -9515,7 +9453,7 @@ label cap2_cumple_m11:
 
             nino "Si se lo cuentas a mis hermanas, no vuelves a comer aquí."
 
-            narrador "Detrás de la puerta se oyeron cuatro risitas. Sus hermanas nos estaban escuchando."
+            narrador "Detrás de la puerta se oyeron cuatro risitas."
 
             mc_pensamiento "Aquel día le hice caso y me callé. Casi me pierdo esto."
 
@@ -9529,13 +9467,10 @@ label cap2_cumple_m11:
             scene bg_cocina
             with dissolve
 
-            show nino c2_neutral at pj_calla(0.5)
+            show nino c2_neutral at pj_habla(0.5)
             with dissolve
 
             narrador "A sus hermanas se las daba en la mano. A mí, con mantel, servilleta de tela y dos tenedores."
-
-            show nino c2_neutral at pj_habla(0.5)
-            with disolucion_lenta
 
             nino "Buen provecho."
 
@@ -9693,6 +9628,9 @@ label cap2_cumple_m11:
 
         mc "Puedes quitarte la torera."
 
+        show nino c2_arreglandose at pj_habla(0.5)
+        with disolucion_lenta
+
         nino "¿Y arruinar el conjunto? Ni loca."
 
     elif cumple_eco == "ropa" and atuendo_cap2.get("nino") == "detalle":
@@ -9701,7 +9639,7 @@ label cap2_cumple_m11:
 
         mc "Es una servilleta."
 
-        show nino c2_neutral at pj_habla(0.5)
+        show nino c2_arreglandose at pj_habla(0.5)
         with disolucion_lenta
 
         nino "Siempre hay que buscar lo que mejor le queda a cada uno."
@@ -9710,7 +9648,7 @@ label cap2_cumple_m11:
 
         mc "Te queda bien."
 
-        show nino c2_neutral at pj_habla(0.5)
+        show nino c2_arreglandose at pj_habla(0.5)
         with disolucion_lenta
 
         nino "Ya lo sé. ¿La torera?"
@@ -9788,13 +9726,25 @@ label cap2_cumple_m12:
     show nino c2_neutral at pj_habla(0.30)
     with disolucion_lenta
 
-    nino "Te comiste cinco hamburguesas."
+    if cumple_ultima == "itsuki":
+
+        nino "Te comiste seis hamburguesas."
+
+    else:
+
+        nino "Te comiste cinco hamburguesas."
 
     show nino c2_neutral at pj_calla(0.30)
     show itsuki c2_orgullosa at pj_habla(0.90)
     with disolucion_lenta
 
-    itsuki "Exacto. Eran cinco y se acabaron. Ahí empezó el problema."
+    if cumple_ultima == "itsuki":
+
+        itsuki "Cinco. La sexta solo la terminé. Y ahí empezó el problema."
+
+    else:
+
+        itsuki "Exacto. Eran cinco y se acabaron. Ahí empezó el problema."
 
     show itsuki c2_orgullosa at pj_calla(0.90)
     show yotsuba c2_sonriendo at pj_habla(0.70)
@@ -9806,22 +9756,72 @@ label cap2_cumple_m12:
     show miku c2_neutral at pj_habla(0.50)
     with disolucion_lenta
 
-    miku_c2 "Yo no diría que no."
+    miku_c2 "Yo tengo sitio."
 
     show miku c2_neutral at pj_calla(0.50)
     show ichika c2_guino at pj_habla(0.10)
     with disolucion_lenta
 
-    ichika "Yo tampoco. Y juro que ya cené."
+    ichika "Yo también. Y juro que ya cené."
 
     show ichika c2_guino at pj_calla(0.10)
-    show nino c2_neutral at pj_habla(0.30)
+    show nino c2_sonrojada at pj_habla(0.30)
     with disolucion_lenta
 
     nino "¿¡Pero cómo es que no se llenan!?"
 
+    show nino c2_sonrojada at pj_calla(0.30)
+    show itsuki c2_orgullosa at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Se abre la asamblea. Punto uno: hay hambre. Punto dos: no hay comida."
+
+    show itsuki c2_orgullosa at pj_calla(0.90)
+    show yotsuba c2_neutral at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "¿Y el punto tres?"
+
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "El punto tres son las ideas. Las escucho."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show miku c2_neutral at pj_habla(0.50)
+    with disolucion_lenta
+
+    miku_c2 "Hay un castillo que tenía comida escondida en las paredes. Por si se quedaban encerrados."
+
+    narrador "Itsuki le dio dos golpes a la pared de la sala, para ver si había algo dentro."
+
+    show miku c2_neutral at pj_calla(0.50)
+    show itsuki c2_radiante at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "¡Ahí hay algo! ¡Puede ser comida!"
+
+    show itsuki c2_radiante at pj_calla(0.90)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Dentro solo hay cables, Itsuki."
+
+    show nino c2_neutral at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Qué oportunidad perdida."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show ichika c2_sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    ichika "Miku, la próxima vez cuéntale historias sin comida."
+
     show ichika c2_guino at pj_calla(0.30)
-    show nino c2_neutral at pj_calla(0.45)
+    show nino c2_sonrojada at pj_calla(0.45)
     show miku c2_neutral at pj_calla(0.60)
     show yotsuba c2_sonriendo at pj_calla(0.75)
     with mover
@@ -9837,7 +9837,7 @@ label cap2_cumple_m12:
     with dissolve
 
     show ichika c2_guino at pj_calla(0.10)
-    show nino c2_neutral at pj_calla(0.30)
+    show nino c2_sonrojada at pj_calla(0.30)
     show miku c2_neutral at pj_calla(0.50)
     show yotsuba c2_sonriendo at pj_calla(0.70)
     with mover
@@ -9891,7 +9891,7 @@ label cap2_cumple_m12:
         scene bg_departamento_cumple_noche
         with dissolve
 
-        show itsuki c2_neutral at pj_calla(0.5)
+        show itsuki c2_neutral at pj_habla(0.5)
         with dissolve
 
         narrador "Subió a su cuarto y bajó con su caja de almuerzo. Escondía algo detrás. Era la libreta."
@@ -9950,36 +9950,37 @@ label cap2_cumple_m12:
         scene bg_calle_puestos_noche
         with dissolve
 
-        ## --- CG [NUEVO] · cg_itsuki_cumple (A31, sección de Itsuki). Solo cita cálida: sostiene unas 23 líneas ---
+        ## --- CG [NUEVO] · cg_itsuki_cumple (A31, sección de Itsuki). Solo cita cálida: sostiene unas 25 líneas ---
         ## Plano POV. Itsuki sola, de noche, en la entrada de la calle de puestos, bajo dos filas de farolillos rojos
         ## encendidos. Con un brazo aprieta la libreta cerrada contra el pecho; en la otra mano lleva la caja de
         ## almuerzo abierta y vacía, y se la enseña a la cámara. Seria y sonrojada. Ropa de calle, horquillas de
         ## estrella. Detrás, los puestos desenfocados y algo de vapor. Sin letras. Sin el protagonista.
         ## Mientras no exista, la escena va con sprites, tal como está.
 
-        show itsuki c2_neutral at pj_calla(0.5)
+        show itsuki c2_neutral at pj_habla(0.5)
         with dissolve
 
         narrador "Los farolillos ya estaban encendidos. Itsuki se paró en la entrada de la calle."
 
-        show itsuki c2_neutral at pj_habla(0.5)
-        with disolucion_lenta
-
         itsuki "La última vez te hice una promesa. La próxima invitaba yo."
 
-        mc "Y no la apuntaste. Decías que te ibas a acordar."
+        mc "Y no la apuntaste. Te ibas a acordar tú sola."
 
         show itsuki c2_orgullosa at pj_habla(0.5)
         with disolucion_lenta
 
         itsuki "Me acordé todos los días."
 
-        narrador "Se oyó a sí misma. Apretó la libreta hasta doblarle una esquina."
+        narrador "Itsuki oyó lo que acababa de confesar. Quiso arreglarlo."
 
         show itsuki c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
 
-        itsuki "...Tengo buena memoria."
+        itsuki "Rectifico. Casi todos."
+
+        mc "¿Cuál no?"
+
+        itsuki "...Lo estoy buscando."
 
         mc "¿Y la caja?"
 
@@ -10054,10 +10055,56 @@ label cap2_cumple_m12:
 
             $ cumple_libreta = cumple_datos.get("libreta")
 
-        scene bg_departamento_cumple_noche
+        ## --- La vuelta, despacio: vale para los tres finales del minijuego. El gesto de ella y lo que él entiende ---
+
+        scene bg_calle_puestos_noche
         with dissolve
 
         play music cita_itsuki fadeout 1.5 fadein 1.5
+
+        show itsuki c2_neutral at pj_calla(0.5)
+        with dissolve
+
+        narrador "La bolsa pesaba mucho. Cada uno la agarró de un lado y la llevamos entre los dos."
+
+        narrador "Itsuki caminaba despacio. Con comida caliente en la mano. Eso no lo hace nunca."
+
+        mc "Se va a enfriar."
+
+        show itsuki c2_neutral at pj_habla(0.5)
+        with disolucion_lenta
+
+        itsuki "Lo sé."
+
+        mc "Tu casa está a diez minutos."
+
+        show itsuki c2_sonrojada at pj_habla(0.5)
+        with disolucion_lenta
+
+        itsuki "Hoy pueden ser quince."
+
+        show itsuki c2_sonrojada at pj_calla(0.5)
+        with disolucion_lenta
+
+        narrador "Una pareja venía de frente. Itsuki no soltó la bolsa: se pegó a mí para dejarlos pasar."
+
+        narrador "La pareja ya iba por la esquina. Ella seguía pegada a mi brazo."
+
+        mc "Ya pasaron."
+
+        show itsuki c2_sonrojada at pj_habla(0.5)
+        with disolucion_lenta
+
+        itsuki "Vienen más."
+
+        narrador "No venía nadie."
+
+        mc_pensamiento "Itsuki dejaba enfriar la cena por caminar un rato más conmigo. Eso no hacía falta apuntarlo."
+
+        scene bg_departamento_cumple_noche
+        with dissolve
+
+        play music cita_itsuki if_changed fadeout 1.5 fadein 1.5
 
         show ichika c2_neutral at pj_calla(0.10)
         show nino c2_neutral at pj_calla(0.30)
@@ -10085,12 +10132,12 @@ label cap2_cumple_m12:
 
             narrador "Volvimos con todo. Y con un maíz asado de más. Itsuki se lo dio a Nino."
 
-            show nino c2_neutral at pj_habla(0.30)
+            show nino c2_sonrojada at pj_habla(0.30)
             with disolucion_lenta
 
             nino "Yo había pedido «nada»."
 
-            show nino c2_neutral at pj_calla(0.30)
+            show nino c2_sonrojada at pj_calla(0.30)
             show itsuki c2_neutral at pj_habla(0.90)
             with disolucion_lenta
 
@@ -10195,7 +10242,7 @@ label cap2_cumple_m12:
 
         ## --- El regalo de Itsuki: comida que no se apunta ---
 
-        show itsuki c2_neutral at pj_calla(0.5)
+        show itsuki c2_neutral at pj_habla(0.5)
         with dissolve
 
         narrador "Cuando las demás estaban distraídas, Itsuki me puso su caja en las manos. Pesaba."
@@ -10270,7 +10317,7 @@ label cap2_cumple_m12:
 
         narrador "La voz de Miku venía de la sala. Hubo un silencio largo."
 
-        show itsuki c2_sonrojada at pj_calla(0.5)
+        show itsuki c2_sonrojada at pj_habla(0.5)
         with dissolve
 
         narrador "Itsuki volvió a abrir la puerta para tener algo de luz. Desde el sofá se oía el silbato."
@@ -10293,6 +10340,25 @@ label cap2_cumple_m12:
 
         mc_pensamiento "Itsuki. Cinco horas. Con comida en una caja. Nunca he visto nada tan heroico."
 
+        show itsuki c2_neutral at pj_habla(0.5)
+        with disolucion_lenta
+
+        itsuki "A las 5 las conté. Eran tres. A las 6 las volví a contar, por si acaso."
+
+        mc "¿Y después?"
+
+        show itsuki c2_sonrojada at pj_habla(0.5)
+        with disolucion_lenta
+
+        itsuki "Después cerré bien la tapa. Nos estábamos mirando demasiado."
+
+        mc "Eres muy fuerte."
+
+        show itsuki c2_orgullosa at pj_habla(0.5)
+        with disolucion_lenta
+
+        itsuki "Gracias. Nadie lo sabe."
+
         mc "Espera. ¿Tenías comida todo este tiempo? ¿Y la emergencia?"
 
         show itsuki c2_sonrojada at pj_habla(0.5)
@@ -10300,7 +10366,7 @@ label cap2_cumple_m12:
 
         itsuki "Esa era la emergencia. No sabía cuánto más iba a aguantar."
 
-        show itsuki c2_neutral at pj_habla(0.5)
+        show itsuki c2_sonriendo at pj_habla(0.5)
         with disolucion_lenta
 
         itsuki "Las estaba guardando para ti. Es mi regalo."
@@ -10308,6 +10374,9 @@ label cap2_cumple_m12:
         if itsuki_visitada_cap2 and itsuki_rama_cap2 == "tibia":
 
             ## La disculpa sigue abierta: es la razón que ella tiene para verlo. Otro «casi», como el de los farolillos.
+
+            show itsuki c2_neutral at pj_habla(0.5)
+            with disolucion_lenta
 
             narrador "Se llevó la mano al fajín y sacó la libreta. La sostuvo un momento, sin abrirla."
 
@@ -10331,6 +10400,9 @@ label cap2_cumple_m12:
         elif itsuki_visitada_cap2 and itsuki_rama_cap2 == "fria":
 
             ## Cobra «saldado» (cita) y la línea nueva de G11, Mov. 5: «Cuatro bocados».
+
+            show itsuki c2_neutral at pj_habla(0.5)
+            with disolucion_lenta
 
             narrador "Sacó la libreta y la abrió por la última línea: «Cuatro bocados»."
 
@@ -10376,12 +10448,9 @@ label cap2_cumple_m12:
 
             narrador "Nino se lo pensó."
 
-            nino "...Eso sí me lo creo."
+            nino "Tacaño. Y no toques nada del refrigerador."
 
             narrador "Los pasos se alejaron. Itsuki salió de detrás de la puerta con los ojos brillantes."
-
-            show itsuki c2_sonriendo at pj_habla(0.5)
-            with disolucion_lenta
 
             itsuki "Mentiste por mi comida."
 
@@ -10403,7 +10472,7 @@ label cap2_cumple_m12:
 
         play sound audio.sfx_estomago volume 1.0
 
-        narrador "Con la segunda le rugió el estómago. Se oyó en toda la cocina."
+        narrador "Con la segunda se oyó un rugido en toda la cocina."
 
         mc "¿Quieres?"
 
@@ -10460,7 +10529,7 @@ label cap2_cumple_m12:
         show raiha hablando at pj_habla(0.10)
         with disolucion_lenta
 
-        raiha "...Eso está permitido."
+        raiha "...Entonces no es falta."
 
         show raiha hablando at pj_calla(0.10)
         show nino c2_neutral at pj_habla(0.45)
@@ -10566,14 +10635,14 @@ label cap2_cumple_m12:
 
     elif cumple_eco == "ropa" and atuendo_cap2.get("itsuki") == "practico":
 
-        mc "En el acuario te dije que tu ropa era normal."
+        mc "En el acuario llamé «normal» a tu ropa."
 
         show itsuki c2_neutral at pj_habla(0.5)
         with disolucion_lenta
 
         itsuki "Lo recuerdo. Con exactitud."
 
-        mc "Me faltó decirte que te queda bien."
+        mc "Me faltó la otra mitad: te queda bien."
 
         show itsuki c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
@@ -10607,7 +10676,7 @@ label cap2_cumple_m12:
         show itsuki c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
 
-        itsuki "...Eso ya me lo habías dicho."
+        itsuki "...Eso ya me lo contaste en el acuario."
 
     scene bg_departamento_cumple_noche
     with dissolve
@@ -10621,7 +10690,7 @@ label cap2_cumple_m12:
     raiha "¡Cinco regalos! ¡Ya están todos!"
 
     show raiha emocionada at pj_calla(0.30)
-    show yotsuba c2_sonriendo at pj_habla(0.70)
+    show yotsuba c2_sonrojada at pj_habla(0.70)
     with disolucion_lenta
 
     yotsuba "Todavía no."
@@ -10646,15 +10715,12 @@ label cap2_cumple_m13:
 
     play music cumpleanos fadeout 1.5 fadein 1.5
 
-    show raiha regano at pj_calla(0.5)
+    show raiha regano at pj_habla(0.5)
     with dissolve
 
     narrador "Raiha se quedó a mi lado, para vigilar que no hiciera trampa. Ya le habían contado el plan."
 
-    show raiha regano at pj_habla(0.5)
-    with disolucion_lenta
-
-    raiha "¡No te gires!"
+    raiha "¡No te des la vuelta!"
 
     mc "¿Qué están preparando?"
 
@@ -10704,7 +10770,13 @@ label cap2_cumple_m13:
 
         narrador "Diez minutos después volvió a abrirse la puerta. Venían sin aliento."
 
-        ichika "No siento las piernas. Que alguien me lleve al sofá."
+        if ichika_beat_cap2 == "fria":
+
+            ichika "Me duelen las piernas. Todo el día de pie, y ahora a correr."
+
+        else:
+
+            ichika "No siento las piernas. Que alguien me lleve al sofá."
 
         nino "¡No agites la bolsa, Yotsuba!"
 
@@ -10714,7 +10786,7 @@ label cap2_cumple_m13:
 
         miku_c2 "Más bajo. Nos está oyendo."
 
-        mc "Las estoy oyendo."
+        mc "Un poco."
 
         yotsuba "¡No oíste nada!"
 
@@ -10739,14 +10811,14 @@ label cap2_cumple_m13:
 
         narrador "Entre todas me tendían un pudín de tienda, con una cucharita de plástico encima."
 
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Sorpresa!"
 
         mc "¿Fueron corriendo hasta la tienda por esto?"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show ichika c2_sonriendo at pj_habla(0.10)
         with disolucion_lenta
 
@@ -10761,12 +10833,12 @@ label cap2_cumple_m13:
         mc "No estoy poniendo ninguna cara."
 
         show nino c2_sonrojada at pj_calla(0.30)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Sí la pones! ¡Es la misma que puso Raiha con el tiburón ballena!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show miku c2_sonriendo at pj_habla(0.50)
         with disolucion_lenta
 
@@ -10805,7 +10877,7 @@ label cap2_cumple_m13:
         show miku c2_sonriendo at pj_calla(0.50)
         with disolucion_lenta
 
-        narrador "Yotsuba se había quedado quieta. Era la primera vez que se lo oía a sus hermanas."
+        narrador "Yotsuba las miró una por una. Sus hermanas nunca le habían contado eso."
 
         mc_pensamiento "Aquellos pudines los compró Yotsuba a última hora. Me lo contó hace un mes, en voz baja."
 
@@ -10818,7 +10890,13 @@ label cap2_cumple_m13:
         show ichika c2_guino at pj_habla(0.10)
         with disolucion_lenta
 
-        ichika "De nada. Y ahora, una silla. Para mí."
+        if ichika_beat_cap2 == "fria":
+
+            ichika "De nada. Voy por servilletas."
+
+        else:
+
+            ichika "De nada. Y ahora, una silla. Para mí."
 
         ## --- Fin del CG 46 · cg_cumple_pudin ---
         ## Los comen todos juntos, en el suelo.
@@ -10832,12 +10910,12 @@ label cap2_cumple_m13:
         show raiha hablando at pj_calla(0.10)
         with dissolve
 
-        show yotsuba c2_radiante at pj_habla(0.75)
+        show yotsuba c2_sonriendo at pj_habla(0.75)
         with disolucion_lenta
 
         yotsuba "¡Quedaban siete! ¡Los trajimos todos!"
 
-        show yotsuba c2_radiante at pj_calla(0.75)
+        show yotsuba c2_sonriendo at pj_calla(0.75)
         show itsuki c2_neutral at pj_habla(0.90)
         with disolucion_lenta
 
@@ -10868,9 +10946,49 @@ label cap2_cumple_m13:
 
         nino "...Un poco mejor."
 
-        narrador "Nos sentamos en el suelo, en círculo. Itsuki terminó antes de que yo quitara la tapa."
+        if ichika_beat_cap2 == "fria":
 
-        show nino c2_sonrojada at pj_calla(0.45)
+            ## Beat frío: lleva todo el día de pie. Sus hermanas la sientan lo que dura el pudín; en la foto de G13 vuelve a estar de pie.
+
+            narrador "Nos sentamos en el suelo, en círculo. Ichika seguía de pie, repartiendo servilletas."
+
+            show nino c2_neutral at pj_habla(0.45)
+            with disolucion_lenta
+
+            nino "Ichika. Siéntate."
+
+            show nino c2_neutral at pj_calla(0.45)
+            show ichika c2_guino at pj_habla(0.30)
+            with disolucion_lenta
+
+            ichika "Enseguida."
+
+            narrador "Las cuatro tiraron de ella a la vez. Cayó sentada en medio del círculo."
+
+            show ichika c2_guino at pj_calla(0.30)
+            show itsuki c2_neutral at pj_habla(0.90)
+            with disolucion_lenta
+
+            itsuki "Ese «enseguida» duró siete horas."
+
+            show itsuki c2_neutral at pj_calla(0.90)
+            show ichika c2_sonrojada at pj_habla(0.30)
+            with disolucion_lenta
+
+            ichika "...Qué cómodo es el suelo."
+
+            narrador "No se había sentado en todo el día. Aguantó ahí lo que duró el pudín."
+
+            narrador "Itsuki se acabó su pudín antes de que yo abriera el mío."
+
+            show ichika c2_sonrojada at pj_calla(0.30)
+
+        else:
+
+            narrador "Nos sentamos en el suelo, en círculo. Itsuki se acabó su pudín antes de que yo abriera el mío."
+
+            show nino c2_sonrojada at pj_calla(0.45)
+
         show itsuki c2_neutral at pj_habla(0.90)
         with disolucion_lenta
 
@@ -10904,7 +11022,13 @@ label cap2_cumple_m13:
 
             mc "De verdad."
 
-            narrador "Al otro lado del círculo, Ichika cerró los ojos y se hizo la dormida."
+            if ichika_beat_cap2 == "fria":
+
+                narrador "Al otro lado del círculo, Ichika se puso a mirar su pudín con muchísima atención."
+
+            else:
+
+                narrador "Al otro lado del círculo, Ichika cerró los ojos y se hizo la dormida."
 
             show yotsuba c2_radiante at pj_habla(0.5)
             with disolucion_lenta
@@ -10955,7 +11079,7 @@ label cap2_cumple_m13:
         show ichika c2_sonriendo at pj_calla(0.30)
         show nino c2_neutral at pj_calla(0.45)
         show miku c2_neutral at pj_calla(0.60)
-        show yotsuba c2_radiante at pj_habla(0.75)
+        show yotsuba c2_sonriendo at pj_habla(0.75)
         show itsuki c2_neutral at pj_calla(0.90)
         with dissolve
 
@@ -10963,7 +11087,7 @@ label cap2_cumple_m13:
 
         mc "¿A mí? ¿Para qué?"
 
-        show yotsuba c2_radiante at pj_calla(0.75)
+        show yotsuba c2_sonriendo at pj_calla(0.75)
         show ichika c2_sonriendo at pj_habla(0.30)
         with disolucion_lenta
 
@@ -11018,7 +11142,7 @@ label cap2_cumple_m13:
         narrador "En el pecho me quedó un «¡Vivan los novios!» enorme. Ninguna quiso leerlo en voz alta."
 
         show ichika c2_guino at pj_calla(0.30)
-        show yotsuba c2_radiante at pj_habla(0.75)
+        show yotsuba c2_saludando at pj_habla(0.75)
         with disolucion_lenta
 
         yotsuba "¡Y ahora le escribimos encima! ¡Como a los paquetes de verdad!"
@@ -11029,7 +11153,7 @@ label cap2_cumple_m13:
         show ichika c2_guino at pj_calla(0.10)
         show nino c2_neutral at pj_calla(0.30)
         show miku c2_neutral at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_saludando at pj_calla(0.70)
         with mover
 
         narrador "El rotulador fue pasando de mano en mano. Escribían donde yo no alcanzaba a leer."
@@ -11088,7 +11212,7 @@ label cap2_cumple_m13:
         scene bg_departamento_cumple_noche
         with dissolve
 
-        narrador "Doblé el papel en cuatro y me lo guardé en el bolsillo de la camisa buena."
+        narrador "Doblé el papel muchas veces y me lo guardé en el bolsillo de la camisa buena."
 
         mc_pensamiento "A mi padre le sobran metros y metros de ese papel. Este trozo no se lo devuelvo."
 
