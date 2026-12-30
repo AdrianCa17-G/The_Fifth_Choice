@@ -165,6 +165,9 @@ APERTURA → interc. 1 → HUB 1 → cita → interc. 2 → BEAT Yotsuba
 → VÍSPERA → CUMPLEAÑOS → barra con leyenda → créditos → «Continuará» → cap3_inicio
 ```
 
+La cita 3 es el 29 o el 30 de abril, y el 15 de abril va en la interconexión 3 (RV1). Detalle en
+`SIEMBRAS_CAP2.md`.
+
 Final malo (§2): con 2 frías, la partida sale tras la cita 2 (variante A) o tras la
 cita 3 (variante B) y no llega al cumpleaños.
 
@@ -380,7 +383,7 @@ Reglas comunes:
     quieren disculparse, pero el orgullo los frena.
   - **Encima, marcas según la rama del Cap. 1:** el «…» de Miku solo desaparece si
     fue cálida; Yotsuba solo lo llama «tutor» en la fría (en la Llegada, la del Cap. 1; después,
-    la de su cita del Cap. 2); etc.
+    la de su cita del Cap. 2). En su beat depende de `yotsuba_marca_beat`, no de la opción elegida (RV1); etc.
 - **El MC no se hace el ciego.** En la cálida nombra en un pensamiento lo que acaba de ver; en la tibia se da cuenta y admite que no tiró del hilo; en la fría también se da cuenta, lo archiva y sigue siendo útil. La fría es el MC del día 1 porque elige no mirar, no porque no vea.
 - **Anatomía: las cinco citas tienen 6 movimientos.**
   1. Llegada (CG 1).
@@ -524,7 +527,7 @@ corta.
 - **Grieta:** le llega un mensaje del club: alguien se lesionó, y ella se ofrece a
   cubrirla antes de terminar de leerlo.
 - **Cálida:** «¿Y tú qué quieres hacer hoy?». Por primera vez le dice que no al club,
-  y no sabe qué hacer con las manos.
+  y guarda y saca el celular sin decidirse. La opción es «Pedirle un minuto antes de que lo envíe.» (RV1)
 - **Tibia:** «Decirle que vaya tranquila. La espero aquí.» Ella se va al club y él se
   queda con el algodón de azúcar.
 - **Fría:** «Buscarle el bus más rápido para que llegue a tiempo.» Ella se va, lo llama
@@ -997,7 +1000,8 @@ cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
   del acuario; su sprite de calle sale después. Vale también para la interfaz: por eso la
   tarjeta del capítulo y el menú del álbum esperan al final de la apertura (27/12).
 - **`c2_radiante`** se estrena en la cita de cada hermana, en un momento que ven las tres
-  ramas, y se repite una vez solo en la cálida. No sale en la apertura.
+  ramas, y se repite una vez solo en la cálida. No sale en la apertura. Excepción: Yotsuba ya lo usa en su beat, que puede ir antes que su
+  cita, y en el cumpleaños lo llevan varias en todas las rutas.
 - **Atuendos decididos (A00, 02/12/2026):**
 
   | Hermana | Atuendo | Rasgo fijo | Expresión propia |
@@ -1135,7 +1139,7 @@ Palabras de diálogo, todas las ramas:
 
   | Cita | Palabras (19/12/2026) | Qué se hace |
   |---|---|---|
-  | Yotsuba | 2.546 | Nada |
+  | Yotsuba | 2.492 (RV1, 30/12) | Nada |
   | Ichika | 2.648 | Nada |
   | Miku | 2.385 | Ampliar ~115 en RV3 (9 ene) |
   | Nino | 2.472 (27/12, con las tres líneas del verdulero) | Quizá ~28: se decide en RV4 (10 ene) |

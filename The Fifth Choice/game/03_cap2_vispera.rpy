@@ -985,8 +985,6 @@ label cap2_vispera_entra:
 
         narrador "Raiha me miró a mí. Yo miré la lámpara. Era una lámpara muy interesante."
 
-        mc_pensamiento "Sabía perfectamente qué cosa era. La llevé dibujada en la muñeca hasta que se borró sola."
-
         show yotsuba c2_sonrojada at pj_calla(0.72)
         show raiha hablando at pj_habla(0.25)
         with disolucion_lenta
@@ -1108,20 +1106,7 @@ label cap2_vispera_entra:
 
         mc_pensamiento "Iba a pedírsela. Pero era un pedacito de boda, y me gustó que lo guardara ella."
 
-    elif escondite_cap2 == "nada" and marca_beat("yotsuba") == "fria":
-
-        show yotsuba c2_sonriendo at pj_habla(0.72)
-        with disolucion_lenta
-
-        yotsuba "¡Se te cayó un trozo de boda, tutor!"
-
-        mc "No es mía."
-
-        yotsuba "¡Pues felicidades igual!"
-
-        narrador "Me lo devolvió con una pequeña reverencia."
-
-    elif escondite_cap2 == "nada":
+    elif escondite_cap2 == "nada" and marca_beat("yotsuba") != "fria":
 
         show yotsuba c2_sonriendo at pj_habla(0.72)
         with disolucion_lenta
@@ -2793,7 +2778,7 @@ label vispera_collage_yotsuba:
 
     if yotsuba_beat_cap2 == "calida":
 
-        mc_pensamiento "Este año los días los conté yo. Escribí 29 números, y ella los revisó todos, uno por uno."
+        mc_pensamiento "Este año los días los conté yo. Los 29. Y ella los revisó todos, uno por uno."
 
         mc_pensamiento "También puse su nombre en la lista. Nino escribió al lado: «Esto es cosa nuestra»."
 

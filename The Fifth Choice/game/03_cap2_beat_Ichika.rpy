@@ -119,7 +119,7 @@ label cap2_beat_ichika:
         show yotsuba c2_sonriendo at pj_habla(0.70)
         with dissolve
 
-        narrador "Yotsuba asintió con fuerza. Ese número ya no lo decía ella."
+        narrador "Yotsuba asintió con fuerza. El 11 me tocaba a mí."
 
         yotsuba "¡Y en 5 días empieza la Golden Week!"
 
@@ -130,7 +130,7 @@ label cap2_beat_ichika:
 
     yotsuba "Problema: son seis días y nunca estamos libres a la vez."
 
-    yotsuba "Yo tengo entrenamiento todas las mañanas. ¡Y el torneo es el 1, todo el día!"
+    yotsuba "Yo entreno casi todas las mañanas. ¡Y el torneo es el 1, todo el día!"
 
     show yotsuba c2_saludando at pj_calla(0.70)
     show nino c2_neutral at pj_habla(0.25)
@@ -391,6 +391,17 @@ label cap2_beat_ichika:
     narrador "Ichika ni suspiró. Tachó tres cuadros, escribió encima y volvió a girar el mantel."
 
     ichika "Ya está. Itsuki, compras el 1 en vez del 2: el 2 estamos todas en la grada."
+
+    ## Siembra: se cobra en las interconexiones 5 y 6 (SIEMBRAS_CAP2.md).
+    show ichika c2_neutral at pj_calla(0.5)
+    show yotsuba c2_sonrojada at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "¿Todas? ¿En la grada? ¿Por mí?"
+
+    show yotsuba c2_sonrojada at pj_calla(0.70)
+    show ichika c2_neutral at pj_habla(0.5)
+    with disolucion_lenta
 
     ichika "Y la clase de Yotsuba del 2 pasa al 30. El 2 llega a casa sin piernas."
 

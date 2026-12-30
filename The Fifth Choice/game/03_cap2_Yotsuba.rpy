@@ -113,7 +113,7 @@ label cap2_cita_yotsuba:
 
     yotsuba "¡Miras la rueda de la fortuna igualito que Raiha miraba al tiburón!"
 
-    mc_pensamiento "No supe qué contestarle."
+    mc_pensamiento "Raiha dejó la nariz marcada en el cristal. Yo disimulaba mejor. O eso creía."
 
     narrador "Me dio un boleto. El otro lo guardó en el bolsillo del overol, junto al llavero."
 
@@ -205,7 +205,7 @@ label cap2_cita_yotsuba:
 
     narrador "Se fue directo a la entrada sin esperarme. Como siempre."
 
-    mc_pensamiento "Mi primer día libre en semanas. Y lo iba a pasar en una montaña rusa."
+    mc_pensamiento "Un día libre entero. Y lo iba a pasar en una montaña rusa."
 
     hide yotsuba
     with dissolve
@@ -472,8 +472,6 @@ label cap2_yotsuba_m2:
 
             yotsuba "¡Es exactamente lo mismo!"
 
-            mc_pensamiento "Me había devuelto mi propia frase. Y con la misma cara que puse yo."
-
             narrador "Me quitó el boleto y miró las rayitas de cerca."
 
             yotsuba "Escalones, fila, subida... ¡Ay, no! Son tres de verdad."
@@ -520,7 +518,7 @@ label cap2_yotsuba_m2:
 
             yotsuba "¡Pues te aviso! ...Pero solo si de verdad se hace tarde."
 
-            narrador "Se quedó mirándome la muñeca vacía un segundo de más."
+            narrador "Se quedó mirándome la muñeca vacía."
 
     narrador "Con el pañuelo frío en la frente, el parque por fin dejó de dar vueltas."
 
@@ -584,7 +582,7 @@ label cap2_yotsuba_m3:
 
     narrador "Leyó la primera línea. Y la sonrisa se le fue apagando."
 
-    yotsuba "Hoy hay torneo de relevos. La de primero se torció el tobillo calentando."
+    yotsuba "Hoy hay carrera de relevos. Una chica de primer año se torció el tobillo."
 
     yotsuba "Les falta alguien para el tercer tramo."
 
@@ -602,11 +600,7 @@ label cap2_yotsuba_m3:
 
     mc_pensamiento "No se lo pedían a ella. Se lo pedían a cualquiera."
 
-    mc_pensamiento "Y ella dijo que sí antes de terminar de leer."
-
     yotsuba "¡Bueno! Si me necesitan, voy. Para eso estoy, ¿no?"
-
-    mc_pensamiento "«Para eso estoy.» Y lo dijo contenta."
 
     narrador "Tenía el pulgar encima de «Enviar». Todavía no lo había apretado."
 
@@ -641,9 +635,7 @@ label cap2_yotsuba_m4:
 
     narrador "Se rió. Ya estaba sonriendo otra vez, como si nada."
 
-    mc_pensamiento "Hace un minuto estaba contando las vueltas de una taza."
-
-    mc_pensamiento "Y ahora ya estaba calculando cuánto tardaba en irse."
+    mc_pensamiento "En un minuto pasó de contar vueltas a calcular cuánto tardaba en irse."
 
     yotsuba "¿Qué pasa? ¿Por qué me miras así?"
 
@@ -663,9 +655,9 @@ label cap2_yotsuba_m4:
 
     menu:
 
-        mc_pensamiento "Tiene el pulgar en «Enviar». Y me está mirando a mí."
+        mc_pensamiento "El mensaje ya está escrito. Solo falta que yo conteste."
 
-        "Preguntarle qué quiere hacer ella, antes de que conteste.":
+        "Pedirle un minuto antes de que lo envíe.":
             jump cap2_yotsuba_m4a
 
         "Decirle que vaya tranquila. La espero aquí.":
@@ -723,8 +715,6 @@ label cap2_yotsuba_m4a:
 
     narrador "Guardó el celular. Lo volvió a sacar. Lo volvió a guardar."
 
-    mc_pensamiento "No sabía qué hacer con las manos."
-
     show yotsuba c2_sonrojada at pj_calla(0.5)
     with disolucion_lenta
 
@@ -763,8 +753,6 @@ label cap2_yotsuba_m4b:
     with dissolve
 
     narrador "Salió corriendo hacia la salida. No miró atrás."
-
-    mc_pensamiento "Fui amable. Eso creo."
 
     mc_pensamiento "Pero no le pregunté si quería irse. Solo le dije que podía."
 
@@ -846,7 +834,7 @@ label cap2_yotsuba_m5:
         show yotsuba c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
 
-        yotsuba "¡Es que no sé! Nunca me lo pregunto."
+        yotsuba "¡Es que no sé! Raiha me preguntó lo mismo, y todavía lo estoy pensando."
 
         narrador "Se quedó un buen rato mirando el parque. Esta vez no tenía prisa."
 
@@ -1040,8 +1028,6 @@ label cap2_yotsuba_m6:
 
         narrador "No me soltó la mano enseguida. Se quedó mirando por la ventana, roja hasta las orejas."
 
-        mc_pensamiento "Ahí arriba lo entendí."
-
         mc_pensamiento "No quería que la cabina volviera a bajar. Y no era por la vista."
 
         yotsuba "¡No te lo borres, eh! ...Por lo menos hasta mañana."
@@ -1134,9 +1120,7 @@ label cap2_yotsuba_m6:
 
         narrador "«¡Llegamos segundas! ¡Gracias por lo del bus, tutor!»"
 
-        mc_pensamiento "Me dio las gracias por el bus. Por el día, no."
-
-        mc_pensamiento "Yo tampoco se las di a ella. Y los boletos eran suyos."
+        mc_pensamiento "Ella me invitó al parque. Y encima me daba las gracias."
 
         narrador "Dejé el boleto en el escritorio."
 

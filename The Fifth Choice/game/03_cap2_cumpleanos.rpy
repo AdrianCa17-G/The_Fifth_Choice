@@ -1877,12 +1877,6 @@ label cap2_cumple_m2:
     itsuki "¿¡Cuatro horas!?"
 
     show itsuki c2_neutral at pj_calla(0.90)
-    show yotsuba c2_sonriendo at pj_habla(0.75)
-    with disolucion_lenta
-
-    yotsuba "¡240 minutos!"
-
-    show yotsuba c2_sonriendo at pj_calla(0.75)
     show miku c2_neutral at pj_habla(0.60)
     with disolucion_lenta
 
@@ -3182,6 +3176,9 @@ label cap2_cumple_m4:
 
         narrador "Repartió siete trozos. Nos los comimos a la vez. Se nos oía masticar."
 
+        show yotsuba c2_neutral at pj_calla(0.70)
+        with disolucion_lenta
+
         narrador "Yotsuba dejó de sonreír. Yo no sabía que eso podía pasar."
 
         show itsuki c2_sonrojada at pj_habla(0.90)
@@ -3210,12 +3207,12 @@ label cap2_cumple_m4:
         miku_c2 "¿Está rico?"
 
         show miku c2_sonriendo at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_neutral at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Está...! ¡Está...! ¡Está muy blanco!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_neutral at pj_calla(0.70)
         show ichika c2_sonriendo at pj_habla(0.10)
         with disolucion_lenta
 
@@ -3236,12 +3233,12 @@ label cap2_cumple_m4:
         narrador "Se miraron entre las cuatro. No duró ni un segundo."
 
         show miku c2_neutral at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Riquísimo!"
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show ichika c2_sonriendo at pj_habla(0.10)
         with disolucion_lenta
 
@@ -3264,7 +3261,7 @@ label cap2_cumple_m4:
         show ichika c2_sonriendo at pj_calla(0.30)
         show nino c2_neutral at pj_calla(0.45)
         show miku c2_neutral at pj_calla(0.60)
-        show yotsuba c2_radiante at pj_calla(0.75)
+        show yotsuba c2_sonriendo at pj_calla(0.75)
         show itsuki c2_orgullosa at pj_calla(0.90)
         with mover
 
@@ -3288,7 +3285,7 @@ label cap2_cumple_m4:
         show ichika c2_sonriendo at pj_calla(0.10)
         show nino c2_neutral at pj_calla(0.30)
         show miku c2_neutral at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_sonriendo at pj_calla(0.70)
         show itsuki c2_orgullosa at pj_calla(0.90)
         with mover
 
@@ -3298,7 +3295,7 @@ label cap2_cumple_m4:
         miku_c2 "Tenían mucha sed."
 
         show miku c2_sonriendo at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_sonrojada at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "¡Es que hace calor!"
@@ -4132,18 +4129,6 @@ label cap2_cumple_m6:
     miku_c2 "Tú aplaudiste cuatro veces. Ahora nos toca a nosotras."
 
     show miku c2_neutral at pj_calla(0.60)
-    show yotsuba c2_sonriendo at pj_habla(0.75)
-    with disolucion_lenta
-
-    yotsuba "¿Y si lo guardo para luego? ¡Así me dura más!"
-
-    show yotsuba c2_sonriendo at pj_calla(0.75)
-    show ichika c2_sonriendo at pj_habla(0.30)
-    with disolucion_lenta
-
-    ichika "Eso mismo hago yo con la tarea. Y luego nunca llega."
-
-    show ichika c2_sonriendo at pj_calla(0.30)
     show nino c2_neutral at pj_habla(0.45)
     with disolucion_lenta
 
@@ -4511,23 +4496,11 @@ label cap2_cumple_m6:
 
         raiha "¿Ves? Era facilísimo."
 
-        if yotsuba_visitada_cap2 and yotsuba_rama_cap2 == "fria":
+        show raiha emocionada at pj_calla(0.10)
+        show yotsuba c2_radiante at pj_habla(0.75)
+        with disolucion_lenta
 
-            show raiha emocionada at pj_calla(0.10)
-            show yotsuba c2_radiante at pj_habla(0.75)
-            with disolucion_lenta
-
-            yotsuba "¡Muchas gracias!"
-
-            mc_pensamiento "Me quedé esperando el «tutor» del final. Esta vez no llegó."
-
-        else:
-
-            show raiha emocionada at pj_calla(0.10)
-            show yotsuba c2_radiante at pj_habla(0.75)
-            with disolucion_lenta
-
-            yotsuba "¡Contigo todo es facilísimo!"
+        yotsuba "¡Contigo todo es facilísimo!"
 
     ## --- El contrato, cumplido (común) ---
 
@@ -4639,12 +4612,6 @@ label cap2_cumple_m6:
         narrador "Recuperó la campanita, la dobló con mucho cuidado y se la guardó otra vez."
 
         yotsuba "...Todavía nadie."
-
-        if escondite_cap2 != "nada":
-
-            ## Raiha gritó «¡Todavía nadie!» en la víspera (escondites con marca cálida).
-
-            mc_pensamiento "Eso mismo había contestado Raiha anoche."
 
     ## --- Hacia el Mov. 7 ---
 
@@ -9221,14 +9188,14 @@ label cap2_cumple_m11:
         miku_c2 "Al final."
 
         show miku c2_neutral at pj_calla(0.50)
-        show yotsuba c2_radiante at pj_habla(0.70)
+        show yotsuba c2_neutral at pj_habla(0.70)
         with disolucion_lenta
 
         yotsuba "Yo... ya sé a qué sabe."
 
         narrador "Ninguna lo explicó. Nino se dio la vuelta y removió una olla vacía."
 
-        show yotsuba c2_radiante at pj_calla(0.70)
+        show yotsuba c2_neutral at pj_calla(0.70)
         show nino c2_sonrojada at pj_habla(0.30)
         with disolucion_lenta
 

@@ -775,8 +775,6 @@ label cap2_ap_yotsuba:
 
     yotsuba "¡Porque alguien tenía que esperarlos! Si no, llegan y no hay nadie."
 
-    mc_pensamiento "Lo dijo como si quedarse ella sola fuera lo más normal del mundo."
-
     yotsuba "¿Sabes qué es lo mejor de hoy?"
 
     mc "¿Que no hay examen?"
@@ -868,8 +866,6 @@ label cap2_ap_yotsuba:
 
     yotsuba "¡Eso no vale! ¡En mi equipo nadie dice «me da igual»!"
 
-    mc_pensamiento "Dicho por ella, tenía gracia."
-
     hide raiha
     with dissolve
     show yotsuba at pj(0.5)
@@ -949,8 +945,6 @@ label cap2_ap_yotsuba:
     narrador "Yotsuba echó a andar con Raiha de la mano. Ninguna de las dos me esperó."
 
     mc_pensamiento "Diez minutos, y Raiha ya tenía a otra persona que la llevaba de la mano."
-
-    mc_pensamiento "Ya tenía una amiga nueva."
 
     return
 
@@ -1688,8 +1682,6 @@ label cap2_ap_itsuki:
 
     yotsuba "¡¡Ya está!! ¡¡Nos encontraste a las cinco!!"
 
-    yotsuba "¡¡Y ya estamos todas juntas!!"
-
     yotsuba "¡¡Al tanque grande, todas!!"
 
     return
@@ -2026,8 +2018,6 @@ label cap2_ap_yotsuba_raiha:
 
     yotsuba "¡Por eso! Si es el último, mejor que lo tenga quien más lo quiera."
 
-    mc_pensamiento "Lo dijo rápido. Se notaba que no era la primera vez que lo hacía."
-
     raiha "¿Y tú no lo querías?"
 
     yotsuba "A mí me da igual. Ya tengo muchas cosas."
@@ -2052,9 +2042,7 @@ label cap2_ap_yotsuba_raiha:
 
     narrador "Se dieron la mano muy serias. Como si firmaran un contrato."
 
-    mc_pensamiento "Mi hermana acababa de hacerle la pregunta que nadie le hacía."
-
-    mc_pensamiento "Y me di cuenta de que yo tampoco se la había hecho nunca."
+    mc_pensamiento "Yo tampoco se lo había preguntado nunca."
 
     scene bg_acuario
     with dissolve

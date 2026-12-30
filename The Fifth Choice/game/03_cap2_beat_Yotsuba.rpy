@@ -152,8 +152,6 @@ label cap2_beat_yotsuba:
 
     mc_pensamiento "30 días justos hasta el 5 de mayo."
 
-    mc_pensamiento "Para ella, el cumpleaños ya había empezado."
-
     if eco_fechas == "dedos":
 
         narrador "Sin pensarlo, conté con los dedos lo que quedaba de abril."
@@ -351,7 +349,7 @@ label cap2_beat_yotsuba_m2:
 
     yotsuba "Yo tampoco."
 
-    narrador "Lo dijo mirando el calendario, no a mí."
+    narrador "Tenía la vista puesta en el calendario."
 
     yotsuba "Me di cuenta en la noche, por la fecha de la tele. Quedaban 20 minutos."
 
@@ -369,7 +367,7 @@ label cap2_beat_yotsuba_m2:
 
     mc "¿Nunca se lo dijiste?"
 
-    yotsuba "¿Para qué? Tuvimos cumpleaños. Eso es lo que importa."
+    yotsuba "¿Para qué? Tuvimos cumpleaños."
 
     mc_pensamiento "30 días contando en voz alta. Todos los años."
 
@@ -392,10 +390,6 @@ label cap2_beat_yotsuba_m2:
     show yotsuba c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
 
-    mc_pensamiento "La lista tenía 4 regalos porque no le cabía un quinto."
-
-    mc_pensamiento "Ella ya tenía un puesto. El de llevar la cuenta."
-
     jump cap2_beat_yotsuba_m3
 
 
@@ -411,17 +405,18 @@ label cap2_beat_yotsuba_m3:
     ##  Tibia:  llevar la cuenta entre los dos. Le quita la mitad del peso; la lista
     ##          sigue con cuatro renglones.
     ##  Fría:   no es su familia; la ayuda con el presupuesto. Las cuentas salen
-    ##          redondas porque son cuatro. Ella lo llama «tutor».
+    ##          redondas porque son cuatro. Solo lo llama «tutor»
+    ##          si yotsuba_marca_beat es "fria" (CAP2_DEFINICION §5).
     ############################################################################
 
     stop ambiente fadeout 2.0
     play music yotsuba fadein 2.0
 
-    narrador "Volvió a destapar el rotulador y anotó: globos, platos, velas."
+    ## Siembra: los siete platos (las cinco, él y Raiha). Se cobra en G17 y G13 (SIEMBRAS_CAP2.md).
+
+    narrador "Volvió a destapar el rotulador y anotó: siete platos, globos, velas."
 
     mc_pensamiento "Hace un minuto me estaba contando lo de los pudines. Y ya iba por las velas."
-
-    mc_pensamiento "«¿Quién cuenta?» No me lo preguntó a mí. Pero lo escuché yo."
 
     menu:
 
@@ -530,8 +525,6 @@ label cap2_beat_yotsuba_m3b:
 
     mc_pensamiento "30 días partidos en dos. 15 para cada uno."
 
-    mc_pensamiento "Y la lista que se guardó seguía teniendo 4 renglones."
-
     show yotsuba c2_sonriendo at pj_calla(0.5)
     with disolucion_lenta
 
@@ -557,7 +550,13 @@ label cap2_beat_yotsuba_m3c:
 
     mc "Entonces empecemos por el dinero. Cuánto pone cada una para los regalos."
 
-    yotsuba "¡Sí, tutor! Contar días se me da bien. Dividir, no tanto."
+    if yotsuba_marca_beat == "fria":
+
+        yotsuba "¡Sí, tutor! Contar días se me da bien. Dividir, no tanto."
+
+    else:
+
+        yotsuba "¡Sí! Contar días se me da bien. Dividir, no tanto."
 
     narrador "Hicimos los números en el reverso de la lista. Salían perfectos."
 
@@ -621,11 +620,9 @@ label cap2_beat_yotsuba_m4:
 
         ichika "Déjame ese renglón. Entre las cuatro nos va a costar llenarlo."
 
-        narrador "Le dejé la lista encima de la manta. Ichika la tomó sin asomar la cara."
+        narrador "Dejé la lista de Yotsuba en el sofá. Ichika sacó una mano de la manta y la agarró."
 
         mc_pensamiento "Años guardando el mismo secreto. Cada una por su lado, en la misma casa."
-
-        mc_pensamiento "Y las dos se lo callaron para cuidar a la otra."
 
     elif yotsuba_beat_cap2 == "tibia":
 
@@ -654,7 +651,13 @@ label cap2_beat_yotsuba_m4:
         show yotsuba c2_sonriendo at pj_habla(0.5)
         with dissolve
 
-        yotsuba "¡Hasta mañana, tutor! Ya tenemos las cuentas. ¡Mañana, los globos!"
+        if yotsuba_marca_beat == "fria":
+
+            yotsuba "¡Hasta mañana, tutor! Ya tenemos las cuentas. ¡Mañana, los globos!"
+
+        else:
+
+            yotsuba "¡Hasta mañana! Ya tenemos las cuentas. ¡Mañana, los globos!"
 
         show yotsuba c2_saludando at pj_habla(0.5)
         with disolucion_lenta
@@ -723,8 +726,6 @@ label cap2_beat_yotsuba_m4:
 
         narrador "Del bolsillo del overol le asomaba la lista, doblada."
 
-        mc_pensamiento "Un día ella, un día yo. La cuenta iba repartida."
-
         mc_pensamiento "En la lista, su nombre todavía no estaba."
 
     else:
@@ -734,14 +735,18 @@ label cap2_beat_yotsuba_m4:
         show yotsuba c2_saludando at pj_habla(0.5)
         with dissolve
 
-        yotsuba "¡29! ¡Buenas tardes, tutor!"
+        if yotsuba_marca_beat == "fria":
+
+            yotsuba "¡29! ¡Buenas tardes, tutor!"
+
+        else:
+
+            yotsuba "¡29! ¡Buenas tardes!"
 
         show yotsuba c2_saludando at pj_calla(0.5)
         with disolucion_lenta
 
         narrador "Lo dijo en voz alta, igual que todos los años. Ahora yo también sabía por qué."
-
-        mc_pensamiento "Le había hecho bien las divisiones. Entre 4, todo salía exacto."
 
         mc_pensamiento "Y ella seguía contando sola."
 
@@ -751,6 +756,10 @@ label cap2_beat_yotsuba_m4:
     mc_pensamiento "Faltaban 29 días para el 5 de mayo."
 
     mc_pensamiento "Desde ese día, en esa casa, todos los días tuvieron número."
+
+    ## Siembra: el 15 de abril es el cumpleaños de él. Interconexión 3 y G11, Mov. 7.
+
+    mc_pensamiento "También el 15. De ese no le hablé a nadie."
 
     ## El reloj del capítulo (CAP2_DEFINICION §1). La UI lo enseña («Quedan 29 días»).
     $ tiempo_restante = _("29 días")
