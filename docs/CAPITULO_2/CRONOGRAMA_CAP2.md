@@ -142,22 +142,21 @@ Ninguna fecha de lanzamiento se mueve y todo lo previsto hasta el 3 de enero se 
 medio), no las horas. Las horas extra del jueves y el viernes van al arte, que sí escala con
 los días.
 
-### Arte: tokens de PixAI (27/12/2026)
+### Arte: tokens de PixAI (30/12/2026)
 
 - Entran **30.000 al día, a las 19:00**. Un CG que sale a la primera cuesta **12.600** (7.800 la
   tanda + 4.800 las manos); con 1,5 tandas de media (como Miku y Nino), unos **16.500**. Una tanda
   de sprites, **3.200**. En Haruka v2 (Raiha), una tanda de CG, **3.600**.
-- **Saldo (27/12, noche):** **84.200** entre las tres cuentas (28.800 + 50.900 + 4.500), tras la promo de
-  30.000 por cuenta y el arte del día. No se pasan de una cuenta a otra.
-- **Falta** (ya descontado lo de A10): lo imprescindible, 318.000–411.000 (alcanza entre el 4 y el 7 de
-  enero); todo el arte, 438.000–531.000 (entre el 8 y el 11). Supone reclamar a diario desde el 28 y
-  que los tokens no caducan.
-- **Con los CG nuevos (cuenta del 29/12, para el PC2):** las cifras de arriba son para 52 CG. Los 11 que se
-  añadieron el 28/12 (6 de la sección y los 5 individuales) suman 138.600–181.500; todo el arte sube a
-  576.600–712.500 y se alcanza entre el **13 y el 17 de enero**, con el juego completo previsto para el 17. No
-  incluye las 5 fotos del álbum (A32). En horas, unas 11 más (a ~1 h por CG). En el PC2, elegir cuáles entran.
-- **Gastado en A28 (30/12):** 37.800 por el fondo y los 4 CG, sin arreglos de manos. El saldo y las cuentas de
-  arriba no lo descuentan todavía.
+- **Saldo (30/12, antes de las 19:00):** **106.400** entre las tres cuentas (24.500 + 11.000 + 70.900), con A28 ya
+  pagado (37.800). Con los 30.000 de esa noche, **136.400**. No se pasan de una cuenta a otra. Cuadra con el del
+  27/12: 84.200 + 60.000 reclamados − 37.800.
+- **Falta** (sin A28; se le descuenta lo que tenía previsto, 58.200–77.700: 4 CG y un fondo):
+  - Lo imprescindible: 259.800–333.300. Se alcanza entre el **4 y el 6 de enero**.
+  - Todo el arte de la lista de 52 CG: 379.800–453.300, entre el **8 y el 10**.
+  - Con los 11 CG añadidos el 28/12 (6 de la sección y los 5 individuales; 138.600–181.500): 518.400–634.800,
+    entre el **12 y el 16**, con el juego completo previsto para el 17. No incluye las 5 fotos del álbum (A32). En
+    horas, unas 11 más (a ~1 h por CG). En el PC2, elegir cuáles entran.
+  - Supone reclamar a diario desde el 31 y que los tokens no caducan.
 - **Orden de gasto:** A14a, A14b + A22, A19, A32, A13b, A24, A16, A30, A15b, A20, A23 (los cinco
   sprites) y A31. Al final: chibis (A11, A12), iconos de Ichika (A26) y el fondo con cerezos.
 - Si entre el 3 y el 6 de enero sobran tokens, se adelanta primero **A14b + A22** (sus beats ya
