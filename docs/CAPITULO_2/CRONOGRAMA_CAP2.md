@@ -403,6 +403,7 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 
 | Día | Tarea | Herramienta |
 |---|---|---|
+| Lun 11 (descanso) | **G01 · Apertura: pulido final** (decidido por Adrian el 30/12). Ocupa el lunes de descanso. Las líneas que cambien después de TA-1 (sáb 9) se recogen en TB-4 | Chat |
 | **Mar 12** | **RV5 · Revisión narrativa de Itsuki** (última) · *Code:* **TB-1 · Inglés: citas de Miku y Nino + beat de Miku**. **A24 · CG 46** | Chat + Manual + Code |
 | **Mié 13** | **G16 · Cierre: aplicar los cambios de las seis revisiones, medir las palabras (orientativo: 60.000) y líneas ≤ 100 caracteres → ESPAÑOL CONGELADO (PC3)**. Límite del adelanto de A17 (si no sale, dom 17) · *Code:* **TB-2 · Inglés: cita de Itsuki + collages de la víspera + cumpleaños 1** | Chat + Code |
 | **Jue 14** | A12 · Chibis de Ichika y Miku (10). A13 · Maruo, 2 sprites (PixAI + una edición de cara en ChatGPT); Raiha y los iconos, adelantados al jue 24 · *Code:* **TB-3 · Inglés: cumpleaños 2 y 3 + chat**. **AU02 · Pase de música y SFX del Cap. 2** (primero la tabla; nada cambia sin aprobarla; prompt en §10) | Manual + Code |
@@ -632,7 +633,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | P00 | Keystores fuera del repo y `.gitignore` | F0 | — | S1 | ✅ | |
 | D01 | Subir cronograma + CAP2_DEFINICION (chibis 25) | F0 | — | S1 | ✅ | |
 | C01 | Estructura del Cap. 2 en código | F0 | — | S1 | ✅ | |
-| G01 | Apertura | F2 | — | S1 | ✅ | borrador corregido; pulido final tras las revisiones narrativas. **27/12:** la variante `dormir` abre con el chat (seis mensajes y una línea del narrador nuevos, por corregir; se traducen con el resto de la apertura) |
+| G01 | Apertura | F2 | — | S1 | ✅ | borrador corregido; **pulido final el lun 11 de enero** (decidido el 30/12), tras RV6; las líneas que cambien después de TA-1 se recogen en TB-4. **27/12:** la variante `dormir` abre con el chat (seis mensajes y una línea del narrador nuevos, por corregir; se traducen con el resto de la apertura) |
 | A00 | Fichas de vestuario de calle | F0 | — | S1 | ✅ | |
 | G02 | Cita de Yotsuba | F2 | G01 | S1 | ✅ | 6 movimientos; ~2.100 palabras sumando ramas; integrada en C02 |
 | C02 | Integrar la apertura | F3 | C01, G01 | S1 | ✅ | Verificada con testcases; `miku_c2` y los cinco `c2_radiante` definidos en `00_definiciones.rpy` (subidos el 06/12/2026) |
