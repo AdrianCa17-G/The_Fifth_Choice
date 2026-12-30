@@ -434,7 +434,7 @@ corta.
 - **La sección «Capítulo 2» tiene 22 CG**, con sitio hasta 27 (§11). Uno por uno, con su
   movimiento, en `LISTA_CG.md`. Se reutiliza `cg_cinco_aprobadas`.
 - **Nunca seis personajes en un solo prompt de PixAI.**
-- **Duración en pantalla:** los CG individuales de hermana duran 11-23 líneas; los
+- **Duración en pantalla:** los CG individuales de hermana duran 11-25 líneas; los
   demás, al menos 10.
 - **Los CG del cumpleaños son de grupo.** Si alguno fuera por hermana, que sea
   exactamente uno para cada una.
