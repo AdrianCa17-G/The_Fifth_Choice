@@ -2146,7 +2146,8 @@ Negativo:
 personaje se genera solo y la sala, la mesa y las cajas se ponen después.
 
 **Composición:** `herramientas/componer_vispera/componer.py`. Con los mismos renders da el mismo resultado,
-píxel a píxel (comprobado). Los renders no están en el repo: los tiene Adrian.
+píxel a píxel (comprobado). Los renders no están en el repo: se vuelven a bajar de PixAI
+con los ID de la tabla. `camara_isanari.png` es la edición de ChatGPT, no el render de PixAI.
 
 | Pieza | Modelo | LoRA | Tandas | Keeper | Semilla o ID de PixAI | Coste |
 |---|---|---|---|---|---|---|
@@ -2163,6 +2164,9 @@ por defecto (28 pasos, Euler a, CFG 5); el campo negativo va incluido en los 3.6
 
 **Retoques:**
 - `bg_sala`: saturación de 175 a 121 (el comedor mide 103) y reloj a las 8:54, por «Eran casi las 9».
+- Reloj a otras horas, sobre el fondo ya hecho (`relojes.py`; recortes `images/bg/sala_reloj_*.webp`): 9:35 en el Mov. 4
+  («más de las 9:30»), 9:55 en el Mov. 5 («casi las 10») y 6:55 en el despido temprano del Cap. 1 («Llegaste temprano»,
+  pero ya «era de noche»).
 - `camara`: una edición de ChatGPT sobre el render 2 de Isanari, con `isanari_neutral.png` de referencia. Salió
   alineada, a 1672×941, y se usó entera, sin máscara. El reloj del fondo marca las 9:55, por «Eran casi las 10».
 - `entrada`: la tarjeta que dibujó el modelo se cambió por la entrada azul con el pez.

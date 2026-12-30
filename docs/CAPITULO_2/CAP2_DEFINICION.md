@@ -1246,7 +1246,7 @@ desenfocado o cortado).
 | Parque de diversiones (`bg_parque_diversiones` + versión atardecer por Transform) | Cita de Yotsuba |
 | Calle de puestos de comida (`bg_calle_puestos` + versión de noche, `bg_calle_puestos_noche`: Transform más la capa `calle_puestos_farolillos.webp`) | Cita de Itsuki y cumpleaños, G12 Mov. 12 |
 | Restaurante familiar de la estación, mediodía (`bg_restaurante_familiar`, `images/bg/cap2_beats/restaurante_familiar.webp`) | Beat de Ichika (G08) |
-| Sala de los Uesugi, de noche (`bg_sala`, `images/bg/sala.webp`; A28, hecha el 30/12) | Víspera y dos escenas del Cap. 1: el sobre del banco (interconexión 5) y la llegada a casa del despido temprano |
+| Sala de los Uesugi, de noche (`bg_sala`, `images/bg/sala.webp`; A28, hecha el 30/12) | Víspera y dos escenas del Cap. 1: el sobre del banco (interconexión 5) y la llegada a casa del despido temprano. El reloj cambia con la hora del texto (`sala_hora` y `bg_sala temprano`) |
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | Departamento decorado, de noche y con las lámparas prendidas (`bg_departamento_cumple_noche`; hoy, `departamento_anochecer.webp`) [NUEVO] (A15b) | Cumpleaños, desde G12 Mov. 12 |
 | Cocina con la luz apagada (`bg_cocina_oscuras`, por Transform; sin arte nuevo) | Cumpleaños, G12 Mov. 12 sin cita cálida |

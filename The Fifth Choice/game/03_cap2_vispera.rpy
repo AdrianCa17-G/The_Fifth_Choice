@@ -20,7 +20,7 @@
 ##           nino_rama_beat, eco_almuerzo, ichika_beat_cap2, miku_beat_cap2 y
 ##           yotsuba_beat_cap2 (collages). Los tres beats, también en el Mov. 5.
 ##  Escribe: escondite_cap2 (Mov. 3) y vispera_rapida (Mov. 4) [NUEVAS];
-##           tiempo_restante = "1 día" (Mov. 5).
+##           tiempo_restante = "1 día" (Mov. 5); sala_hora (Mov. 4 y 5), el reloj de la sala.
 ##  Música:  cena → caos (entra Yotsuba) → cotidiano (el trozo de papel) → cena (Mov. 4)
 ##           → hogar (por qué gasta su sueldo) → cotidiano (Isanari) → hogar (la foto).
 ##           Collage con cita: suena cita_<h> y al cerrar vuelve cena (el de Yotsuba entra
@@ -66,7 +66,16 @@ image cg_vispera_camara = "images/cg/cap2_vispera/vispera_camara.webp"
 ## tres fotos pequeñas en la pared y un reloj a las 8:54. A la izquierda, la puerta de la
 ## calle con los zapatos; al fondo, la cocina con el refrigerador; a la derecha, dos puertas
 ## correderas cerradas. Sin personas. También sale en dos escenas del Cap. 1.
-image bg_sala = "images/bg/sala.webp"
+## El reloj sigue al texto: sala_hora lo cambia en la víspera (también al cerrar un collage);
+## «bg_sala temprano» (6:55) es la llegada a casa del despido temprano del Cap. 1. Los
+## recortes salen de herramientas/componer_vispera/relojes.py.
+default sala_hora = "8:54"
+
+image bg_sala = ConditionSwitch(
+    "sala_hora == '9:35'", Composite((1920, 1080), (0, 0), "images/bg/sala.webp", (899, 247), "images/bg/sala_reloj_935.webp"),
+    "sala_hora == '9:55'", Composite((1920, 1080), (0, 0), "images/bg/sala.webp", (899, 247), "images/bg/sala_reloj_955.webp"),
+    "True", "images/bg/sala.webp")
+image bg_sala temprano = Composite((1920, 1080), (0, 0), "images/bg/sala.webp", (899, 247), "images/bg/sala_reloj_655.webp")
 
 
 ################################################################################
@@ -1315,6 +1324,8 @@ default vispera_rapida = False
 
 label cap2_vispera_m4:
 
+    $ sala_hora = "9:35"
+
     show raiha preocupada at pj_calla(0.5)
     with dissolve
 
@@ -1801,6 +1812,8 @@ label cap2_vispera_m4:
 ################################################################################
 
 label cap2_vispera_m5:
+
+    $ sala_hora = "9:55"
 
     scene bg_sala
     show raiha hablando at pj_calla(0.25)

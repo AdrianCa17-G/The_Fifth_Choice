@@ -351,7 +351,7 @@ label final_malo_beat:
     ##  podía tomar mejores decisiones.
     ############################################################################
 
-    scene bg_sala
+    scene bg_sala temprano
     with fade
 
     stop music fadeout 1.5
