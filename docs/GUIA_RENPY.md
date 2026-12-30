@@ -40,6 +40,8 @@ Los archivos de capítulo contienen su label y lo que solo ese evento usa:
 sus CG, sus fondos (con su variante _anochecer) y sus audios propios. Si otro 
 archivo lo reutiliza, sube a 00_definiciones.rpy. Hoy pasa con `bg_aula_tarde`, 
 `cg_nino_confrontacion_cocina` y `sfx_taza_mesa`, que usan los finales malos. 
+También con `bg_sala` (con `sala_hora` y `bg_sala temprano`), declarado en `03_cap2_vispera.rpy`: lo usan
+`07b_collage.rpy`, la interconexión 5 y el despido temprano del Cap. 1.
 Funciona porque los define son globales, pero es deuda, no bug.
 
 Esto estuvo escrito antes que cumplido: el prólogo llevaba dentro los fondos, los
@@ -493,6 +495,10 @@ estructura que `game/`, y se versiona en git.
 Los `image`, `define`, `default` y `screen` cambian de nombre en cada compilación y
 no importa: las partidas solo usan los nombres del guion (diálogo, menús, labels).
 Nunca borrar `old-game/` ni recompilar a la fuerza sin él.
+
+**Cambiar un `scene` en un capítulo publicado** (A28, 30/12/2026): las partidas cargan. Una guardada en la primera
+línea después de ese `scene` vuelve a la línea anterior y desde ahí entra con el fondo nuevo. Comprobado en PC
+con partidas de la build v1.1 en las dos escenas que pasaron de `bg_comedor` a `bg_sala`.
 
 ---
 

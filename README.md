@@ -76,7 +76,7 @@ The_Fifth_Choice/
 │   ├── GLOSARIO_EN.md · TRANSLATOR_GUIDE_EN.md · CHECKLIST_PRUEBAS_EN.md
 │   ├── README_TRA*.md · GLOSSARY_EN_*.md · GLOSARIO_TRADUCTOR_ES.md (ruso, francés e italiano)
 │   ├── CAPITULO_1/        CAP1.md (resumen del capítulo cerrado)
-│   ├── CAPITULO_2/        CAP2_DEFINICION.md, CRONOGRAMA_CAP2.md, LISTA_CG.md, FICHAS_VESTUARIO_CAP2.md, redes/
+│   ├── CAPITULO_2/        CAP2_DEFINICION.md, CRONOGRAMA_CAP2.md, LISTA_CG.md, SIEMBRAS_CAP2.md, FICHAS_VESTUARIO_CAP2.md, redes/
 │   ├── FANDUB/            reparto de voces del Cap. 1
 │   └── MINIJUEGOS/        MARCO_COMUN.md, MJ_<hermana>.md y MJ_<hermana>_CAP2.md
 └── The Fifth Choice/      el proyecto de Ren'Py
@@ -93,7 +93,7 @@ The_Fifth_Choice/
 ```
 
 Los scripts de Python de arte, interfaz y audio (`herramientas/`: normalizar
-sprites, generar la interfaz, el logo, los fondos del collage, el álbum y los regalos del cumpleaños, las cortinillas y el
+sprites, generar la interfaz, el logo, los fondos del collage, el álbum y los regalos del cumpleaños, las cortinillas, componer los CG de la víspera y el
 mapa de pulsos de Miku) están en `The Fifth Choice/herramientas/`.
 
 `cache/`, `saves/`, `libs/` y los `.rpyc` de `game/` los genera Ren'Py. No se suben: el

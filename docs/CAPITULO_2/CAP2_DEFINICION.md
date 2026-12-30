@@ -1312,6 +1312,7 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
 | `tiempo_restante` (ya existe) | El beat de Yotsuba lo deja en «29 días», el de Ichika en «11 días», el de Miku en «2 días» y la víspera en «1 día» |
 | `escondite_cap2` (`refrigerador` / `mesa` / `cojines` / `nada`; `None` hasta la víspera) | Dónde escondió los regalos; `nada` si se agota la cuenta. `default` en `03_cap2_vispera.rpy` |
 | `vispera_rapida` (`True` / `False`) | Salta los collages de Itsuki, Miku y Yotsuba. `default` en `03_cap2_vispera.rpy` |
+| `sala_hora` (`8:54` / `9:35` / `9:55`) | Hora del reloj de `bg_sala` en la víspera; cambia en los Mov. 4 y 5. `default` en `03_cap2_vispera.rpy` |
 | `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `cumple_res`, `cumple_datos`, `cumple_ganado`, `cumple_limpio`, `cumple_hueco`, `cumple_cartel`, `cumple_ultima`, `cumple_libreta`, `cumple_eco` | Auxiliares de G12: el resultado de cada minijuego y el eco que toca. Solo se usan en sus escenas; no las lee nadie más. `default` en `03_cap2_cumpleanos.rpy` |
