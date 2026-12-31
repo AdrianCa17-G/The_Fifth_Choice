@@ -147,15 +147,14 @@ los días.
 - Entran **30.000 al día, a las 19:00**. Un CG que sale a la primera cuesta **12.600** (7.800 la
   tanda + 4.800 las manos); con 1,5 tandas de media (como Miku y Nino), unos **16.500**. Una tanda
   de sprites, **3.200**. En Haruka v2 (Raiha), una tanda de CG, **3.600**.
-- **Saldo (30/12, antes de las 19:00):** **106.400** entre las tres cuentas (24.500 + 11.000 + 70.900), con A28 ya
-  pagado (37.800). Con los 30.000 de esa noche, **136.400**. No se pasan de una cuenta a otra. Cuadra con el del
-  27/12: 84.200 + 60.000 reclamados − 37.800. Aparte, casi 50.000 extra en una cuenta por unos quiz: de ahí
-  salieron los iconos de Ichika (A26; unos 32.000 en Lite). Lo que sobró, por confirmar.
+- **Saldo (30/12, noche):** **183.500** entre las tres cuentas (44.500 + 108.000 + 31.000), con lo de las 19:00 ya
+  reclamado y los iconos de Ichika (A26) ya pagados. No se pasan de una cuenta a otra. Son 47.100 más de lo
+  previsto para esa noche (136.400), por los tokens extra de unos quiz.
 - **Falta** (sin A28; se le descuenta lo que tenía previsto, 58.200–77.700: 4 CG y un fondo):
-  - Lo imprescindible: 259.800–333.300. Se alcanza entre el **4 y el 6 de enero**.
-  - Todo el arte de la lista de 52 CG: 379.800–453.300, entre el **8 y el 10**.
+  - Lo imprescindible: 259.800–333.300. Se alcanza entre el **2 y el 4 de enero**.
+  - Todo el arte de la lista de 52 CG: 379.800–453.300, entre el **6 y el 8**.
   - Con los 11 CG añadidos el 28/12 (6 de la sección y los 5 individuales; 138.600–181.500): 518.400–634.800,
-    entre el **12 y el 16**, con el juego completo previsto para el 17. No incluye las 5 fotos del álbum (A32). En
+    entre el **11 y el 15**, con el juego completo previsto para el 17. No incluye las 5 fotos del álbum (A32). En
     horas, unas 11 más (a ~1 h por CG). En el PC2, elegir cuáles entran.
   - Supone reclamar a diario desde el 31 y que los tokens no caducan.
 - **Orden de gasto:** A14a, A14b + A22, A19, A32, A13b, A24, A16, A30, A15b, A20, A23 (los cinco
