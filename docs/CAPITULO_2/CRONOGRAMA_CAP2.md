@@ -19,6 +19,15 @@ el código, manda el código.
 las cinco citas están en los hubs y se juegan enteras con `jump cap2_citas_prueba`. Del menú faltan los cinco sprites de cuerpo completo (A23, obligatorios).
 R04 y R05 ya están programados.
 
+**Arte movido a días más holgados (30/12/2026, pedido por Adrian)**
+1. **Los CG de los beats salen del jue 7:** Yotsuba y Miku (4), el **sáb 2**; Ichika (2) y el fondo del restaurante,
+   el **dom 3**, después de RV2.
+2. **A19 (el acuario)** pasa del sáb 9 al **jue 7**.
+3. **A33 [NUEVO] · Los 5 CG que faltan en la sección «Capítulo 2»**, para llegar a **27**. Se eligen el **vie 8**, al
+   terminar RV6, con todo el guion escrito, y se hacen el **sáb 9**, antes de congelar el español. El
+   capítulo queda en **hasta 68 CG**.
+4. **Sin día todavía**, como antes: A30, A31, A32 y `cg_maruo_pregunta`. Se fijan en el PC2.
+
 **Qué cambió en la v1.6 (27/12/2026)**
 Ninguna fecha de lanzamiento se mueve y todo lo previsto hasta el 3 de enero se queda en su día.
 1. **Adelantos con el doble de uso** (§5 bis): segundas sesiones de Code, del 27 dic al 3 ene, con
@@ -82,7 +91,7 @@ Ninguna fecha de lanzamiento se mueve y todo lo previsto hasta el 3 de enero se 
 | **Sáb 9 ene** | Empieza el inglés del diálogo (§3 bis) |
 | **Mié 13 ene** | **Español congelado** (PC3) |
 | **Vie 15 ene** | **Inglés completo** |
-| **Dom 17 ene** | **Juego completo** (hasta 63 CG) → build de beta → **beta del 17 al 19** |
+| **Dom 17 ene** | **Juego completo** (hasta 68 CG) → build de beta → **beta del 17 al 19** |
 | Mar 19 – Mié 20 ene | Correcciones de la beta |
 | **Vie 22 ene** | **Lanzamiento de la v1.2** |
 | Lun 25 – Dom 31 ene | Exámenes finales: sin trabajo del juego |
@@ -126,7 +135,7 @@ Ninguna fecha de lanzamiento se mueve y todo lo previsto hasta el 3 de enero se 
 
 **Lo que cuesta el capítulo:** unas **130-150 h** de Adrian.
 - Guion (corregir los borradores y revisar el pulido): ~30 h.
-- Arte (**hasta 63 CG**, 25 sprites, 25 chibis + el de Raiha, 9 fondos, Maruo, 4 iconos de minijuego, 5 fotos del mapa del hub): ~57-62 h. Es el bloque más grande.
+- Arte (**hasta 68 CG**, 25 sprites, 25 chibis + el de Raiha, 9 fondos, Maruo, 4 iconos de minijuego, 5 fotos del mapa del hub): ~57-62 h. Es el bloque más grande. (Las horas son de cuando eran 63: con A33, unas 5 más.)
 - Interfaz, minijuegos, código, inglés, beta, pruebas y publicación: ~50-60 h, casi todo supervisando sesiones de Claude Code.
 
 **Sigue dependiendo de tres condiciones:**
@@ -157,12 +166,12 @@ los días.
   - Con los 11 CG añadidos el 28/12 (6 de la sección y los 5 individuales; 138.600–181.500): 518.400–634.800,
     entre el **11 y el 15**, con el juego completo previsto para el 17. No incluye las 5 fotos del álbum (A32). En
     horas, unas 11 más (a ~1 h por CG). En el PC2, elegir cuáles entran.
+  - Con los 5 de A33 (63.000–82.500): 581.400–717.300, entre el **13 y el 17**. Es lo más justo del plan.
   - Supone reclamar a diario desde el 31 y que los tokens no caducan.
-- **Orden de gasto:** A14a, A14b + A22, A19, A32, A13b, A24, A16, A30, A15b, A20, A23 (los cinco
+- **Orden de gasto:** A14a, A14b + A22, A19, A33, A32, A13b, A24, A16, A30, A15b, A20, A23 (los cinco
   sprites) y A31. Al final: chibis (A11, A12) y el fondo con cerezos.
-- Si entre el 3 y el 6 de enero sobran tokens, se adelanta primero **A14b + A22** (sus beats ya
-  están pulidos) y después **A19**: la apertura todavía espera su pulido final. Antes de A19 hay
-  que decidir la ropa del protagonista en `cg_foto_acuario`.
+- Antes de A19 (jue 7) hay que decidir la ropa del protagonista en `cg_foto_acuario`. La apertura se pule después
+  (lun 11): el pulido cuenta con lo que se ve en esos CG.
 - Donde el texto lo permita, **las manos quedan fuera de cuadro**.
 
 ---
@@ -301,7 +310,7 @@ reportes de la beta que toquen texto se aplican el 19 y el 20, y su inglés con 
 | **F0 · Preparación** | S1 | Vestuario de calle, estructura del Cap. 2 en código, rollback, seguridad, correcciones a CAP2_DEFINICION | — |
 | **F1 · Fundaciones** | S1–S7 | 25 sprites de calle, 25 chibis, interfaz «Álbum de primavera» | Vestuario |
 | **F2 · Guion** | S1–S7 | Apertura → 5 citas → 3 beats → víspera → cumpleaños + chat → 6 interconexiones → revisiones | — |
-| **F3 · Producción contra escena** | S1–S7 | **hasta 63 CG** y 8 fondos, integración en código, audio, minijuegos, ecos, celos, `clima_cap2`, barra con leyenda | Escena escrita |
+| **F3 · Producción contra escena** | S1–S7 | **hasta 68 CG** y 8 fondos, integración en código, audio, minijuegos, ecos, celos, `clima_cap2`, barra con leyenda | Escena escrita |
 | **F4 · Revisiones, congelación e inglés** | S5–S7 | Las seis revisiones → congelación → los tres bloques de inglés → pase de lectura | Revisión aplicada |
 | **F5 · Beta y pruebas** | S7–S8 | Beta cerrada, rutas completas, partidas viejas, Maruo, `CAP2_DISPONIBLE` | F4 |
 | **F6 · Lanzamiento** | S8 | Builds, itch.io, devlog, encuesta bilingüe | F5 |
@@ -386,8 +395,8 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 | Mar 29 | G11 · Pulido ✅. **G12 · Cumpleaños 2: el momento de cada hermana y el texto de los minijuegos**: escrito y corregido movimiento a movimiento (9.755 palabras); pulido el mié 30 ✅ (10.040) · *Code:* **U14 ✅ · La Galería del Cap. 2**. **M06a ✅** · Minijuego de Ichika (lógica) | Chat + Code |
 | **Mié 30** | G12 · Pulido ✅. **RV1 · Revisión narrativa de Yotsuba (día propio)** ✅. **A28 · Arte de la víspera** ✅: `bg_sala` y los 4 CG (`regalos`, `invitacion`, `entrada`, `camara`) · *Code:* **C07b ✅ · Integrar G12** (adelantada al mar 29). **M06b ✅** · Pulir el de Ichika. **A26 ✅ · Iconos de Ichika** (adelantada del vie 8) | Chat + Manual + Code |
 | Jue 31 – Vie 1 | **Familia (Año Nuevo).** R05 · Post programado | — |
-| Sáb 2 | G13 · Cumpleaños 3: Maruo, Isanari, la pregunta (en un tramo `[NUEVO]` de 10-11 líneas) y la foto (2 climas) + chat (~2.600): borrador → corrección. A14a · CG del beat de Yotsuba (2) · *Code:* C07 · Cumpleaños 3 + chat | Chat + Manual + Code |
-| **Dom 3** | G13 · Pulido. **RV2 · Revisión narrativa de Ichika** · *Code:* libre de T-UI (adelantada el vie 25; lo que falta va a TB-4) · **Punto de control 2 + decisión de la §7 bis**. Por decidir en el PC2, junto con los demás CG del cumpleaños: `cg_regalos_abiertos` (G11) y `cg_maruo_pregunta` (G13; si entra, su día se elige en el PC2, no el dom 17). Si no caben, v1.3. Se cierra la lista de CG del cumpleaños con el guion completo delante, y se fijan los días de A30, A31 y A32. **En el PC2 se decide A29** (sprites de Isanari, §8 ter) | Chat + Code |
+| Sáb 2 | G13 · Cumpleaños 3: Maruo, Isanari, la pregunta (en un tramo `[NUEVO]` de 10-11 líneas) y la foto (2 climas) + chat (~2.600): borrador → corrección. **A14a · CG del beat de Yotsuba (2)** y **A14b · CG del beat de Miku (2)** (este, adelantado del jue 7) · *Code:* C07 · Cumpleaños 3 + chat | Chat + Manual + Code |
+| **Dom 3** | G13 · Pulido. **RV2 · Revisión narrativa de Ichika** y, después, **A14b · CG de su beat (2) + A22 · Fondo del restaurante familiar** (adelantados del jue 7) · *Code:* libre de T-UI (adelantada el vie 25; lo que falta va a TB-4) · **Punto de control 2 + decisión de la §7 bis**. Por decidir en el PC2, junto con los demás CG del cumpleaños: `cg_regalos_abiertos` (G11) y `cg_maruo_pregunta` (G13; si entra, su día se elige en el PC2, no el dom 17). Si no caben, v1.3. Se cierra la lista de CG del cumpleaños con el guion completo delante, y se fijan los días de A30, A31 y A32. **En el PC2 se decide A29** (sprites de Isanari, §8 ter) | Chat + Manual + Code |
 
 ### S6 · lun 4 – dom 10 ene · semana 5 (~20 h) · guion completo y arranque del inglés
 
@@ -396,9 +405,9 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 | Lun 4 (descanso) | **G17 · Final malo del Cap. 2 (~1.800):** borrador → corrección; el pulido, mar 5. Ocupa el lunes de descanso (confirmado por Adrian el 22/12) | Chat |
 | Mar 5 | G14 · Interconexiones 1–3 (celos de Yotsuba en la 2): borrador → corrección · *Code:* libre de M07a (adelantada el vie 25); U20 · Chat individual y pulido de U21. **A17 · `cg_maruo_reunion`: adelanto en ChatGPT** (límite el mié 13, §3) | Chat + Manual + Code |
 | Mié 6 | G14 · Pulido. G15 · Interconexiones 4–6 (celos de Ichika y Miku): borrador → corrección · *Code:* libre de M07b (adelantada el vie 25) y de U14 (hecha el mar 29/12); solo ajustar sus filas si el PC2 cambia la lista de CG | Chat + Code |
-| **Jue 7** | G15 · Pulido → **guion completo**. A14b · CG de los beats de Ichika y Miku (4). A22 · Fondo del restaurante familiar (beat de Ichika). · *Code:* C08 · Interconexiones + celos + eco de la fría | Chat + Manual + Code |
-| **Vie 8** | R06 · Reel + devlog (lugares nuevos + minijuego). **A26 ✅** (hecha el mié 30/12). **Corte para colaboradores.** **RV6 · Revisión narrativa del MC y los secundarios** (la que toca todo el capítulo) · *Code:* **C09 · Continuidad: `CAP2_DISPONIBLE`, `cap2_desde_menu`, partidas de la v1.1 (old-game), `cap3_inicio` provisional**. **C10 · Final malo + premios de los beats** (antes de C09) | Chat + Code |
-| **Sáb 9** | A19 · `cg_raiha_tanque`, `cg_yotsuba_raiha`, `cg_foto_acuario` y `cg_tren_acuario` + fondo del acuario. **RV3 · Revisión narrativa de Miku** · *Code:* **TA-1 · Inglés: apertura + cita y beat de Yotsuba** | Manual + Chat + Code |
+| **Jue 7** | G15 · Pulido → **guion completo**. A19 · `cg_raiha_tanque`, `cg_yotsuba_raiha`, `cg_foto_acuario` y `cg_tren_acuario` + fondo del acuario (adelantada del sáb 9) · *Code:* C08 · Interconexiones + celos + eco de la fría | Chat + Manual + Code |
+| **Vie 8** | R06 · Reel + devlog (lugares nuevos + minijuego). **A26 ✅** (hecha el mié 30/12). **Corte para colaboradores.** **RV6 · Revisión narrativa del MC y los secundarios** (la que toca todo el capítulo). **Al terminarla se eligen los 5 CG de A33** · *Code:* **C09 · Continuidad: `CAP2_DISPONIBLE`, `cap2_desde_menu`, partidas de la v1.1 (old-game), `cap3_inicio` provisional**. **C10 · Final malo + premios de los beats** (antes de C09) | Chat + Code |
+| **Sáb 9** | **A33 · Los 5 CG que faltan en la sección «Capítulo 2» (27)** [NUEVO]. **RV3 · Revisión narrativa de Miku** · *Code:* **TA-1 · Inglés: apertura + cita y beat de Yotsuba** | Manual + Chat + Code |
 | **Dom 10** | A11 · Chibis de Yotsuba, Itsuki y Nino (15). **RV4 · Revisión narrativa de Nino** · *Code:* **TA-2 · Inglés: cita y beat de Ichika + víspera (Mov. 1-5)** | Manual + Chat + Code |
 
 ### S7 · lun 11 – dom 17 ene · semana 6 (~20 h) · congelación, inglés y beta
@@ -411,7 +420,7 @@ Días de 4 h: dos pasos de guion por día. El lunes 28 se trabaja (no hay clases
 | **Jue 14** | A12 · Chibis de Ichika y Miku (10). A13 · Maruo, 2 sprites (PixAI + una edición de cara en ChatGPT); Raiha y los iconos, adelantados al jue 24 · *Code:* **TB-3 · Inglés: cumpleaños 2 y 3 + chat**. **AU02 · Pase de música y SFX del Cap. 2** (primero la tabla; nada cambia sin aprobarla; prompt en §10) | Manual + Code |
 | **Vie 15** | R07 · **Anuncio de la fecha + tráiler corto**. Por la tarde, A23 · Sprites del menú del Cap. 2 (5), **de cuerpo completo, obligatorios** + fondo con cerezos [NUEVO] · *Code:* **TB-4 · Inglés: interconexiones + final malo + huérfanas + interfaz y minijuegos nuevos + revisor → INGLÉS COMPLETO** | Chat + Code |
 | **Sáb 16** | A16 · CG del cumpleaños: la mesa + la foto ×3 (misma semilla). A15b · Departamento decorado. **T07 · Pase de lectura del inglés** (no solo el revisor: es la fuente del ruso y del turco) · *Code:* P01 · Checklist de rutas en ES y EN + pruebas automáticas (lint, revisor, saltos de depuración por clima) + integrar A23 en el menú y **U10 · fotos de perfil del chat con los chibis del Cap. 2** [NUEVO] + casos de prueba en Android real | Manual + Chat + Code |
-| **Dom 17** | A20 · CG del reencuentro de Maruo e Isanari + `cg_tres_foto` [NUEVO] (la última). A17 · `cg_maruo_reunion` rehecho (si no se adelantó, §3) → **juego completo, hasta 63 CG** · *Code:* **P06 · Build privado de beta + guía de prueba → empieza la beta (17 al 19)** | Manual + Code |
+| **Dom 17** | A20 · CG del reencuentro de Maruo e Isanari + `cg_tres_foto` [NUEVO] (la última). A17 · `cg_maruo_reunion` rehecho (si no se adelantó, §3) → **juego completo, hasta 68 CG** · *Code:* **P06 · Build privado de beta + guía de prueba → empieza la beta (17 al 19)** | Manual + Code |
 
 ### S8 · lun 18 – dom 24 ene · semana 7 (~12 h) · pruebas y lanzamiento
 
@@ -510,7 +519,7 @@ de spoilers de arriba.
 | Punto de control | Qué debe estar hecho | Si no se cumple |
 |---|---|---|
 | **PC1 · Dom 20 dic** | G01–G08; **A01–A05 (25 sprites)**; A18 (5 CG del acuario); A06–A08 (15 CG de citas); U01–U06; M02, M03; V01 | Palanca 1 |
-| **PC2 · Dom 3 ene** | G09–G13; RV1, RV2; C06, C07; M04–M06; A09, A10, A14a; AU01 | Palancas 1 y 2; si faltan más de 2 tareas, plan B. **Aquí se decide la §7 bis** |
+| **PC2 · Dom 3 ene** | G09–G13; RV1, RV2; C06, C07; M04–M06; A09, A10, A14a, A14b, A22; AU01 | Palancas 1 y 2; si faltan más de 2 tareas, plan B. **Aquí se decide la §7 bis** |
 | **PC3 · Mié 13 ene** | Español congelado (G16) y RV1–RV6 aplicadas | Plan B |
 | **PC4 · Vie 15 ene** | **Inglés completo** (TB-4 cerrado y revisor sin avisos) | Palanca 5 y, si falta más de una tanda, plan B |
 
@@ -559,7 +568,7 @@ ruso, turco y guion de fandub); un 6.º minijuego; empezar el Cap. 3.
 ## 8. Colaboradores y beta
 
 - **Corte: viernes 8 de enero.** Lo que haya llegado para el Cap. 1 (ruso, turco y voces del fandub) entra en la v1.2. Lo que llegue después, en la v1.3. Avisados el 4 de diciembre (X01). **Ruso (23/12):** entrega completa recibida e integrada, oculta; no se publica hasta que el traductor corrija el diálogo (PLAN_TRADUCCION, R4). Entra en la v1.2 solo si la segunda entrega llega antes del corte. **Turco (23/12):** Yekta entrega por archivos; revisados el prólogo, la apertura y las conexiones (T2c, a falta de su corrección). Quedan unas 30.500 palabras de diálogo (13.000 del Evento 6) más la interfaz; las 8.800 de conexiones llevaron unas tres semanas, así que a ese ritmo va a la v1.3. A los traductores y al fandub se les integra en el Discord, con crédito, solo si cumplen el corte.
-- **Beta cerrada (P06), del 17 al 19 de enero.** Con los traductores (Yekta e Invogram) y el fandub: ya leen el guion completo, así que no hay spoiler nuevo, y uno de ellos lee el inglés. Build privado, no público, **con el juego completo: hasta 63 CG y el inglés cerrado el día 15**.
+- **Beta cerrada (P06), del 17 al 19 de enero.** Con los traductores (Yekta e Invogram) y el fandub: ya leen el guion completo, así que no hay spoiler nuevo, y uno de ellos lee el inglés. Build privado, no público, **con el juego completo: hasta 68 CG y el inglés cerrado el día 15**.
   - Qué se les pide: los dos climas del cumpleaños (`invitado` / `amigo`), el final malo (variantes A y B), los 5 minijuegos, una partida cargada de la v1.1 (old-game) y una en inglés.
   - Los reportes se aplican el 19 y el 20, su inglés incluido.
 - **Traducciones del Cap. 2** (ruso, turco, francés, italiano y japonés): van en la
@@ -703,13 +712,13 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | G14 | Interconexiones 1–3 | F2 | G02–G13, RV1, RV2 | S6 | ⬜ | Completas: 7.000 palabras **Leer antes SIEMBRAS_CAP2.md.** |
 | G15 | Interconexiones 4–6 | F2 | G14 | S6 | ⬜ | Celos de la interc. 4: la misma condición que el beat de Ichika, con `marca_beat("ichika")` (CAP2_DEFINICION §4) **Leer antes SIEMBRAS_CAP2.md.** Los reclamos de las dos no visitadas van en la interconexión 6, una vez cada una. |
 | M07 | Minijuego de Miku | F3 | M01b, M02 | S6 | ✅ | **M07a hecha el vie 25/12** (adelantada del mar 5): `m4` en `10_mj_miku_cap2.rpy`, en los tres niveles, con las nueve partidas, la regla A, `m4_autocomprobar()` y en Extras. El título cabe en la cinta. Fondo `bg_museo_sengoku` (A08). Probado en PC (`MJ_MIKU_CAP2.md` §13; prueba: `jump mj_probar_miku_cap2`). **M07b hecha el vie 25/12** (adelantada del mié 6): textos revisados, señales a 26 y motivos a 24, pista propia tras un fallo. Los chibis son los del Cap. 1 hasta A12. Sin comprobar: Android real. Su inglés, en TB-4; **cadenas nuevas o cambiadas (7):** «Abrir el horno para mirar», «Dejarla demasiado tiempo», «Sal en vez de azúcar», «Si fuera la sal, estaría salada. Y no lo está.», «Nino lo dejó así para su comida. Esta va a 160. Sin prisa.», «Nino cambió los frascos de sitio.», «Eso no fue. Cambia tu respuesta.» |
-| A19 | `cg_raiha_tanque`, `cg_yotsuba_raiha`, `cg_foto_acuario`, `cg_tren_acuario` + fondo del acuario | F3 | G01 | S6 | ⬜ | Sáb 9. Antes, decidir la ropa del protagonista en `cg_foto_acuario` (CAP2_DEFINICION §13); la comparte `cg_tren_acuario`. **`cg_tren_acuario` [NUEVO] (aprobado el 24/12):** Raiha dormida sobre el brazo de él, plano muy cerrado, ventana al atardecer; en su mano, el celular con la foto de las cinco; de él, solo el brazo. Cubre las 10 líneas del tren en `cap2_ap_foto` |
+| A19 | `cg_raiha_tanque`, `cg_yotsuba_raiha`, `cg_foto_acuario`, `cg_tren_acuario` + fondo del acuario | F3 | G01 | S6 | ⬜ | Jue 7 (antes sáb 9). Antes, decidir la ropa del protagonista en `cg_foto_acuario` (CAP2_DEFINICION §13); la comparte `cg_tren_acuario`. **`cg_tren_acuario` [NUEVO] (aprobado el 24/12):** Raiha dormida sobre el brazo de él, plano muy cerrado, ventana al atardecer; en su mano, el celular con la foto de las cinco; de él, solo el brazo. Cubre las 10 líneas del tren en `cap2_ap_foto` |
 | C08 | Integrar interconexiones + celos + eco de la fría | F3 | G14, G15 | S6 | ⬜ | Jue 7 |
 | **RV6** | **Revisión narrativa · MC y secundarios** | F4 | G01–G15 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). Es la que toca todo el capítulo: va primera del bloque B para que ninguna tanda de inglés quede expuesta Sumar sus filas a SIEMBRAS_CAP2.md. |
 | C09 | Continuidad, `CAP2_DISPONIBLE`, partidas v1.1 (old-game) | F5 | C07, C08 | S6 | ⬜ | **Adelantada al vie 8** (antes mar 12). **Ya hecho (19/12):** la tarjeta «Seguir al Capítulo 2» para quien terminó el Cap. 1 en la v1.1 (CAP1 §9). Falta probarla con la build v1.1 publicada: terminar allí, instalar la nueva encima y seguir (PC y Android). **Añadido el 22/12:** (1) **guardar el estado del Cap. 2 para el Cap. 3** (`persistent.cap2_estado`, como `guardar_estado_cap1`): si la v1.2 sale sin esa copia, quien la termine llegará al Cap. 3 sin sus decisiones, como pasó con la v1.1; (2) el rol de créditos del Cap. 2 (`cap2_creditos`, hoy un marcador; su texto va en `16_creditos.rpy` como `sub`/`linea`/`nota`/`enlace` y la label solo lo muestra, GUIA_UI); (3) el «Continuará» del Cap. 1 dice «Capítulo 2 · En desarrollo» y «faltan el Capítulo 2 y el Capítulo 3»: cambiarlo cuando `CAP2_DISPONIBLE` sea True (texto nuevo para TB-4); (4) cargar una partida de la v1.1 publicada guardada en el menú de la azotea del prólogo (el 1/12 falló una) **Adelanto (§5 bis), mar 29:** solo el punto (4). |
-| A22 | Fondo del restaurante familiar (`bg_restaurante_familiar`) | F3 | G08 | S6 | ⬜ | Jue 7, con A14b. `images/bg/cap2_beats/restaurante_familiar.webp`; descripción en la cabecera de `03_cap2_beat_Ichika.rpy` |
+| A22 | Fondo del restaurante familiar (`bg_restaurante_familiar`) | F3 | G08 | S5 | ⬜ | Dom 3, con los CG del beat de Ichika (antes jue 7). `images/bg/cap2_beats/restaurante_familiar.webp`; descripción en la cabecera de `03_cap2_beat_Ichika.rpy` |
 | A23 | **Sprites del menú del Cap. 2 (5) + fondo con cerezos** | F3 | U05, A01–A05 | S7 | ⬜ | **[NUEVO] (19/12).** Vie 15, por la tarde. **Los sprites son obligatorios y de cuerpo completo, hasta los zapatos** (decisión de Adrian, 19/12): los `c2_neutral` de hoy, cortados bajo la rodilla, son solo provisionales. Cinco sprites con la ropa de calle, más alegres que los `c2_neutral` (Adrian los ve serios), y un fondo de primavera con cerezos, 1920×1080 (solo el fondo es prescindible: queda el parque). Especificación en GUIA_ARTE §10. Se integra en P01 (sáb 16) |
-| A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S6 | ⬜ | Jue 7. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: `cg_miku_quemado` (Llegada) y `cg_miku_tenedor` (Grieta), en `images/cg/cap2_beats/` |
+| A14b | CG de los beats de Ichika y Miku (4) | F3 | G08, G09 | S5 | ⬜ | Miku, sáb 2; Ichika, dom 3, después de RV2 (antes jue 7). Los de Miku van antes de RV3: esa revisión cuenta con lo que se ve en ellos. Completo: ya no se recorta a 2. Ichika: `cg_ichika_mantel` (Llegada) y `cg_ichika_cuadro` (Grieta), en `images/cg/cap2_beats/`. Miku: `cg_miku_quemado` (Llegada) y `cg_miku_tenedor` (Grieta), en `images/cg/cap2_beats/` |
 | RV3 | Revisión narrativa · Miku | F4 | G15, RV6 | S6 | ⬜ | Sáb 9, día propio. Ampliar su cita de 2.385 a ~2.500 palabras (~115; CAP2_DEFINICION §10). Decidir también el fondo del Sengoku cuando el texto dice «cerámica» y «en la puerta» (§13). Añadir 2-3 líneas en la cálida (Mov. 6) según su rama del Cap. 1; el CG cálido NO se bloquea por el Cap. 1 Sumar sus filas a SIEMBRAS_CAP2.md. |
 | TA-1 | **Inglés: apertura + cita y beat de Yotsuba** (~8.000) | F4 | RV1, RV6 | S6 | ⬜ | **Nuevo (12/12).** Sáb 9 |
 | A11 | Chibis de Yotsuba, Itsuki y Nino (15) | F1 | A01, A04, A05 | S6 | ⬜ | Dom 10. 5 expresiones: ya no se recorta a 3. A `images/chibis/cap2/` (GUIA_ARTE §12): el mapa del hub los usa solos |
@@ -746,6 +755,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A30 | CG de G11: `cg_cumple_velas`, `cg_regalos_abiertos`, `cg_cumple_puerta`, `cg_cumple_banquito` y `cg_cumple_llaveros` | F3 | G11 | S6–S7 | ⬜ | **[NUEVO] (28/12).** Candidatos, en ese orden: primero los que salen en todas las partidas. En el PC2 se decide cuáles entran y qué día |
 | A31 | CG individuales del cumpleaños (5, `cg_<h>_cumple`) | F3 | G12 | S6–S7 | ⬜ | **[NUEVO] (28/12).** **Las cinco escenas ya están escritas (G12)**, antes del minijuego de cada una y solo con cita cálida: entre 20 y 25 líneas cada CG, con lo que se ve en su comentario. Se deciden en el PC2 |
 | A32 | Fotos del álbum (5) | F3 | G11 | S6 | ⬜ | **[NUEVO] (28/12).** PixAI, 960×540, `ui/album/cumple_foto_1..5.webp`. Las cinco con 13, 14, 15, 17 y 16 años. No cuentan como CG |
+| A33 | **Los 5 CG que faltan en la sección «Capítulo 2»** (de 22 a 27) | F3 | G15, G17, RV6 | S6 | ⬜ | **[NUEVO] (30/12), pedido por Adrian.** Se eligen el vie 8, al terminar RV6, entre escenas ya escritas; se hacen el sáb 9. Al elegirlos: añadirlos a `LISTA_CG.md`, a `GALERIA` (`08_extras.rpy`, con «???») y a CAP2_DEFINICION §11. La Galería ya admite 27. Si alguno no sale en 3 tandas, v1.3 |
 | D05 | Instrucciones del Proyecto en claude.ai | — | — | — | ✅ | **Nueva (21/12).** Manual (Adrian): 9 finales, final malo del Cap. 2 y premios de los beats |
 | U11 | **Puntos de control automáticos + «Continuar» en el menú** | F1 | V01, U05 | S4 | ✅ | **Nueva (21/12), petición de un jugador. Hecha el 21/12.** **Arreglo final (21/12, tarde):** al cargar el punto del fin del prólogo o de una tarde, Ren'Py retrocedía «greedy» hasta la última línea y repetía la cortinilla o el sello; esa animación apagaba `after_rollback` y el punto guardaba y avisaba otra vez. Ahora el punto guarda con `_greedy_rollback = False` (con `default`, para que entre en la partida) y la carga vuelve solo al punto; la marca `_PCCargada` se quitó (GUIA_RENPY §3). APK de prueba con el arreglo: `Desktop/TFC_U11_prueba.apk` (sustituye al de la mañana). **Cambio de Adrian:** «Continuar» no es un botón más: con alguna partida, sustituye a «Cargar» y abre una tarjeta con la captura de la más reciente, «Seguir donde lo dejé», «Cargar» y «Ahora no»; sin partidas el menú no cambia. **Probado en PC (testcases, repetidos con el arreglo final):** carga justo después del punto, sin guardar ni avisar otra vez, en los 7 sitios (prólogo, apertura, tarde 1, Evento 6, apertura y cita del Cap. 2, y una partida de la v1.1 a mitad del Cap. 1 que llega a la tarde 1); «Atrás» y volver a avanzar no guarda otra vez; Replay no guarda; saltando guarda sin aviso; Transiciones apagado, aviso fijo; la tarjeta en los dos menús. El punto del cierre, al cargarlo, va directo a «Continuará» (Ren'Py no repite el rol: las pausas con tiempo no se repiten al cargar). **Sin comprobar:** tardes 2 y 3 (mismo código que la 1), el inicio del cumpleaños y el cierre del Cap. 2 (C07/C08). **Android real (APK de prueba, 21/12): las 6 pasan en el móvil de Adrian:** (1) partida nueva → pasar el prólogo, ver el aviso → cerrar la app a la fuerza desde recientes → abrir: el menú dice «Continuar» → «Seguir donde lo dejé» sigue tras el prólogo; (2) lo mismo tras la tarde 1, en mitad de una línea siguiente; (3) guardar a mano después de un punto → «Continuar» carga esa; (4) «Cargar» de la tarjeta abre la página de siempre con «A»; (5) una partida de la v1.1 del móvil carga y llega al siguiente punto; (6) el aviso no tapa nada en pantalla pequeña. **Original:** Guarda solo, sin pregunta, en la página «Auto»: Cap. 1 (fin del prólogo, fin de la apertura, tras cada tarde, inicio de la semana de exámenes, cierre) y Cap. 2 (fin de la apertura, tras cada cita, inicio del cumpleaños, cierre). Aviso en una esquina, «Punto de control guardado», con el estilo de cada capítulo. «Continuar» en los dos menús carga la partida más reciente. Nada en Replay, minijuegos ni animaciones. Lo que aún no existe del Cap. 2 (cumpleaños, cierre) se engancha con una línea en C07/C08. **Antes de T-UI (3 ene)** para que entren sus 2 cadenas; si no, en TB-4. Casos de prueba en Android real el mismo día |
 | U12 | **El cuarto del MC de día** | F1 | — | S4 | ✅ | **Hecho el mié 23.** `bg_cuarto_mc_dia` (`images/bg/cuarto_mc_dia.webp`), editado por Adrian en ChatGPT: superpuesto con el de noche, nada se mueve. Lo usan los cinco `scene` del domingo del acuario (`03_cap2_apertura.rpy`: raiha, dormir, grupo ×2 y promesa). Revisados todos los `scene bg_cuarto_mc`: en el Prólogo y el Cap. 1 todas las escenas del cuarto son de noche, también el sábado del chat («Pasé el día…», «Duerman bien»), así que no cambian. **Para C06/C07:** de día, `bg_cuarto_mc_dia`; de noche, `bg_cuarto_mc`. Lo que se pidió: **[NUEVO] (21/12), idea de Adrian.** Hay escenas de día en su cuarto y `bg_cuarto_mc` es de noche (ventana oscura, luces de la ciudad, lámpara y plafón encendidos). **Adrian:** edita el fondo en ChatGPT para que sea igual pero de día (mismo cuarto, mismo encuadre, mismos objetos; luz de mañana, lámparas apagadas), sin rehacerlo. **Code (mié 23, si no el jue 24):** normalizar a 1920×1080 webp y comparar con el de noche (que nada se mueva), `image bg_cuarto_mc_dia`, su entrada en la cinta de lugar de `07_ui.rpy` con el mismo texto (sin cadenas nuevas) y revisar los 33 `scene bg_cuarto_mc` (prólogo, Cap. 1, apertura del Cap. 2, cortinillas, chat) para cambiar los de día. Solo líneas `scene`: el texto congelado del fandub no se toca. Antes de C06/C07, para que las escenas nuevas del Cap. 2 nazcan con el fondo correcto |

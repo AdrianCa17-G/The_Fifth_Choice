@@ -1197,10 +1197,12 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Cumpleaños, G11: `cg_regalos_abiertos` [NUEVO] | 1 |
 | Cumpleaños, G13: `cg_maruo_pregunta` [NUEVO] | 1 |
 | Cumpleaños, G12: 5 individuales, `cg_<h>_cumple`, antes de cada minijuego [NUEVO] | 5 |
-| **Total del Cap. 2** | **hasta 63, provisional** |
+| Sección «Capítulo 2»: los 5 que faltan hasta 27, por definir (A33) [NUEVO] | 5 |
+| **Total del Cap. 2** | **hasta 68, provisional** |
 
 Reparto (Adrian, 28/12/2026): 41 en las secciones de las hermanas y 22 en la sección «Capítulo 2»,
-con sitio hasta 27. Los 5 huecos solo se llenan con escenas ya escritas. Uno por uno, con su
+con sitio hasta 27. Los 5 huecos solo se llenan con escenas ya escritas: se eligen el vie 8 de enero, con todo el
+guion terminado, y se hacen el sáb 9 (A33). Uno por uno, con su
 movimiento, en `LISTA_CG.md`.
 
 **Los del cumpleaños son provisionales:** la lista definitiva se cierra en el PC2 (dom 3), con G11, G12

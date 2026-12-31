@@ -18,7 +18,7 @@ nombre de esta lista y cambiar su `"???"` por el título. Nombres provisionales 
 | **Capítulo 2, total** | **63** | **35** | **28** |
 
 **Provisional:** los CG del cumpleaños que faltan se confirman, cambian o caen en el PC2 (dom 3 de enero),
-con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
+con G11, G12 y G13 escritos. El 63 es lo que tiene nombre hoy; con los 5 de A33, por definir, son hasta 68.
 
 ## Capítulo 2 · Secciones de las hermanas (41)
 
@@ -110,7 +110,8 @@ con G11, G12 y G13 escritos. El 63 es el máximo previsto hoy.
 | 21 | La foto, amigo | Cumpleaños, G13 | La foto | Clima amigo | Falta |
 | 22 | La foto, final malo | Final malo, G17 | La foto | Dos citas frías | Falta |
 
-Quedan 5 sitios libres hasta 27. Se llenan con escenas ya escritas, no antes.
+**Quedan 5 por definir, hasta 27 (A33).** Se eligen el vie 8 de enero, al terminar RV6, con todo el guion escrito, y se
+hacen el sáb 9. Con ellos, el capítulo queda en hasta 68.
 
 ## Capítulo 2 · Escenas animadas (9)
 
