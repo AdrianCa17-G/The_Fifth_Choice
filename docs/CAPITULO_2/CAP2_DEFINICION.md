@@ -443,12 +443,16 @@ corta.
     (U13) van en «Escenas animadas».
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
-- **La sección «Capítulo 2» tiene 27 sitios** (§11): 10 fijos y 17 para el cumpleaños, por elegir. Uno por uno, con su
+- **La sección «Capítulo 2» tiene 27 sitios** (§11): 10 fijos y 17 por elegir, primero para el cumpleaños. Uno por uno, con su
   movimiento, en `LISTA_CG.md`. Se reutiliza `cg_cinco_aprobadas`.
 - **Nunca seis personajes en un solo prompt de PixAI.**
 - **Duración en pantalla:** los CG individuales de hermana duran 11-25 líneas; los
   demás, al menos 10.
-- **Los del cumpleaños cubren escenas de 13 a 20 líneas** (Adrian, 30/12/2026) y se eligen con todo su guion pulido.
+- **Los del cumpleaños (Adrian, 30/12/2026)** se eligen con todo su guion pulido. Mínimo, unas 11-13 líneas; el máximo
+  no es fijo: depende del peso de la escena y de qué diálogos le sirven. Cada CG tiene que ser significativo:
+  ninguno de relleno, ni líneas añadidas para alargarlo.
+- **Interconexiones: CG opcionales.** Solo si el cumpleaños ya tiene los que necesita y sobran sitios de los 27, o si se
+  le aglomeran. Provisionales: aún no están escritas (G14, G15).
 - **Los CG del cumpleaños son de grupo.** Si alguno fuera por hermana, que sea
   exactamente uno para cada una.
 
@@ -1212,10 +1216,12 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | **Total del Cap. 2** | **hasta 68, provisional** |
 
 Reparto (Adrian, 28/12/2026): 41 en las secciones de las hermanas y 27 en la sección «Capítulo 2»:
-10 fijos (apertura, víspera y final malo) y 17 para el cumpleaños. Uno por uno, con su movimiento, en `LISTA_CG.md`.
+10 fijos (apertura, víspera y final malo) y 17 para el cumpleaños; los que le sobren pueden ir a las
+interconexiones, sin obligación. Uno por uno, con su movimiento, en `LISTA_CG.md`.
 
-**Los del cumpleaños son provisionales, también los que ya tienen nombre en esta tabla:** pueden caer. La lista
-definitiva se cierra el dom 3 de enero (A33), con G11, G12 y G13 pulidos. Hasta entonces no se genera ninguno.
+**Los del cumpleaños son provisionales, también los que ya tienen nombre en esta tabla:** pueden caer. Su lista
+se cierra el dom 3 de enero (A33), con G11, G12 y G13 pulidos. Hasta entonces no se genera ninguno. Los sitios que
+sobren esperan a las interconexiones (vie 8).
 
 CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y

@@ -87,8 +87,9 @@ guion del cumpleaños pulido. El 68 es el máximo.
 ## Capítulo 2 · Sección propia (27)
 
 **10 fijos:** apertura (4), víspera (4) y final malo (2). **17 sitios para el cumpleaños:** los de la tabla (9 a 21) son
-candidatos, no la lista final, salvo `madre_foto`, que ya está hecho. La lista se cierra el dom 3 de enero (A33), con
-G11, G12 y G13 pulidos: se eligen las escenas de 13 a 20 líneas que pidan un CG, hasta llenar los 27.
+candidatos, no la lista final, salvo `madre_foto`, que ya está hecho. La lista del cumpleaños se cierra el dom 3 de enero
+(A33), con G11, G12 y G13 pulidos: escenas con peso, de unas 11-13 líneas como mínimo y sin máximo fijo; nada de
+relleno. Si sobran sitios, pueden ir a las interconexiones, sin obligación: se decide el vie 8, ya escritas.
 
 | # | CG | Dónde | Movimiento | Sale | Estado |
 |---|---|---|---|---|---|
@@ -115,7 +116,7 @@ G11, G12 y G13 pulidos: se eligen las escenas de 13 a 20 líneas que pidan un CG
 | 21 | La foto, amigo | Cumpleaños, G13 | La foto | Clima amigo | Falta |
 | 22 | `final_malo_sala` | Final malo, G17 | Cierre: él solo en la sala | Dos citas frías (A y B) | Falta (nuevo) |
 | 23 | La foto, final malo | Final malo, G17 | Remate de la B | Dos citas frías, variante B | Falta |
-| 24-27 | Por elegir | Cumpleaños | A33 | | |
+| 24-27 | Por elegir | Cumpleaños o, si sobran, interconexiones | A33 | | |
 
 ## Capítulo 2 · Escenas animadas (9)
 
