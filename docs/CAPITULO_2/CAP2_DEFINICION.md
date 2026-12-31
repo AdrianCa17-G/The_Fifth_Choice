@@ -265,7 +265,7 @@ Reglas comunes:
   03_cap2_beat_Yotsuba.rpy. Sala del departamento, último día de vacaciones; faltan
   30 días. Yotsuba escribe «30» en el calendario y hace la lista de regalos de las
   cuatro. Se llega desde la interc. 2 y se sale a la interc. 3.
-- Integrado (C05, 22/12/2026). Música: `cotidiano`; en la Grieta solo el reloj; su tema
+- Integrado (C05, 22/12/2026). Música: `cotidiano`; en la Grieta solo el reloj, a volumen 1.0 desde AU02; su tema
   desde la Decisión hasta el fundido a negro (GUIA_AUDIO, tabla del Cap. 2).
 - Marca al llegar (`yotsuba_marca_beat`: rama de su cita si ya pasó; si no, la del
   Cap. 1): cálida, le mira primero la muñeca; tibia, se le arrima en la mesa durante
@@ -1283,6 +1283,8 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
 | Pistas nuevas: una por cita y otra para el cumpleaños (AU01: en el juego) | 6 |
 | La 7.ª pista: el acuario de la apertura (AU01: en el juego) | 1 |
 | Tema del menú principal del Cap. 2, aparte (AU01: en el juego) | 1 |
+| Efectos de sonido nuevos (AU02, 30/12: en el juego; GUIA_AUDIO §4) | 14 |
+| Ambiente de la montaña rusa, cita de Yotsuba (AU02: en el juego) | 1 |
 | Minijuegos (más su entrada en Extras) | 5 |
 | Chibis con la ropa de calle, 5 expresiones por hermana (zoom 1.0, MARCO_COMUN) | 25 |
 | Chibi de Raiha `neutral` (hecho el 24/12; señuelo de «El juego de las cinco» y ficha de «La ruta de los puestos»; también se asoma en el mapa del hub, U04c; A13) | 1 |

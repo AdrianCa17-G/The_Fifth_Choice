@@ -27,7 +27,6 @@ La interfaz vive aparte: `06_main_menu.rpy`, `06b_menu_cap2.rpy`, `07_ui.rpy`, `
 | `10_mj_miku_pulsos.rpy` | Pulsos de `miku_tema` para M3. Generado por `generar_pulsos_miku.py`: no editar a mano |
 | `10_mj_transicion.rpy` | Entrada y salida de los minijuegos |
 | `11_e6_debug.rpy` | Menú de depuración del Evento 6 (`jump e6_debug`, solo desarrollo) |
-| `prueba_sfx.rpy` | Banco de escucha de los SFX del Cap. 2 (`jump prueba_sfx`, solo desarrollo; fuera de las builds). Lee los `play` de los `03_cap2_*.rpy` al abrirse |
 | `12_e6_boletin.rpy` | Evento 6: boletín de notas, tintes del CG de las cinco y su audio |
 | `13_transiciones.rpy` | Tarjetas de capítulo y de sección (cortinillas) y su canal de audio |
 | `14_progreso_chicas.rpy` | Barra de progreso de las chicas al cerrar un capítulo |

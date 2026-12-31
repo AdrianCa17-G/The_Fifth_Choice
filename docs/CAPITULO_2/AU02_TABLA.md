@@ -1,13 +1,13 @@
 # AU02 · Música y SFX del Cap. 2 (primera parte)
 
-**Estado: aprobada y aplicada el 30/12/2026.** Falta que Adrian la escuche en el juego.
+**Estado: aprobada, aplicada y escuchada por Adrian el 30/12/2026.** Queda la segunda parte (jue 14).
 
 Lo que cambió al aprobarla:
 - **Grieta:** opción B, sin que `tregua` le quite sitio a la pista de la cita.
 - **Acuario:** Yotsuba también trae su tema al aparecer (apertura 747). `acuario` se queda en la víspera como guiño.
 - **SFX nuevos:** los catorce del §7. Se rehicieron silbato, llavero, globo, crujido, soplido, aplausos (sin voces),
   interruptor, lata, monedas y cinta.
-- **Montaña rusa:** la bajada lleva su propio ambiente, `amb_montana_rusa`, desde «Y bajamos.» hasta la banca (idea de Adrian).
+- **Montaña rusa:** la bajada lleva su propio ambiente, `amb_montana_rusa`, desde «Y bajamos.» hasta la banca (idea de Adrian). `caos` baja a 0.5 en ese tramo para que no la tape.
 - **Corrección:** el pitido de «Pité» es la línea 8590, no la 8592.
 
 - **Dentro:** inicio, apertura, hubs, las cinco citas, los tres beats, víspera y cumpleaños (G11 y G12).
@@ -355,6 +355,6 @@ Ninguna es imprescindible; sigo con las que hay.
 
 ## 10. Lo que no se ha comprobado
 
-- Nada se ha oído dentro del juego: son medidas, Earshot y una simulación del guion.
+- El sonido en un Android real (CHECKLIST_PRUEBAS_EN, A13).
 - La simulación no incluye el tiempo de los minijuegos, los chats ni las animaciones.
 - Las conexiones son provisionales. Al escribirlas habrá que revisar con qué pista empalma cada cita.
