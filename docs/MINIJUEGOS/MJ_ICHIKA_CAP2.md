@@ -220,18 +220,18 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   plain solid bright green background, go-toubun no hanayome style
   ```
 
-  | Clave | `[OBJETO]` |
-  |---|---|
-  | `karaoke` | `one karaoke microphone, round silver mesh head, hot pink handle, tilted diagonally` |
-  | `cartas` | `four playing cards fanned out and overlapping, red heart and black spade, dark blue card edges` |
-  | `mimica` | `two overlapping theater masks, smiling pink mask in front of a sad purple mask` |
-  | `baile` | `one shiny disco ball, big square mirror tiles, silver and violet reflections` |
-  | `trivia` | `one samurai kabuto helmet, large golden crescent horns, black and red armor, front view` |
-  | `limonada` | `one tall glass filled to the brim with opaque bright yellow lemonade, lemon slice on the rim, red striped straw` |
-  | `palomitas` | `one red and white striped popcorn box overflowing with golden buttery popcorn, popcorn piled together` |
-  | `platos` | `stack of three blue plates with white soap foam and a yellow sponge on top` |
-  | `te` | `one round reddish brown clay japanese teapot with side handle` |
-  | `bocadillos` | `one triangular sandwich, white bread, thick layers of pink ham, yellow egg and red tomato` |
+  | Clave | `[OBJETO]` | Elegido (ID de PixAI) |
+  |---|---|---|
+  | `karaoke` | `one karaoke microphone, round silver mesh head, hot pink handle, tilted diagonally` | 2095176697074203284 (1) |
+  | `cartas` | `four playing cards fanned out and overlapping, red heart and black spade, dark blue card edges` | 2095176769916782388 (3) |
+  | `mimica` | `two overlapping theater masks, smiling pink mask in front of a sad purple mask` | 2095176831170566285 (3) |
+  | `baile` | `one shiny disco ball, big square mirror tiles, silver and violet reflections` | 2095176913869854958 |
+  | `trivia` | `one samurai kabuto helmet, large golden crescent horns, black and red armor, front view` | 2095176975709471224 (3) |
+  | `limonada` | `one tall glass filled to the brim with opaque bright yellow lemonade, lemon slice on the rim, red striped straw` | 2095177094883430823 (3) |
+  | `palomitas` | `one red and white striped popcorn box overflowing with golden buttery popcorn, popcorn piled together` | 2095177275983891254 |
+  | `platos` | `stack of three blue plates with white soap foam and a yellow sponge on top` | 2095177418131787341 |
+  | `te` | `one round reddish brown clay japanese teapot with side handle` | 2095177484130483631 (2) |
+  | `bocadillos` | `one triangular sandwich, white bread, thick layers of pink ham, yellow egg and red tomato` | 2095177534278091829 (3) |
 
 - Pendiente: chibi de calle de Ichika para la columna (A11–A12).
 - **Medidas** (área de 1440×820, desde M06b): frases, y 112–258 (dos por fila, 714×46; la tercera fila es
