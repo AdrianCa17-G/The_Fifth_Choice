@@ -149,7 +149,8 @@ los días.
   de sprites, **3.200**. En Haruka v2 (Raiha), una tanda de CG, **3.600**.
 - **Saldo (30/12, noche):** **183.500** entre las tres cuentas (44.500 + 108.000 + 31.000), con lo de las 19:00 ya
   reclamado y los iconos de Ichika (A26) ya pagados. No se pasan de una cuenta a otra. Son 47.100 más de lo
-  previsto para esa noche (136.400), por los tokens extra de unos quiz.
+  previsto para esa noche (136.400), aun con los iconos pagados (unos 32.000): casi 50.000 son de unos quiz; el
+  resto, unos 29.000, sin identificar (las otras dos cuentas subieron 20.000 cada una, no 10.000).
 - **Falta** (sin A28; se le descuenta lo que tenía previsto, 58.200–77.700: 4 CG y un fondo):
   - Lo imprescindible: 259.800–333.300. Se alcanza entre el **2 y el 4 de enero**.
   - Todo el arte de la lista de 52 CG: 379.800–453.300, entre el **6 y el 8**.
