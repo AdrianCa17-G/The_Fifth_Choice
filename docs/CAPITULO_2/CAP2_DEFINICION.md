@@ -1271,7 +1271,7 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
 | Fotos de los puestos de «La ruta de los puestos» (`images/mj_it2/`; A27) | 6 |
 | La castella de «¿Qué le pasó al pastel?» (`images/mj_m4/`: 3 por fuera y 6 por dentro; A26, hecha el 25/12) | 9 |
 | Fotos de los fuegos de «Los pasos de la receta» (`images/mj_n2/`; 7 necesarias y 4 opcionales; M05b, hechas el 25/12) | 11 |
-| Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26, pendientes; el juego los usa al soltarlos) | 10 |
+| Iconos de actividades de «El horario de la fiesta» (`images/mj_i2/`; A26, hechos el 30/12) | 10 |
 | Menú principal del Cap. 2, mapa del hub del Cap. 2 y botón «Empezar el Capítulo 2» (en el menú del Cap. 1, cinta «Capítulo 2») | 3 |
 | Fotos del mapa del hub (PixAI, transparentes, 720×~1.285 y cortadas por la cintura (solo cuenta el ancho; el mapa enseña las primeras ~1.067 filas), pose propia con la ropa de calle; `images/hubs/cap2/<h>_hub.png`, GUIA_ARTE §11) | 5 |
 | Estilo «Álbum de primavera»: cortinillas, «Hora de decidir», tarjetas polaroid, caja «DECISIÓN», «Cita completada», marco de minijuegos, calendario de cuenta atrás, barra y «Continuará» | Set de UI |

@@ -19,8 +19,8 @@
 ##           None si se saltó (leerlo con .get: sin jugar, datos va vacío).
 ##  Prueba:  jump mj_probar_ichika_cap2  (consola Shift+O)
 ##
-##  [NUEVO] arte: los diez iconos (A26), images/mj_i2/<actividad>.png, 256×256. Cada uno
-##    sale en su tarjeta en cuanto existe; mientras falte, solo el nombre.
+##  Arte: los diez iconos (A26, 30/12/2026), images/mj_i2/<actividad>.png, 256×256. Si
+##    falta alguno, su tarjeta sale solo con el nombre.
 ##  [NUEVO] provisional: chibi con la ropa de calle (A11); hoy, el del Cap. 1.
 ################################################################################
 

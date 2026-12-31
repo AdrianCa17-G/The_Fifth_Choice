@@ -204,10 +204,10 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
 
 - **Nada obligatorio:** papel, washi, los motivos `ui/hud_icono_<h>.png` y el fondo
   `bg_salon_actos_una_luz` (A07, ya está).
-- **Arte (A26, vie 8 de enero; la castella de Miku ya está): un icono por actividad, 10,** en `images/mj_i2/<clave>.png`, 256×256,
+- **Arte (A26, hecho el 30/12/2026): un icono por actividad, 10,** en `images/mj_i2/<clave>.png`, 256×256,
   fondo transparente: `karaoke`, `cartas`, `mimica`, `baile`, `trivia`, `limonada`, `palomitas`,
-  `platos`, `te` y `bocadillos`. Ayudan a leer la tarjeta de un vistazo en el celular. Mientras falten,
-  solo sale el nombre; el código usa cada icono en cuanto existe (`renpy.loadable`), sin otra sesión.
+  `platos`, `te` y `bocadillos`. Ayudan a leer la tarjeta de un vistazo en el celular. Si falta
+  alguno, su tarjeta sale solo con el nombre (`renpy.loadable`).
   Render en Tsubaki.2 Lite, 1:1, LoRA de las quintillizas a 0.3, sobre verde liso; se recorta con
   `recortar_icono.py` y se reduce. **Nada verde en el objeto** (el recortador lo borra: ni lechuga, ni
   menta, ni té verde), sin vapor y todo en una sola pieza (lo suelto se pierde). Prompt, con `[OBJETO]`
@@ -233,7 +233,7 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   | `te` | `one round reddish brown clay japanese teapot with side handle` |
   | `bocadillos` | `one triangular sandwich, white bread, thick layers of pink ham, yellow egg and red tomato` |
 
-- Chibi de calle de Ichika para la columna (A11–A12).
+- Pendiente: chibi de calle de Ichika para la columna (A11–A12).
 - **Medidas** (área de 1440×820, desde M06b): frases, y 112–258 (dos por fila, 714×46; la tercera fila es
   para el cambio); horas, y 274; sala, y 296–428; cocina, y 436–568; tarjetas por colocar, sala y 588–704 y
   cocina y 712–828; botón, y 846–926. Casillas de 316×132 y tarjetas de abajo de 316×116. En la tarjeta,
@@ -286,4 +286,5 @@ de Ichika, la frase sin cumplir y la marca roja, que se quita al mover; triple t
 error); perder seis veces (medio camino, asistida y «Que lo haga ella», con las tres líneas de G12); «Saltarlo»
 y los modos asistido y saltar; atrás bloqueado; guardar y cargar a mitad; Extras; dentro de la fiesta, con cita
 cálida, ganado sin errores y con «De los dos.»; variante táctil; iconos de mentira. Lint sin avisos de este
-archivo. **Sin comprobar:** un teléfono real, el sonido de oído y los iconos de verdad.
+archivo. **Con los iconos de A26** (el mismo día): siete de los nueve horarios, con los diez
+iconos, y Extras; los nombres caben en una línea. **Sin comprobar:** un teléfono real y el sonido de oído.
