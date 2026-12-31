@@ -7,6 +7,7 @@ Lo que cambió al aprobarla:
 - **Acuario:** Yotsuba también trae su tema al aparecer (apertura 747). `acuario` se queda en la víspera como guiño.
 - **SFX nuevos:** los catorce del §7. Se rehicieron silbato, llavero, globo, crujido, soplido, aplausos (sin voces),
   interruptor, lata, monedas y cinta.
+- **Montaña rusa:** la bajada lleva su propio ambiente, `amb_montana_rusa`, desde «Y bajamos.» hasta la banca (idea de Adrian).
 - **Corrección:** el pitido de «Pité» es la línea 8590, no la 8592.
 
 - **Dentro:** inicio, apertura, hubs, las cinco citas, los tres beats, víspera y cumpleaños (G11 y G12).

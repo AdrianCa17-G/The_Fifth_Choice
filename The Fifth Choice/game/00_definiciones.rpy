@@ -509,6 +509,8 @@ define audio.ichika     = "audio/bgm/bgm_hermanas/ichika_tema.ogg"
 ## Ambiente (en bucle) -------------------------------------------------------
 define audio.amb_viento = "audio/amb_viento.ogg"
 define audio.amb_silencio_exterior = "audio/silencio_exterior.ogg"
+## Los 3 primeros segundos son la picada y suenan una vez; el bucle son las curvas (AU02)
+define audio.amb_montana_rusa = "<loop 3.0>audio/amb_montana_rusa.ogg"
 
 ## Efectos -------------------------------------------------------------------
 ##

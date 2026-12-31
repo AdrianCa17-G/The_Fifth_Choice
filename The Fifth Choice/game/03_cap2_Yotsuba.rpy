@@ -320,6 +320,8 @@ label cap2_yotsuba_m2:
 
     yotsuba "¡Veinte! ¡Ahí vamos!"
 
+    ## La bajada suena hasta que él se despierta en la banca.
+    play ambiente amb_montana_rusa fadein 0.2 volume 0.8
     narrador "Y bajamos."
 
     narrador "Yotsuba levantó los brazos y gritó de felicidad todo el camino."
@@ -332,6 +334,7 @@ label cap2_yotsuba_m2:
 
     yotsuba "¡¡Otra vez!! ¡¡Quiero otra vez!!"
 
+    stop ambiente fadeout 1.5
     play music cita_yotsuba fadeout 1.5 fadein 2.0
     scene bg_parque_diversiones
     with obturador

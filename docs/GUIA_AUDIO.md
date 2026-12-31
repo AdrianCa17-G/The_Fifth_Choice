@@ -37,7 +37,7 @@ game/audio/sfx/    papel_mesa, timbre, silla, toque_puerta,
                    cort_mj_<h>_<entrada|ganado|saltado>
                    cort_album_<encuentro|cumple|fin>       (Cap. 2)
 
-game/audio/        amb_viento.ogg, silencio_exterior.ogg, amb_reloj.ogg
+game/audio/        amb_viento.ogg, silencio_exterior.ogg, amb_reloj.ogg, amb_montana_rusa.ogg
 
 ```
 
@@ -111,6 +111,7 @@ volver a exportarlo comprime dos veces.
 |---|---|---|
 | `amb_viento` | 風 孤独感 | Springin' Sound Stock |
 | `amb_reloj` | 振り子時計 | 効果音ラボ |
+| `amb_montana_rusa` | Síntesis propia (AU02): viento, rieles y tres curvas, 19 s, con `<loop 3.0>`; −17 LUFS | Sin crédito |
 | `caos` | Busy As A Bee (ハモおた) | DOVA |
 | `cena` | アコースティック04 | 魔王魂 |
 | `contrato` | Night Shade Story (shimtone) | DOVA |
@@ -583,7 +584,7 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Mov. 5 y momento cálido, rama cálida | Sigue el tema de la hermana. En Ichika vuelve `cita_ichika` con el salón vacío (914), para no repetir tanto su tema |
 | Mov. 5, rama tibia | La música se corta al empezar y vuelve el tema de la hermana cuando ella vuelve. La espera, si es larga, con `amb_silencio_exterior` a 2.0 (Yotsuba y Nino). En Ichika no se corta |
 | Mov. 5, rama fría | La música se corta y entra `derrota` (AU02). Las dos últimas líneas pueden quedar mudas |
-| Dentro de la cita (AU02) | Yotsuba: `caos` en la montaña rusa. Itsuki: `cena` con las bolitas de pulpo. Después vuelve la pista de la cita |
+| Dentro de la cita (AU02) | Yotsuba: `caos` en la montaña rusa, con `sfx_clac` en la subida y `amb_montana_rusa` a 0.8 en la bajada. Itsuki: `cena` con las bolitas de pulpo. Después vuelve la pista de la cita |
 | Cualquier cita | `descubrimiento` no suena |
 | Beat de Yotsuba (C05, 22/12) | `cotidiano`; en la Grieta solo `amb_reloj` a 1.0; `yotsuba_tema` desde la Decisión hasta el fundido a negro (en la cálida, `descubrimiento` cuando habla Ichika); `cotidiano` al día siguiente |
 | Beat de Ichika (C05, 22/12; AU02) | `cotidiano`; `extraneza` desde el horario en el mantel; `descubrimiento` a 0.6 en la Grieta; `ichika_tema` desde la Decisión hasta «11 días» |

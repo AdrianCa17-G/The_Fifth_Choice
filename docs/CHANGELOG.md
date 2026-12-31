@@ -8,7 +8,7 @@
 - Dos escenas del Capítulo 1 en casa de los Uesugi (el sobre del banco y la llegada tras el despido temprano) pasan ahora en la sala. El texto no cambia.
 - El acuario del Capítulo 2 tiene su propia música, y cada hermana trae la suya al aparecer.
 - La música del Capítulo 2 se repite menos y casi no hay tramos en silencio: los momentos difíciles de las citas y sus finales fríos ya tienen pista.
-- Efectos de sonido nuevos en el Capítulo 2: el silbato de Raiha, el llavero, el rotulador de Yotsuba, el globo, la montaña rusa, los aplausos y otros ocho.
+- Efectos de sonido nuevos en el Capítulo 2: el silbato de Raiha, el llavero, el rotulador de Yotsuba, el globo, la subida y la bajada de la montaña rusa, los aplausos y otros ocho.
 - Empieza el cumpleaños del Capítulo 2: la llegada (distinta según cómo fueron las citas), la merienda, el pastel y los dieciocho, con su música.
 - En el cumpleaños se abre el álbum de los cumpleaños y los cinco regalos salen de su caja, cada uno a su manera. La de Yotsuba llega según dónde se escondió la víspera.
 - En el cumpleaños, las cinco saludan en cualquier partida, hay más diálogo y la música cambia con la escena.
