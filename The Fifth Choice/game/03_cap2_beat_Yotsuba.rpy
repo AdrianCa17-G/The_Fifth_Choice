@@ -68,7 +68,7 @@ label cap2_beat_yotsuba:
     scene bg_departamento
     with pagina
 
-    play music cotidiano fadein 2.0
+    play music cotidiano fadein 2.0 volume 0.6
 
     narrador "Último día de vacaciones. La tutoría terminó 5 minutos antes de la hora."
 
@@ -125,6 +125,7 @@ label cap2_beat_yotsuba:
     hide yotsuba
     with dissolve
 
+    play sound audio.sfx_silla volume 1.5
     narrador "Arrastró una silla hasta la pared, se subió de un salto y destapó el rotulador."
 
     scene cg_yotsuba_calendario
@@ -132,6 +133,7 @@ label cap2_beat_yotsuba:
 
     narrador "En la pared había un calendario. La hoja de abril, todavía en blanco."
 
+    play sound audio.sfx_rotulador volume 0.8
     narrador "En el cuadro de hoy escribió un número enorme. Se le salió del cuadro."
 
     yotsuba "¡30!"
@@ -172,6 +174,7 @@ label cap2_beat_yotsuba:
 
     yotsuba "Primer paso: ¡la lista de regalos! Para que nada se repita."
 
+    play sound audio.sfx_hoja volume 2.0
     narrador "Arrancó una hoja de mi cuaderno sin pedírmela."
 
     yotsuba "¡Ichika! ¿Qué quieres?"
@@ -297,7 +300,7 @@ label cap2_beat_yotsuba_m2:
     ############################################################################
 
     stop music fadeout 2.0
-    play ambiente amb_reloj fadein 2.0 volume 0.4
+    play ambiente amb_reloj fadein 2.0 volume 1.0
 
     scene bg_departamento
     with dissolve
@@ -684,12 +687,13 @@ label cap2_beat_yotsuba_m4:
     scene bg_departamento
     with dissolve
 
-    play music cotidiano fadein 2.0
+    play music cotidiano fadein 2.0 volume 0.6
 
     if yotsuba_beat_cap2 == "calida":
 
         narrador "Por la tarde, antes de abrir el cuaderno, fui directo al calendario."
 
+        play sound audio.sfx_rotulador volume 0.8
         narrador "Escribí un 29. Grande. Se me salió del cuadro."
 
         show yotsuba c2_sonrojada at pj_habla(0.5)

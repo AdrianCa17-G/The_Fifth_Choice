@@ -28,7 +28,7 @@ label cap2_desde_v11:
 
     scene bg_cuarto_mc
     with dissolve
-    play music hogar fadein 1.0
+    play music hogar fadein 1.0 volume 0.6
 
     narrador "Sábado por la noche. Los exámenes ya habían terminado."
 

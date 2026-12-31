@@ -531,6 +531,22 @@ define audio.sfx_puerta_cierra = "audio/sfx/puerta_cierra.mp3"
 define audio.sfx_pisadas_pista = "audio/sfx/pisadas_pista.ogg"
 define audio.amb_reloj         = "audio/amb_reloj.ogg"
 
+## Efectos del Cap. 2 (AU02), hechos con Earshot y sintesis propia: sin credito (GUIA_AUDIO §4)
+define audio.sfx_silbato       = "audio/sfx/silbato.ogg"
+define audio.sfx_llavero       = "audio/sfx/llavero.ogg"
+define audio.sfx_rotulador     = "audio/sfx/rotulador.ogg"
+define audio.sfx_globo         = "audio/sfx/globo.ogg"
+define audio.sfx_clac          = "audio/sfx/clac.ogg"
+define audio.sfx_refrigerador  = "audio/sfx/refrigerador.ogg"
+define audio.sfx_crujido       = "audio/sfx/crujido.ogg"
+define audio.sfx_interruptor   = "audio/sfx/interruptor.ogg"
+define audio.sfx_lapiz_raya    = "audio/sfx/lapiz_raya.ogg"
+define audio.sfx_aplausos      = "audio/sfx/aplausos.ogg"
+define audio.sfx_lata          = "audio/sfx/lata.ogg"
+define audio.sfx_monedas       = "audio/sfx/monedas.ogg"
+define audio.sfx_soplido       = "audio/sfx/soplido.ogg"
+define audio.sfx_cinta         = "audio/sfx/cinta.ogg"
+
 
 ## Musica del hub
 define audio.hub = "audio/bgm/hub.ogg"

@@ -372,6 +372,7 @@ label cap2_nino_m2:
     hide nino
     with dissolve
 
+    play sound audio.sfx_bolsa volume 1.0
     narrador "Camino a la carnicería pasamos por la panadería. Salí con una bolsa más."
 
     show nino c2_neutral at pj_habla(0.5)
@@ -513,7 +514,7 @@ label cap2_nino_m3:
     ##  y Nino quiere que el cumpleaños sepa exactamente igual que entonces.
     ##  La huella se ve aquí, pero lo que significa («es nuestra») solo llega en
     ##  la cálida.
-    ##  Música: la pista de la cita se apaga con «¿Igual a qué?»; luego, silencio.
+    ##  Música: la pista de la cita se apaga con «¿Igual a qué?»; tregua desde «La letra es suya» (AU02).
     ############################################################################
 
     scene bg_calle_comercial
@@ -570,6 +571,7 @@ label cap2_nino_m3:
 
     narrador "Acercó el pulgar a la mancha y se detuvo antes de tocarla."
 
+    play music tregua fadein 2.0 volume 0.5
     nino "La letra es suya. Las hacía para nuestro cumpleaños."
 
     nino "Este año las hago yo. Y tienen que quedar igual. Exactamente igual."
@@ -790,7 +792,7 @@ label cap2_nino_m5:
     ##          corta y él no tira del hilo.
     ##  Fría:   el sobre del supermercado. Lleva miel entre otras once cosas; él lo
     ##          ve, lo dice una vez y lo archiva.
-    ##  Tibia y fría: la música se corta al empezar (CAP2_DEFINICION §10).
+    ##  Tibia y fría: la música se corta al empezar; tibia, viento; fría, derrota (AU02).
     ############################################################################
 
     if nino_rama_cap2 == "calida":
@@ -873,6 +875,7 @@ label cap2_nino_m5:
         scene bg_calle_comercial
         with obturador
 
+        play ambiente amb_silencio_exterior fadein 1.0 volume 2.0
         narrador "Preguntamos en la panadería, en la carnicería y otra vez en la verdulería."
 
         narrador "El panadero dijo azúcar; la carnicera, salsa inglesa. El verdulero se nos escondió."
@@ -892,6 +895,7 @@ label cap2_nino_m5:
 
         vendedor "Con esa carne, una cucharada rasa. Ni más ni menos."
 
+        stop ambiente fadeout 1.5
         play music nino fadein 2.0
 
         show nino c2_sonriendo at pj_habla(0.5)
@@ -938,6 +942,7 @@ label cap2_nino_m5:
         show nino c2_neutral at pj_habla(0.5)
         with dissolve
 
+        play music derrota fadein 2.0
         narrador "Nino eligió uno sin dudar y le dio la vuelta. Los ingredientes venían en inglés."
 
         nino "Sal, azúcar, ajo, cebolla en polvo, pimienta, miel en polvo..."
@@ -1065,6 +1070,7 @@ label cap2_nino_m6:
         show nino c2_neutral at pj_habla(0.5)
         with dissolve
 
+        play sound audio.sfx_bolsa volume 1.0
         narrador "Al salir a la calle, me quitó las bolsas de las manos, una por una."
 
         nino "Desde aquí puedo sola."
@@ -1091,6 +1097,7 @@ label cap2_nino_m6:
         show nino c2_neutral at pj_habla(0.5)
         with dissolve
 
+        play sound audio.sfx_bolsa volume 1.0
         narrador "A la salida del supermercado, me pidió las bolsas."
 
         nino "Gracias por cargar. Fuiste muy eficiente."
@@ -1104,6 +1111,7 @@ label cap2_nino_m6:
 
         narrador "Se fue. Esta vez no se dio la vuelta para ver si la seguía."
 
+        stop music fadeout 2.0
         mc_pensamiento "Me quedé con las manos vacías. Hice todo lo que me pidió."
 
     return

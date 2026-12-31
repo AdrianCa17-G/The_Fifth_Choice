@@ -270,6 +270,7 @@ larga 126, así que el riesgo está en los nombres largos, no en el diálogo con
 - [ ] **A10 · Cambiar de idioma** desde la bandera del menú y desde Opciones.
 - [ ] **A11 · Abrir la Guía** y leer sus tres pestañas (Buttons, Menus, Save).
 - [ ] **A12 · Ocultar la interfaz** en un diálogo, en una decisión y con el chat abierto: un toque la devuelve.
+- [ ] **A13 · Sonido del Capítulo 2 (AU02):** con el altavoz del teléfono se oyen los efectos nuevos (silbato, llavero, interruptor) y `tregua`, a media voz, en la Grieta de una cita. Al minimizar y volver, sigue la misma pista.
 
 ---
 

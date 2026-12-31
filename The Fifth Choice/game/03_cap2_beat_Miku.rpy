@@ -84,7 +84,7 @@ label cap2_beat_miku:
     scene bg_entrada_edificio
     with pagina
 
-    play music cotidiano fadein 2.0
+    play music cotidiano fadein 2.0 volume 0.6
 
     narrador "3 de mayo, festivo. El mensaje de Miku tenía tres frases."
 
@@ -242,6 +242,7 @@ label cap2_beat_miku:
 
     miku_c2 "Un poco menos."
 
+    play sound audio.sfx_crujido volume 1.0
     narrador "Algo crujió. El centro bajó otro dedo mientras lo mirábamos."
 
     miku_c2 "Eso no salía en la foto."
@@ -464,6 +465,7 @@ label cap2_beat_miku_m3a:
 
     $ miku_beat_cap2 = "calida"
 
+    play audio audio.sfx_crujido volume 1.0
     narrador "Corté otro trozo. El pastel crujió igual que la primera vez."
 
     play sound audio.sfx_taza_mesa volume 1.0
@@ -805,7 +807,7 @@ label cap2_beat_miku_m4:
 
     ## --- Vuelve Nino ----------------------------------------------------------------
 
-    play music cotidiano fadeout 1.0 fadein 1.0
+    play music cotidiano fadeout 1.0 fadein 1.0 volume 0.6
 
     play sound audio.sfx_puerta_abre volume 1.0
 

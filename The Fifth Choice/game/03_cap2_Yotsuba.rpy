@@ -301,11 +301,13 @@ label cap2_yotsuba_m2:
     hide yotsuba
     with dissolve
 
+    play music caos fadeout 0.5 fadein 0.5
     scene cg_yotsuba_montana_rusa
     with dissolve
 
     narrador "El carrito empezó a subir. Despacio. Muy despacio."
 
+    play sound audio.sfx_clac volume 0.8
     narrador "Cada pocos metros sonaba un «clac» debajo de los asientos."
 
     yotsuba "...dieciséis, diecisiete..."
@@ -330,6 +332,7 @@ label cap2_yotsuba_m2:
 
     yotsuba "¡¡Otra vez!! ¡¡Quiero otra vez!!"
 
+    play music cita_yotsuba fadeout 1.5 fadein 2.0
     scene bg_parque_diversiones
     with obturador
 
@@ -549,7 +552,7 @@ label cap2_yotsuba_m3:
     ##  La cuarta pillada se corta con el mensaje del club. Torneo de relevos esa
     ##  tarde; la de primero se lastimó y piden a cualquiera. Ella escribe «¡Yo voy!»
     ##  antes de terminar de leer. No lo envía: el pulgar queda encima de «Enviar».
-    ##  Música: la pista de la cita se apaga; solo el celular.
+    ##  Música: la pista de la cita se apaga y entra tregua con el mensaje (AU02).
     ############################################################################
 
     scene bg_parque_diversiones
@@ -580,6 +583,7 @@ label cap2_yotsuba_m3:
     scene cg_yotsuba_celular
     with dissolve
 
+    play music tregua fadein 2.0 volume 0.5
     narrador "Leyó la primera línea. Y la sonrisa se le fue apagando."
 
     yotsuba "Hoy hay carrera de relevos. Una chica de primer año se torció el tobillo."
@@ -874,7 +878,7 @@ label cap2_yotsuba_m5:
         scene bg_parque_diversiones
         with obturador
 
-        play ambiente amb_silencio_exterior fadein 2.0 volume 1.0
+        play ambiente amb_silencio_exterior fadein 2.0 volume 2.0
 
         narrador "Me senté en una banca cerca de la salida, con el algodón de azúcar."
 
@@ -940,6 +944,7 @@ label cap2_yotsuba_m5:
         show yotsuba c2_neutral at pj_habla(0.5)
         with dissolve
 
+        play music derrota fadein 2.0
         narrador "Yotsuba miraba la esquina por donde tenía que aparecer el bus."
 
         yotsuba "...58, 59. Un minuto."
@@ -1010,6 +1015,7 @@ label cap2_yotsuba_m6:
 
         narrador "Le di la mano. Me la sostuvo con las dos suyas, con mucho cuidado."
 
+        play sound audio.sfx_rotulador volume 0.8
         narrador "Dibujó despacio. Ni corriendo la había visto tan concentrada."
 
         narrador "Era un corazón. Y esta vez, recto."
@@ -1110,7 +1116,7 @@ label cap2_yotsuba_m6:
         scene bg_cuarto_mc
         with obturador
 
-        play music hogar fadein 2.0 volume 0.8
+        play music hogar fadein 2.0 volume 0.6
 
         narrador "Volví a casa en el bus siguiente. No me subí a nada más."
 
@@ -1122,6 +1128,7 @@ label cap2_yotsuba_m6:
 
         mc_pensamiento "Ella me invitó al parque. Y encima me daba las gracias."
 
+        play sound audio.sfx_papel_mesa volume 0.8
         narrador "Dejé el boleto en el escritorio."
 
         stop music fadeout 2.0

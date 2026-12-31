@@ -226,7 +226,7 @@ label cap2_ap_domingo_raiha:
     scene bg_cuarto_mc_dia
     with fade_dia
 
-    play music hogar fadein 2.0 volume 1.0
+    play music hogar fadein 2.0 volume 0.6
 
     narrador "Domingo. Las siete y diez."
 
@@ -296,7 +296,7 @@ label cap2_ap_domingo_dormir:
     scene bg_cuarto_mc_dia
     with fade_dia
 
-    play music hogar fadein 2.0 volume 1.0
+    play music hogar fadein 2.0 volume 0.6
 
     narrador "Dormí como no dormía desde antes del contrato."
 
@@ -351,7 +351,7 @@ label cap2_ap_domingo_grupo:
     scene bg_cuarto_mc_dia
     with fade_dia
 
-    play music hogar fadein 2.0 volume 1.0
+    play music hogar fadein 2.0 volume 0.6
 
     narrador "Desperté con el celular en el pecho. Me había dormido sin leer nada."
 
@@ -432,7 +432,7 @@ label cap2_ap_domingo_promesa:
     scene bg_cuarto_mc_dia
     with fade_dia
 
-    play music hogar fadein 2.0 volume 1.0
+    play music hogar fadein 2.0 volume 0.6
 
     narrador "Me levanté temprano. Tenía una promesa pendiente, y si lo pensaba mucho, no iba a ir."
 
@@ -480,7 +480,7 @@ label cap2_ap_domingo_promesa:
         scene bg_escuela
         with obturador
 
-    play music hogar fadein 2.0 volume 1.0
+    play music hogar fadein 2.0 volume 0.6
 
     show raiha regano at pj_habla(0.5)
     with dissolve
@@ -725,7 +725,7 @@ label cap2_ap_yotsuba:
     scene bg_acuario
     with fade_dia
 
-    ## Suena sin cortes todo el acuario, hasta que Raiha se duerme en el tren (cap2_ap_foto).
+    ## Solo dentro del acuario. Al aparecer cada hermana, su tema; en el tren, hogar (AU02).
     play music acuario fadein 2.0
 
     narrador "Un domingo de vacaciones, el vestíbulo estaba lleno de familias."
@@ -734,6 +734,7 @@ label cap2_ap_yotsuba:
 
     mc_pensamiento "«Ya soy grande», me dijo una vez. Le duró hasta la puerta."
 
+    play music yotsuba fadeout 1.0 fadein 1.0
     yotsuba "¡¡Aquíííí!!"
 
     scene cg_yotsuba_acuario
@@ -966,6 +967,7 @@ label cap2_ap_yotsuba:
 
 label cap2_ap_ichika:
 
+    play music ichika fadeout 1.5 fadein 1.5
     scene bg_acuario
     with obturador
 
@@ -1146,6 +1148,7 @@ label cap2_ap_ichika:
 
 label cap2_ap_nino:
 
+    play music nino fadeout 1.5 fadein 1.5
     scene bg_acuario
     with obturador
 
@@ -1333,6 +1336,7 @@ label cap2_ap_nino:
 
 label cap2_ap_miku:
 
+    play music miku fadeout 1.5 fadein 1.5
     scene bg_acuario
     with obturador
 
@@ -1513,6 +1517,7 @@ label cap2_ap_miku:
 
 label cap2_ap_itsuki:
 
+    play music itsuki fadeout 1.5 fadein 1.5
     scene bg_acuario
     with obturador
 
@@ -1702,6 +1707,7 @@ label cap2_ap_itsuki:
 
 label cap2_ap_gran_tanque:
 
+    play music acuario fadeout 1.5 fadein 1.5
     scene bg_acuario
     with obturador
 
@@ -1999,6 +2005,7 @@ label cap2_ap_yotsuba_raiha:
 
     narrador "Yotsuba tampoco. Se sentó en el suelo a su lado, sin pensarlo."
 
+    play music yotsuba fadeout 1.5 fadein 1.5
     scene cg_yotsuba_raiha
     with dissolve
 
@@ -2089,6 +2096,7 @@ label cap2_ap_yotsuba_raiha:
 
 label cap2_ap_foto:
 
+    play music acuario fadeout 1.5 fadein 1.5
     scene bg_acuario
     with obturador
 
@@ -2260,6 +2268,7 @@ label cap2_ap_foto:
     ## de las cinco. De él, solo el brazo, con la ropa de cg_foto_acuario. Cuando exista, cubre
     ## desde «En el tren de vuelta» hasta «Volvió a dormirse…» (10 líneas) y sustituye ahí a
     ## bg_negro y a la segunda aparición de cg_foto_acuario.
+    play music hogar fadeout 2.0 fadein 2.0 volume 0.6
     scene bg_negro
     with obturador
 
@@ -2289,12 +2298,11 @@ label cap2_ap_foto:
 
     mc_pensamiento "Volvió a dormirse antes de que pudiera contestarle."
 
-    stop music fadeout 2.0
 
     scene bg_cuarto_mc
     with obturador
 
-    play music hogar fadein 2.0 volume 1.0
+    play music hogar if_changed fadein 2.0 volume 0.6
 
     narrador "Dejé el celular en el escritorio. Con la foto todavía abierta."
 

@@ -299,7 +299,7 @@ Reglas comunes:
   03_cap2_beat_Ichika.rpy. Restaurante familiar de la estación, el sábado antes de la
   Golden Week; faltan 11 días. Las cinco y él; Ichika llega tarde del ensayo. Se llega
   desde la interc. 4 y se sale a la interc. 5.
-- Integrado (C05, 22/12/2026). Música: `cotidiano`; `descubrimiento` suave en la Grieta;
+- Integrado (C05, 22/12/2026). Música: `cotidiano`; `extraneza` con el horario (AU02); `descubrimiento` suave en la Grieta;
   su tema desde la Decisión hasta «11 días» (GUIA_AUDIO, tabla del Cap. 2).
 - Abre con el número del día: si el beat de Yotsuba fue frío lo dice ella («¡Faltan
   11!»); si no, lo dice él.
@@ -1037,16 +1037,18 @@ cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
 
 ### Música
 - **Una pista nueva por cita y otra para el cumpleaños.**
-- En cada cita: la pista nueva suena de la Llegada a la Grieta; en la Grieta, silencio;
+- En cada cita: la pista nueva suena de la Llegada a la Grieta. En la Grieta se corta: de 2 a
+  6 líneas de silencio y `tregua` a media voz, solo hasta el CG 4 (AU02, 30/12);
   el tema de la hermana entra con el CG 4. En la cálida sigue en el Mov. 5 y el momento
   cálido; en la tibia y la fría se corta al empezar el Mov. 5 (la tibia lo retoma cuando
-  ella vuelve).
+  ella vuelve; la fría sigue con `derrota`).
   `descubrimiento` no suena en las citas del Cap. 2.
 - En los tres beats, el tema de la hermana entra en la Decisión.
 - Cada pista nueva va en `16_creditos.rpy` y en `CREDITOS.md`.
 - **AU01 (19/12/2026):** la pista del acuario es la 7.ª (`audio.acuario`, Aqua Blue) y el
-  cumpleaños tiene la suya (`audio.cumpleanos`). Desde C06 (28/12), `acuario` suena sin
-  cortes en toda la visita, también al encontrar a cada hermana. Fuentes y bucles: GUIA_AUDIO §3.
+  cumpleaños tiene la suya (`audio.cumpleanos`). Desde AU02 (30/12), `acuario` suena dentro
+  del acuario y cede el sitio al tema de cada hermana cuando aparece; fuera, solo en la víspera,
+  como guiño al leer la entrada. Fuentes y bucles: GUIA_AUDIO §3.
 
 ### Interfaz y estilo: «Álbum de primavera»
 - **Se mantiene la identidad transversal** (GUIA_UI §1): los cinco motivos, el color

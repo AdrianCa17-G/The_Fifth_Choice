@@ -256,6 +256,20 @@ que entiende su buscador.
 | `sfx_celular` | Freesound |	Vibración corta. En el chat del grupo lo lanza `chat_reproducir`: una vez por ráfaga, la primera a 1.5 y las demás a 0.75 |
 | `sfx_estomago` | Freesound | Beat de Itsuki, 3,6 s; `play audio`, volumen 1.5. CC0 (sin atribución) |
 | `sfx_camara` | Freesound | Evento 6, foto del grupo, 0,6 s; `play audio`, volumen 1.5. También en la cita de Miku (C03b), dos veces a volumen 1.0: gesto «foto» (Mov. 2) y la foto de la cálida (Mov. 5). CC0 (sin atribución) |
+| `sfx_silbato` | Síntesis propia (AU02) | Dos pitidos, 1,9 s, a 0.6. Cumpleaños 2: diez sitios, solo donde el texto lo cuenta |
+| `sfx_llavero` | Síntesis propia (AU02) | Metal pequeño que tintinea, 1,3 s. El llavero del tiburón ballena en su caja: víspera y cumpleaños |
+| `sfx_globo` | Síntesis propia (AU02) | Estallido, 0,8 s, a 1.2. Cumpleaños |
+| `sfx_crujido` | Síntesis propia (AU02) | Algo cruje o hace «crac», 0,6 s. Beat de Miku, víspera y cumpleaños. En la 467 del beat de Miku va por `audio`, porque detrás suena la taza |
+| `sfx_soplido` | Síntesis propia (AU02) | Soplo largo, 1,5 s. Las velas del cumpleaños |
+| `sfx_aplausos` | Earshot (`clap/hands`), montado (AU02) | Siete personas, sin voces, 3,6 s. Cita de Miku y cumpleaños |
+| `sfx_interruptor` | Earshot (`switch/wall`), montado (AU02) | Dos clics con cola de sala, 0,9 s. Cita de Ichika y cumpleaños |
+| `sfx_lata` | Earshot (`can/open`) más gas (AU02) | 2 s. Cita de Miku, solo con el Cap. 1 cálido |
+| `sfx_monedas` | Earshot (`coin/drop`), cuatro seguidas (AU02) | 2,4 s. Cita de Itsuki: el precio de cuatro pinchos |
+| `sfx_cinta` | Earshot (`tape/peel`), filtrada (AU02) | Un tirón, 0,9 s. Víspera |
+| `sfx_rotulador` | Earshot (`marker/whiteboard`) (AU02) | 2,2 s. Cita y beat de Yotsuba, cumpleaños |
+| `sfx_lapiz_raya` | Earshot (`pencil/write`) (AU02) | 3 s. Cita de Itsuki, beat de Ichika y cumpleaños |
+| `sfx_clac` | Earshot (`ratchet/wrench`) (AU02) | El trinquete de la montaña rusa, 2,6 s. Cita de Yotsuba |
+| `sfx_refrigerador` | Earshot (`fridge/hum`) (AU02) | Zumbido, 5 s. Víspera |
 | `sfx_acierto` | Síntesis (`generar_cortinillas.py mj`) | Acierto dentro de los minijuegos. Lo lanza `mj_sfx("acierto")` por el canal `audio`; dos iguales en 0,08 s suenan una vez |
 | `sfx_fallo` | Síntesis (`generar_cortinillas.py mj`) | Fallo dentro de los minijuegos, con `mj_sfx("fallo")`. Mismas reglas que el acierto |
 | `obturador.mp3` (sin variable) | Derivado de `camara` (`generar_cortinillas.py album`) | Cortinilla `obturador` del Cap. 2. Sin el silencio inicial (0,09 s), paso alto a 250 Hz, 0,42 s con fundido final y pico a −1 dB (+3,5 dB): «clic» a 0,01 s y «clac» a 0,24 s, cuando se cierra el diafragma. Lo toca `album_con_sonido` por `audio` a 1.0 (≈ `camara` a 1.5) |
@@ -314,6 +328,11 @@ eco, el mismo archivo aguanta bien los distintos volúmenes de la escena 7 sin q
 se delate la repetición.
 
 ---
+
+**Los de AU02 no piden crédito:** lo que genera Earshot es de quien lo genera, y los demás son síntesis
+propia. Para cambiar uno basta con sustituir su `.ogg` con el mismo nombre. En el Cap. 2 también se
+reutilizan `manija`, `hoja`, `silla`, `puerta_abre`, `puerta_cierra`, `bolsa`, `lapiz_mesa`,
+`papel_mesa`, `mochila_suelo`, `toque_puerta` y `correr`.
 
 ## 5. Escala de volumen
 
@@ -559,20 +578,29 @@ encima el discurso del evento 6 (3,2) y la azotea de Itsuki (3,3).
 | Situación | Música |
 |---|---|
 | Cita, de la Llegada a la Grieta | Su pista nueva (`cita_<hermana>`) |
-| La Grieta | Silencio |
+| La Grieta (AU02, 30/12) | Se corta la pista de la cita, de 2 a 6 líneas de silencio, y entra `tregua` a 0.5 con `fadein 2.0`, solo hasta el CG 4. Es un puente: no debe quitarle sitio a la pista de la cita |
 | CG 4 (la decisión) | El tema de la hermana (`<hermana>_tema`) |
-| Mov. 5 y momento cálido, rama cálida | Sigue la pista de la cita |
-| Mov. 5, ramas tibia y fría | La pista se corta al empezar; la tibia la retoma cuando ella vuelve |
+| Mov. 5 y momento cálido, rama cálida | Sigue el tema de la hermana. En Ichika vuelve `cita_ichika` con el salón vacío (914), para no repetir tanto su tema |
+| Mov. 5, rama tibia | La música se corta al empezar y vuelve el tema de la hermana cuando ella vuelve. La espera, si es larga, con `amb_silencio_exterior` a 2.0 (Yotsuba y Nino). En Ichika no se corta |
+| Mov. 5, rama fría | La música se corta y entra `derrota` (AU02). Las dos últimas líneas pueden quedar mudas |
+| Dentro de la cita (AU02) | Yotsuba: `caos` en la montaña rusa. Itsuki: `cena` con las bolitas de pulpo. Después vuelve la pista de la cita |
 | Cualquier cita | `descubrimiento` no suena |
-| Beat de Yotsuba (C05, 22/12) | `cotidiano`; en la Grieta solo `amb_reloj`; `yotsuba_tema` desde la Decisión hasta el fundido a negro (en la cálida, `descubrimiento` cuando habla Ichika); `cotidiano` al día siguiente |
-| Beat de Ichika (C05, 22/12) | `cotidiano`; `descubrimiento` a 0.6 en la Grieta; `ichika_tema` desde la Decisión hasta «11 días» |
+| Beat de Yotsuba (C05, 22/12) | `cotidiano`; en la Grieta solo `amb_reloj` a 1.0; `yotsuba_tema` desde la Decisión hasta el fundido a negro (en la cálida, `descubrimiento` cuando habla Ichika); `cotidiano` al día siguiente |
+| Beat de Ichika (C05, 22/12; AU02) | `cotidiano`; `extraneza` desde el horario en el mantel; `descubrimiento` a 0.6 en la Grieta; `ichika_tema` desde la Decisión hasta «11 días» |
 | Beat de Miku (C06, 28/12) | Sin silencios: `cotidiano`; `caos` desde el humo hasta probarlo; `tregua` en la Grieta; `miku_tema` desde la Decisión; `cotidiano` cuando llega Nino |
-| Víspera (C06, 28/12) | Sin silencios: `cena`; `caos` al entrar Yotsuba; `cotidiano` desde el trozo de papel; `cena` en el Mov. 4; `hogar` al explicar por qué gasta su sueldo; `cotidiano` con Isanari; `hogar` en la foto. Collage con cita: `cita_<hermana>` al abrir la página y `cena` al cerrarla; tras el de Yotsuba, `hogar` directamente. Sin cita o con `vispera_rapida`, sigue `cena` |
+| Víspera (C06, 28/12; AU02) | Sin silencios: `cena`; `descubrimiento` a 0.6 al adivinar el primer regalo; `extraneza` al esconder las cajas; `caos` al entrar Yotsuba; `cotidiano` desde el trozo de papel; `cena` en el Mov. 4; `descubrimiento` a 0.6 con la tercera caja; `acuario` con la entrada (guiño, único sitio fuera del acuario); `hogar` al explicar por qué gasta su sueldo; `cotidiano` con Isanari; `hogar` desde que Raiha se duerme. Collage con cita: `cita_<hermana>` al abrir la página y `cena` al cerrarla; tras el de Yotsuba, `hogar` directamente. Sin cita o con `vispera_rapida`, sigue `cena` |
 | Apertura, variante `dormir` (27/12) | Abre sin música: el chat a oscuras, solo con `sfx_celular`; `hogar` al despertar |
 | Apertura, variante `promesa` (28/12) | `hogar`; el tema de la hermana en su promesa; `hogar` otra vez al volver con Raiha, hasta salir al acuario |
-| Apertura en el acuario | `acuario`, sin cortes, desde que entran (`cap2_ap_yotsuba`) hasta que Raiha se duerme en el tren (`cap2_ap_foto`) |
-| Cumpleaños 1 (C07a, 28/12; pulido 29/12) | `cotidiano` en casa; `cumpleanos` al abrirse la puerta (calla solo en la tarjeta «Cinco deseos» y vuelve con `if_changed`); `hogar` desde la foto de Nino hasta que Miku cierra el álbum; `caos` solo con el pastel tibio; `yotsuba` al abrir su caja; `cumpleanos` desde «¡Falta una cosa!» |
-| Cumpleaños 2 (C07b) | Sin silencios. Con cita cálida, cada momento lleva `cita_<hermana>`, y su tema (`<hermana>`) solo en el minijuego. **Ichika:** `caos`; sin cálida, `cotidiano`; `tregua` si se duerme (beat cálido). **Miku:** `incomodo` si se entera de lo de la sal (beat tibio); sin cálida, `miku`. **Yotsuba:** `cumpleanos`; `descubrimiento` con el quinto renglón (beat cálido). **Nino:** `hogar` al contar lo del pelo; sin cálida, `nino`; `cena` al comer. **Itsuki:** sin cálida, `itsuki`. **El sexto:** `cumpleanos` y, con el pudín, `main_theme` |
+| Apertura en el acuario (AU02) | `acuario` al entrar, en el gran tanque y en la foto. Al aparecer cada hermana, su tema; `yotsuba` otra vez con Raiha y el llavero. En el tren, ya fuera, `hogar` hasta el cuarto |
+| Cumpleaños 1 (C07a, 28/12; pulido 29/12) | `cotidiano` en casa; `cumpleanos` al abrirse la puerta; `cena` desde «¡A sentarse!» (AU02); `cumpleanos` tras la tarjeta «Cinco deseos» (con `if_changed`); `hogar` desde la foto de Nino hasta que Miku cierra el álbum; `caos` solo con el pastel tibio; `yotsuba` al abrir su caja; `cumpleanos` desde «¡Falta una cosa!». `extraneza` en «¡Vivan los novios!» y `cumpleanos` al abrir los regalos (AU02) |
+| Cumpleaños 2 (C07b) | Sin silencios. Con cita cálida, cada momento lleva `cita_<hermana>`, y su tema (`<hermana>`) solo en el minijuego. **Ichika:** `caos`; sin cálida, `extraneza` (AU02); `tregua` si se duerme (beat cálido). **Miku:** `incomodo` si se entera de lo de la sal (beat tibio); sin cálida, `miku`. **Yotsuba:** `cumpleanos`; `descubrimiento` con el quinto renglón (beat cálido). **Nino:** `hogar` al contar lo del pelo; sin cálida, `nino`; `cena` al comer. **Itsuki:** sin cálida, `itsuki`. **El sexto:** `cumpleanos` y, con el pudín, `main_theme` |
 | Menú principal del Cap. 2 | `menu_cap2` (cover de «Day 1»); lo elige `menu_elegir_musica`. Suena sin cortes en los submenús y para al empezar la partida |
 
-Falta medir cuántas líneas cubre cada pista en su cita (§8), con el guion ya integrado.
+**Volumen (AU02):** `cotidiano` y `hogar` están a −10,3 LUFS y `main_theme` a −12,7, por encima de
+los −15 del resto. En el Cap. 2 van a `volume 0.6`, `0.6` y `0.75`; los archivos no se tocan porque
+también suenan en el Cap. 1. Al añadir una entrada nueva de esas pistas, ponerle ese volumen.
+
+**Medido (AU02, 30/12):** a 4 s por línea, solo tres entradas pasan de 3 vueltas, todas entre 3,2 y
+3,3: `cotidiano` al abrir el beat de Yotsuba, `cena` al abrir la víspera y `yotsuba` en su cita
+cálida. Antes, `acuario` daba casi 17. Detalle y medidas de cada pista: `CAPITULO_2/AU02_TABLA.md`.
+Falta la segunda parte: conexiones, G13 y su chat, y el final malo.

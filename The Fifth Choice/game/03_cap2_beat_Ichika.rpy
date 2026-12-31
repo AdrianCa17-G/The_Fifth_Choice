@@ -93,7 +93,7 @@ label cap2_beat_ichika:
     scene bg_restaurante_familiar
     with pagina
 
-    play music cotidiano fadein 2.0
+    play music cotidiano fadein 2.0 volume 0.6
 
     narrador "Sábado al mediodía. El restaurante familiar de la estación, el reservado del fondo."
 
@@ -291,6 +291,7 @@ label cap2_beat_ichika:
 
     play sound audio.sfx_papel_mesa volume 1.5
 
+    play music extraneza fadeout 1.5 fadein 1.5
     narrador "Del bolso sacó su propio bolígrafo, con la punta mordida, y empezó una cuadrícula."
 
     narrador "Mientras escribía le sostenía la mirada a cada una. La mano iba sola, por debajo."
@@ -388,6 +389,7 @@ label cap2_beat_ichika:
     show ichika c2_neutral at pj_habla(0.5)
     with disolucion_lenta
 
+    play sound audio.sfx_lapiz_raya volume 1.0
     narrador "Ichika ni suspiró. Tachó tres cuadros, escribió encima y volvió a girar el mantel."
 
     ichika "Ya está. Itsuki, compras el 1 en vez del 2: el 2 estamos todas en la grada."
@@ -599,6 +601,7 @@ label cap2_beat_ichika_m3a:
 
     narrador "Lo soltó en mi mano sin preguntar para qué. Creyó que iba a apuntar algo."
 
+    play sound audio.sfx_lapiz_raya volume 1.0
     narrador "Taché «Ensayo (sola)». Una raya de lado a lado. No escribí nada encima."
 
     show ichika c2_neutral at pj_habla(0.5)

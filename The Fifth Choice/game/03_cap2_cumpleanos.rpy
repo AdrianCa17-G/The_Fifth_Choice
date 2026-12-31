@@ -14,10 +14,10 @@
 ##  Mov. 7  cap2_cumple_m7     Dieciocho: la edad de todos, una sola vez.
 ##
 ##  Hora: llegan a las 3 y acaba casi a las 4. Nino cocina a las 7 (G12) y se come según van saliendo.
-##  Música: cotidiano (en casa) → cumpleanos (al abrirse la puerta; solo calla en «Cinco deseos») →
+##  Música: cotidiano (en casa) → cumpleanos (al abrirse la puerta) → cena (a sentarse) → «Cinco deseos» → cumpleanos →
 ##          hogar (Mov. 3, foto de Nino) → cumpleanos (Miku cierra el álbum) → caos (Mov. 4, solo pastel
-##          tibio) → cumpleanos → yotsuba (Mov. 6, su caja) → cumpleanos («¡Falta una cosa!») →
-##          caos (Mov. 8) → cita_ichika (solo cita cálida; su tema en el minijuego) → cotidiano →
+##          tibio) → cumpleanos → yotsuba (Mov. 6, su caja) → cumpleanos («¡Falta una cosa!»; extraneza en «¡Vivan los novios!») →
+##          caos (Mov. 8) → cita_ichika (solo cita cálida; su tema en el minijuego) o extraneza (lo demás) →
 ##          tregua (solo beat cálido de Ichika) → Mov. 9: incomodo (solo beat tibio de Miku) →
 ##          cita_miku (cita cálida; su tema en el minijuego) o miku (lo demás) → cumpleanos (Mov. 10) →
 ##          cita_yotsuba (cita cálida; su tema en el minijuego) → descubrimiento (beat cálido de Yotsuba) →
@@ -559,7 +559,7 @@ label cap2_cumpleanos:
     scene bg_cuarto_mc_dia
     with fade
 
-    play music cotidiano fadeout 1.5 fadein 1.5
+    play music cotidiano fadeout 1.5 fadein 1.5 volume 0.6
 
     narrador "El 5 de mayo me despertó Raiha, saltando de la emoción."
 
@@ -1482,6 +1482,7 @@ label cap2_cumpleanos:
 
         yotsuba "¡Mira! ¡Este lo inflé pensando en ti! ¡Es el más grande de todos!"
 
+        play sound audio.sfx_globo volume 1.2
         narrador "Lo abrazó para enseñármelo mejor. El globo explotó."
 
         show yotsuba c2_neutral at pj_habla(0.70)
@@ -1733,6 +1734,7 @@ label cap2_cumpleanos:
 
     mc "Es un arroz muy ligero."
 
+    play sound audio.sfx_llavero volume 0.6
     narrador "Se me movió la bolsa. Algo tintineó dentro."
 
     show nino c2_neutral at pj_calla(0.45)
@@ -1931,6 +1933,7 @@ label cap2_cumple_m2:
     show itsuki c2_neutral at pj_calla(0.90)
     with dissolve
 
+    play music cena fadeout 1.5 fadein 1.5
     yotsuba "¡A sentarse! ¡Una, dos, tres, cuatro, cinco y seis!"
 
     narrador "Se quedó con el dedo en el aire. Volvió a contar las sillas. Después, a nosotros."
@@ -2430,6 +2433,7 @@ label cap2_cumple_m2:
 
     yotsuba "¡Ah! ¡Esperen, esperen! ¡Casi se me olvida lo más importante!"
 
+    play sound audio.sfx_correr volume 1.5
     narrador "Yotsuba se levantó de un salto y subió la escalera de dos en dos, contando en voz alta."
 
     hide yotsuba
@@ -2588,7 +2592,7 @@ label cap2_cumple_m3:
     ## --- Nino · texto aprobado (CAP2_DEFINICION §9). El motivo se cuenta en G12, no aquí. ---
 
     ## La música baja con la foto de Nino y sigue hasta que Miku cierra el álbum.
-    play music hogar fadeout 1.5 fadein 1.5
+    play music hogar fadeout 1.5 fadein 1.5 volume 0.6
 
     $ album_cumple_foto(4)
 
@@ -2946,6 +2950,7 @@ label cap2_cumple_m4:
 
     if miku_beat_cap2 == "tibia":
 
+        play sound audio.sfx_soplido volume 1.0
         narrador "Soplaron. Las velas se apagaron. Y el azúcar salió volando."
 
         narrador "La mitad cayó encima de Nino. Parecía un muñeco de nieve con lazos."
@@ -2968,6 +2973,7 @@ label cap2_cumple_m4:
 
     else:
 
+        play sound audio.sfx_soplido volume 1.0
         narrador "Soplaron. Las velas se apagaron."
 
         narrador "Las servilletas de Yotsuba también. Una llegó hasta el sofá."
@@ -3172,6 +3178,7 @@ label cap2_cumple_m4:
 
         play music caos fadeout 1.0 fadein 1.0
 
+        play sound audio.sfx_crujido volume 1.0
         narrador "Nino apoyó el cuchillo. No entró. Empujó con las dos manos y algo crujió."
 
         narrador "Repartió siete trozos. Nos los comimos a la vez. Se nos oía masticar."
@@ -3414,6 +3421,7 @@ label cap2_cumple_m4:
 
     ichika "Y una promesa es una promesa."
 
+    play sound audio.sfx_llavero volume 0.8
     narrador "Raiha fue corriendo al sofá y volvió arrastrando la bolsa. Dentro volvió a sonar algo."
 
     show ichika c2_guino at pj_calla(0.30)
@@ -3451,6 +3459,7 @@ label cap2_cumple_m5:
     show nino c2_neutral at pj_habla(0.45)
     with disolucion_lenta
 
+    play music extraneza fadeout 1.0 fadein 1.0
     nino "«¡Vivan los novios!»"
 
     narrador "Le dio la vuelta a una. Por detrás estaba escrito lo mismo. Por los lados, también."
@@ -3549,6 +3558,7 @@ label cap2_cumple_m5:
     show ichika c2_guino at pj_habla(0.30)
     with disolucion_lenta
 
+    play music cumpleanos fadeout 1.5 fadein 1.5
     ichika "La mayor primero. Es la ley."
 
     show ichika c2_guino at pj_calla(0.30)
@@ -3661,6 +3671,7 @@ label cap2_cumple_m5:
     show itsuki c2_neutral at pj_calla(0.90)
     with mover
 
+    play sound audio.sfx_mochila_suelo volume 1.0
     narrador "Nino levantó su caja y la volvió a dejar. La mesa hizo un ruido feo."
 
     show nino c2_neutral at pj_habla(0.30)
@@ -3919,6 +3930,7 @@ label cap2_cumple_m5:
 
     raiha "¡La comida viene aparte! ¡Es para que llenes la tuya!"
 
+    play sound audio.sfx_lapiz_raya volume 1.0
     narrador "Itsuki leyó la nota: «NO ES PARA TI». Raiha sacó un lápiz y tachó el «NO»."
 
     raiha "Ya está."
@@ -4300,6 +4312,7 @@ label cap2_cumple_m6:
 
     yotsuba "¡Eso no se vale! ¡Se me fue la voz!"
 
+    play sound audio.sfx_aplausos volume 0.8
     narrador "Se le había ido de verdad. Sus hermanas aplaudieron por ella. Las cuatro, y sin parar."
 
     show yotsuba c2_sonrojada at pj_calla(0.75)
@@ -4864,6 +4877,7 @@ label cap2_cumple_m7:
 
     itsuki "Esta vez me parece legal."
 
+    play sound audio.sfx_rotulador volume 0.8
     narrador "Yotsuba se escribió la fecha en la muñeca, bien grande. Después, por si acaso, en la otra."
 
     show itsuki c2_orgullosa at pj_calla(0.90)
@@ -4909,7 +4923,7 @@ label cap2_cumple_m7:
 
     narrador "Yotsuba le colgó al cuello el silbato del club de atletismo. Fue un error."
 
-    ## SFX opcional [NUEVO]: sfx_silbato.
+    play sound audio.sfx_silbato volume 0.6
     narrador "Raiha lo probó tres veces seguidas. Miku se puso los audífonos."
 
     show raiha regano at pj_calla(0.10)
@@ -4967,9 +4981,9 @@ label cap2_cumple_g12:
 
     play music caos fadeout 1.0 fadein 1.0
 
+    play sound audio.sfx_silbato volume 0.6
     narrador "A las 4 en punto, Raiha pitó. Itsuki se levantó. Creía que era la hora de comer."
 
-    ## SFX opcional [NUEVO]: sfx_silbato, cada vez que pita Raiha.
 
     show raiha emocionada at pj_habla(0.10)
     show ichika c2_neutral at pj_calla(0.30)
@@ -5097,6 +5111,7 @@ label cap2_cumple_g12:
 
     miku_c2 "A las 4 estoy haciendo la primera pregunta. Se pide silencio."
 
+    play sound audio.sfx_silbato volume 0.6
     narrador "Raiha pitó. Discutieron más alto. Raiha volvió a pitar."
 
     show miku c2_neutral at pj_calla(0.60)
@@ -5409,7 +5424,7 @@ label cap2_cumple_g12:
 
         mc_pensamiento "Siempre le pone un chiste encima. Y nadie mira qué hay debajo."
 
-        play music cotidiano fadeout 1.5 fadein 1.5
+        play music extraneza fadeout 1.5 fadein 1.5
 
         narrador "Quedaba una casilla vacía. Nino le puso el dedo encima."
 
@@ -5496,6 +5511,7 @@ label cap2_cumple_g12:
 
     itsuki "Ya no hay peligro."
 
+    play sound audio.sfx_silbato volume 0.6
     narrador "Moví un pie. Sonó el silbato."
 
     show itsuki c2_orgullosa at pj_calla(0.70)
@@ -5750,6 +5766,7 @@ label cap2_cumple_g12:
 
         ichika "Oye. Lo que te iba a contar aquel día, a la salida..."
 
+        play sound audio.sfx_silbato volume 0.6
         narrador "Sonó el silbato."
 
         show ichika c2_sonrojada at pj_calla(0.70)
@@ -5874,6 +5891,7 @@ label cap2_cumple_g12:
 
         narrador "Al cuarto minuto, el globo que había colgado Ichika se despegó y cayó a mis pies."
 
+        play sound audio.sfx_silbato volume 0.6
         narrador "Lo recogí. Fue un reflejo. Sonó el silbato."
 
         show ichika c2_sonriendo at pj_calla(0.30)
@@ -7858,6 +7876,7 @@ label cap2_cumple_m10:
 
             narrador "Las demás se pusieron a discutir quién tenía las manos más frías. La quinta no me soltó."
 
+            play sound audio.sfx_rotulador volume 0.8
             narrador "Sentí algo húmedo en la muñeca. Era la punta de un rotulador."
 
             mc "¿Qué escribes?"
@@ -7989,6 +8008,7 @@ label cap2_cumple_m10:
 
     yotsuba "¡Sí! ¡Y faltabas tú!"
 
+    play sound audio.sfx_rotulador volume 0.8
     narrador "Se arrodilló en el suelo, destapó el rotulador y escribió debajo del último nombre."
 
     if yotsuba_visitada_cap2 and yotsuba_rama_cap2 == "fria":
@@ -8587,6 +8607,7 @@ label cap2_cumple_m11:
 
         narrador "En la calle comercial ya estaban recogiendo. Nino se acordó de tres cosas más por el camino."
 
+        play sound audio.sfx_silbato volume 0.6
         narrador "Me colgó una bolsa del brazo. Pité."
 
         nino "¿Qué haces?"
@@ -8792,7 +8813,7 @@ label cap2_cumple_m11:
 
         ## --- El pelo de Nino: texto aprobado (CAP2_DEFINICION §9) ---
 
-        play music hogar fadeout 1.5 fadein 1.5
+        play music hogar fadeout 1.5 fadein 1.5 volume 0.6
 
         narrador "Se le había soltado un lazo con el calor. Se lo ató otra vez, delante de la tapa de una olla."
 
@@ -9046,7 +9067,6 @@ label cap2_cumple_m11:
         show yotsuba c2_sonrojada at pj_calla(0.70)
         with mover
 
-        play music cena fadeout 1.5 fadein 1.5
 
         ## La piedra de afilar de G11, Mov. 5.
 
@@ -9071,6 +9091,7 @@ label cap2_cumple_m11:
 
         nino "¡Ya voy!"
 
+        play music cena fadeout 1.5 fadein 1.5
         narrador "Las fue sacando de dos en dos. Se las comían de pie, según salían del fuego."
 
     ## --- La cena (común) ---
@@ -9828,6 +9849,7 @@ label cap2_cumple_m12:
 
         ichika "¿Y qué opina la árbitra?"
 
+        play sound audio.sfx_silbato volume 0.6
         narrador "Raiha pitó."
 
         show ichika c2_guino at pj_calla(0.10)
@@ -10477,6 +10499,7 @@ label cap2_cumple_m12:
         show itsuki c2_neutral at pj_calla(0.90)
         with dissolve
 
+        play sound audio.sfx_interruptor volume 1.0
         narrador "Se encendió la luz. En la puerta estaban todas, con Raiha delante. Todavía llevaba el antifaz."
 
         show raiha regano at pj_habla(0.10)
@@ -10757,9 +10780,10 @@ label cap2_cumple_m13:
 
         yotsuba "¡No oíste nada!"
 
+        play sound audio.sfx_silbato volume 0.6
         narrador "Raiha pitó. Era la señal. Ya podía darme la vuelta."
 
-        play music main_theme fadeout 1.5 fadein 1.5
+        play music main_theme fadeout 1.5 fadein 1.5 volume 0.75
 
         ## --- CG 46 [NUEVO] · cg_cumple_pudin (A24). Solo con 2 o 3 beats cálidos: sostiene 20 líneas ---
         ## Plano POV, sentado: él mira un poco hacia arriba. Las cinco, de noche, en la sala decorada, muy juntas, hombro
@@ -11078,6 +11102,7 @@ label cap2_cumple_m13:
 
         nino "Levanta los brazos."
 
+        play sound audio.sfx_silbato volume 0.6
         narrador "Los levanté. Sonó el silbato."
 
         show nino c2_neutral at pj_calla(0.45)

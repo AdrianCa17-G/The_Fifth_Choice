@@ -111,6 +111,7 @@ label cap2_cita_ichika:
 
     mc_pensamiento "Esa cara no la pone cuando sabe que la miran."
 
+    play sound audio.sfx_manija volume 1.0
     mc_pensamiento "Hice ruido con la puerta antes de dar otro paso."
 
     narrador "Le sobró tiempo. Cuando se giró, ya estaba sonriendo."
@@ -375,6 +376,7 @@ label cap2_ichika_m2:
 
             $ gesto_cap2["ichika"] = "luz"
 
+            play sound audio.sfx_interruptor volume 1.0
             narrador "Bajé los interruptores de la puerta uno por uno. Cuando volvió, solo quedaba el foco."
 
             show ichika c2_neutral at pj_habla(0.5)
@@ -469,7 +471,7 @@ label cap2_ichika_m3:
     ##  que se le olvide: es que no sabe si lo que acaba de sentir era del papel o
     ##  era suyo desde antes. La mitad que falta, «Pero déjame la luz prendida», se oye en el
     ##  Mov. 4, pero en boca de ella quejándose del autor, no dicha en la escena.
-    ##  Música: silencio en cuanto empieza la escena (CAP2_DEFINICION §10).
+    ##  Música: silencio al empezar la escena; tregua al quedarse a medias (AU02).
     ##  Fondo: desde aquí, solo el foco. Si el gesto fue «luz», ya estaba así.
     ############################################################################
 
@@ -482,6 +484,7 @@ label cap2_ichika_m3:
 
     else:
 
+        play sound audio.sfx_interruptor volume 1.0
         narrador "Bajó las luces de la sala y dejó solo el foco. La escena era de noche."
 
     show ichika c2_neutral at pj_habla(0.5)
@@ -512,6 +515,7 @@ label cap2_ichika_m3:
     scene cg_ichika_blanco
     with dissolve
 
+    play music tregua fadein 2.0 volume 0.5
     narrador "La frase seguía. Faltaba la mitad."
 
     narrador "Le vi mover los labios una vez, sin que saliera nada."
@@ -735,6 +739,7 @@ label cap2_ichika_m4c:
 
     ichika "¡Tienes razón! Es texto. El texto se dice y ya."
 
+    play sound audio.sfx_hoja volume 1.5
     narrador "Abrió el guion, buscó la página y dijo la frase entera, de corrido."
 
     narrador "Le salió perfecta."
@@ -759,8 +764,8 @@ label cap2_ichika_m5:
     ##  Tibia:  la hacen con voz de telenovela. El texto suena entero y no pesa.
     ##  Fría:   sale perfecta a la primera, con las pausas medidas, y ella dice la
     ##          última frase al fondo de la sala, donde estará el público en mayo.
-    ##  Música: la cálida y la tibia siguen con el tema de Ichika. La fría lo corta
-    ##          al empezar: la escena perfecta se oye en silencio.
+    ##  Música: la cálida y la tibia siguen con el tema de Ichika. La fría cambia a
+    ##          derrota antes de la escena perfecta (AU02).
     ############################################################################
 
     if ichika_rama_cap2 == "calida":
@@ -860,6 +865,7 @@ label cap2_ichika_m5:
 
         ichika "Desde tu entrada. Seguido, sin pararnos."
 
+        play music derrota fadein 2.0
         narrador "Salió completa a la primera."
 
         ichika "«No me esperes despierto. Pero déjame la luz prendida.»"
@@ -911,9 +917,11 @@ label cap2_ichika_m6:
 
     if ichika_rama_cap2 == "calida":
 
+        play music cita_ichika fadeout 2.0 fadein 2.0
         scene bg_salon_actos_una_luz
         with dissolve
 
+        play sound audio.sfx_silla volume 1.0
         narrador "Recogimos las dos sillas y la mesa. El salón se quedó más grande."
 
         if gesto_cap2.get("ichika") == "luz":
@@ -992,6 +1000,7 @@ label cap2_ichika_m6:
         scene bg_salon_actos
         with dissolve
 
+        play sound audio.sfx_interruptor volume 1.0
         narrador "Encendió otra vez las luces de la sala. El salón volvió a parecer un salón."
 
         show ichika c2_sonriendo at pj_habla(0.5)
@@ -1038,6 +1047,7 @@ label cap2_ichika_m6:
         scene bg_salon_actos
         with dissolve
 
+        play sound audio.sfx_puerta_abre volume 0.8
         narrador "El conserje asomó la cabeza para avisar de que cerraba el edificio."
 
         show ichika c2_sonriendo at pj_habla(0.5)
@@ -1058,6 +1068,7 @@ label cap2_ichika_m6:
 
         mc_pensamiento "Por el chat del grupo. Con las otras cuatro."
 
+        play sound audio.sfx_interruptor volume 1.0
         narrador "Recogió los dos guiones, apagó el foco y salió antes que yo."
 
         hide ichika
@@ -1065,6 +1076,7 @@ label cap2_ichika_m6:
 
         narrador "Salimos con el conserje apagando el pasillo detrás de nosotros."
 
+        stop music fadeout 2.0
         mc_pensamiento "La escena le salió perfecta. Me lo dijo dos veces."
 
         mc_pensamiento "Y en toda la tarde no volvió a preguntarme nada."

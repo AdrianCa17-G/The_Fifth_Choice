@@ -161,6 +161,7 @@ label cap2_cita_miku:
 
         miku_c2 "Soda de matcha. Para entrar con fuerzas."
 
+        play sound audio.sfx_lata volume 0.8
         narrador "La abrí sin que me lo pidiera. Esta vez no se quedó esperando el veredicto."
 
         mc "Sigue sabiendo a pasto."
@@ -456,7 +457,7 @@ label cap2_miku_m3:
     ##  del Cap. 1) y se queda a medio subir: el cálido del Mov. 4 la baja.
     ##  Él ve las caras de verdad (una libreta, una niña con la boca abierta), pero
     ##  no las nombra: lo que significan lo descubre ella en la cálida.
-    ##  Música: la pista de la cita se apaga al llegar el grupo; silencio.
+    ##  Música: la pista de la cita se apaga al llegar el grupo; tregua cuando ella se da la vuelta (AU02).
     ############################################################################
 
     scene bg_museo_sengoku
@@ -491,6 +492,7 @@ label cap2_miku_m3:
 
     visitante "Perdona, ¿tú eres la guía?"
 
+    play music tregua fadein 2.0 volume 0.5
     narrador "Miku se dio la vuelta. Vio las caras. Una, dos, diez."
 
     miku_c2 "Y... inmóvil como la..."
@@ -625,6 +627,7 @@ label cap2_miku_m4a:
 
     narrador "Terminó la frase. Y después levantó la vista hacia los demás."
 
+    play sound audio.sfx_aplausos volume 0.8
     narrador "La niña aplaudió. Después, el resto del grupo."
 
     visitante "¡Muy bien, señorita! Eso no lo sabíamos."
@@ -723,7 +726,7 @@ label cap2_miku_m5:
     ##  Fría:   el resto del recorrido en silencio; el grupo escucha ahora la
     ##          audioguía de la melena de caballo, y él no dice nada.
     ##  Música: la cálida sigue con el tema de Miku. La tibia y la fría lo cortan
-    ##          al empezar; la tibia lo retoma cuando ella se baja los audífonos.
+    ##          al empezar; la tibia lo retoma cuando ella se baja los audífonos y la fría sigue con derrota.
     ############################################################################
 
     if miku_rama_cap2 == "calida":
@@ -829,6 +832,7 @@ label cap2_miku_m5:
 
         narrador "En cada vitrina leía el cartel entero. Tres líneas. Y pasaba a la siguiente."
 
+        play music derrota fadein 2.0
         mc "¿No me vas a contar esta?"
 
         show miku c2_neutral at pj_habla(0.5)
@@ -989,6 +993,7 @@ label cap2_miku_m6:
         hide miku
         with dissolve
 
+        stop music fadeout 2.0
         mc_pensamiento "Fue una buena tarde. Ella tuvo su museo y yo acerté la fecha."
 
         mc_pensamiento "Aunque la fecha, en realidad, también se la sabía ella."

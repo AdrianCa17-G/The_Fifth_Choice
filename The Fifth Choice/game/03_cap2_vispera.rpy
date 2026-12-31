@@ -21,8 +21,8 @@
 ##           yotsuba_beat_cap2 (collages). Los tres beats, también en el Mov. 5.
 ##  Escribe: escondite_cap2 (Mov. 3) y vispera_rapida (Mov. 4) [NUEVAS];
 ##           tiempo_restante = "1 día" (Mov. 5); sala_hora (Mov. 4 y 5), el reloj de la sala.
-##  Música:  cena → caos (entra Yotsuba) → cotidiano (el trozo de papel) → cena (Mov. 4)
-##           → hogar (por qué gasta su sueldo) → cotidiano (Isanari) → hogar (la foto).
+##  Música:  cena → descubrimiento (adivinar el primer regalo) → extraneza (esconder las cajas) → caos (entra Yotsuba) → cotidiano (el trozo de papel) → cena (Mov. 4) → descubrimiento (la tercera caja) → acuario (la entrada: guiño)
+##           → hogar (por qué gasta su sueldo) → cotidiano (Isanari) → hogar (Raiha se duerme y la foto).
 ##           Collage con cita: suena cita_<h> y al cerrar vuelve cena (el de Yotsuba entra
 ##           directo con hogar). Sin cita o con vispera_rapida, sigue cena.
 ##           Sin silencios.
@@ -244,6 +244,7 @@ label cap2_vispera_m2:
 
     ## --- Nino: el que más pesa ---------------------------------------------------
 
+    play music descubrimiento fadeout 1.5 fadein 1.5 volume 0.6
     narrador "Levanté el primero. Casi se me cae en el pie."
 
     mc "Nino."
@@ -409,6 +410,7 @@ screen vispera_cuenta():
 
 label cap2_vispera_m3:
 
+    play music extraneza fadeout 0.5 fadein 0.5
     mc_pensamiento "Cinco cajas en la mesa. Y una era para la que estaba en la puerta."
 
     raiha "¡Un momento, Yotsuba! ¡Estoy... estoy buscando la puerta!"
@@ -460,6 +462,7 @@ label cap2_vispera_m3:
 
             mc "Empuja."
 
+            play sound audio.sfx_crujido volume 1.0
             narrador "Empujamos los dos con la espalda. Algo crujió. Cerró."
 
             raiha "Eso fue el nabo."
@@ -686,6 +689,7 @@ label cap2_vispera_entra:
 
         raiha "Es muy viejo. Si lo despiertas, hace ruido toda la noche."
 
+        play sound audio.sfx_refrigerador volume 0.8
         narrador "Yotsuba miró el refrigerador. El refrigerador hizo un ruido."
 
         show raiha preocupada at pj_calla(0.25)
@@ -700,6 +704,7 @@ label cap2_vispera_entra:
 
     elif escondite_cap2 == "mesa":
 
+        play sound audio.sfx_mochila_suelo volume 1.0
         narrador "Yotsuba se sentó a la mesa y estiró las piernas por debajo. Sonó un golpe seco."
 
         show raiha preocupada at pj_calla(0.25)
@@ -794,6 +799,7 @@ label cap2_vispera_entra:
 
         narrador "Raiha abrió la boca. Me miró a mí. Por suerte, la volvió a cerrar."
 
+        play sound audio.sfx_llavero volume 0.8
         narrador "Yotsuba levantó una de las cajas y la sacudió junto a la oreja. Tintineó."
 
         yotsuba "Esta suena a que van a ser muy felices."
@@ -814,6 +820,7 @@ label cap2_vispera_entra:
 
         yotsuba "¡Uy! ¡Qué alto! ¡Desde aquí se ve todo!"
 
+        play sound audio.sfx_crujido volume 1.0
         narrador "Rebotó una vez, para probarlo. Algo hizo «crac»."
 
         show yotsuba c2_neutral at pj_habla(0.72)
@@ -1085,13 +1092,14 @@ label cap2_vispera_entra:
 
     yotsuba "Tienes algo ahí."
 
+    play sound audio.sfx_cinta volume 0.8
     narrador "Me despegó un trozo de cinta. En la cinta venía pegado un pedazo de papel blanco."
 
     narrador "Con una campanita. Y tres palabras."
 
     yotsuba "«...ivan los novios»."
 
-    play music cotidiano fadeout 1.0 fadein 1.0
+    play music cotidiano fadeout 1.0 fadein 1.0 volume 0.6
 
     narrador "Nadie respiró."
 
@@ -1443,6 +1451,8 @@ label cap2_vispera_m4:
 
     ## --- Itsuki: la que suena a hueco -----------------------------------------------------
 
+    play music descubrimiento fadeout 1.5 fadein 1.5 volume 0.6
+    play sound audio.sfx_toque_puerta volume 0.6
     narrador "Le di unos golpecitos a la tercera caja con los nudillos. Sonó a hueco."
 
     mc "Una caja dentro de otra caja. Itsuki."
@@ -1580,6 +1590,7 @@ label cap2_vispera_m4:
 
     mc "Mañana lo ves."
 
+    play sound audio.sfx_llavero volume 0.8
     narrador "Se la puso en la oreja y la sacudió. Tintineó."
 
     raiha "¿Una campana? ¿Una llave? ¿¡Le compraste una casa!?"
@@ -1590,6 +1601,7 @@ label cap2_vispera_m4:
 
     ## --- CG · la entrada del acuario --------------------------------------------------------------
 
+    play music acuario fadeout 1.5 fadein 1.5
     scene cg_vispera_entrada
     with obturador
 
@@ -1651,7 +1663,7 @@ label cap2_vispera_m4:
 
     ## --- mc_motivo: por qué gasta su sueldo --------------------------------------------------------
 
-    play music hogar fadeout 1.5 fadein 1.5
+    play music hogar fadeout 1.5 fadein 1.5 volume 0.6
 
     scene bg_sala
     show raiha hablando at pj_calla(0.5)
@@ -1820,7 +1832,7 @@ label cap2_vispera_m5:
     show isanari neutral at pj_calla(0.73)
     with dissolve
 
-    play music cotidiano fadeout 1.5 fadein 1.5
+    play music cotidiano fadeout 1.5 fadein 1.5 volume 0.6
 
     narrador "Mi padre se subió las gafas de sol a la frente para leer mejor. Eran casi las 10."
 
@@ -2000,6 +2012,7 @@ label cap2_vispera_m5:
 
         mc "¿Y eso?"
 
+        play sound audio.sfx_puerta_cierra volume 1.0
         narrador "Cerró la puerta con el pie, sin darse la vuelta."
 
         show isanari neutral at pj_habla(0.73)
@@ -2018,6 +2031,7 @@ label cap2_vispera_m5:
     hide raiha
     with dissolve
 
+    play music hogar fadeout 2.0 fadein 2.0 volume 0.6
     narrador "Cuando miré a Raiha, se había dormido sentada, con la mejilla encima del sobre verde."
 
     show isanari neutral at pj_habla(0.73)
@@ -2061,7 +2075,6 @@ label cap2_vispera_m5:
 
     ## --- CG · la foto de Isanari -------------------------------------------------------------------
 
-    play music hogar fadeout 1.5 fadein 1.5
 
     scene cg_vispera_camara
     with obturador

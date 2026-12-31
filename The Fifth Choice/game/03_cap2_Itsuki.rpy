@@ -141,6 +141,7 @@ label cap2_cita_itsuki:
 
     narrador "Itsuki me esperaba bajo el cartel de la entrada, con una libreta pequeña abierta."
 
+    play sound audio.sfx_hoja volume 1.5
     narrador "Pasaba las hojas con el lápiz, muy seria. No miraba los puestos. Bueno, casi no."
 
     if e6_domingo == "promesa" and e6_domingo_hermana == "itsuki":
@@ -353,6 +354,7 @@ label cap2_itsuki_m2:
     hide itsuki
     with dissolve
 
+    play music cena fadeout 1.0 fadein 1.0
     scene cg_itsuki_puestos
     with dissolve
 
@@ -382,6 +384,7 @@ label cap2_itsuki_m2:
 
     itsuki "Esta bandeja era de prueba. No cuenta para la deuda."
 
+    play music cita_itsuki fadeout 1.5 fadein 1.5
     scene bg_calle_puestos
     with dissolve
 
@@ -557,7 +560,7 @@ label cap2_itsuki_m3:
     ##  queda ninguna razón para verlo. Ella, que siempre termina sus frases, deja
     ##  esta sin terminar. Él lo entiende en un pensamiento, por la línea de la
     ##  compañera de laboratorio (Mov. 2).
-    ##  Música: la pista de la cita se apaga al tachar; luego, silencio.
+    ##  Música: la pista de la cita se apaga al tachar; tregua desde «Todo menos una línea» (AU02).
     ############################################################################
 
     scene bg_calle_puestos
@@ -604,12 +607,14 @@ label cap2_itsuki_m3:
     scene cg_itsuki_tachado
     with dissolve
 
+    play sound audio.sfx_lapiz_raya volume 1.0
     narrador "Abrió la libreta sobre la mesa y tachó mi línea con una raya recta."
 
     narrador "Esta vez no giró la página. La dejó ahí, entre los dos."
 
     narrador "Todo estaba tachado. Sus hermanas, el libro de química y ahora la mía."
 
+    play music tregua fadein 2.0 volume 0.5
     narrador "Todo menos una línea."
 
     mc_pensamiento "«Disculpa.» Sin cantidad. Sin fecha."
@@ -712,6 +717,7 @@ label cap2_itsuki_m4:
 
     itsuki "Lo estabas pensando. Se te nota."
 
+    play sound audio.sfx_lapiz_mesa volume 1.0
     narrador "Daba golpecitos con el lápiz en la libreta. Uno por segundo."
 
     itsuki "La comida es fácil. Se pide, se paga y se tacha."
@@ -804,6 +810,7 @@ label cap2_itsuki_m4a:
 
     itsuki "Tachas tú. Esa disculpa también era tuya."
 
+    play sound audio.sfx_lapiz_raya volume 1.0
     narrador "Hice una raya. Me salió un poco torcida. Ella no la corrigió."
 
     mc_pensamiento "Ahora sí, ya no me debía nada."
@@ -881,6 +888,7 @@ label cap2_itsuki_m4c:
 
     itsuki "Los cuatro pinchos no. Esos eran míos."
 
+    play sound audio.sfx_monedas volume 0.8
     narrador "Me devolvió unas monedas, en fila: el precio exacto de cuatro pinchos."
 
     show itsuki c2_orgullosa at pj_habla(0.5)
@@ -915,7 +923,7 @@ label cap2_itsuki_m5:
     ##          elogiar los farolillos.
     ##  Fría:   vuelven a la entrada; ella lleva las bandejas vacías, apiladas.
     ##          «Correcta», como el almuerzo de Raiha en el acuario.
-    ##  Tibia y fría: la música se corta al empezar (CAP2_DEFINICION §10).
+    ##  Tibia y fría: la música se corta al empezar; la tibia retoma su tema y la fría lleva derrota (AU02).
     ##  Corto a propósito en la tibia y la fría: el peso va al CG 5 de la cálida.
     ############################################################################
 
@@ -970,6 +978,7 @@ label cap2_itsuki_m5:
         show itsuki c2_sonrojada at pj_habla(0.5)
         with disolucion_lenta
 
+        play music itsuki fadein 2.0
         narrador "Lo soltó de golpe y miró los farolillos."
 
         itsuki "Están muy bien colgados. Todos a la misma altura."
@@ -996,6 +1005,7 @@ label cap2_itsuki_m5:
         show itsuki c2_neutral at pj_calla(0.5)
         with disolucion_lenta
 
+        play music derrota fadein 2.0
         mc_pensamiento "Correcta. Así llamó en el acuario al almuerzo de Raiha."
 
         mc_pensamiento "Raiha se lo tomó como un elogio. Yo no supe cómo tomármelo."
@@ -1120,6 +1130,7 @@ label cap2_itsuki_m6:
 
         narrador "Se fue con la mano en el fajín, encima de la libreta."
 
+        stop music fadeout 2.0
         mc_pensamiento "Yo sí sabía con qué se pagaba. Lo había entendido en la mesa alta."
 
         mc_pensamiento "No se lo dije. Que la línea siguiera abierta también me venía bien a mí."
