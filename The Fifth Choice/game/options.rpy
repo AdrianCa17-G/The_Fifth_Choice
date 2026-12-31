@@ -215,6 +215,7 @@ init python:
     build.classify("game/tl/italian/**", None)
     build.classify("game/showcase_devlog1.rpy*", None)
     build.classify("game/showcase_devlog2.rpy*", None)
+    build.classify("game/prueba_sfx.rpy*", None)
 
     build.classify("game/**.rpy", "scripts")
     build.classify("game/**.rpyc", "scripts")
