@@ -3,7 +3,8 @@
 Al día el 30/12/2026, sacada del código. **Hecho** = el archivo está en `images/cg/`. Los nombres van
 sin `cg_`. Los collages, el álbum y las cajas de regalo no son CG: van en «Escenas animadas».
 
-**En la Galería (U14, 29/12):** ya están todos, en `GALERIA` (`08_extras.rpy`), con este reparto. El que no
+**En la Galería (U14, 29/12):** ya están todos, en `GALERIA` (`08_extras.rpy`), con este reparto, menos `cg_final_malo_sala` (30/12), que entra con la
+lista final. El que no
 tiene dibujo sale como «???» aunque se haya visto su escena. Al llegar el arte: declarar la imagen con el
 nombre de esta lista y cambiar su `"???"` por el título. Nombres provisionales de los que aún no lo tenían:
 `cg_reencuentro` y `cg_cumple_foto_invitado`, `_amigo` y `_malo`.
@@ -14,11 +15,11 @@ nombre de esta lista y cambiar su `"???"` por el título. Nombres provisionales 
 |---|---|---|---|
 | Prólogo y Capítulo 1 | 51 | 51 | 0 |
 | Capítulo 2 · secciones de las hermanas | 41 | 30 | 11 |
-| Capítulo 2 · sección propia | 22 | 5 | 17 |
-| **Capítulo 2, total** | **63** | **35** | **28** |
+| Capítulo 2 · sección propia | 27 | 5 | 22 |
+| **Capítulo 2, total** | **68** | **35** | **33** |
 
-**Provisional:** los CG del cumpleaños que faltan se confirman, cambian o caen en el PC2 (dom 3 de enero),
-con G11, G12 y G13 escritos. El 63 es lo que tiene nombre hoy; con los 5 de A33, por definir, son hasta 68.
+**Provisional:** los CG del cumpleaños que faltan se confirman, cambian o caen el dom 3 de enero (A33), con todo el
+guion del cumpleaños pulido. El 68 es el máximo.
 
 ## Capítulo 2 · Secciones de las hermanas (41)
 
@@ -83,7 +84,11 @@ con G11, G12 y G13 escritos. El 63 es lo que tiene nombre hoy; con los 5 de A33,
 | `itsuki_pincho` | Su cita | 6 · Despedida | Cálida | ✅ |
 | `itsuki_cumple` | Cumpleaños, G12 | 12 · Esto es una emergencia | Cita cálida | Falta |
 
-## Capítulo 2 · Sección propia (22)
+## Capítulo 2 · Sección propia (27)
+
+**10 fijos:** apertura (4), víspera (4) y final malo (2). **17 sitios para el cumpleaños:** los de la tabla (9 a 21) son
+candidatos, no la lista final, salvo `madre_foto`, que ya está hecho. La lista se cierra el dom 3 de enero (A33), con
+G11, G12 y G13 pulidos: se eligen las escenas de 13 a 20 líneas que pidan un CG, hasta llenar los 27.
 
 | # | CG | Dónde | Movimiento | Sale | Estado |
 |---|---|---|---|---|---|
@@ -108,10 +113,9 @@ con G11, G12 y G13 escritos. El 63 es lo que tiene nombre hoy; con los 5 de A33,
 | 19 | `cumple_pudin` (CG 46) | Cumpleaños, G12 | 13 · El sexto | 2 o 3 beats cálidos | Falta |
 | 20 | La foto, invitado | Cumpleaños, G13 | La foto | Clima invitado | Falta |
 | 21 | La foto, amigo | Cumpleaños, G13 | La foto | Clima amigo | Falta |
-| 22 | La foto, final malo | Final malo, G17 | La foto | Dos citas frías | Falta |
-
-**Quedan 5 por definir, hasta 27 (A33).** Se eligen el vie 8 de enero, al terminar RV6, con todo el guion escrito, y se
-hacen el sáb 9. Con ellos, el capítulo queda en hasta 68.
+| 22 | `final_malo_sala` | Final malo, G17 | Cierre: él solo en la sala | Dos citas frías (A y B) | Falta (nuevo) |
+| 23 | La foto, final malo | Final malo, G17 | Remate de la B | Dos citas frías, variante B | Falta |
+| 24-27 | Por elegir | Cumpleaños | A33 | | |
 
 ## Capítulo 2 · Escenas animadas (9)
 

@@ -256,6 +256,8 @@ reclamo va después de la carrera.
 
 ## 10. G17 · Final malo
 
+Cada variante remata distinto (CAP2_DEFINICION §2, 30/12): la A, sin foto; la B, con la foto de las cinco con Raiha.
+
 ### Yotsuba (RV1)
 - **Punto de partida:** lo invitó hace un mes, en el beat (beat Y, 256-262), en todas las rutas. También apuntó
   siete platos (beat Y, 417). A Raiha la invita ella, en persona.

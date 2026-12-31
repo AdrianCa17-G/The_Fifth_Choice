@@ -103,7 +103,7 @@ reglas que el clima del Cap. 1:
   palabras, solo cambian **la llegada, la mesa y la foto**.
 - **La foto es el CG por estado**, como la escena de estudio del E6 en el Cap. 1
   (buena: las cinco estudiando; mixta: repasando; mala: la del prólogo):
-  `invitado`, él en el centro; `amigo`, en un borde; final malo, las cinco con Raiha y
+  `invitado`, él en el centro; `amigo`, en un borde; final malo (solo variante B), las cinco con Raiha y
   sin él. Siguen siendo tres fotos.
 - Además del clima, cada hermana reacciona en el cumpleaños según su rama del Cap. 2.
 - **Eco de la fría:** una sola línea en el beat siguiente a la cita (por ejemplo,
@@ -129,13 +129,22 @@ reglas que el clima del Cap. 1:
   cosa de familia y él solo es el tutor. La distancia la elige él: ni ellas lo excluyen
   ni él es cruel (la fría sigue siendo el MC del día 1).
 - **Cierre común:** el 5 de mayo, Isanari va de fotógrafo (lo contrató Maruo) y Raiha
-  va invitada por Yotsuba; él se queda en casa. Isanari vuelve con la foto: las cinco
-  con Raiha, y él no está. El narrador cierra: siguió siendo su tutor, cerca de las
-  cinco, sin llegar a ninguna.
-- **CG:** la variante «final malo» de la foto de Isanari (§11). No suma CG.
+  va invitada por Yotsuba; él se queda en casa, solo en la sala (`cg_final_malo_sala`).
+- **Cada variante remata distinto (Adrian, 30/12/2026).** Yotsuba lo invita en su beat en las dos. En
+  la A lo deja pasar: no pide ninguna tarde. La B duele más: llega la invitación formal y dice que no.
+  - **A, sin foto:** Raiha vuelve contenta, empieza a contarle, lo ve y cambia de tema. Él no llega a saber qué se
+    perdió.
+  - **B, con la foto:** Isanari se la da: las cinco con Raiha, y él no está. Es lo último que se ve antes del negro.
+  - El narrador cierra las dos: siguió siendo su tutor, cerca de las cinco, sin llegar a ninguna. En la B, antes
+    de la foto.
+- **Tono:** un día normal. Él no es cruel ni busca dar lástima, y en la foto ellas salen contentas: ni caras
+  tristes ni un hueco marcado.
+- **CG: 2.** `cg_final_malo_sala` [NUEVO], en las dos: él de espaldas, solo en la mesa de la sala de los Uesugi, al
+  atardecer, sin verle la cara y sin el reloj en cuadro (su hora cambia con el texto). El papel de la mesa va por
+  código: en la A, el horario sin su nombre; en la B, la invitación de Maruo. `cg_cumple_foto_malo`, solo en la B.
 - Sin barra ni «Continuará»: cierra igual que los finales malos del Cap. 1.
 - **Variable:** `final_malo_cap2` (`None` / `"A"` / `"B"`).
-- **Palabras:** ~1.800 (dos entradas cortas + el cierre común).
+- **Palabras:** ~1.800 (dos entradas cortas + el cierre común + un remate por variante).
 - **Finales en Extras: pasan a ser 9** (5 románticos, 3 malos —uno por capítulo— y el
   secreto polígamo).
   - La tarjeta del Cap. 1 agrupa sus dos despidos (el temprano y el de la semana de
@@ -434,11 +443,12 @@ corta.
     (U13) van en «Escenas animadas».
   - **3 en la sección «Capítulo 2»:** `cg_raiha_tanque`, `cg_yotsuba_raiha` y
     `cg_foto_acuario` (el protagonista en el centro, cortado del cuello para arriba).
-- **La sección «Capítulo 2» tiene 22 CG**, con sitio hasta 27 (§11). Uno por uno, con su
+- **La sección «Capítulo 2» tiene 27 sitios** (§11): 10 fijos y 17 para el cumpleaños, por elegir. Uno por uno, con su
   movimiento, en `LISTA_CG.md`. Se reutiliza `cg_cinco_aprobadas`.
 - **Nunca seis personajes en un solo prompt de PixAI.**
 - **Duración en pantalla:** los CG individuales de hermana duran 11-25 líneas; los
   demás, al menos 10.
+- **Los del cumpleaños cubren escenas de 13 a 20 líneas** (Adrian, 30/12/2026) y se eligen con todo su guion pulido.
 - **Los CG del cumpleaños son de grupo.** Si alguno fuera por hermana, que sea
   exactamente uno para cada una.
 
@@ -730,7 +740,7 @@ Son color, no tramas (§7.5).
 - **Cumpleaños:** Maruo lo contrata como fotógrafo. Se reencuentran dos excompañeros
   que no se ven desde hace años: el bromista y el formal («Por fin me pagas algo»).
 - **La foto que cierra el capítulo es suya.** Cómo sale el protagonista en ella depende
-  de `clima_cap2`; en el final malo, la foto es de las cinco con Raiha y él no está (§2).
+  de `clima_cap2`; en la variante B del final malo, la foto es de las cinco con Raiha y él no está (§2).
 - **Premio de 3 de 3 (§9):** restaura e imprime la foto vieja de la madre que le dio
   Maruo, y es quien lleva el peso de contarla.
 
@@ -1197,16 +1207,15 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Cumpleaños, G11: `cg_regalos_abiertos` [NUEVO] | 1 |
 | Cumpleaños, G13: `cg_maruo_pregunta` [NUEVO] | 1 |
 | Cumpleaños, G12: 5 individuales, `cg_<h>_cumple`, antes de cada minijuego [NUEVO] | 5 |
-| Sección «Capítulo 2»: los 5 que faltan hasta 27, por definir (A33) [NUEVO] | 5 |
+| Final malo: `cg_final_malo_sala` (§2) [NUEVO] | 1 |
+| Cumpleaños: por elegir, hasta los 27 de la sección (A33) [NUEVO] | 4 |
 | **Total del Cap. 2** | **hasta 68, provisional** |
 
-Reparto (Adrian, 28/12/2026): 41 en las secciones de las hermanas y 22 en la sección «Capítulo 2»,
-con sitio hasta 27. Los 5 huecos solo se llenan con escenas ya escritas: se eligen el vie 8 de enero, con todo el
-guion terminado, y se hacen el sáb 9 (A33). Uno por uno, con su
-movimiento, en `LISTA_CG.md`.
+Reparto (Adrian, 28/12/2026): 41 en las secciones de las hermanas y 27 en la sección «Capítulo 2»:
+10 fijos (apertura, víspera y final malo) y 17 para el cumpleaños. Uno por uno, con su movimiento, en `LISTA_CG.md`.
 
-**Los del cumpleaños son provisionales:** la lista definitiva se cierra en el PC2 (dom 3), con G11, G12
-y G13 escritos. Hasta entonces no se genera ninguno.
+**Los del cumpleaños son provisionales, también los que ya tienen nombre en esta tabla:** pueden caer. La lista
+definitiva se cierra el dom 3 de enero (A33), con G11, G12 y G13 pulidos. Hasta entonces no se genera ninguno.
 
 CG de la cita de Yotsuba (G02): `cg_yotsuba_entradas` (Llegada), `cg_yotsuba_montana_rusa`
 (la cita), `cg_yotsuba_celular` (Grieta), `cg_yotsuba_enviar` (Decisión) y
