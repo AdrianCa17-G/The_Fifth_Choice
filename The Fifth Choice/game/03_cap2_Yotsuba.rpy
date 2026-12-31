@@ -301,7 +301,7 @@ label cap2_yotsuba_m2:
     hide yotsuba
     with dissolve
 
-    play music caos fadeout 0.5 fadein 0.5
+    play music caos fadeout 0.5 fadein 0.5 volume 0.5
     scene cg_yotsuba_montana_rusa
     with dissolve
 
@@ -321,7 +321,7 @@ label cap2_yotsuba_m2:
     yotsuba "¡Veinte! ¡Ahí vamos!"
 
     ## La bajada suena hasta que él se despierta en la banca.
-    play ambiente amb_montana_rusa fadein 0.2 volume 0.8
+    play ambiente amb_montana_rusa fadein 0.2 volume 1.0
     narrador "Y bajamos."
 
     narrador "Yotsuba levantó los brazos y gritó de felicidad todo el camino."
