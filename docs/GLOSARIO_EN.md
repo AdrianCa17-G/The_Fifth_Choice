@@ -454,10 +454,11 @@ C6 cubre desde `e6_despues` (tarde del viernes) hasta `e6_retrato` (cierre del c
 Las ocho señales van **siempre con la misma palabra** (cartel, lista y avisos): la deducción depende
 de ello.
 
-**Minijuego de Ichika del Cap. 2 (sin traducir; TB-4, después de M06b).** Cada actividad lleva **siempre la misma
+**Minijuego de Ichika del Cap. 2 (sin traducir; TB-4, textos ya revisados).** Cada actividad lleva **siempre la misma
 palabra** en su tarjeta, en las frases y en los avisos, y cada una de las seis formas de frase (ficha
 `MJ_ICHIKA_CAP2.md` §5), siempre el mismo giro: la lógica depende de ello. `{}` es la hora («4», «4:30»); en las
-frases de cambio hay dos, la de antes y la nueva, en ese orden.
+frases de cambio hay dos, la de antes y la nueva, en ese orden. Los avisos los da Ichika: de lo suyo habla en primera persona
+(«Yo pedí…», «Yo estoy en la sala y en la cocina…»).
 
 **Temperaturas del horno:** en inglés llevan siempre «°C» («230 °C», «160 °C»), también en el beat de
 Miku cuando se traduzca (TB-1).

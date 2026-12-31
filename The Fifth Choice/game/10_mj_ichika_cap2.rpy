@@ -2,14 +2,14 @@
 ##  10_mj_ichika_cap2.rpy — I2 · El horario de la fiesta (Cap. 2, cumpleaños)
 ##
 ##  Verbo: LÓGICA. M06a (29/12/2026), con el diseño de M01b:
-##  docs/MINIJUEGOS/MJ_ICHIKA_CAP2.md. Nivel base y caída tras un fallo: regla A del
+##  docs/MINIJUEGOS/MJ_ICHIKA_CAP2.md. Pulido en M06b (30/12/2026). Nivel base y caída tras un fallo: regla A del
 ##  Cap. 2 (mj_nivel(2), mj_hasta en 10_minijuegos.rpy). Sin reloj.
 ##
 ##  Fases: intro (solo el primer intento) → juego → cierre («¿Y este hueco?»), o
 ##  perdido. Se toca una tarjeta y después una casilla de su lugar; ocupada, se cambian.
 ##  Fallo: al pulsar «Así queda», Ichika dice una sola cosa (el primer choque por hora;
-##  si no hay, la primera frase sin cumplir) y se pierde una oportunidad. Sin
-##  oportunidades, el siguiente intento trae otro horario del mismo nivel.
+##  si no hay, la primera frase sin cumplir), eso mismo se marca en rojo hasta que se
+##  mueve algo, y se pierde una oportunidad. Sin oportunidades, el siguiente intento trae otro horario del mismo nivel.
 ##  Difícil: al cuadrar, una hermana cambia su hora y hay que recolocar.
 ##  Las horas son números de columna (0 a 3); lo que se lee sale de I2_HORAS.
 ##  Al cambiar una frase, una hora o un horario: i2_autocomprobar() (la llama la prueba).
@@ -28,16 +28,26 @@ define I2_T_GUARDA = 0.5         ## tras cambiar de fase, los botones no respond
 define I2_CASILLA = (316, 132)   ## 130 de rótulo + 4 × 316 + 3 × 10 = 1424 ≤ 1440
 define I2_PASO = 326             ## de una columna a la siguiente
 define I2_ROTULO = 130           ## ancho de SALA y COCINA, a la izquierda
-define I2_LUGAR_Y = {"sala": 276, "cocina": 416}
-define I2_BANDEJA_Y = 576        ## tarjetas por colocar: dos filas de 120 (acaban en 828)
+define I2_FRASE = (714, 46)      ## dos por fila; con el cambio son tres filas (acaban en 258)
+define I2_HORA_Y = 274
+define I2_LUGAR_Y = {"sala": 296, "cocina": 436}
+define I2_BANDEJA_Y = {"sala": 588, "cocina": 712}  ## tarjetas por colocar, de 116 (acaban en 828)
+define I2_BANDEJA_ALTO = 116
 define I2_BOTON_Y = 846          ## el botón principal acaba en 926
 define I2_ROJO = "#C8443C"
+define I2_ROSA = "#D8486E"
+
+## Cada lugar, con su papel (las tarjetas) y su fondo (las casillas vacías). El de la sala es
+## IT1_PAPEL, que se define en un archivo posterior.
+define I2_PAPEL = {"sala": "#F6EEDC", "cocina": "#D3E6F0"}
+define I2_VACIA = {"sala": "#2A211C", "cocina": "#1B2832"}
 
 ## Lo que se lee de cada columna. En las frases, la hora en punto va corta (i2_hora).
 define I2_HORAS = ["4:00", "4:30", "5:00", "5:30"]
 
 define I2_LUGARES = ["sala", "cocina"]
 define I2_LUGAR_TXT = {"sala": _("SALA"), "cocina": _("COCINA")}
+define I2_ELIGE_TXT = {"sala": _("Ahora toca una hora de la sala."), "cocina": _("Ahora toca una hora de la cocina.")}
 
 ## Las actividades: (nombre, lugar, quién va).
 define I2_ACTIVIDADES = {
@@ -53,6 +63,7 @@ define I2_ACTIVIDADES = {
     "bocadillos": (_("Bocadillos"), "cocina", ["nino", "itsuki"]),
 }
 
+## Ichika es quien avisa: de lo suyo habla en primera persona.
 ## Los horarios de cada nivel (0 asistida, 1 media, 2 difícil).
 ##   frases:   (quién, frase, aviso si no se cumple, regla). {} = la hora de la regla.
 ##   solucion: una casilla por columna; None = el hueco.
@@ -90,14 +101,14 @@ define I2_HORARIOS = [
         {"clave": "M1",
             "frases": [
                 ("nino", _("Los platos, a las {}."), _("Nino pidió los platos a las {}."), ("en", "platos", 1)),
-                ("ichika", _("El karaoke, antes que el baile."), _("Ichika pidió el karaoke antes que el baile."), ("antes", "karaoke", "baile")),
+                ("ichika", _("El karaoke, antes que el baile."), _("Yo pedí el karaoke antes que el baile."), ("antes", "karaoke", "baile")),
                 ("yotsuba", _("¡A las {} no cuenten conmigo!"), _("Yotsuba no puede a las {}."), ("sin", "yotsuba", 1)),
             ],
             "solucion": {"sala": ["mimica", None, "karaoke", "baile"], "cocina": ["te", "platos", "bocadillos", "palomitas"]},
             "puestas": ["mimica", "te"], "cambio": None},
         {"clave": "M2",
             "frases": [
-                ("ichika", _("Las palomitas, justo después de los platos."), _("Ichika pidió las palomitas justo después de los platos."), ("tras", "palomitas", "platos")),
+                ("ichika", _("Las palomitas, justo después de los platos."), _("Yo pedí las palomitas justo después de los platos."), ("tras", "palomitas", "platos")),
                 ("itsuki", _("Los bocadillos, antes que la limonada."), _("Itsuki pidió los bocadillos antes que la limonada."), ("antes", "bocadillos", "limonada")),
                 ("miku", _("A las {} no cuenten conmigo."), _("Miku no puede a las {}."), ("sin", "miku", 2)),
             ],
@@ -118,7 +129,7 @@ define I2_HORARIOS = [
                 ("itsuki", _("A las {} no cuenten conmigo."), _("Itsuki no puede a las {}."), ("sin", "itsuki", 3)),
                 ("yotsuba", _("¡El karaoke, a las {} no!"), _("Yotsuba no quiere el karaoke a las {}."), ("no", "karaoke", 2)),
                 ("nino", _("La mímica, a las {}."), _("Nino pidió la mímica a las {}."), ("en", "mimica", 0)),
-                ("ichika", _("El karaoke y los bocadillos, a la vez."), _("Ichika pidió el karaoke y los bocadillos a la vez."), ("junto", "karaoke", "bocadillos")),
+                ("ichika", _("El karaoke y los bocadillos, a la vez."), _("Yo pedí el karaoke y los bocadillos a la vez."), ("junto", "karaoke", "bocadillos")),
             ],
             "solucion": {"sala": ["mimica", "karaoke", "trivia", None], "cocina": ["limonada", "bocadillos", "palomitas", "te"]},
             "puestas": [],
@@ -128,7 +139,7 @@ define I2_HORARIOS = [
         {"clave": "D2",
             "frases": [
                 ("nino", _("A las {} no cuenten conmigo."), _("Nino no puede a las {}."), ("sin", "nino", 1)),
-                ("ichika", _("El karaoke y el té, a la vez."), _("Ichika pidió el karaoke y el té a la vez."), ("junto", "karaoke", "te")),
+                ("ichika", _("El karaoke y el té, a la vez."), _("Yo pedí el karaoke y el té a la vez."), ("junto", "karaoke", "te")),
                 ("itsuki", _("Las cartas, antes que las palomitas."), _("Itsuki pidió las cartas antes que las palomitas."), ("antes", "cartas", "palomitas")),
                 ("miku", _("El té, a las {}."), _("Miku pidió el té a las {}."), ("en", "te", 3)),
             ],
@@ -140,7 +151,7 @@ define I2_HORARIOS = [
         {"clave": "D3",
             "frases": [
                 ("nino", _("Los platos, a las {}."), _("Nino pidió los platos a las {}."), ("en", "platos", 3)),
-                ("ichika", _("La mímica, antes que las palomitas."), _("Ichika pidió la mímica antes que las palomitas."), ("antes", "mimica", "palomitas")),
+                ("ichika", _("La mímica, antes que las palomitas."), _("Yo pedí la mímica antes que las palomitas."), ("antes", "mimica", "palomitas")),
                 ("yotsuba", _("¡El baile, antes que la trivia!"), _("Yotsuba pidió el baile antes que la trivia."), ("antes", "baile", "trivia")),
                 ("itsuki", _("El baile y las palomitas, a la vez."), _("Itsuki pidió el baile y las palomitas a la vez."), ("junto", "baile", "palomitas")),
             ],
@@ -240,15 +251,18 @@ init python:
         return res
 
     def i2_aviso(frases, tablero):
-        """Lo único que señala Ichika; None si todo cuadra. frases, ya con i2_frase."""
+        """Lo único que señala Ichika: (lo que dice, qué se marca). Se marca un choque
+        (columna, hermana) o la frase. (None, None) si todo cuadra. frases, ya con i2_frase."""
         choques = i2_choques(tablero)
         if choques:
             c, h = choques[0]
-            return __("{} está en la sala y en la cocina. A las {}.").format(__(Y3_NOMBRE[h]), i2_hora(c))
+            if h == "ichika":
+                return (__("Yo estoy en la sala y en la cocina. A las {}.").format(i2_hora(c)), choques[0])
+            return (__("{} está en la sala y en la cocina. A las {}.").format(__(Y3_NOMBRE[h]), i2_hora(c)), choques[0])
         for f in frases:
             if not i2_cumple(f[3], tablero):
-                return f[2]
-        return None
+                return (f[2], f)
+        return (None, None)
 
     ## --- Autocomprobación (ficha §5) ---
 
@@ -353,6 +367,11 @@ init python:
                 lugar = I2_ACTIVIDADES[a][1]
                 if a in self.horario["solucion"][lugar] and a not in self.puestas:
                     self.tarjetas.append(a)
+            ## Abajo, una fila por lugar, como en el tablero: actividad → columna.
+            self.sitio = {}
+            for lugar in I2_LUGARES:
+                for c, a in enumerate([x for x in self.tarjetas if I2_ACTIVIDADES[x][1] == lugar]):
+                    self.sitio[a] = c
             self.columnas = len(self.tablero["sala"])
             self.oport = int(params["oportunidades"])
             self.errores = 0
@@ -360,6 +379,8 @@ init python:
             self.aviso = ""
             self.tipo = "info"
             self.juzgado = False
+            self.senal = None
+            self.guiar = con_intro
             if con_intro:
                 self.cambiar("intro")
                 self.globo.poner(_("Tú colocas. Yo aviso si alguien choca."))
@@ -398,12 +419,29 @@ init python:
                 return False
             return hay is not None or self.destino(lugar, c)
 
+        def fallo(self):
+            """Recién juzgado y mal: dura hasta que se mueve algo."""
+            return self.juzgado and self.tipo == "mal"
+
         def choca(self, act):
-            """Asistencia: quiénes de esa tarjeta están a la vez en otro sitio."""
-            if not self.p["marcar"]:
-                return []
+            """Quiénes de esa tarjeta salen en rojo: con asistencia, todo el que choca; sin
+            ella, solo el choque que acaba de decir Ichika."""
             c = i2_columna(self.tablero, act)
-            return [h for col, h in i2_choques(self.tablero) if col == c]
+            if self.p["marcar"]:
+                rojos = i2_choques(self.tablero)
+            elif self.fallo():
+                rojos = [self.senal]
+            else:
+                rojos = []
+            return [x[1] for x in rojos if x[0] == c and x[1] in I2_ACTIVIDADES[act][2]]
+
+        def franja(self):
+            """El aviso de abajo. En el primer intento, dice qué tocar hasta colocar una."""
+            if self.fase == "juego" and self.guiar:
+                if self.sel is None:
+                    return _("Toca una de las tarjetas de abajo.")
+                return I2_ELIGE_TXT[I2_ACTIVIDADES[self.sel][1]]
+            return self.aviso
 
         def cumplida(self, regla):
             """Asistencia: la frase ya se cumple, con todas sus tarjetas puestas."""
@@ -429,15 +467,17 @@ init python:
             estado = ""
             if self.fase == "cierre":
                 estado = "feliz"
-            elif self.juzgado and self.tipo == "mal":
+            elif self.fallo():
                 estado = "triste"
-            ## Con todo puesto aún puede no cuadrar: contenta, solo en el cierre.
-            return mj_chibi_expresion(min(self.colocadas(), len(self.tarjetas) - 1), len(self.tarjetas), estado)
+            elif self.completo():
+                ## Aún puede no cuadrar: contenta, solo en el cierre; con esfuerzo parecería mal.
+                return "animo"
+            return mj_chibi_expresion(self.colocadas(), len(self.tarjetas), estado)
 
         def anim(self):
             if self.fase == "cierre":
                 return "salto"
-            if self.juzgado and self.tipo == "mal":
+            if self.fallo():
                 return "tiembla"
             return "quieto"
 
@@ -445,8 +485,10 @@ init python:
             """Donde estaban las tarjetas, cuando ya no queda ninguna."""
             if self.fase == "perdido":
                 return _("Sin oportunidades. El próximo horario será otro.")
+            if self.fallo():
+                return _("Mueve algo y vuelve a probar. Si la casilla está ocupada, las tarjetas se cambian de sitio.")
             if self.juzgado:
-                return _("Mueve lo que haga falta. Las casillas ocupadas se intercambian.")
+                return _("Recoloca lo que haga falta para la hora nueva.")
             return _("Ya está todo puesto. Si cuadra, pulsa «Así queda».")
 
         def datos(self, hueco=None):
@@ -477,6 +519,7 @@ init python:
                 self.tablero[lugar][origen] = hay
             self.tablero[lugar][c] = self.sel
             self.sel = None
+            self.guiar = False
             self.juzgado = False
             self.aviso = ""
 
@@ -489,7 +532,7 @@ init python:
                 return {"resultado": "perdido", "progreso": 0, "datos": self.datos()}
             self.sel = None
             self.juzgado = True
-            aviso = i2_aviso(self.activas(), self.tablero)
+            aviso, self.senal = i2_aviso(self.activas(), self.tablero)
             if aviso is not None:
                 mj_sfx("fallo")
                 self.errores += 1
@@ -537,7 +580,7 @@ screen mj_i2(hermana, params, inicio, intento, fallos, nivel, titulo):
 
     add "bg_salon_actos_una_luz" fit "cover"
 
-    use mj_marco(hermana, titulo, intento, fallos, nivel, vivo.colocadas(), len(vivo.tarjetas), None, None, _("HORARIO"), vidas=vivo.oport, vidas_max=int(params["oportunidades"]), vidas_txt=_("OPORTUNIDADES"), chibi=vivo.expresion(), globo=vivo.globo, anim=vivo.anim(), aviso=vivo.aviso, aviso_tipo=vivo.tipo):
+    use mj_marco(hermana, titulo, intento, fallos, nivel, vivo.colocadas(), len(vivo.tarjetas), None, None, _("COLOCADAS"), vidas=vivo.oport, vidas_max=int(params["oportunidades"]), vidas_txt=_("OPORTUNIDADES"), chibi=vivo.expresion(), globo=vivo.globo, anim=vivo.anim(), aviso=vivo.franja(), aviso_tipo=vivo.tipo):
 
         if vivo.fase == "intro":
             use i2_intro(vivo, __(Y2_NIVEL_TXT[nivel]))
@@ -562,10 +605,10 @@ screen i2_boton(vivo, texto, activo):
         use cinta_boton(texto, Function(vivo.boton), "ichika", b[0], b[1], b[2], activo)
 
 
-## Una hermana: su motivo y dos letras (Ichika e Itsuki empiezan igual). En rojo, choca.
-screen i2_quien(h, choca=False):
+## Una hermana: su motivo y su nombre. En rojo, choca.
+screen i2_quien(h, choca=False, tam=26, aire=(4, 0, 6, 0)):
 
-    $ tono = ui_mezclar(PETALO_COLOR[h], "#000000", 0.45)
+    $ tono = ui_mezclar(PETALO_COLOR[h], "#000000", 0.6)
     $ fondo = None
     if choca:
         $ tono = "#FFFFFF"
@@ -573,11 +616,11 @@ screen i2_quien(h, choca=False):
 
     frame:
         background fondo
-        padding (4, 0, 6, 0)
+        padding aire
         hbox:
             spacing 4
             add Transform("ui/hud_icono_" + h + ".png", zoom=0.7, matrixcolor=TintMatrix(tono)) yalign 0.5
-            text __(Y3_NOMBRE[h])[:2] style "i2_tinta" color tono yalign 0.5 substitute False
+            text __(Y3_NOMBRE[h]) style "i2_tinta" size tam color tono yalign 0.5 substitute False
 
 
 ## 1 · La intro: las tres reglas, en el papel de Ichika.
@@ -613,42 +656,43 @@ screen i2_intro(vivo, etiqueta):
                     add Solid(ui_mezclar(PETALO_COLOR["ichika"], "#FFFFFF", 0.3))
                     text _("Toma 5: la buena") style "i2_tinta" size 28 align (0.5, 0.5)
 
-    vbox:
+    frame:
         xpos MJ_AREA_CX
         xanchor 0.5
-        ypos 566
-        xsize 1300
-        spacing 14
+        ypos 688
+        yanchor 0.5
+        xsize 1380
+        padding (40, 18, 40, 20)
+        background Solid("#1B1026CC")
 
-        text _("Toca una tarjeta y después una casilla de su lugar. Puedes moverla las veces que quieras."):
-            style "mj_cuerpo"
+        vbox:
             xalign 0.5
-            text_align 0.5
-        if vivo.puestas:
-            text _("Las que llevan cinta ya están decididas: no se mueven."):
-                style "mj_cuerpo"
-                xalign 0.5
-                text_align 0.5
-        text _("Si algo no cuadra, pierdes una oportunidad e Ichika te dice qué es. No hay reloj."):
-            style "mj_cuerpo"
-            xalign 0.5
-            text_align 0.5
-        if vivo.p["marcar"]:
-            text _("Quien esté en dos sitios sale en rojo. Lo que ya se cumple lleva un ✓."):
-                style "mj_cuerpo"
-                xalign 0.5
-                text_align 0.5
+            spacing 10
+
+            use i2_instruccion(_("Cada tarjeta dice quién va. Tócala y elige una hora en su fila."))
+            use i2_instruccion(_("Puedes moverla las veces que quieras."))
+            if vivo.puestas:
+                use i2_instruccion(_("Las que llevan cinta ya están decididas: no se mueven."))
+            use i2_instruccion(_("Si algo no cuadra, pierdes una oportunidad e Ichika te dice qué es. No hay reloj."))
+            if vivo.p["marcar"]:
+                use i2_instruccion(_("Quien esté en dos sitios sale en rojo. Lo que ya se cumple lleva un ✓."))
 
     use i2_boton(vivo, _("Empezar"), not vivo.en_guarda())
+
+
+screen i2_instruccion(texto):
+
+    text __(texto) style "mj_cuerpo" size 28 xalign 0.5 text_align 0.5 substitute False
 
 
 ## 2 · Lo que piden ellas, siempre a la vista. La tercera fila es para el cambio.
 screen i2_frases(vivo):
 
+    $ w, h = I2_FRASE
+
     vbox:
         xpos MJ_AREA_X
-        ypos 173
-        yanchor 0.5
+        ypos MJ_AREA_Y
         spacing 4
         for k in range(0, len(vivo.frases), 2):
             hbox:
@@ -659,33 +703,35 @@ screen i2_frases(vivo):
                     $ papel = IT1_PAPEL
                     if vieja:
                         $ papel = "#B8AE9E"
+                    ## El borde: en rojo, la que acaba de fallar; en rosa, la hora nueva.
+                    $ borde = papel
+                    if vivo.fallo() and vivo.senal is vivo.frases[j]:
+                        $ borde = I2_ROJO
+                    elif vivo.tachada is not None and j == len(vivo.frases) - 1:
+                        $ borde = I2_ROSA
                     fixed:
-                        xysize (714, 38)
-                        add Solid(papel)
-                        fixed:
-                            pos (8, 0)
-                            xysize (80, 38)
-                            use i2_quien(quien)
-                        text texto style "i2_tinta" size 28 strikethrough vieja xpos 92 yalign 0.5 yoffset -3 substitute False
+                        xysize (w, h)
+                        add Solid(borde)
+                        add Solid(papel, xsize=w - 8, ysize=h - 8) pos (4, 4)
+                        hbox:
+                            xpos 8
+                            yalign 0.5
+                            spacing 8
+                            use i2_quien(quien, False, 24, (0, 4, 0, 0))
+                            text texto style "i2_tinta" size 28 strikethrough vieja yalign 0.5 substitute False
                         if not vieja and vivo.cumplida(regla):
                             ## Klee One no tiene el ✓: va en la fuente de las frases.
-                            text "✓" style "mj_aviso_texto" size 30 color "#2E7D4F" xpos 709 xanchor 1.0 yalign 0.5
+                            text "✓" style "mj_aviso_texto" size 30 color "#2E7D4F" xpos (w - 4) xanchor 1.0 yalign 0.5
 
 
 ## 3 · El horario: una columna por media hora y dos filas.
 screen i2_tablero(vivo):
 
     for c in range(vivo.columnas):
-        text I2_HORAS[c] style "mj_cifra" xpos (vivo.x(c) + I2_CASILLA[0] // 2) xanchor 0.5 ypos 256 yanchor 0.5
+        text I2_HORAS[c] style "mj_cifra" xpos (vivo.x(c) + I2_CASILLA[0] // 2) xanchor 0.5 ypos I2_HORA_Y yanchor 0.5
 
     for lugar in I2_LUGARES:
-        text __(I2_LUGAR_TXT[lugar]):
-            style "mj_etiqueta"
-            size 22
-            xpos vivo.x(-1)
-            ypos (I2_LUGAR_Y[lugar] + I2_CASILLA[1] // 2)
-            yanchor 0.5
-            substitute False
+        use i2_rotulo(vivo, lugar, I2_LUGAR_Y[lugar] + I2_CASILLA[1] // 2)
         for c in range(vivo.columnas):
             $ hay = vivo.tablero[lugar][c]
             if hay is not None:
@@ -694,11 +740,17 @@ screen i2_tablero(vivo):
                 use i2_vacia(vivo, lugar, c)
 
 
+## SALA o COCINA, a la izquierda de su fila.
+screen i2_rotulo(vivo, lugar, y):
+
+    text __(I2_LUGAR_TXT[lugar]) style "mj_etiqueta" size 24 kerning 1 color I2_PAPEL[lugar] xpos vivo.x(-1) ypos y yanchor 0.5 substitute False
+
+
 screen i2_vacia(vivo, lugar, c):
 
     $ w, h = I2_CASILLA
     $ borde = "#8A7C70"
-    $ fondo = "#2A211C"
+    $ fondo = I2_VACIA[lugar]
     if vivo.destino(lugar, c) or vivo.fase == "cierre":
         $ borde = PETALO_COLOR["ichika"]
         $ fondo = "#6B4650"
@@ -720,22 +772,25 @@ screen i2_vacia(vivo, lugar, c):
             add Transform("ui/hud_icono_ichika.png", zoom=1.6, matrixcolor=TintMatrix(borde)) align (0.5, 0.5)
 
 
-## Una tarjeta, abajo o en su casilla: actividad, quién va y su lugar.
+## Una tarjeta, abajo o en su casilla: actividad y quién va. El papel dice su lugar.
 screen i2_tarjeta(vivo, act, x, y, alto, accion, activa, destino=False):
 
     $ nombre, lugar, van = I2_ACTIVIDADES[act]
     $ ancho = I2_CASILLA[0]
     $ icono = "images/mj_i2/" + act + ".png"
     $ con_icono = renpy.loadable(icono)
+    $ tam, centro, maximo = (32, ancho // 2, ancho - 16)
+    if con_icono:
+        $ tam, centro, maximo = (26, 195, 230)
     $ choca = vivo.choca(act)
     $ borde = "#9C8F80"
-    $ fondo = IT1_PAPEL
+    $ fondo = I2_PAPEL[lugar]
     if choca:
         $ borde = I2_ROJO
     if destino:
         $ borde = PETALO_COLOR["ichika"]
     if vivo.sel == act:
-        $ borde = "#D8486E"
+        $ borde = I2_ROSA
         $ fondo = ui_mezclar(PETALO_COLOR["ichika"], "#FFFFFF", 0.35)
 
     button:
@@ -751,30 +806,34 @@ screen i2_tarjeta(vivo, act, x, y, alto, accion, activa, destino=False):
 
         add Solid(fondo, xsize=ancho - 10, ysize=alto - 10) pos (5, 5)
         if con_icono:
-            add Transform(icono, xysize=(76, 76)) pos (10, 7)
+            add Transform(icono, xysize=(64, 64)) pos (12, 8)
         text __(nombre):
             style "i2_tinta"
-            size 30
+            size tam
             line_leading -6
             text_align 0.5
-            xpos (198 if con_icono else ancho // 2)
+            xpos centro
             xanchor 0.5
-            xmaximum (216 if con_icono else ancho - 20)
-            ypos (alto // 2 - 16)
+            xmaximum maximo
+            ypos (alto // 2 - 18)
             yanchor 0.5
             substitute False
         hbox:
-            pos (10, alto - 9)
+            xpos (ancho // 2)
+            xanchor 0.5
+            ypos (alto - 8)
             yanchor 1.0
             spacing 6
             for h in van:
                 use i2_quien(h, h in choca)
-        text __(I2_LUGAR_TXT[lugar]) style "i2_tinta" size 20 color "#6B6070" xpos (ancho - 14) xanchor 1.0 ypos (alto - 12) yanchor 1.0 substitute False
+        ## Fija: la cinta, en la esquina (en el centro tapaba la hora). A la izquierda: por la
+        ## derecha la cortaría la casilla siguiente, que se dibuja después.
         if act in vivo.puestas:
-            add "ui/album/washi_ichika.png" at polaroid_cinta(3) xpos (ancho // 2) xanchor 0.5 ypos 13 yanchor 0.5
+            add Transform("ui/album/washi_ichika.png", zoom=0.42, rotate=-38, rotate_pad=False) pos (14, 12) anchor (0.5, 0.5)
 
 
-## 4 · Las tarjetas por colocar. Cada una guarda su sitio: las demás no se corren.
+## 4 · Las tarjetas por colocar, una fila por lugar. Cada una guarda su sitio: las demás
+## no se corren.
 screen i2_bandeja(vivo):
 
     if vivo.completo():
@@ -789,10 +848,12 @@ screen i2_bandeja(vivo):
             xmaximum 1300
             substitute False
     else:
-        text _("POR COLOCAR") style "mj_etiqueta" size 18 xpos vivo.x(-1) ypos (I2_BANDEJA_Y + 60) yanchor 0.5 xmaximum (I2_ROTULO - 8)
-        for k, act in enumerate(vivo.tarjetas):
-            if i2_columna(vivo.tablero, act) is None:
-                use i2_tarjeta(vivo, act, vivo.x(k % vivo.columnas), I2_BANDEJA_Y + 132 * (k // vivo.columnas), 120, Function(vivo.elegir, act), vivo.fase == "juego")
+        for lugar in I2_LUGARES:
+            $ quedan = [a for a in vivo.tarjetas if I2_ACTIVIDADES[a][1] == lugar and i2_columna(vivo.tablero, a) is None]
+            if quedan:
+                use i2_rotulo(vivo, lugar, I2_BANDEJA_Y[lugar] + I2_BANDEJA_ALTO // 2)
+            for act in quedan:
+                use i2_tarjeta(vivo, act, vivo.x(vivo.sitio[act]), I2_BANDEJA_Y[lugar], I2_BANDEJA_ALTO, Function(vivo.elegir, act), vivo.fase == "juego")
 
     if vivo.fase == "perdido":
         use i2_boton(vivo, _("Seguir"), not vivo.en_guarda())
@@ -808,12 +869,12 @@ screen i2_cierre(vivo):
         size 28
         xpos MJ_AREA_CX
         xanchor 0.5
-        ypos 576
+        ypos 588
 
     vbox:
         xpos MJ_AREA_CX
         xanchor 0.5
-        ypos 634
+        ypos 640
         spacing 20
         for texto, valor in I2_CIERRE:
             use cinta_boton(__(texto), Function(vivo.cerrar, valor), "ichika", 700, 80, 30, not vivo.en_guarda())

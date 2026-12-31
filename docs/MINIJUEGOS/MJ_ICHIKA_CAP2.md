@@ -1,7 +1,7 @@
 # I2 · El horario de la fiesta (Ichika, Cap. 2)
 
-Diseño de M01b (23/12/2026). Programado en M06a (29/12/2026: `i2`, `game/10_mj_ichika_cap2.rpy`). Se pule en
-M06b (mié 30). Marco: `MARCO_COMUN.md`. **Si este documento y el código no coinciden, manda el
+Diseño de M01b (23/12/2026). Programado en M06a (29/12/2026: `i2`, `game/10_mj_ichika_cap2.rpy`). Pulido en
+M06b (30/12/2026), con los textos ya revisados. Marco: `MARCO_COMUN.md`. **Si este documento y el código no coinciden, manda el
 código.**
 
 ## 1. En una línea
@@ -23,16 +23,19 @@ nadie tenga que estar en dos sitios. **Verbo: lógica.** Sin reloj.
 ## 3. Qué ve y qué hace el jugador
 
 - **Arriba, las frases** de las hermanas (2, 3 o 4), en dos columnas y siempre a la vista. Cada
-  una lleva delante el motivo de quien la dice.
+  una lleva delante el motivo y el nombre de quien la dice.
 - **En el centro, el horario:** una columna por media hora y dos filas, SALA y COCINA.
-- **Abajo, las tarjetas** por colocar. Cada una dice la actividad, su lugar y quién va, con el
-  motivo y la inicial en su color: **Ic, Ni, Mi, Yo, It** (dos letras: Ichika e Itsuki empiezan
-  igual). Sin chibis en el tablero.
+- **Abajo, las tarjetas** por colocar, en dos filas como el tablero: SALA y COCINA. Cada una dice la
+  actividad y quién va, con el motivo y el nombre entero en su color (hasta M06b eran dos letras, y
+  «Yo» y «Mi» se leían como palabras). El lugar lo dice el papel: crema, sala; azul, cocina. Sin
+  chibis en el tablero.
 - **Botón «Así queda»:** apagado hasta que no quede ninguna tarjeta abajo.
+- **En el primer intento,** la franja de avisos dice qué tocar («Toca una de las tarjetas de abajo.» y
+  «Ahora toca una hora de la sala.» o «de la cocina.») hasta colocar la primera.
 
 **Cómo se mueve:** toca una tarjeta y se iluminan las casillas de su lugar; toca una y se coloca.
 Si estaba ocupada, se intercambian. Todo se puede mover las veces que se quiera, gratis. Las
-tarjetas ya puestas (media) van sujetas con washi y no se mueven.
+tarjetas ya puestas (media) van sujetas con washi en una esquina y no se mueven.
 
 **Las reglas, en una línea cada una** (intro):
 1. «Cada cosa dura media hora y va en su lugar.»
@@ -43,7 +46,7 @@ tarjetas ya puestas (media) van sujetas con washi y no se mueven.
 en punto va corta («a las 4», «a las 5»). Por dentro son números de columna (0 a 3): el texto sale de
 `I2_HORAS`, el único sitio que se toca si cambia la hora de la fiesta.
 
-HUD: HORARIO n / N (tarjetas colocadas) y OPORTUNIDADES (destellos). Sin recurso.
+HUD: COLOCADAS n / N (tarjetas) y OPORTUNIDADES (destellos). Sin recurso.
 
 ## 4. Acierto y fallo
 
@@ -52,12 +55,17 @@ HUD: HORARIO n / N (tarjetas colocadas) y OPORTUNIDADES (destellos). Sin recurso
   1. el primer choque de personas, por orden de hora: «Itsuki está en la sala y en la cocina. A las 5.»;
   2. si no hay, la primera frase sin cumplir, de arriba abajo: «Nino pidió los platos a las 4:30.»
 
+  Avisa ella, así que de lo suyo habla en primera persona: «Yo estoy en la sala y en la cocina. A las
+  4:30.», «Yo pedí el karaoke antes que el baile.» **Eso mismo, y nada más, se marca en rojo** (las dos
+  tarjetas y el nombre, o la frase) hasta que se mueve algo. Vale en los tres niveles: repite lo que
+  acaba de decir el aviso, no da más información (M06b, aprobado por Adrian; `marcar` no cambia).
+
   El tablero se queda como estaba. «Así queda» no responde hasta que se mueve algo: un doble clic no
   cuesta otra oportunidad.
 - Sin oportunidades se pierde el intento; el siguiente trae otro horario del mismo nivel, nunca
   el que se acaba de perder. Sin puntos de control.
 - **El cambio (difícil):** al acertar, una hermana cambia su hora. Su frase se tacha y sale la
-  nueva; el tablero no se toca y hay que recolocar. Se conservan las oportunidades que queden.
+  nueva, con borde rosa; el tablero no se toca y hay que recolocar. Se conservan las oportunidades que queden.
 
 ## 5. Niveles
 
@@ -67,7 +75,7 @@ HUD: HORARIO n / N (tarjetas colocadas) y OPORTUNIDADES (destellos). Sin recurso
 | Horas | 3 (4:00, 4:30 y 5:00) | 4 (de 4:00 a 5:30) | 4 (de 4:00 a 5:30) |
 | Tarjetas por colocar | 5 | 5, más 2 ya puestas | 7 |
 | Frases | 2 | 3 | 4 |
-| `marcar`: choques en rojo y frases cumplidas con ✓, al momento | sí | no | no |
+| `marcar`: todos los choques en rojo y frases cumplidas con ✓, al momento, sin confirmar | sí | no | no |
 | El cambio | no | no | sí |
 | `oportunidades` | 5 | 4 | 3 |
 
@@ -200,13 +208,40 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   fondo transparente: `karaoke`, `cartas`, `mimica`, `baile`, `trivia`, `limonada`, `palomitas`,
   `platos`, `te` y `bocadillos`. Ayudan a leer la tarjeta de un vistazo en el celular. Mientras falten,
   solo sale el nombre; el código usa cada icono en cuanto existe (`renpy.loadable`), sin otra sesión.
+  Render en Tsubaki.2 Lite, 1:1, LoRA de las quintillizas a 0.3, sobre verde liso; se recorta con
+  `recortar_icono.py` y se reduce. **Nada verde en el objeto** (el recortador lo borra: ni lechuga, ni
+  menta, ni té verde), sin vapor y todo en una sola pieza (lo suelto se pierde). Prompt, con `[OBJETO]`
+  de la tabla:
+
+  ```
+  masterpiece, best quality, absurdres, no humans, single object, game item icon, [OBJETO],
+  centered, whole object inside the frame, three-quarter view, simple bold silhouette,
+  thick dark outline, saturated colors, clean lineart, flat soft shading,
+  plain solid bright green background, go-toubun no hanayome style
+  ```
+
+  | Clave | `[OBJETO]` |
+  |---|---|
+  | `karaoke` | `one karaoke microphone, round silver mesh head, hot pink handle, tilted diagonally` |
+  | `cartas` | `four playing cards fanned out and overlapping, red heart and black spade, dark blue card edges` |
+  | `mimica` | `two overlapping theater masks, smiling pink mask in front of a sad purple mask` |
+  | `baile` | `one shiny disco ball, big square mirror tiles, silver and violet reflections` |
+  | `trivia` | `one samurai kabuto helmet, large golden crescent horns, black and red armor, front view` |
+  | `limonada` | `one tall glass filled to the brim with opaque bright yellow lemonade, lemon slice on the rim, red striped straw` |
+  | `palomitas` | `one red and white striped popcorn box overflowing with golden buttery popcorn, popcorn piled together` |
+  | `platos` | `stack of three blue plates with white soap foam and a yellow sponge on top` |
+  | `te` | `one round reddish brown clay japanese teapot with side handle` |
+  | `bocadillos` | `one triangular sandwich, white bread, thick layers of pink ham, yellow egg and red tomato` |
+
 - Chibi de calle de Ichika para la columna (A11–A12).
-- **Medidas** (área de 1440×820): frases, y 112–234 (dos por fila; la tercera fila es para el cambio);
-  horas, y 256; sala, y 276–408; cocina, y 416–548; tarjetas por colocar, dos filas, y 576–828; botón, y
-  846–926. Casillas de 316×132 y tarjetas de abajo de 316×120. En la tarjeta, el icono va a 76×76.
-- **Texto nuevo** (para traducir): 86 cadenas de `10_mj_ichika_cap2.rpy` (10 actividades, las frases y
-  sus avisos, 3 cambios, 3 reglas, la intro, las pistas y el cierre), cuando se revisen en M06b. Las
-  frases con hora llevan `{}`; las de cambio, dos: la hora de antes y la nueva.
+- **Medidas** (área de 1440×820, desde M06b): frases, y 112–258 (dos por fila, 714×46; la tercera fila es
+  para el cambio); horas, y 274; sala, y 296–428; cocina, y 436–568; tarjetas por colocar, sala y 588–704 y
+  cocina y 712–828; botón, y 846–926. Casillas de 316×132 y tarjetas de abajo de 316×116. En la tarjeta,
+  la actividad va a 32 y los nombres a 26; con icono (64×64), la actividad baja a 26 y cabe en una
+  línea (en otro idioma, en dos). Frases a 28: más grandes, las largas no caben con el nombre entero.
+- **Texto nuevo** (para traducir, TB-4): 94 cadenas de `10_mj_ichika_cap2.rpy`, ya revisadas en M06b (la
+  cuenta de 86 de M06a estaba mal: eran 89). Las frases con hora llevan `{}`; las de cambio, dos: la hora
+  de antes y la nueva. Los cinco avisos de Ichika y su choque van en primera persona.
 
 ## 12. Ecos y texto que necesita G12
 
@@ -226,7 +261,6 @@ Su tarjeta en la pestaña «Capítulo 2», con el selector (`MJ_YOTSUBA_CAP2.md`
   - beat frío: es el único rato de la fiesta en que deja el plato.
 - **Líneas de fallo:** las de `MJ_FALLOS["ichika"]` («Se quedó en blanco. Sonrió…») son de la máscara
   del Cap. 1. Las tres nuevas están en `MJ_FALLOS_CAP2["ichika"]` (C07b).
-- Las frases y los avisos de esta ficha son propuesta: los revisa Adrian al pulir M06b.
 
 ## 13. Cómo probar
 
@@ -245,3 +279,11 @@ Transiciones; modos asistido y saltar; «Saltarlo»; Extras y volver; variante t
 cuatro de las diez actividades. `cumple_mj["ichika"]` bien escrito y `e6_mj` intacto. Lint sin avisos de
 este archivo.
 **Sin comprobar:** un teléfono real y el sonido de oído.
+
+**Probado en M06b (30/12/2026, testcases en una copia, PC):** `i2_autocomprobar()`; los nueve horarios
+ganados tocando tarjeta y casilla, con los tres cambios y las tres respuestas del hueco; el choque de otra y el
+de Ichika, la frase sin cumplir y la marca roja, que se quita al mover; triple toque en «Así queda» (cuenta un
+error); perder seis veces (medio camino, asistida y «Que lo haga ella», con las tres líneas de G12); «Saltarlo»
+y los modos asistido y saltar; atrás bloqueado; guardar y cargar a mitad; Extras; dentro de la fiesta, con cita
+cálida, ganado sin errores y con «De los dos.»; variante táctil; iconos de mentira. Lint sin avisos de este
+archivo. **Sin comprobar:** un teléfono real, el sonido de oído y los iconos de verdad.

@@ -950,7 +950,7 @@ cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
   memoria; terminado en M04b, 23/12/2026: `it2` en `10_mj_itsuki_cap2.rpy`). Los tres sin reloj. Nino e Itsuki acaban con una elección sin respuesta mala
   (`datos["ultima"]`, `datos["libreta"]`) que cobra G12.
 - **Diseño de M01b (23/12/2026):** fichas `MJ_ICHIKA_CAP2.md` (I2 · «El horario de la fiesta»: rejilla
-  de medias horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora; programado en M06a, 29/12/2026: `i2` en `10_mj_ichika_cap2.rpy`) y
+  de medias horas × sala y cocina; nadie en dos sitios a la vez; en difícil, una hermana cambia su hora; terminado en M06b, 30/12/2026: `i2` en `10_mj_ichika_cap2.rpy`) y
   `MJ_MIKU_CAP2.md` (M4 · «¿Qué le pasó al pastel?»: cada error deja sus señales y se buscan los
   culpables; en difícil, una castella sale tapada con azúcar; programado en M07a, 25/12/2026: `m4` en
   `10_mj_miku_cap2.rpy`). Sin reloj. Acaban con una elección sin
