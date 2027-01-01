@@ -47,7 +47,7 @@ translate russian beat_Itsuki_7c58c637:
 
     # narrador "Lo tenía abierto en una página y la vista en otro lado."
     # english: narrador "It was open to a page, and her eyes were somewhere else."
-    narrador "У меня была открыта одна страница и просмотр с другой стороны."
+    narrador "Тетрадь была открыта на одной странице, а её взгляд был устремлён куда-то вдаль."
 
 # game/02_cap1_beat_Itsuki.rpy:61
 translate russian beat_Itsuki_ba599415:
@@ -68,7 +68,7 @@ translate russian beat_Itsuki_2fa95670:
 
     # narrador "Repasado tantas veces que había hundido el papel."
     # english: narrador "Gone over so many times it had dented the paper."
-    narrador "Бумага была продавлена от многократных переписываний."
+    narrador "От многократных повторений бумага была продавлена."
 
 # game/02_cap1_beat_Itsuki.rpy:67
 translate russian beat_Itsuki_f1bb5e95:
@@ -82,14 +82,14 @@ translate russian beat_Itsuki_232f2d80:
 
     # mc_pensamiento "Era el de la hoja de diagnóstico del primer día."
     # english: mc_pensamiento "It was from the diagnostic sheet on day one."
-    mc_pensamiento "Это был тот самый, который был в диагностическом листе с первого дня."
+    mc_pensamiento "Это было из диагностического листа первого дня."
 
 # game/02_cap1_beat_Itsuki.rpy:71
 translate russian beat_Itsuki_51321563:
 
     # mc_pensamiento "El que la tuvo tres minutos atascada mientras yo le decía que no pensaba ayudarla."
     # english: mc_pensamiento "The one that kept her stuck for three minutes while I told her I wasn't going to help."
-    mc_pensamiento "Тот, который держал её взаперти три минуты, пока я говорил ей, что не собираюсь ей помогать."
+    mc_pensamiento "Тот, из-за которого она три минуты не могла сдвинуться с места, пока я говорил ей, что не собираюсь помогать."
 
 # game/02_cap1_beat_Itsuki.rpy:73
 translate russian beat_Itsuki_ff705aa2:
@@ -124,7 +124,7 @@ translate russian beat_Itsuki_beaafcb8:
 
     # mc_pensamiento "Sin nada de comer al lado."
     # english: mc_pensamiento "With nothing to eat beside her."
-    mc_pensamiento "Без еды на стороне."
+    mc_pensamiento "Рядом с ней не было ничего съестного."
 
 # game/02_cap1_beat_Itsuki.rpy:83
 translate russian beat_Itsuki_75c8b022:
@@ -145,7 +145,7 @@ translate russian beat_Itsuki_4259f17a:
 
     # itsuki "No te oí llegar."
     # english: itsuki "I didn't hear you come in."
-    itsuki "Я не слышала, как ты приехал."
+    itsuki "Я не слышала, как ты вошёл."
 
 # game/02_cap1_beat_Itsuki.rpy:97
 translate russian beat_Itsuki_60f606b4:
@@ -215,14 +215,14 @@ translate russian beat_Itsuki_022decdb:
 
     # mc_pensamiento "No se cortó a media idea. La terminó."
     # english: mc_pensamiento "She didn't trail off mid-thought. She finished it."
-    mc_pensamiento "Он не остановился на полпути. Он закончил это."
+    mc_pensamiento "Она не остановилась на полпути. Она закончила это."
 
 # game/02_cap1_beat_Itsuki.rpy:123
 translate russian beat_Itsuki_4848c246:
 
     # mc_pensamiento "Simplemente no tenía más que decir."
     # english: mc_pensamiento "She simply had nothing more to say."
-    mc_pensamiento "Мне просто больше нечего было сказать."
+    mc_pensamiento "Ей просто больше нечего было сказать."
 
 # game/02_cap1_beat_Itsuki.rpy:125
 translate russian beat_Itsuki_713904f1:
@@ -285,7 +285,7 @@ translate russian beat_Itsuki_f4c87f5b:
 
     # narrador "No contestó."
     # english: narrador "She didn't answer."
-    narrador "Он не ответил."
+    narrador "Она не ответила."
 
 # game/02_cap1_beat_Itsuki.rpy:143
 translate russian beat_Itsuki_755b4911:
@@ -299,35 +299,35 @@ translate russian beat_Itsuki_967f2777:
 
     # mc_pensamiento "Lo trajo por costumbre, no porque pensara usarlo."
     # english: mc_pensamiento "She brought it out of habit, not because she meant to use it."
-    mc_pensamiento "Он принёс его по привычке, а не потому, что планировал использовать."
+    mc_pensamiento "Она принесла её по привычке, а не потому, что планировала использовать."
 
 # game/02_cap1_beat_Itsuki.rpy:147
 translate russian beat_Itsuki_434da6e1:
 
     # mc_pensamiento "Ya no sabe estar en un sitio sin tener algo que hacer ahí."
     # english: mc_pensamiento "She doesn't know how to be somewhere anymore without something to do there."
-    mc_pensamiento "Он уже не знает, как находиться в каком-то месте, не имея там чего-то, что можно было бы сделать."
+    mc_pensamiento "Она уже не знает, как находиться в каком-то месте, не имея там чего-то, что можно было бы сделать."
 
 # game/02_cap1_beat_Itsuki.rpy:152
 translate russian beat_Itsuki_85ebeff8:
 
     # narrador "Tenía las manos apoyadas sobre la tapa, quietas. Sin una sola mancha de tinta."
     # english: narrador "Her hands rested on the cover, still. Not a single ink smudge."
-    narrador "Его руки всё ещё лежали на крышке. Без единого чернильного пятна."
+    narrador "Её руки всё ещё лежали на крышке. Без единого чернильного пятна."
 
 # game/02_cap1_beat_Itsuki.rpy:154
 translate russian beat_Itsuki_61008e06:
 
     # mc_pensamiento "No había escrito nada en toda la mañana."
     # english: mc_pensamiento "She hadn't written anything all morning."
-    mc_pensamiento "Я ничего не писал все утро."
+    mc_pensamiento "Она ничего не писала всё утро."
 
 # game/02_cap1_beat_Itsuki.rpy:156
 translate russian beat_Itsuki_8c84ab35:
 
     # mc_pensamiento "Ella, que llena una hoja de tachones antes de que nadie termine la primera línea."
     # english: mc_pensamiento "Her, who fills a page with crossings-out before anyone finishes the first line."
-    mc_pensamiento "Она, которая зачеркивает страницу прежде, чем кто-нибудь закончит первую строку."
+    mc_pensamiento "Она — та, что заполняет лист зачёркиваниями ещё до того, как кто-то допишет первую строку."
 
 # game/02_cap1_beat_Itsuki.rpy:160
 translate russian beat_Itsuki_449555e5:
@@ -355,7 +355,7 @@ translate russian beat_Itsuki_e9a70ffb:
 
     # itsuki "¿Vas a preguntarme por qué lo traje?"
     # english: itsuki "Are you going to ask me why I brought it?"
-    itsuki "Ты собираешься спросить меня, зачем я это принёс?"
+    itsuki "Ты собираешься спросить меня, зачем я её принесла?"
 
 # game/02_cap1_beat_Itsuki.rpy:168
 translate russian beat_Itsuki_fca52711:
@@ -383,7 +383,7 @@ translate russian beat_Itsuki_9cdf6e0a:
 
     # narrador "No volvió a preguntar."
     # english: narrador "She didn't ask again."
-    narrador "Он больше не спрашивал."
+    narrador "Она больше не спрашивала."
 
 # game/02_cap1_beat_Itsuki.rpy:186
 translate russian beat_Itsuki_dc6d25ea:
@@ -411,14 +411,14 @@ translate russian beat_Itsuki_6e4031fc:
 
     # narrador "No pareció creérselo del todo."
     # english: narrador "She didn't quite seem to believe it."
-    narrador "Кажется, он вообще в это не поверил."
+    narrador "Кажется, она вообще в это не поверила."
 
 # game/02_cap1_beat_Itsuki.rpy:194
 translate russian beat_Itsuki_1d059b99:
 
     # narrador "Pero no insistió."
     # english: narrador "But she didn't push."
-    narrador "Но он не настаивал."
+    narrador "Но она не настаивала."
 
 # game/02_cap1_beat_Itsuki.rpy:201
 translate russian beat_Itsuki_3d291888:
@@ -446,14 +446,14 @@ translate russian beat_Itsuki_6e4031fc_1:
 
     # narrador "No pareció creérselo del todo."
     # english: narrador "She didn't quite seem to believe it."
-    narrador "Кажется, он вообще в это не поверил."
+    narrador "Кажется, она вообще в это не поверила."
 
 # game/02_cap1_beat_Itsuki.rpy:209
 translate russian beat_Itsuki_1d059b99_1:
 
     # narrador "Pero no insistió."
     # english: narrador "But she didn't push."
-    narrador "Но он не настаивал."
+    narrador "Но она не настаивала."
 
 # game/02_cap1_beat_Itsuki.rpy:216
 translate russian beat_Itsuki_96879607:
@@ -509,7 +509,7 @@ translate russian beat_Itsuki_aece918b:
 
     # narrador "El viento se llevó una hoja suelta de mi cuaderno hasta la valla."
     # english: narrador "The wind carried a loose page from my notebook over to the fence."
-    narrador "Ветер унёс на забор выпавшую страницу из моей тетради."
+    narrador "Ветер унёс вырванный лист из моей тетради к забору."
 
 # game/02_cap1_beat_Itsuki.rpy:233
 translate russian beat_Itsuki_6af2582d:
@@ -565,14 +565,14 @@ translate russian beat_Itsuki_7867a738:
 
     # narrador "Saqué la caja de almuerzo que Raiha me había preparado y la abrí entre los dos."
     # english: narrador "I took out the lunch box Raiha had packed for me and opened it between us."
-    narrador "Я достал коробку с ланчем, которую приготовила для меня Райха, и открыл её вдвоем."
+    narrador "Я достал коробку с ланчем, которую для меня приготовила Райха, и открыл её, чтобы пообедать вдвоём."
 
 # game/02_cap1_beat_Itsuki.rpy:256
 translate russian beat_Itsuki_a247daad:
 
     # mc "Raiha siempre pone de más. Dice que estudio con el estómago vacío."
     # english: mc "Raiha always packs extra. She says I study on an empty stomach."
-    mc "Райха всегда даёт больше. Он говорит, что я учусь натощак."
+    mc "Райха всегда даёт больше. Она говорит, что я учусь натощак."
 
 # game/02_cap1_beat_Itsuki.rpy:261
 translate russian beat_Itsuki_b5aa53fc:
@@ -586,28 +586,28 @@ translate russian beat_Itsuki_31d90bef:
 
     # narrador "Lo dijo mirando el arroz. Fijo. Sin parpadear."
     # english: narrador "She said it staring at the rice. Unblinking."
-    narrador "Он сказал это, глядя на рис. Зафиксированный. Не мигая."
+    narrador "Она сказала это, глядя на рис. Не мигая."
 
 # game/02_cap1_beat_Itsuki.rpy:265
 translate russian beat_Itsuki_86b1adc9:
 
     # mc "Entonces no es del tutor. Es de Raiha."
     # english: mc "Then it's not from the tutor. It's from Raiha."
-    mc "Так это не репетиторство. Это от Райхи."
+    mc "Тогда это не от репетитора. Это от Райхи."
 
 # game/02_cap1_beat_Itsuki.rpy:267
 translate russian beat_Itsuki_6f1289f0:
 
     # itsuki "...Un bocado. Y queda anotado como deuda."
     # english: itsuki "...One bite. And it goes down as a debt."
-    itsuki "...Укус. И это записывается как долг."
+    itsuki "...Один кусочек. И это записывается в долг."
 
 # game/02_cap1_beat_Itsuki.rpy:269
 translate russian beat_Itsuki_3775289f:
 
     # narrador "Fueron cuatro bocados. Yo no dije nada. Ella tampoco lo anotó."
     # english: narrador "It was four bites. I said nothing. She didn't write it down, either."
-    narrador "Было четыре укуса. Я ничего не сказал. Она тоже этого не записала."
+    narrador "Это были четыре кусочка. Я ничего не сказал. Она тоже этого не записала."
 
 # game/02_cap1_beat_Itsuki.rpy:271
 translate russian beat_Itsuki_727df0a9:
@@ -621,14 +621,14 @@ translate russian beat_Itsuki_92abb248:
 
     # mc_pensamiento "Comía como si se le hubiera olvidado cuánto le gustaba."
     # english: mc_pensamiento "She ate like she'd forgotten how much she liked it."
-    mc_pensamiento "Он ел так, словно забыл, как ему это нравится."
+    mc_pensamiento "Она ела так, словно забыла, как ей это нравится."
 
 # game/02_cap1_beat_Itsuki.rpy:288
 translate russian beat_Itsuki_01d61a81:
 
     # mc_pensamiento "Ninguno de los dos va a romper el silencio. ¿En qué estoy pensando yo?" nointeract
     # english: mc_pensamiento "Neither of us is going to break the silence. What am I thinking about?" nointeract
-    mc_pensamiento "Никто из них не собирается нарушать молчание. О чем я думаю?" nointeract
+    mc_pensamiento "Ни один из нас не собирается нарушать молчание. О чём я думаю?" nointeract
 
 # game/02_cap1_beat_Itsuki.rpy:292
 translate russian beat_Itsuki_87bfaca1:
@@ -677,7 +677,7 @@ translate russian beat_Itsuki_8edd9f98:
 
     # itsuki "Habla por ti."
     # english: itsuki "Speak for yourself."
-    itsuki "Говори за тебя."
+    itsuki "Говори за себя."
 
 # game/02_cap1_beat_Itsuki.rpy:308
 translate russian beat_Itsuki_71d25924:
@@ -747,7 +747,7 @@ translate russian beat_Itsuki_c148bcd7:
 
     # narrador "El timbre sonó antes de que ninguno de los dos volviera a abrir un libro."
     # english: narrador "The bell rang before either of us opened a book again."
-    narrador "В дверь позвонили, прежде чем кто-то из них снова открыл книгу."
+    narrador "Звонок прозвенел, прежде чем кто-либо из нас снова открыл книгу."
 
 # game/02_cap1_beat_Itsuki.rpy:348
 translate russian beat_Itsuki_c50024f2:
@@ -761,14 +761,14 @@ translate russian beat_Itsuki_3b5f8b66:
 
     # mc "Se acabó."
     # english: mc "It is."
-    mc "Все кончено."
+    mc "Да, закончился."
 
 # game/02_cap1_beat_Itsuki.rpy:355
 translate russian beat_Itsuki_146b2424:
 
     # narrador "Se levantó primero."
     # english: narrador "She got up first."
-    narrador "Он встал первым."
+    narrador "Она встала первой."
 
 # game/02_cap1_beat_Itsuki.rpy:357
 translate russian beat_Itsuki_f342508f:
@@ -789,7 +789,7 @@ translate russian beat_Itsuki_df2ec903:
 
     # mc_pensamiento "Y no lo abrió ni una vez."
     # english: mc_pensamiento "And she didn't open it once."
-    mc_pensamiento "И он не открыл его ни разу."
+    mc_pensamiento "И она не открыла её ни разу."
 
 # game/02_cap1_beat_Itsuki.rpy:363
 translate russian beat_Itsuki_167d9f8b:
@@ -810,7 +810,7 @@ translate russian beat_Itsuki_275aa602:
 
     # mc_pensamiento "Sola, con un cuaderno que no necesita."
     # english: mc_pensamiento "Alone, with a notebook she doesn't need."
-    mc_pensamiento "Одна, с тетрадью, который ей не нужен."
+    mc_pensamiento "Одна, с тетрадью, которая ей не нужна."
 
 # game/02_cap1_beat_Itsuki.rpy:371
 translate russian beat_Itsuki_759092d3:
@@ -824,7 +824,7 @@ translate russian beat_Itsuki_c703947c:
 
     # mc_pensamiento "No lo ha resuelto y no se lo va a preguntar a nadie."
     # english: mc_pensamiento "She hasn't solved it, and she's not going to ask anyone."
-    mc_pensamiento "Он не решил эту проблему и не собирается никого спрашивать."
+    mc_pensamiento "Она его не решила и никого не собирается спрашивать."
 
 # game/02_cap1_beat_Itsuki.rpy:375
 translate russian beat_Itsuki_c204b8ee:
@@ -843,7 +843,7 @@ translate russian strings:
     # game/02_cap1_beat_Itsuki.rpy:303
     old "En que ninguno de los dos va a admitir que está cansado."
     # english: "That neither of us will admit we're tired."
-    new "При этом ни один из них не собирается признавать, что устал."
+    new "Что ни один из нас не хочет признавать, что устал."
 
     # game/02_cap1_beat_Itsuki.rpy:322
     old "En nada. Solo quiero que termine esta hora."

@@ -47,28 +47,28 @@ translate russian hub_Yotsuba_8a1be019:
 
     # mc_pensamiento "Sola."
     # english: mc_pensamiento "Alone."
-    mc_pensamiento "Один."
+    mc_pensamiento "Одна."
 
 # game/02_cap1_Yotsuba.rpy:58
 translate russian hub_Yotsuba_e092a5a5:
 
     # mc_pensamiento "Se cambió para irse a casa y solo se dejó las zapatillas puestas."
     # english: mc_pensamiento "She'd changed to go home, but left her running shoes on."
-    mc_pensamiento "Он переоделся, чтобы пойти домой, и оставил на себе только кроссовки."
+    mc_pensamiento "Она переоделась, чтобы пойти домой, и оставила на себе только кроссовки."
 
 # game/02_cap1_Yotsuba.rpy:60
 translate russian hub_Yotsuba_47d40feb:
 
     # narrador "Seguía dando vueltas, sin siquiera notar mi presencia."
     # english: narrador "She kept running laps, without even noticing me."
-    narrador "Он продолжал ходить, даже не замечая моего присутствия."
+    narrador "Она продолжала ходить, даже не замечая моего присутствия."
 
 # game/02_cap1_Yotsuba.rpy:62
 translate russian hub_Yotsuba_790a3ac4:
 
     # narrador "Fue la tercera vuelta cuando escuché lo que decía."
     # english: narrador "It was around the third lap that I heard what she was saying."
-    narrador "Я уже в третий раз слышал, что он сказал."
+    narrador "Я уже в третий раз слышал, что она сказала."
 
 # game/02_cap1_Yotsuba.rpy:64
 translate russian hub_Yotsuba_c61e2cf5:
@@ -82,14 +82,14 @@ translate russian hub_Yotsuba_d3553b58:
 
     # yotsuba "¡La vuelta veintiuno es tuya! ¡Es tu vuelta favorita!"
     # english: yotsuba "Lap twenty-one is yours! It's your favorite lap!"
-    yotsuba "Двадцать первый раунд твой! Это твой любимый круг!"
+    yotsuba "Двадцать первый круг твой! Это твой любимый круг!"
 
 # game/02_cap1_Yotsuba.rpy:68
 translate russian hub_Yotsuba_6fa6552f:
 
     # mc_pensamiento "Estaba contando en voz alta."
     # english: mc_pensamiento "She was counting out loud."
-    mc_pensamiento "Он считал вслух."
+    mc_pensamiento "Она считала вслух."
 
 # game/02_cap1_Yotsuba.rpy:70
 translate russian hub_Yotsuba_0a0dff88:
@@ -103,7 +103,7 @@ translate russian hub_Yotsuba_d34367be:
 
     # narrador "Me quedé observándola y memorizando el número de vueltas que llevaba."
     # english: narrador "I stayed there watching, keeping track of how many laps she'd done."
-    narrador "Я продолжал наблюдать за ним и запоминать количество пройденных кругов."
+    narrador "Я продолжал наблюдать за ней и запоминать количество пройденных кругов."
 
 # game/02_cap1_Yotsuba.rpy:76
 translate russian hub_Yotsuba_5cd178db:
@@ -131,42 +131,42 @@ translate russian hub_Yotsuba_5770c106:
 
     # narrador "Cuando pasó por delante de las gradas lo vi: lo estaba anotando."
     # english: narrador "When she passed the stands I saw it: she was writing it down."
-    narrador "Когда он проходил перед трибунами, я увидел его: он записывал это."
+    narrador "Когда она проходила перед трибунами, я увидел его: она записывала это."
 
 # game/02_cap1_Yotsuba.rpy:84
 translate russian hub_Yotsuba_08934ab9:
 
     # narrador "En la muñeca. Con rotulador."
     # english: narrador "On her wrist. In marker."
-    narrador "На запястье. С маркером."
+    narrador "На запястье. Маркером."
 
 # game/02_cap1_Yotsuba.rpy:86
 translate russian hub_Yotsuba_b1022a3d:
 
     # mc_pensamiento "Lleva las vueltas escritas en el brazo."
     # english: mc_pensamiento "She's got the laps written on her arm."
-    mc_pensamiento "У него на руке написаны отчеты."
+    mc_pensamiento "У неё на руке написаны пройденные круги."
 
 # game/02_cap1_Yotsuba.rpy:88
 translate russian hub_Yotsuba_08f7cede:
 
     # narrador "Tomó la curva y me vio."
     # english: narrador "She took the curve and saw me."
-    narrador "Он повернул за угол и увидел меня."
+    narrador "Она повернула за угол и увидела меня."
 
 # game/02_cap1_Yotsuba.rpy:103
 translate russian hub_Yotsuba_dacbc8bb:
 
     # narrador "Se paró en seco a mitad de la pista."
     # english: narrador "She stopped dead in the middle of the track."
-    narrador "Он остановился посреди дороги."
+    narrador "Она как вкопанная остановилась посреди дорожки."
 
 # game/02_cap1_Yotsuba.rpy:105
 translate russian hub_Yotsuba_ad52ef4c:
 
     # narrador "Murmuró algo entre dientes, sin aire."
     # english: narrador "She muttered something under her breath, out of air."
-    narrador "Он что-то пробормотал себе под нос, задыхаясь."
+    narrador "Она что-то пробормотала себе под нос, задыхаясь."
 
 # game/02_cap1_Yotsuba.rpy:107
 translate russian hub_Yotsuba_099bef7b:
@@ -187,7 +187,7 @@ translate russian hub_Yotsuba_f957dc9a:
 
     # mc "Te va a dar algo si sigues hablando contigo misma."
     # english: mc "You're going to wear yourself out talking to yourself."
-    mc "Это даст тебе что-то, если ты продолжишь говорить сам с собой."
+    mc "Ты надорвёшься, если продолжишь говорить сама с собой."
 
 # game/02_cap1_Yotsuba.rpy:116
 translate russian hub_Yotsuba_64cbabbc:
@@ -278,7 +278,7 @@ translate russian hub_Yotsuba_6eb6d5d7:
 
     # narrador "Bajó la mirada, con las manos recogidas contra el pecho."
     # english: narrador "She lowered her gaze, hands tucked against her chest."
-    narrador "Он посмотрел вниз, сложив руки на груди."
+    narrador "Она посмотрела вниз, сложив руки на груди."
 
 # game/02_cap1_Yotsuba.rpy:150
 translate russian hub_Yotsuba_07b00026:
@@ -327,21 +327,21 @@ translate russian hub_Yotsuba_e3aab386:
 
     # narrador "Lo procesó un segundo."
     # english: narrador "She processed that for a second."
-    narrador "Он обдумывал это секунду."
+    narrador "Она обдумывала это секунду."
 
 # game/02_cap1_Yotsuba.rpy:166
 translate russian hub_Yotsuba_33f4ba82:
 
     # narrador "Luego asintió, muy solemne."
     # english: narrador "Then she nodded, very solemn."
-    narrador "Затем он кивнул очень торжественно."
+    narrador "Затем она кивнула очень торжественно."
 
 # game/02_cap1_Yotsuba.rpy:168
 translate russian hub_Yotsuba_3a76904c:
 
     # yotsuba "¡Ah, claro! ¡Eso tiene sentido! ¡Pues bienvenido a la pista!"
     # english: yotsuba "Oh, right! That makes sense! Well, welcome to the track!"
-    yotsuba "О, конечно! Это имеет смысл! Что ж, добро пожаловать на трассу!"
+    yotsuba "О, точно! Это имеет смысл! Что ж, добро пожаловать на дорожку!"
 
 # game/02_cap1_Yotsuba.rpy:170
 translate russian hub_Yotsuba_d59e10d5:
@@ -355,14 +355,14 @@ translate russian hub_Yotsuba_185942de:
 
     # narrador "Esa pregunta no la vio venir."
     # english: narrador "She didn't see that question coming."
-    narrador "Он не предвидел такого вопроса."
+    narrador "Она не предвидела такого вопроса."
 
 # game/02_cap1_Yotsuba.rpy:174
 translate russian hub_Yotsuba_05471eea:
 
     # yotsuba "...Quería terminar las series."
     # english: yotsuba "...I wanted to finish my sets."
-    yotsuba "...Я хотела закончить серию."
+    yotsuba "...Я хотела закончить свои серии."
 
 # game/02_cap1_Yotsuba.rpy:176
 translate russian hub_Yotsuba_983fca69:
@@ -376,14 +376,14 @@ translate russian hub_Yotsuba_f13e20e2:
 
     # yotsuba "Las que me faltaban."
     # english: yotsuba "The ones I had left."
-    yotsuba "Те, которых мне не хватало."
+    yotsuba "Те, что мне оставались."
 
 # game/02_cap1_Yotsuba.rpy:180
 translate russian hub_Yotsuba_e5f84a5c:
 
     # mc "¿Cuántas te faltaban?"
     # english: mc "How many did you have left?"
-    mc "Сколько тебе не хватало?"
+    mc "Сколько тебе оставалось?"
 
 # game/02_cap1_Yotsuba.rpy:182
 translate russian hub_Yotsuba_abbf49eb:
@@ -404,21 +404,21 @@ translate russian hub_Yotsuba_512f0c24:
 
     # mc_pensamiento "Antes dijo 25."
     # english: mc_pensamiento "Before, she said 25."
-    mc_pensamiento "Прежде чем он сказал 25."
+    mc_pensamiento "До этого она говорила 25."
 
 # game/02_cap1_Yotsuba.rpy:188
 translate russian hub_Yotsuba_66552457:
 
     # mc_pensamiento "Ahora dice 30."
     # english: mc_pensamiento "Now she says 30."
-    mc_pensamiento "Сейчас написано 30."
+    mc_pensamiento "А теперь говорит 30."
 
 # game/02_cap1_Yotsuba.rpy:190
 translate russian hub_Yotsuba_d488ab22:
 
     # mc_pensamiento "Eso es entre nueve y doce kilómetros, dependiendo del tamaño de la pista."
     # english: mc_pensamiento "That's between nine and twelve kilometers, depending on the size of the track."
-    mc_pensamiento "Это от девяти до двенадцати километров, в зависимости от размера беговой дорожки."
+    mc_pensamiento "Это от девяти до двенадцати километров, в зависимости от длины дорожки."
 
 # game/02_cap1_Yotsuba.rpy:192
 translate russian hub_Yotsuba_c4616b77:
@@ -453,7 +453,7 @@ translate russian hub_Yotsuba_794d477f:
 
     # narrador "Se reacomodó contra la valla."
     # english: narrador "She shifted against the fence."
-    narrador "Он прислонился к забору."
+    narrador "Она прислонилась к забору."
 
 # game/02_cap1_Yotsuba.rpy:202
 translate russian hub_Yotsuba_7fc07a40:
@@ -474,14 +474,14 @@ translate russian hub_Yotsuba_51e0d285:
 
     # narrador "No contestó de inmediato."
     # english: narrador "She didn't answer right away."
-    narrador "Он ответил не сразу."
+    narrador "Она ответила не сразу."
 
 # game/02_cap1_Yotsuba.rpy:210
 translate russian hub_Yotsuba_608b19fb:
 
     # narrador "Miró la pista, el rotulador, las gradas vacías."
     # english: narrador "She looked at the track, the marker, the empty stands."
-    narrador "Он посмотрел на корт, маркер, пустые трибуны."
+    narrador "Она посмотрела на корт, маркер, пустые трибуны."
 
 # game/02_cap1_Yotsuba.rpy:220
 translate russian hub_Yotsuba_dd7ad63a:
@@ -509,7 +509,7 @@ translate russian hub_Yotsuba_6130609c:
 
     # narrador "Señaló la pista con la mano abierta."
     # english: narrador "She gestured at the track with an open hand."
-    narrador "Он указал на путь открытой ладонью."
+    narrador "Она указала на путь открытой ладонью."
 
 # game/02_cap1_Yotsuba.rpy:228
 translate russian hub_Yotsuba_f478a62d:
@@ -523,7 +523,7 @@ translate russian hub_Yotsuba_1aa90196:
 
     # narrador "Sonrió. Parecía una sonrisa de verdad."
     # english: narrador "She smiled. It looked like a real smile."
-    narrador "Он улыбнулся. Это было похоже на настоящую улыбку."
+    narrador "Она улыбнулась. Это было похоже на настоящую улыбку."
 
 # game/02_cap1_Yotsuba.rpy:232
 translate russian hub_Yotsuba_0175ae5f:
@@ -537,7 +537,7 @@ translate russian hub_Yotsuba_093e5510:
 
     # mc_pensamiento "Pero lo que acaba de decir es que su única razón para estar aquí es no quedarse atrás."
     # english: mc_pensamiento "But what she just said is that her only reason to be here is not getting left behind."
-    mc_pensamiento "Но он только что сказал, что единственная причина его пребывания здесь — не оставаться позади."
+    mc_pensamiento "Но она только что сказала, что единственная причина её пребывания здесь — не оставаться позади."
 
 # game/02_cap1_Yotsuba.rpy:236
 translate russian hub_Yotsuba_0f0207a7:
@@ -551,14 +551,14 @@ translate russian hub_Yotsuba_4ada2643:
 
     # narrador "Se limpió el rotulador de la muñeca con el borde de la manga."
     # english: narrador "She wiped the marker off her wrist with the edge of her sleeve."
-    narrador "Краем рукава он вытер маркер с запястья."
+    narrador "Краем рукава она стёрла маркер с запястья."
 
 # game/02_cap1_Yotsuba.rpy:246
 translate russian hub_Yotsuba_fa1c144e:
 
     # narrador "Y volvió a mirarme con esa sonrisa intacta."
     # english: narrador "And looked back at me with that smile still intact."
-    narrador "И он снова посмотрел на меня с той же улыбкой."
+    narrador "И она снова посмотрела на меня с той же улыбкой."
 
 # game/02_cap1_Yotsuba.rpy:251
 translate russian hub_Yotsuba_bdd347ba:
@@ -586,28 +586,28 @@ translate russian hub_Yotsuba_31ad5bb2:
 
     # narrador "Sacó un cronómetro del bolsillo de la falda y lo balanceó de su cordón."
     # english: narrador "She pulled a stopwatch out of her skirt pocket and swung it by its cord."
-    narrador "Она вытащила из кармана юбки секундомер и сняла его со шнурка."
+    narrador "Она вытащила из кармана юбки секундомер и покачала им на шнурке."
 
 # game/02_cap1_Yotsuba.rpy:259
 translate russian hub_Yotsuba_7a9415d0:
 
     # mc_pensamiento "Cambió de tema."
     # english: mc_pensamiento "She changed the subject."
-    mc_pensamiento "Он сменил тему."
+    mc_pensamiento "Она сменила тему."
 
 # game/02_cap1_Yotsuba.rpy:261
 translate russian hub_Yotsuba_bf3dfa3d:
 
     # mc_pensamiento "Lo hizo tan rápido y con tanta energía que casi no lo noté."
     # english: mc_pensamiento "She did it so fast and with so much energy that I almost missed it."
-    mc_pensamiento "Он сделал это так быстро и с такой энергией, что я почти не заметил."
+    mc_pensamiento "Она сделала это так быстро и с такой энергией, что я почти не заметил."
 
 # game/02_cap1_Yotsuba.rpy:263
 translate russian hub_Yotsuba_9c7789cd:
 
     # narrador "Dio un par de saltos en el sitio, sacudiendo los brazos."
     # english: narrador "She did a couple of hops in place, shaking out her arms."
-    narrador "Он пару раз подпрыгнул на месте, размахивая руками."
+    narrador "Она пару раз подпрыгнула на месте, размахивая руками."
 
 # game/02_cap1_Yotsuba.rpy:265
 translate russian hub_Yotsuba_ef08b681:
@@ -656,7 +656,7 @@ translate russian hub_Yotsuba_aea446c9:
 
     # narrador "En lo que había dicho, y en lo que no."
     # english: narrador "About what she'd said, and what she hadn't."
-    narrador "В том, что он сказал, и в том, чего не сказал."
+    narrador "В том, что она сказала, и в том, чего не сказала."
 
 # game/02_cap1_Yotsuba.rpy:284
 translate russian hub_Yotsuba_5d11bb2a:
@@ -670,7 +670,7 @@ translate russian hub_Yotsuba_a7b0255e:
 
     # mc_pensamiento "Como si fuera un puesto que le tocó por descarte, no algo que eligió."
     # english: mc_pensamiento "Like it's a position she got by default, not something she chose."
-    mc_pensamiento "Как будто это была должность, которую он получил случайно, а не по своему выбору."
+    mc_pensamiento "Как будто это была должность, которую она получила случайно, а не по своему выбору."
 
 # game/02_cap1_Yotsuba.rpy:288
 translate russian hub_Yotsuba_42809fc2:
@@ -691,14 +691,14 @@ translate russian hub_Yotsuba_ec9e6ac4:
 
     # narrador "Lo único que no había conseguido borrar."
     # english: narrador "The one thing she hadn't managed to rub off."
-    narrador "Единственное, что ему не удалось удалить."
+    narrador "Единственное, что ей не удалось удалить."
 
 # game/02_cap1_Yotsuba.rpy:296
 translate russian hub_Yotsuba_4fde309b:
 
     # mc_pensamiento "Podía dejarlo pasar. Cronometrarla y ya."
     # english: mc_pensamiento "I could let it go. Just time her and that's it."
-    mc_pensamiento "Я мог бы пропустить. Засечь время — и всё."
+    mc_pensamiento "Я мог бы пропустить это. Просто засечь ей время — и всё."
 
 # game/02_cap1_Yotsuba.rpy:298
 translate russian hub_Yotsuba_959ea707:
@@ -712,7 +712,7 @@ translate russian hub_Yotsuba_31e8ba6d:
 
     # narrador "La sonrisa se le torció un instante."
     # english: narrador "Her smile twisted for an instant."
-    narrador "Его улыбка на мгновение исказилась."
+    narrador "Её улыбка на мгновение исказилась."
 
 # game/02_cap1_Yotsuba.rpy:302
 translate russian hub_Yotsuba_f9ef5ab8:
@@ -726,14 +726,14 @@ translate russian hub_Yotsuba_c1bf67cd:
 
     # narrador "Seguía con el brazo estirado. El cronómetro, colgando de su cordón."
     # english: narrador "Her arm was still stretched out. The stopwatch hung from its cord."
-    narrador "Его рука всё ещё была вытянута. Секундомер, висящий на шнурке."
+    narrador "Её рука всё ещё была вытянута. Секундомер, висящий на шнурке."
 
 # game/02_cap1_Yotsuba.rpy:312
 translate russian hub_Yotsuba_dddf38fb:
 
     # mc_pensamiento "Lo que diga ahora, se lo va a llevar igual: con esa sonrisa puesta."
     # english: mc_pensamiento "Whatever I say now, she'll take it the same way: with that smile on."
-    mc_pensamiento "Что бы он сейчас ни сказал, он воспримет это так же: с улыбкой."
+    mc_pensamiento "Что бы я сейчас ни сказал, она воспримет это так же: с улыбкой."
 
 # game/02_cap1_Yotsuba.rpy:326
 translate russian hub_Yotsuba_0bf7416d:
@@ -761,7 +761,7 @@ translate russian yotsuba_m4a_1806916d:
 
     # mc "Dijiste que tus hermanas son mejores que tú en casi todo."
     # english: mc "You said your sisters are better than you at almost everything."
-    mc "Ты сказал, что твои сестры лучше тебя почти во всем."
+    mc "Ты сказала, что твои сестры лучше тебя почти во всём."
 
 # game/02_cap1_Yotsuba.rpy:355
 translate russian yotsuba_m4a_2f7c3e5f:
@@ -789,14 +789,14 @@ translate russian yotsuba_m4a_f86f3b4d:
 
     # narrador "Su sonrisa no desapareció."
     # english: narrador "Her smile didn't disappear."
-    narrador "Его улыбка не исчезла."
+    narrador "Её улыбка не исчезла."
 
 # game/02_cap1_Yotsuba.rpy:366
 translate russian yotsuba_m4a_5e41767b:
 
     # narrador "Pero tardó un poco más en llegar."
     # english: narrador "But it took a little longer to arrive."
-    narrador "Но доставка заняла немного больше времени."
+    narrador "Но улыбка возвращалась немного дольше."
 
 # game/02_cap1_Yotsuba.rpy:368
 translate russian yotsuba_m4a_19804c01:
@@ -824,21 +824,21 @@ translate russian yotsuba_m4a_e19d8508:
 
     # mc "Y le dijiste a Miku dónde estaba su libro antes de que ella preguntara."
     # english: mc "And you told Miku where her book was before she asked."
-    mc "И ты сказал Мику, где её книга, прежде чем она спросила."
+    mc "И ты сказала Мику, где её книга, прежде чем она спросила."
 
 # game/02_cap1_Yotsuba.rpy:376
 translate russian yotsuba_m4a_e7733faf:
 
     # yotsuba "Es que siempre lo deja en el mismo sitio después de leerlo."
     # english: yotsuba "It's just that she always leaves it in the same spot after she reads it."
-    yotsuba "Просто после прочтения он всегда оставляет это на одном и том же месте."
+    yotsuba "Просто после прочтения она всегда оставляет это на одном и том же месте."
 
 # game/02_cap1_Yotsuba.rpy:378
 translate russian yotsuba_m4a_fef7087f:
 
     # mc "Y cuando Ichika se duerme en la mesa, eres la única que baja la voz."
     # english: mc "And when Ichika falls asleep at the table, you're the only one who lowers your voice."
-    mc "А когда Ичика засыпает за столом, ты единственный, кто понижает голос."
+    mc "А когда Ичика засыпает за столом, ты единственная, кто понижает голос."
 
 # game/02_cap1_Yotsuba.rpy:380
 translate russian yotsuba_m4a_b7af9099:
@@ -929,14 +929,14 @@ translate russian yotsuba_m4a_650cf3e1:
 
     # narrador "No dijo nada. Miraba la pista sin verla."
     # english: narrador "She didn't say anything. She stared at the track without seeing it."
-    narrador "Он ничего не сказал. Он посмотрел на след, не видя его."
+    narrador "Она ничего не сказала. Она посмотрела на след, не видя его."
 
 # game/02_cap1_Yotsuba.rpy:412
 translate russian yotsuba_m4a_be4b5158:
 
     # mc "No te digo que sea suficiente para el examen. "
     # english: mc "I'm not saying it's enough for the exam."
-    mc "Я не говорю тебе, что этого достаточно для экзамена. "
+    mc "Я не говорю тебе, что этого достаточно для экзамена."
 
 # game/02_cap1_Yotsuba.rpy:414
 translate russian yotsuba_m4a_1d13b1d0:
@@ -978,7 +978,7 @@ translate russian yotsuba_m4a_ec127ae8:
 
     # narrador "Lo pensó."
     # english: narrador "She thought about it."
-    narrador "Он подумал об этом."
+    narrador "Она подумала об этом."
 
 # game/02_cap1_Yotsuba.rpy:432
 translate russian yotsuba_m4a_8d7ef4d6:
@@ -999,21 +999,21 @@ translate russian yotsuba_m4a_31ac6e3f:
 
     # narrador "Me lo pasó sin decir nada más."
     # english: narrador "She handed it over without another word."
-    narrador "Он передал это мне, не сказав больше ничего."
+    narrador "Она передала это мне, не сказав больше ничего."
 
 # game/02_cap1_Yotsuba.rpy:441
 translate russian yotsuba_m4a_e9faf76d:
 
     # narrador "Arrancó la vuelta veinticuatro. Al pasar por la grada, dijo el número en voz alta."
     # english: narrador "She started lap twenty-four. As she passed the stands, she said the number out loud."
-    narrador "Он стартовал на двадцать четвертом круге. Проходя через трибуны, он произнёс номер вслух."
+    narrador "Она стартовала на двадцать четвёртом круге. Проходя мимо трибун, она произнесла номер вслух."
 
 # game/02_cap1_Yotsuba.rpy:443
 translate russian yotsuba_m4a_a64d389b:
 
     # narrador "Yo le contesté con el tiempo."
     # english: narrador "I answered with her time."
-    narrador "Я ответил ему со временем."
+    narrador "Я ответил ей со временем."
 
 # game/02_cap1_Yotsuba.rpy:445
 translate russian yotsuba_m4a_856136b6:
@@ -1027,7 +1027,7 @@ translate russian yotsuba_m4b_c91c4f75:
 
     # narrador "Cogí el cronómetro que me tendió."
     # english: narrador "I took the stopwatch she held out."
-    narrador "Я взял секундомер, который он мне дал."
+    narrador "Я взял секундомер, который она мне дала."
 
 # game/02_cap1_Yotsuba.rpy:460
 translate russian yotsuba_m4b_bebf4dee:
@@ -1055,7 +1055,7 @@ translate russian yotsuba_m4b_e8e249b7:
 
     # narrador "Cuando terminó la vuelta, frenó delante de mí con los brazos abiertos, esperando el tiempo."
     # english: narrador "When she finished the lap, she skidded to a stop in front of me, arms wide, waiting for her time."
-    narrador "Закончив круг, он остановился передо мной с распростертыми объятиями, выжидая своего часа."
+    narrador "Когда она закончила круг, она резко остановилась передо мной, раскинув руки, ожидая, что я назову её время."
 
 # game/02_cap1_Yotsuba.rpy:472
 translate russian yotsuba_m4b_4bb9e8d7:
@@ -1111,21 +1111,21 @@ translate russian yotsuba_m4b_fca9fc9d:
 
     # narrador "Se rió de su propio chiste, con ganas."
     # english: narrador "She laughed hard at her own joke."
-    narrador "Он от души рассмеялся своей шутке."
+    narrador "Она от души рассмеялась своей шутке."
 
 # game/02_cap1_Yotsuba.rpy:488
 translate russian yotsuba_m4b_7449d565:
 
     # mc_pensamiento "Esquivó el tema."
     # english: mc_pensamiento "She dodged the subject."
-    mc_pensamiento "Он избегал этой темы."
+    mc_pensamiento "Она избегала этой темы."
 
 # game/02_cap1_Yotsuba.rpy:490
 translate russian yotsuba_m4b_bc880661:
 
     # mc_pensamiento "O tal vez prefirió quedarse con el cronómetro porque era más sencillo."
     # english: mc_pensamiento "Or maybe she preferred the stopwatch because it was easier."
-    mc_pensamiento "Или, может быть, он предпочитал пользоваться секундомером, потому что так было проще."
+    mc_pensamiento "Или, может быть, она предпочитала пользоваться секундомером, потому что так было проще."
 
 # game/02_cap1_Yotsuba.rpy:492
 translate russian yotsuba_m4b_831faa21:
@@ -1167,14 +1167,14 @@ translate russian yotsuba_m4c_2a34eaf3:
 
     # mc "Entonces concéntrate en correr. Si es lo tuyo, hazlo bien."
     # english: mc "Then focus on running. If it's your thing, do it well."
-    mc "Затем сосредоточьтесь на беге. Если это твоё дело, делай это правильно."
+    mc "Тогда сосредоточься на беге. Если это твоё, делай это хорошо."
 
 # game/02_cap1_Yotsuba.rpy:521
 translate russian yotsuba_m4c_2799abdf:
 
     # narrador "Asintió."
     # english: narrador "She nodded."
-    narrador "Он кивнул."
+    narrador "Она кивнула."
 
 # game/02_cap1_Yotsuba.rpy:523
 translate russian yotsuba_m4c_e8af6149:
@@ -1195,14 +1195,14 @@ translate russian yotsuba_m4c_2147757d:
 
     # narrador "Volvió a la pista sin esperar respuesta. La sonrisa era idéntica a la de antes."
     # english: narrador "She went back to the track without waiting for an answer. Same smile as before."
-    narrador "Он вернулся на трассу, не дождавшись ответа. Улыбка была идентична предыдущей."
+    narrador "Она вернулась на трассу, не дождавшись ответа. Улыбка была идентична предыдущей."
 
 # game/02_cap1_Yotsuba.rpy:536
 translate russian yotsuba_m4c_dff49f14:
 
     # mc_pensamiento "Le dije exactamente lo que quería escuchar."
     # english: mc_pensamiento "I told her exactly what she wanted to hear."
-    mc_pensamiento "Я сказал ему именно то, что он хотел услышать."
+    mc_pensamiento "Я сказал ей именно то, что она хотела услышать."
 
 # game/02_cap1_Yotsuba.rpy:538
 translate russian yotsuba_m4c_f1f69b3f:
@@ -1244,7 +1244,7 @@ translate russian yotsuba_m4c_3c3567cc:
 
     # mc_pensamiento "Ahora ya no le hacía falta."
     # english: mc_pensamiento "Now she didn't need to."
-    mc_pensamiento "Теперь ему это было уже не нужно."
+    mc_pensamiento "Теперь ей это было уже не нужно."
 
 # game/02_cap1_Yotsuba.rpy:550
 translate russian yotsuba_m4c_6aca2abf:
@@ -1265,14 +1265,14 @@ translate russian yotsuba_m4c_b4bd44bb:
 
     # mc_pensamiento "Acabo de decirle a alguien que se concentre en la única cosa que cree que la hace valer."
     # english: mc_pensamiento "I just told someone to focus on the only thing she thinks makes her worth anything."
-    mc_pensamiento "Я только что посоветовал кому-то сосредоточиться на том, что, по его мнению, делает его стоящим."
+    mc_pensamiento "Я только что посоветовал кому-то сосредоточиться на том, что, по её мнению, делает её стоящей."
 
 # game/02_cap1_Yotsuba.rpy:556
 translate russian yotsuba_m4c_e7331d6d:
 
     # mc_pensamiento "Y ahora mismo no sé si eso le hizo bien o mal."
     # english: mc_pensamiento "And right now I don't know if that helped her or hurt her."
-    mc_pensamiento "И сейчас я не знаю, принесло ли это ему пользу или вред."
+    mc_pensamiento "И сейчас я не знаю, принесло ли это ей пользу или вред."
 
 # game/02_cap1_Yotsuba.rpy:571
 translate russian yotsuba_m5_cbf71d57:
@@ -1286,21 +1286,21 @@ translate russian yotsuba_m5_b07e6c17:
 
     # narrador "Le dejé el cronómetro colgado de la valla, donde pudiera verlo."
     # english: narrador "I left the stopwatch hanging on the fence, where she could see it."
-    narrador "Я оставил секундомер висеть на заборе, чтобы он мог его видеть."
+    narrador "Я оставил секундомер висеть на заборе, чтобы она могла его видеть."
 
 # game/02_cap1_Yotsuba.rpy:577
 translate russian yotsuba_m5_3cf82960:
 
     # mc_pensamiento "Pensé en decirle algo antes de irme."
     # english: mc_pensamiento "I thought about saying something before I left."
-    mc_pensamiento "Я подумал, что скажу ему что-нибудь перед уходом."
+    mc_pensamiento "Я подумал, что скажу ей что-нибудь перед уходом."
 
 # game/02_cap1_Yotsuba.rpy:581
 translate russian yotsuba_m5_68e602f9:
 
     # narrador "Pero cuando llegué, ella ya había vuelto a la pista."
     # english: narrador "But by the time I got there, she was already back on the track."
-    narrador "Но когда я приехал, она уже вернулась на трассу."
+    narrador "Но когда я пришёл, она уже вернулась на дорожку."
 
 # game/02_cap1_Yotsuba.rpy:583
 translate russian yotsuba_m5_22890f61:
@@ -1314,28 +1314,28 @@ translate russian yotsuba_m5_aa624164:
 
     # mc_pensamiento "No se despidió."
     # english: mc_pensamiento "She didn't say goodbye."
-    mc_pensamiento "Он не попрощался."
+    mc_pensamiento "Она не попрощалась."
 
 # game/02_cap1_Yotsuba.rpy:587
 translate russian yotsuba_m5_4f8716c6:
 
     # mc_pensamiento "Solo siguió corriendo."
     # english: mc_pensamiento "She just kept running."
-    mc_pensamiento "Он просто продолжал бежать."
+    mc_pensamiento "Она просто продолжала бежать."
 
 # game/02_cap1_Yotsuba.rpy:589
 translate russian yotsuba_m5_86bd8720:
 
     # mc_pensamiento "Un 'nos vemos mañana'. Hoy ninguno de los dos lo dijo."
     # english: mc_pensamiento "A \"see you tomorrow.\" Neither of us said it today."
-    mc_pensamiento "«Увидимся завтра». Сегодня ни один из них этого не сказал."
+    mc_pensamiento "«Увидимся завтра». Сегодня никто из нас этого не сказал."
 
 # game/02_cap1_Yotsuba.rpy:608
 translate russian yotsuba_m6_1fd38f78:
 
     # mc_pensamiento "Una de cinco. Y esta no paraba de correr."
     # english: mc_pensamiento "One of five. And this one never stopped running."
-    mc_pensamiento "Один из пяти. И оно не прекратило свой бег."
+    mc_pensamiento "Одна из пяти. И эта никогда не переставала бежать."
 
 # game/02_cap1_Yotsuba.rpy:610
 translate russian yotsuba_m6_cf4bd26f:
@@ -1349,7 +1349,7 @@ translate russian yotsuba_m6_e3386449:
 
     # mc_pensamiento "Me preguntó si era verdad o si solo era bueno animando a la gente."
     # english: mc_pensamiento "She asked me if it was true, or if I'm just good at cheering people up."
-    mc_pensamiento "Он спросил меня, правда ли это или я просто хорошо умею подбадривать людей."
+    mc_pensamiento "Она спросила меня, правда ли это или я просто хорошо умею подбадривать людей."
 
 # game/02_cap1_Yotsuba.rpy:616
 translate russian yotsuba_m6_bff1569b:
@@ -1363,7 +1363,7 @@ translate russian yotsuba_m6_8273d2fa:
 
     # mc_pensamiento "Pero su punto de partida no era cero."
     # english: mc_pensamiento "But her starting point wasn't zero."
-    mc_pensamiento "Но его отправная точка не была нулевой."
+    mc_pensamiento "Но её отправная точка не была нулевой."
 
 # game/02_cap1_Yotsuba.rpy:620
 translate russian yotsuba_m6_c978604d:
@@ -1384,28 +1384,28 @@ translate russian yotsuba_m6_76f373e9:
 
     # mc_pensamiento "No sé si mejoró por el cronómetro o a pesar de él."
     # english: mc_pensamiento "I don't know if she improved because of the stopwatch or in spite of it."
-    mc_pensamiento "Я не знаю, улучшилось ли его состояние благодаря секундомеру или несмотря на него."
+    mc_pensamiento "Я не знаю, улучшилась ли она благодаря секундомеру или несмотря на него."
 
 # game/02_cap1_Yotsuba.rpy:628
 translate russian yotsuba_m6_24615bf0:
 
     # mc_pensamiento "Tampoco sé qué iba a decir antes de que se lo diera."
     # english: mc_pensamiento "I also don't know what I was going to say before she handed it to me."
-    mc_pensamiento "Я также не знаю, что я собирался сказать, прежде чем передать это ему."
+    mc_pensamiento "Я также не знаю, что я собирался сказать, прежде чем она передала его мне."
 
 # game/02_cap1_Yotsuba.rpy:630
 translate russian yotsuba_m6_058f5934:
 
     # mc_pensamiento "Pero le puso tanta energía al asunto que ya no hubo forma de volver atrás."
     # english: mc_pensamiento "But she put so much energy into it that there was no going back."
-    mc_pensamiento "Но он вложил в это столько сил, что пути назад уже не было."
+    mc_pensamiento "Но она вложила в это столько сил, что пути назад уже не было."
 
 # game/02_cap1_Yotsuba.rpy:634
 translate russian yotsuba_m6_3b5d9122:
 
     # mc_pensamiento "Dejó de contar en voz alta después de lo que dije."
     # english: mc_pensamiento "She stopped counting out loud after what I said."
-    mc_pensamiento "После моих слов он перестал считать вслух."
+    mc_pensamiento "После моих слов она перестала считать вслух."
 
 # game/02_cap1_Yotsuba.rpy:636
 translate russian yotsuba_m6_3e2ab6d0:
@@ -1419,7 +1419,7 @@ translate russian yotsuba_m6_d08dc6af:
 
     # mc_pensamiento "Tal vez ese método suyo no servía para nada y mi consejo fue el correcto."
     # english: mc_pensamiento "Maybe that method of hers was useless and my advice was right."
-    mc_pensamiento "Возможно, этот его метод был бесполезен, и мой совет был правильным."
+    mc_pensamiento "Возможно, этот её метод был бесполезен, и мой совет был правильным."
 
 # game/02_cap1_Yotsuba.rpy:640
 translate russian yotsuba_m6_456dc114:

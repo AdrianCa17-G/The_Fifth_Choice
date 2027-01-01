@@ -138,7 +138,7 @@ translate russian final_malo_beat_a35dcbca:
 
     # narrador "Pero no lo dijo."
     # english: narrador "But she didn't."
-    narrador "Но он этого не сказал."
+    narrador "Но она этого не сказала."
 
 # game/02_cap1_final_malo.rpy:94
 translate russian final_malo_beat_f7d69bce:
@@ -180,7 +180,7 @@ translate russian final_malo_beat_93797c46:
 
     # nino "Ya ves."
     # english: nino "Guess not."
-    nino "Понимаешь."
+    nino "Видимо, нет."
 
 # game/02_cap1_final_malo.rpy:121
 translate russian final_malo_beat_2659053f:
@@ -236,7 +236,7 @@ translate russian final_malo_beat_87ab12d3:
 
     # narrador "Pero la frase le tardó medio segundo de más en salir."
     # english: narrador "But the sentence took half a second too long to come out."
-    narrador "Но ему потребовалось на полсекунды больше времени, чтобы произнести это предложение."
+    narrador "Но фраза вышла на полсекунды позже, чем должна была."
 
 # game/02_cap1_final_malo.rpy:137
 translate russian final_malo_beat_6acac926:
@@ -271,7 +271,7 @@ translate russian final_malo_beat_825837bb:
 
     # mc_pensamiento "Y tenía la cara de haber conseguido justo lo que pidió."
     # english: mc_pensamiento "And she had the face of someone who got exactly what she asked for."
-    mc_pensamiento "И у него был вид, будто он получил именно то, что просил."
+    mc_pensamiento "И у неё была вид, будто она получила именно то, что просила."
 
 # game/02_cap1_final_malo.rpy:147
 translate russian final_malo_beat_44f99a4f:
@@ -299,7 +299,7 @@ translate russian final_malo_beat_34e5e132:
 
     # nino "Y no me mires con esa cara de pena. No te va a servir de nada."
     # english: nino "And don't look at me with that pitying face. It won't do you any good."
-    nino "И не смотри на меня с таким грустным лицом. Тебе это совершенно не поможет."
+    nino "И не смотри на меня с таким жалостливым видом. Тебе это не поможет."
 
 # game/02_cap1_final_malo.rpy:164
 translate russian final_malo_beat_c0f20a84:
@@ -320,7 +320,7 @@ translate russian final_malo_beat_51e9026d:
 
     # narrador "Con cara de haberse levantado de golpe."
     # english: narrador "Looking like they'd jumped out of bed."
-    narrador "С видом внезапно вставшего."
+    narrador "С видом только что вскочивших с кровати."
 
 # game/02_cap1_final_malo.rpy:180
 translate russian final_malo_beat_9b3ea8d4:
@@ -348,7 +348,7 @@ translate russian final_malo_beat_8e53c00b:
 
     # narrador "Se detuvo al verme la cara."
     # english: narrador "She stopped when she saw my face."
-    narrador "Он остановился, увидев моё лицо."
+    narrador "Она остановилась, увидев моё лицо."
 
 # game/02_cap1_final_malo.rpy:192
 translate russian final_malo_beat_9e64fe75:
@@ -460,14 +460,14 @@ translate russian final_malo_beat_1a1ef932:
 
     # narrador "Se quedó mirando el suelo, con las manos juntas delante."
     # english: narrador "She stood looking at the floor, her hands clasped in front of her."
-    narrador "Он смотрел в землю, сложив руки перед собой."
+    narrador "Она смотрела в пол, сложив руки перед собой."
 
 # game/02_cap1_final_malo.rpy:260
 translate russian final_malo_beat_7b8e15d8:
 
     # narrador "Después, me miró a mí."
     # english: narrador "Then she looked at me."
-    narrador "Затем он посмотрел на меня."
+    narrador "Затем она посмотрела на меня."
 
 # game/02_cap1_final_malo.rpy:265
 translate russian final_malo_beat_f28d09e2:
@@ -502,14 +502,14 @@ translate russian final_malo_beat_ae86b4a9:
 
     # miku "...Tampoco lo evité."
     # english: miku "...I didn't prevent it, either."
-    miku "...Я тоже не избегала этого."
+    miku "...Я тоже этому не помешала."
 
 # game/02_cap1_final_malo.rpy:280
 translate russian final_malo_beat_3a1a06af:
 
     # narrador "Se llevó las manos a los audífonos."
     # english: narrador "She brought her hands up to her headphones."
-    narrador "Он положил руки на наушники."
+    narrador "Она положила руки на наушники."
 
 # game/02_cap1_final_malo.rpy:282
 translate russian final_malo_beat_5fda9493:
@@ -670,14 +670,14 @@ translate russian final_malo_beat_56ea6727:
 
     # narrador "Llegué a casa a una hora a la que no llegaba desde hace semanas."
     # english: narrador "I got home at an hour I hadn't made it in weeks."
-    narrador "Я вернулся домой в то время, когда не был дома несколько недель."
+    narrador "Я вернулся домой в час, в который не попадал уже несколько недель."
 
 # game/02_cap1_final_malo.rpy:365
 translate russian final_malo_beat_4705a67f:
 
     # raiha "¡Hermanito! Llegaste temprano. ¡Todavía no hay curry!"
     # english: raiha "[mc]! You're early. There's no curry yet!"
-    raiha "Братик! Ты приехал рано. Карри пока нет!"
+    raiha "[mc]! Ты рано пришёл. Карри пока нет!"
 
 # game/02_cap1_final_malo.rpy:367
 translate russian final_malo_beat_b22745a1:
@@ -691,7 +691,7 @@ translate russian final_malo_beat_cce2cbe7:
 
     # raiha "Hermanito... ¿Te encuentras bien?"
     # english: raiha "Big brother... are you okay?"
-    raiha "Младший брат... Ты в порядке?"
+    raiha "Братик... Ты в порядке?"
 
 # game/02_cap1_final_malo.rpy:374
 translate russian final_malo_beat_bc3a37ef:
@@ -705,7 +705,7 @@ translate russian final_malo_beat_c8552e38:
 
     # mc "Me despidieron."
     # english: mc "I got fired."
-    mc "Они уволили меня."
+    mc "Меня уволили."
 
 # game/02_cap1_final_malo.rpy:378
 translate russian final_malo_beat_e86723a7:
@@ -740,7 +740,7 @@ translate russian final_malo_beat_302f6a6f:
 
     # mc "Dijo que sí."
     # english: mc "He said he would."
-    mc "Он сказал да."
+    mc "Он сказал, что заплатит."
 
 # game/02_cap1_final_malo.rpy:391
 translate russian final_malo_beat_ac4ae086:
@@ -824,7 +824,7 @@ translate russian final_malo_beat_48270406:
 
     # raiha "Hermanito..."
     # english: raiha "Big brother..."
-    raiha "Младший брат..."
+    raiha "Братик..."
 
 # game/02_cap1_final_malo.rpy:418
 translate russian final_malo_beat_0f50575b:
@@ -859,7 +859,7 @@ translate russian final_malo_beat_ab86471e:
 
     # narrador "Eso me dolió más que si lo hubiera dicho."
     # english: narrador "That hurt more than if she had."
-    narrador "Это ранило меня больше, чем если бы он это сказал."
+    narrador "Это ранило меня больше, чем если бы она это сказала."
 
 # game/02_cap1_final_malo.rpy:440
 translate russian final_malo_beat_081a16b4:
@@ -887,7 +887,7 @@ translate russian final_malo_beat_f35f224c:
 
     # mc_pensamiento "Fui de una en una. Y las dos veces me equivoqué."
     # english: mc_pensamiento "I went one at a time. And both times I got it wrong."
-    mc_pensamiento "Я ходил по одному. И оба раза я ошибся."
+    mc_pensamiento "Я брался за каждую по одной. И оба раза ошибся."
 
 # game/02_cap1_final_malo.rpy:448
 translate russian final_malo_beat_28ffbabd:
@@ -957,7 +957,7 @@ translate russian final_malo_hub3_64af8860:
 
     # mc_pensamiento "«Confirmar» significa que todavía existe un resultado que podría cambiarlo."
     # english: mc_pensamiento "\"Confirm\" means there's still a result that could change things."
-    mc_pensamiento "«Подтвердить» означает, что всё ещё существует результат, который может его изменить."
+    mc_pensamiento "«Подтвердить» означает, что ещё есть результат, который может всё изменить."
 
 # game/02_cap1_final_malo.rpy:492
 translate russian final_malo_hub3_51788b1b:
@@ -1006,7 +1006,7 @@ translate russian final_malo_hub3_deb1d582:
 
     # narrador "Lo habían abierto tanto estas semanas que ya no servía de nada abrirlo."
     # english: narrador "They'd opened them so many times these weeks that opening them didn't help anymore."
-    narrador "За эти недели они так часто открывали его, что открывать его больше не было смысла."
+    narrador "За эти недели они так часто открывали их, что открывать их больше не было смысла."
 
 # game/02_cap1_final_malo.rpy:524
 translate russian final_malo_hub3_6b0d08ca:
@@ -1244,21 +1244,21 @@ translate russian final_malo_hub3_c899d52f:
 
     # narrador "Yotsuba no escribía. Tenía el lápiz quieto y la cabeza mirando a otros lados."
     # english: narrador "Yotsuba wasn't writing. Her pencil was still and her head was turned elsewhere."
-    narrador "Ёцуба не писала. Карандаш у неё всё ещё был, а голова смотрела куда-то в сторону."
+    narrador "Ёцуба не писала. Карандаш не двигался, а голова была повёрнута в другую сторону."
 
 # game/02_cap1_final_malo.rpy:656
 translate russian final_malo_hub3_cc717f6d:
 
     # mc_pensamiento "No miraba su hoja."
     # english: mc_pensamiento "She wasn't looking at her sheet."
-    mc_pensamiento "Он не смотрел на свой лист."
+    mc_pensamiento "Она не смотрела на свой лист."
 
 # game/02_cap1_final_malo.rpy:658
 translate russian final_malo_hub3_9508e493:
 
     # mc_pensamiento "Miraba a Ichika. Después a Miku. Después a Itsuki."
     # english: mc_pensamiento "She was looking at Ichika. Then Miku. Then Itsuki."
-    mc_pensamiento "Он посмотрел на Ичику. Потом к Мику. Потом Ицуки."
+    mc_pensamiento "Она посмотрела на Ичику. Потом к Мику. Потом Ицуки."
 
 # game/02_cap1_final_malo.rpy:660
 translate russian final_malo_hub3_970dc112:
@@ -1272,7 +1272,7 @@ translate russian final_malo_hub3_6c025991:
 
     # narrador "Cada vez que una de ellas parecía en problemas, ella se preocupaba un poco."
     # english: narrador "Every time one of them looked like she was struggling, she worried a little more."
-    narrador "Каждый раз, когда кто-то из них попадал в беду, она немного волновалась."
+    narrador "Каждый раз, когда кто-то из них попадала в беду, она немного волновалась."
 
 # game/02_cap1_final_malo.rpy:664
 translate russian final_malo_hub3_940c5dff:
@@ -1286,14 +1286,14 @@ translate russian final_malo_hub3_116eef85:
 
     # mc_pensamiento "Se lo dije una vez, en la pista. Una sola vez no bastó."
     # english: mc_pensamiento "I told her that once, at the track. Once wasn't enough."
-    mc_pensamiento "Я сказал ему однажды, на трассе. Одного раза было недостаточно."
+    mc_pensamiento "Я сказал ей это один раз, на беговой дорожке. Одного раза было недостаточно."
 
 # game/02_cap1_final_malo.rpy:672
 translate russian final_malo_hub3_6469a435:
 
     # mc_pensamiento "Nadie le había dicho que eso también contaba. Yo tampoco."
     # english: mc_pensamiento "Nobody had told her that counted too. Neither had I."
-    mc_pensamiento "Никто не сказал ему, что это тоже имеет значение. И я нет."
+    mc_pensamiento "Никто не сказал ей, что это тоже имеет значение. И я тоже нет."
 
 # game/02_cap1_final_malo.rpy:674
 translate russian final_malo_hub3_62ca4e78:
@@ -1321,35 +1321,35 @@ translate russian final_malo_hub3_8d696504:
 
     # mc_pensamiento "Le dije que su punto de partida no era cero."
     # english: mc_pensamiento "I told her her starting point wasn't zero."
-    mc_pensamiento "Я сказал ему, что его отправная точка не равна нулю."
+    mc_pensamiento "Я сказал ей, что её отправная точка не равна нулю."
 
 # game/02_cap1_final_malo.rpy:684
 translate russian final_malo_hub3_ed98db38:
 
     # mc_pensamiento "Y se quedó en el uno."
     # english: mc_pensamiento "And she stayed at one."
-    mc_pensamiento "И он остался на одном."
+    mc_pensamiento "И она осталась на одном."
 
 # game/02_cap1_final_malo.rpy:688
 translate russian final_malo_hub3_07a1f649:
 
     # mc_pensamiento "Le dije que se concentrara en lo suyo."
     # english: mc_pensamiento "I told her to focus on her own thing."
-    mc_pensamiento "Я сказал ему сосредоточиться на своем бизнесе."
+    mc_pensamiento "Я сказал ей сосредоточиться на своём."
 
 # game/02_cap1_final_malo.rpy:690
 translate russian final_malo_hub3_6e14bfea:
 
     # mc_pensamiento "Nunca le dije qué era lo suyo."
     # english: mc_pensamiento "I never told her what her own thing was."
-    mc_pensamiento "Я никогда не говорил ему, чем он занимается."
+    mc_pensamiento "Я никогда не говорил ей, чем она занимается."
 
 # game/02_cap1_final_malo.rpy:694
 translate russian final_malo_hub3_e0097fff:
 
     # mc_pensamiento "Aquel uno por ciento que pude ayudarle a aumentar, pero no lo hice."
     # english: mc_pensamiento "That one percent I could have helped her raise, and I didn't."
-    mc_pensamiento "Тот один процент, который я мог бы помочь тебе увеличить, но я этого не сделал."
+    mc_pensamiento "Тот один процент, который я мог бы помочь ей поднять, но не помог."
 
 # game/02_cap1_final_malo.rpy:701
 translate russian final_malo_hub3_d751567c:
@@ -1405,42 +1405,42 @@ translate russian final_malo_hub3_74ebde43:
 
     # mc_pensamiento "Movía los labios sin sonido."
     # english: mc_pensamiento "Her lips moved without a sound."
-    mc_pensamiento "Он беззвучно шевелил губами."
+    mc_pensamiento "Она беззвучно шевелила губами."
 
 # game/02_cap1_final_malo.rpy:724
 translate russian final_malo_hub3_5613dc9b:
 
     # mc_pensamiento "Repetía una frase una y otra vez."
     # english: mc_pensamiento "She repeated one line over and over."
-    mc_pensamiento "Он повторял фразу снова и снова."
+    mc_pensamiento "Она повторяла фразу снова и снова."
 
 # game/02_cap1_final_malo.rpy:726
 translate russian final_malo_hub3_327c2bfc:
 
     # mc_pensamiento "No era una fórmula. Era un papel que no es de este examen."
     # english: mc_pensamiento "It wasn't a formula. It was a part that isn't from this exam."
-    mc_pensamiento "Это была не формула. Это была работа, которой не было на этом экзамене."
+    mc_pensamiento "Это была не формула. Это была роль, которой нет на этом экзамене."
 
 # game/02_cap1_final_malo.rpy:728
 translate russian final_malo_hub3_d073ac6c:
 
     # narrador "Al rato apoyó la cabeza en el brazo y cerró los ojos."
     # english: narrador "After a while she rested her head on her arm and closed her eyes."
-    narrador "Через некоторое время он положил голову на руку и закрыл глаза."
+    narrador "Через некоторое время она положила голову на руку и закрыла глаза."
 
 # game/02_cap1_final_malo.rpy:730
 translate russian final_malo_hub3_6e20a4d4:
 
     # mc_pensamiento "Igual que el segundo día. La misma función."
     # english: mc_pensamiento "Just like the second day. The same performance."
-    mc_pensamiento "То же, что и во второй день. Та же функция."
+    mc_pensamiento "То же, что и во второй день. То же представление."
 
 # game/02_cap1_final_malo.rpy:732
 translate russian final_malo_hub3_2b95b9ef:
 
     # mc_pensamiento "Solo que esta vez no actuaba para nadie."
     # english: mc_pensamiento "Only this time she wasn't performing for anyone."
-    mc_pensamiento "Только на этот раз он ни для кого не выступал."
+    mc_pensamiento "Только на этот раз она ни для кого не выступала."
 
 # game/02_cap1_final_malo.rpy:734
 translate russian final_malo_hub3_f8d0e10c:
@@ -1531,7 +1531,7 @@ translate russian final_malo_hub3_86fefa7e:
 
     # narrador "Como si su examen fuera lo de menos."
     # english: narrador "As if her exam were the least of it."
-    narrador "Как будто его экзамен был наименьшим из всего этого."
+    narrador "Как будто её экзамен был наименьшим из всего этого."
 
 # game/02_cap1_final_malo.rpy:778
 translate russian final_malo_hub3_e0c89553:
@@ -1545,7 +1545,7 @@ translate russian final_malo_hub3_23b83528:
 
     # narrador "Y esperó."
     # english: narrador "And waited."
-    narrador "И он ждал."
+    narrador "И она ждала."
 
 # game/02_cap1_final_malo.rpy:782
 translate russian final_malo_hub3_4df83270:
@@ -1573,7 +1573,7 @@ translate russian final_malo_hub3_500f479d:
 
     # mc_pensamiento "Miraba de lado."
     # english: mc_pensamiento "She was looking sideways."
-    mc_pensamiento "Он посмотрел со стороны."
+    mc_pensamiento "Она посмотрела со стороны."
 
 # game/02_cap1_final_malo.rpy:790
 translate russian final_malo_hub3_2db197fa:
@@ -1587,7 +1587,7 @@ translate russian final_malo_hub3_ab5a5b88:
 
     # mc_pensamiento "Se quedó cuarenta minutos fingiendo que revisaba."
     # english: mc_pensamiento "She stayed forty minutes pretending to check."
-    mc_pensamiento "Он оставался минут сорок, делая вид, что проверяет."
+    mc_pensamiento "Она оставалась минут сорок, делая вид, что проверяет."
 
 # game/02_cap1_final_malo.rpy:794
 translate russian final_malo_hub3_8bf86b7b:
@@ -1601,14 +1601,14 @@ translate russian final_malo_hub3_475116c9:
 
     # narrador "Me miró una sola vez. Sin odio."
     # english: narrador "She looked at me just once. No hate."
-    narrador "Он посмотрел на меня всего один раз. Никакой ненависти."
+    narrador "Она посмотрела на меня всего один раз. Без ненависти."
 
 # game/02_cap1_final_malo.rpy:798
 translate russian final_malo_hub3_86ce4a5f:
 
     # narrador "Con la cara de saber que tenía razón."
     # english: narrador "With the face of someone who knew she was right."
-    narrador "С лицом, осознающим, что он был прав."
+    narrador "С лицом, осознающим, что она была права."
 
 # game/02_cap1_final_malo.rpy:800
 translate russian final_malo_hub3_ebe6bb72:
@@ -1622,7 +1622,7 @@ translate russian final_malo_hub3_d26d9193:
 
     # mc_pensamiento "Y era la única que no podía hacer nada."
     # english: mc_pensamiento "And she was the only one who couldn't do anything about it."
-    mc_pensamiento "И она была единственной, кто ничего не мог сделать."
+    mc_pensamiento "И она была единственной, кто ничего не могла сделать."
 
 # game/02_cap1_final_malo.rpy:809
 translate russian final_malo_hub3_ab00d610:
@@ -1636,7 +1636,7 @@ translate russian final_malo_hub3_7d47a31c:
 
     # narrador "Examen de Ciencias."
     # english: narrador "Science exam."
-    narrador "Научный экзамен."
+    narrador "Экзамен по естественным наукам."
 
 # game/02_cap1_final_malo.rpy:820
 translate russian final_malo_hub3_9fb97962_3:
@@ -1657,7 +1657,7 @@ translate russian final_malo_hub3_66fd7388:
 
     # narrador "Itsuki llevaba tres líneas bien."
     # english: narrador "Itsuki had three lines right."
-    narrador "Ицуки хорошо провела три линии."
+    narrador "У Ицуки были верны три строки."
 
 # game/02_cap1_final_malo.rpy:826
 translate russian final_malo_hub3_7d7db0ca:
@@ -1671,7 +1671,7 @@ translate russian final_malo_hub3_4e0127fd:
 
     # narrador "Pasó a la siguiente pregunta. Volvió a la cuarta. Otra vez."
     # english: narrador "She moved on to the next question. Went back to the fourth. Again."
-    narrador "Он перешел к следующему вопросу. Он вернулся в четвертый. Снова."
+    narrador "Она перешла к следующему вопросу. Вернулась к четвёртому. Снова."
 
 # game/02_cap1_final_malo.rpy:830
 translate russian final_malo_hub3_d08f4bcd:
@@ -1692,14 +1692,14 @@ translate russian final_malo_hub3_3399b0eb:
 
     # narrador "Levantó la vista. Me miró un segundo."
     # english: narrador "She looked up. Looked at me for a second."
-    narrador "Он посмотрел вверх. Он посмотрел на меня секунду."
+    narrador "Она посмотрела вверх. Посмотрела на меня секунду."
 
 # game/02_cap1_final_malo.rpy:836
 translate russian final_malo_hub3_490371f6:
 
     # mc_pensamiento "Habría dado lo que fuera por decirle dónde está el error."
     # english: mc_pensamiento "I'd have given anything to tell her where the mistake is."
-    mc_pensamiento "Я бы все отдал, чтобы сказать ему, где была ошибка."
+    mc_pensamiento "Я бы всё отдал, чтобы сказать ей, где ошибка."
 
 # game/02_cap1_final_malo.rpy:838
 translate russian final_malo_hub3_d6221aed:
@@ -1713,7 +1713,7 @@ translate russian final_malo_hub3_15635cca:
 
     # mc_pensamiento "Y aunque se pudiera, me lo había prohibido."
     # english: mc_pensamiento "And even if you could, she had forbidden me."
-    mc_pensamiento "И даже если бы это было возможно, он это запретил."
+    mc_pensamiento "И даже если бы это было возможно, она мне это запретила."
 
 # game/02_cap1_final_malo.rpy:842
 translate russian final_malo_hub3_7bce5da8:
@@ -1727,14 +1727,14 @@ translate russian final_malo_hub3_faef73b0:
 
     # narrador "Apartó la mirada. Volvió al papel."
     # english: narrador "She looked away. Went back to the paper."
-    narrador "Он отвернулся. Он вернулся к бумаге."
+    narrador "Она отвернулась. Вернулась к бумаге."
 
 # game/02_cap1_final_malo.rpy:846
 translate russian final_malo_hub3_ff342889:
 
     # narrador "No preguntó. Preguntar habría sido darme la razón."
     # english: narrador "She didn't ask. Asking would have meant proving me right."
-    narrador "Он не спрашивал. Спросить было бы согласием со мной."
+    narrador "Она не спрашивала. Спросить было бы согласием со мной."
 
 # game/02_cap1_final_malo.rpy:853
 translate russian final_malo_hub3_332a9b4a:
@@ -1783,21 +1783,21 @@ translate russian final_malo_hub3_ae3a79c8:
 
     # narrador "Se detuvo."
     # english: narrador "She stopped."
-    narrador "Он остановился."
+    narrador "Она остановилась."
 
 # game/02_cap1_final_malo.rpy:874
 translate russian final_malo_hub3_f29ad187:
 
     # narrador "La borró. La volvió a escribir. La borró."
     # english: narrador "She erased it. Rewrote it. Erased it."
-    narrador "Он удалил это. Он написал это ещё раз. Он удалил это."
+    narrador "Она удалила это. Написала ещё раз. Удалила."
 
 # game/02_cap1_final_malo.rpy:876
 translate russian final_malo_hub3_ae791932:
 
     # mc_pensamiento "Escribió la correcta primero. Y después la borró."
     # english: mc_pensamiento "She wrote the correct one first. And then she erased it."
-    mc_pensamiento "Он первым написал правильное. А потом удалил."
+    mc_pensamiento "Она первой написала правильное. А потом удалила."
 
 # game/02_cap1_final_malo.rpy:878
 translate russian final_malo_hub3_c014cbf0:
@@ -1825,42 +1825,42 @@ translate russian final_malo_hub3_9c681072:
 
     # narrador "Al final escribió una sola línea. La respuesta que cabe en una línea."
     # english: narrador "In the end she wrote a single line. The answer that fits in one line."
-    narrador "В конце концов он написал одну строчку. Ответ, который умещается в одну строку."
+    narrador "В конце концов она написала одну строчку. Ответ, который умещается в одну строку."
 
 # game/02_cap1_final_malo.rpy:886
 translate russian final_malo_hub3_f4bb296d:
 
     # mc_pensamiento "No le faltan conocimientos. Le falta confianza."
     # english: mc_pensamiento "She doesn't lack knowledge. She lacks confidence."
-    mc_pensamiento "Ему не хватает знаний. Ему не хватает уверенности."
+    mc_pensamiento "Ей не хватает знаний. Ей не хватает уверенности."
 
 # game/02_cap1_final_malo.rpy:890
 translate russian final_malo_hub3_90c15d7e:
 
     # mc_pensamiento "Le dije que lo que sabe cuenta como saber."
     # english: mc_pensamiento "I told her that what she knows counts as knowing."
-    mc_pensamiento "Я сказал ему, что то, что он знает, считается знанием."
+    mc_pensamiento "Я сказал ей, что то, что она знает, считается знанием."
 
 # game/02_cap1_final_malo.rpy:892
 translate russian final_malo_hub3_5e7ddeb5:
 
     # mc_pensamiento "No bastó con decírselo una vez."
     # english: mc_pensamiento "Telling her once wasn't enough."
-    mc_pensamiento "Недостаточно сказать ему один раз."
+    mc_pensamiento "Недостаточно было сказать ей один раз."
 
 # game/02_cap1_final_malo.rpy:896
 translate russian final_malo_hub3_e307477d:
 
     # mc_pensamiento "Le dije que se le daba bien."
     # english: mc_pensamiento "I told her she was good at it."
-    mc_pensamiento "Я сказал ему, что у него это хорошо получается."
+    mc_pensamiento "Я сказал ей, что у неё это хорошо получается."
 
 # game/02_cap1_final_malo.rpy:898
 translate russian final_malo_hub3_15d4f53d:
 
     # mc_pensamiento "Una etiqueta más. No le servía de nada."
     # english: mc_pensamiento "One more label. It did her no good."
-    mc_pensamiento "Ещё один ярлык. Ему это было бесполезно."
+    mc_pensamiento "Ещё один ярлык. Ей это было бесполезно."
 
 # game/02_cap1_final_malo.rpy:902
 translate russian final_malo_hub3_4c390e84:
@@ -1874,14 +1874,14 @@ translate russian final_malo_hub3_ea893296:
 
     # mc_pensamiento "Lo que borró era justo lo que sabía."
     # english: mc_pensamiento "What she erased was exactly what she knew."
-    mc_pensamiento "Он удалил только то, что знал."
+    mc_pensamiento "Она удалила только то, что знала."
 
 # game/02_cap1_final_malo.rpy:908
 translate russian final_malo_hub3_69fd557f:
 
     # mc_pensamiento "Lo vi en su hoja hace semanas."
     # english: mc_pensamiento "I saw it on her sheet weeks ago."
-    mc_pensamiento "Я видел это на твоем листе несколько недель назад."
+    mc_pensamiento "Я видел это на её листе несколько недель назад."
 
 # game/02_cap1_final_malo.rpy:910
 translate russian final_malo_hub3_277ca635:
@@ -1895,21 +1895,21 @@ translate russian final_malo_hub3_0dca6591:
 
     # narrador "Su mano subió hasta el cuello, hasta los audífonos. Se quedó ahí."
     # english: narrador "Her hand rose to her neck, to her headphones. It stayed there."
-    narrador "Его рука потянулась к шее, к наушникам. Оно осталось там."
+    narrador "Её рука потянулась к шее, к наушникам. Она осталась там."
 
 # game/02_cap1_final_malo.rpy:914
 translate russian final_malo_hub3_83421ff1:
 
     # narrador "No se los puso. Un examen no se puede hacer con música."
     # english: narrador "She didn't put them on. You can't take an exam with music."
-    narrador "Он не надевал их. Экзамен нельзя сдавать под музыку."
+    narrador "Она не надевала их. Экзамен нельзя сдавать под музыку."
 
 # game/02_cap1_final_malo.rpy:916
 translate russian final_malo_hub3_781f0f3b:
 
     # narrador "Pero tampoco los soltó."
     # english: narrador "But she didn't let go of them either."
-    narrador "Но и он их не отпустил."
+    narrador "Но и она их не отпустила."
 
 # game/02_cap1_final_malo.rpy:932
 translate russian final_malo_hub3_73e8146f:
@@ -1944,7 +1944,7 @@ translate russian final_malo_hub3_ac6db601:
 
     # narrador "Nadie recogía nada. Ninguna dijo «salió bien»."
     # english: narrador "Nobody was packing up. Nobody said \"it went well.\""
-    narrador "Никто ничего не подобрал. Никто не сказал: «Все прошло хорошо»."
+    narrador "Никто не собирал вещи. Никто не сказал: «Всё прошло хорошо»."
 
 # game/02_cap1_final_malo.rpy:954
 translate russian final_malo_hub3_2016d955:
@@ -1979,7 +1979,7 @@ translate russian final_malo_hub3_bfadd6ae:
 
     # yotsuba "Mi hoja estuvo en blanco durante todo el examen."
     # english: yotsuba "My sheet was blank the whole exam."
-    yotsuba "Моя работа была пустой в течение всего экзамена."
+    yotsuba "Мой лист был пустым весь экзамен."
 
 # game/02_cap1_final_malo.rpy:971
 translate russian final_malo_hub3_be49b2bf:
@@ -1993,7 +1993,7 @@ translate russian final_malo_hub3_785c3e2d:
 
     # yotsuba "Estuve mirando a las demás todo el tiempo."
     # english: yotsuba "I kept watching the others the whole time."
-    yotsuba "Я всё время смотрел на остальных."
+    yotsuba "Я всё время смотрела на остальных."
 
 # game/02_cap1_final_malo.rpy:975
 translate russian final_malo_hub3_eae7d7a0:
@@ -2014,7 +2014,7 @@ translate russian final_malo_hub3_30d9e437:
 
     # mc "Yotsuba, no es tu..."
     # english: mc "Yotsuba, it's not your..."
-    mc "Ёцуба, это не ты..."
+    mc "Ёцуба, это не твоя..."
 
 # game/02_cap1_final_malo.rpy:981
 translate russian final_malo_hub3_787a0f15:
@@ -2133,7 +2133,7 @@ translate russian final_malo_hub3_98ab940c:
 
     # itsuki "Una vez no alcanzó."
     # english: itsuki "Once wasn't enough."
-    itsuki "Однажды этого было недостаточно."
+    itsuki "Одного раза было недостаточно."
 
 # game/02_cap1_final_malo.rpy:1029
 translate russian final_malo_hub3_c10d1f62:
@@ -2203,14 +2203,14 @@ translate russian final_malo_hub3_0c789d5b:
 
     # nino "Y no me siento mejor por tener razón."
     # english: nino "And I don't feel any better for being right."
-    nino "И я не чувствую себя лучше от того, что прав."
+    nino "И мне не легче от того, что я права."
 
 # game/02_cap1_final_malo.rpy:1057
 translate russian final_malo_hub3_746d4fd9:
 
     # mc "Te vi quedarte hasta la campana."
     # english: mc "I saw you stay until the bell."
-    mc "Я видел, как ты остался до звонка."
+    mc "Я видел, как ты осталась до звонка."
 
 # game/02_cap1_final_malo.rpy:1059
 translate russian final_malo_hub3_ffa9e58d:
@@ -2301,7 +2301,7 @@ translate russian final_malo_hub3_959b7044:
 
     # raiha "Hermanito, ¿cómo salieron esas chicas?"
     # english: raiha "Big brother, how did those girls do?"
-    raiha "Братишка, как сложились дела с этими девочками?"
+    raiha "Братик, как сложились дела с этими девочками?"
 
 # game/02_cap1_final_malo.rpy:1112
 translate russian final_malo_hub3_8b38dbca:
@@ -2322,21 +2322,21 @@ translate russian final_malo_hub3_8aa399c1:
 
     # mc "Se esforzaron. Algunas."
     # english: mc "They worked hard. Some of them."
-    mc "Они очень старались. Некоторый."
+    mc "Они очень старались. Некоторые."
 
 # game/02_cap1_final_malo.rpy:1118
 translate russian final_malo_hub3_d66bca2b:
 
     # raiha "Entonces hiciste lo que pudiste."
     # english: raiha "Then you did what you could."
-    raiha "Итак, ты сделал все, что могли."
+    raiha "Значит, ты сделал всё, что мог."
 
 # game/02_cap1_final_malo.rpy:1120
 translate russian final_malo_hub3_45fe61dd:
 
     # narrador "Lo dijo con tanta convicción que me dieron ganas de creerle."
     # english: narrador "She said it with such conviction that I wanted to believe her."
-    narrador "Он сказал это с такой убежденностью, что мне захотелось ему поверить."
+    narrador "Она сказала это с такой убежденностью, что мне захотелось ей поверить."
 
 # game/02_cap1_final_malo.rpy:1122
 translate russian final_malo_hub3_b361892b:
@@ -2399,7 +2399,7 @@ translate russian final_malo_hub3_44f57014:
 
     # mc_pensamiento "Y yo todavía no tenía valor para decírselo."
     # english: mc_pensamiento "And I still didn't have the nerve to tell them."
-    mc_pensamiento "А мне всё ещё не хватало смелости сказать ему."
+    mc_pensamiento "А мне всё ещё не хватало смелости сказать им."
 
 # game/02_cap1_final_malo.rpy:1155
 translate russian final_malo_hub3_c049ff33:
@@ -2427,7 +2427,7 @@ translate russian final_malo_hub3_6b5b5350:
 
     # maruo "Siéntate."
     # english: maruo "Sit."
-    maruo "Садиться."
+    maruo "Садись."
 
 # game/02_cap1_final_malo.rpy:1174
 translate russian final_malo_hub3_61805d21:
@@ -2441,7 +2441,7 @@ translate russian final_malo_hub3_6a49a999:
 
     # maruo "Como quieras."
     # english: maruo "As you wish."
-    maruo "Что бы ты ни хотел."
+    maruo "Как хочешь."
 
 # game/02_cap1_final_malo.rpy:1178
 translate russian final_malo_hub3_8701a0e9:
@@ -2462,14 +2462,14 @@ translate russian final_malo_hub3_ef96ba45:
 
     # maruo "Las notas llegaron esta mañana."
     # english: maruo "The grades arrived this morning."
-    maruo "Записки пришли сегодня утром."
+    maruo "Оценки пришли сегодня утром."
 
 # game/02_cap1_final_malo.rpy:1184
 translate russian final_malo_hub3_00364fd9:
 
     # maruo "Una aprobó. Cuatro no."
     # english: maruo "One passed. Four did not."
-    maruo "Один одобрил. Четыре нет."
+    maruo "Одна сдала. Четыре — нет."
 
 # game/02_cap1_final_malo.rpy:1186
 translate russian final_malo_hub3_0fdf57d3:
@@ -2490,7 +2490,7 @@ translate russian final_malo_hub3_14904517:
 
     # mc_pensamiento "Lo sabía. La que se quedó hasta la campana."
     # english: mc_pensamiento "I knew. The one who stayed until the bell."
-    mc_pensamiento "Я знал это. Тот, кто остался до звонка."
+    mc_pensamiento "Я знал это. Та, что осталась до звонка."
 
 # game/02_cap1_final_malo.rpy:1195
 translate russian final_malo_hub3_b33bb3da:
@@ -2546,14 +2546,14 @@ translate russian final_malo_hub3_81556471:
 
     # maruo "Te pedí que estudiaran."
     # english: maruo "I asked you to make them study."
-    maruo "Я просил, чтобы они учились."
+    maruo "Я просил тебя заставить их учиться."
 
 # game/02_cap1_final_malo.rpy:1211
 translate russian final_malo_hub3_1b5e62ee:
 
     # maruo "Con cuatro de ellas no lo conseguiste."
     # english: maruo "With four of them, you failed."
-    maruo "С четырьмя из них ты этого не понял."
+    maruo "С четырьмя из них ты не справился."
 
 # game/02_cap1_final_malo.rpy:1213
 translate russian final_malo_hub3_bbc76749:
@@ -2588,7 +2588,7 @@ translate russian final_malo_hub3_56178285:
 
     # maruo "Hasta aquí."
     # english: maruo "This is where it ends."
-    maruo "До сих пор."
+    maruo "На этом всё заканчивается."
 
 # game/02_cap1_final_malo.rpy:1227
 translate russian final_malo_hub3_85a1eb15:
@@ -2602,7 +2602,7 @@ translate russian final_malo_hub3_dceafa72:
 
     # narrador "Sin portazo. Dándome la espalda."
     # english: narrador "No slam. His back to me."
-    narrador "Никакого хлопанья дверью. Повернись ко мне спиной."
+    narrador "Никакого хлопанья дверью. Спиной ко мне."
 
 # game/02_cap1_final_malo.rpy:1231
 translate russian final_malo_hub3_369bca29:
@@ -2707,7 +2707,7 @@ translate russian final_malo_hub3_63d30ad7:
 
     # narrador "Con el tono que se usa con un desconocido."
     # english: narrador "In the tone you use with a stranger."
-    narrador "С тоном, используемым с незнакомцем."
+    narrador "Тем тоном, каким говорят с незнакомцем."
 
 # game/02_cap1_final_malo.rpy:1286
 translate russian final_malo_hub3_0eee16c1:
@@ -2721,7 +2721,7 @@ translate russian final_malo_hub3_f99e996a:
 
     # ichika "Ni contar algún chiste."
     # english: ichika "Or tell a joke."
-    ichika "Даже шуток не рассказываю."
+    ichika "Или рассказывать шутки."
 
 # game/02_cap1_final_malo.rpy:1290
 translate russian final_malo_hub3_9da1834c:
@@ -2756,7 +2756,7 @@ translate russian final_malo_hub3_cf48509a:
 
     # ichika "Se llama «Contrato». Pero eso ya lo sabías."
     # english: ichika "His name is \"Contract.\" But you already knew that."
-    ichika "Называется «Контракт». Но ты это уже знал."
+    ichika "Его зовут «Контракт». Но ты это уже знал."
 
 # game/02_cap1_final_malo.rpy:1306
 translate russian final_malo_hub3_3384ebcc:
@@ -2826,7 +2826,7 @@ translate russian final_malo_hub3_c624f24a:
 
     # narrador "Se subió los audífonos."
     # english: narrador "She put her headphones on."
-    narrador "Он надел наушники."
+    narrador "Она надела наушники."
 
 # game/02_cap1_final_malo.rpy:1338
 translate russian final_malo_hub3_142ce2de:
@@ -2889,7 +2889,7 @@ translate russian final_malo_hub3_b70f0c65:
 
     # narrador "Se cortó a mitad de frase. Esta vez no era por haber hablado de más."
     # english: narrador "She cut herself off mid-sentence. This time it wasn't from saying too much."
-    narrador "Он оборвал себя на полуслове. На этот раз это произошло не потому, что он слишком много говорил."
+    narrador "Она оборвала себя на полуслове. На этот раз не из-за лишних слов."
 
 # game/02_cap1_final_malo.rpy:1369
 translate russian final_malo_hub3_74b413bb:
@@ -2994,7 +2994,7 @@ translate russian final_malo_hub3_0fc4f67b:
 
     # narrador "Y llegó tarde."
     # english: narrador "And it came late."
-    narrador "И он опоздал."
+    narrador "И оно пришло поздно."
 
 # game/02_cap1_final_malo.rpy:1417
 translate russian final_malo_hub3_5586fe52:
@@ -3064,7 +3064,7 @@ translate russian final_malo_hub3_507613f8:
 
     # raiha "¡Hermanito! Hice curry."
     # english: raiha "[mc]! I made curry."
-    raiha "Маленький брат! Я приготовила карри."
+    raiha "[mc]! Я приготовила карри."
 
 # game/02_cap1_final_malo.rpy:1460
 translate russian final_malo_hub3_6631a0ed:
@@ -3078,14 +3078,14 @@ translate russian final_malo_hub3_a02ee6f0:
 
     # narrador "Entonces vio mi cara."
     # english: narrador "Then she saw my face."
-    narrador "Потом он увидел моё лицо."
+    narrador "Потом она увидела моё лицо."
 
 # game/02_cap1_final_malo.rpy:1464
 translate russian final_malo_hub3_45d83473:
 
     # narrador "Y se le apagó la sonrisa entera."
     # english: narrador "And her whole smile went out."
-    narrador "И вся его улыбка померкла."
+    narrador "И вся её улыбка померкла."
 
 # game/02_cap1_final_malo.rpy:1472
 translate russian final_malo_hub3_7b5cf030:
@@ -3099,14 +3099,14 @@ translate russian final_malo_hub3_b7a608d6:
 
     # raiha "¿Llamó por qué?"
     # english: raiha "Called about what?"
-    raiha "Он позвонил, почему?"
+    raiha "Позвонил насчёт чего?"
 
 # game/02_cap1_final_malo.rpy:1476
 translate russian final_malo_hub3_8c0b6581:
 
     # isanari "Díselo tú."
     # english: isanari "You tell her."
-    isanari "Ты скажи ему."
+    isanari "Ты скажи ей."
 
 # game/02_cap1_final_malo.rpy:1478
 translate russian final_malo_hub3_0fadd571:
@@ -3155,7 +3155,7 @@ translate russian final_malo_hub3_5b0484dd:
 
     # mc "Y no lo son."
     # english: mc "They aren't."
-    mc "И это не так."
+    mc "Они не глупые."
 
 # game/02_cap1_final_malo.rpy:1495
 translate russian final_malo_hub3_364cdd16:
@@ -3169,14 +3169,14 @@ translate russian final_malo_hub3_81881d76:
 
     # narrador "Lo dijo igual que aquella noche."
     # english: narrador "She said it just like that night."
-    narrador "Он сказал то же самое, что и той ночью."
+    narrador "Она сказала то же самое, что и той ночью."
 
 # game/02_cap1_final_malo.rpy:1499
 translate russian final_malo_hub3_547acc47:
 
     # narrador "Solo que esta vez la voz le temblaba."
     # english: narrador "Only this time her voice shook."
-    narrador "Только на этот раз его голос дрожал."
+    narrador "Только на этот раз её голос дрожал."
 
 # game/02_cap1_final_malo.rpy:1501
 translate russian final_malo_hub3_b74d1a52:
@@ -3197,7 +3197,7 @@ translate russian final_malo_hub3_541af1f5:
 
     # isanari "No te lo digo para hundirte."
     # english: isanari "I'm not telling you this to sink you."
-    isanari "Я говорю тебе это не для того, чтобы тебя сбить с толку."
+    isanari "Я говорю тебе это не для того, чтобы тебя сломить."
 
 # game/02_cap1_final_malo.rpy:1507
 translate russian final_malo_hub3_a1e48e70:
@@ -3211,7 +3211,7 @@ translate russian final_malo_hub3_1eecf46d:
 
     # raiha "Papá, déjalo."
     # english: raiha "Dad, leave him alone."
-    raiha "Папа, оставь это."
+    raiha "Папа, оставь его в покое."
 
 # game/02_cap1_final_malo.rpy:1511
 translate russian final_malo_hub3_6976bd8e:
@@ -3232,7 +3232,7 @@ translate russian final_malo_hub3_a4e14056:
 
     # raiha "...No pasa nada, hermanito."
     # english: raiha "...It's okay, big brother."
-    raiha "...Все в порядке, братишка."
+    raiha "...Всё в порядке, братик."
 
 # game/02_cap1_final_malo.rpy:1517
 translate russian final_malo_hub3_a0c3bbe5:
@@ -3246,7 +3246,7 @@ translate russian final_malo_hub3_c03e43df:
 
     # narrador "Nos sentamos. El ambiente era de todo menos alegre."
     # english: narrador "We sat down. The mood was anything but cheerful."
-    narrador "Мы садимся. Атмосфера была совсем не счастливой."
+    narrador "Мы сели. Настроение было далеко не весёлым."
 
 # game/02_cap1_final_malo.rpy:1521
 translate russian final_malo_hub3_08c5a4c2:
@@ -3281,7 +3281,7 @@ translate russian final_malo_hub3_a5989fb9:
 
     # mc_pensamiento "«De frente y las cinco a la vez, pierdo siempre.»"
     # english: mc_pensamiento "\"Head-on, all five at once, I always lose.\""
-    mc_pensamiento "«Впереди и всеми пятью одновременно я всегда проигрываю»."
+    mc_pensamiento "«В лоб, со всеми пятью сразу, я всегда проигрываю»."
 
 # game/02_cap1_final_malo.rpy:1544
 translate russian final_malo_hub3_aa5805a7:
@@ -3323,7 +3323,7 @@ translate russian final_malo_hub3_c6fccb41:
 
     # mc_pensamiento "Y salió caro."
     # english: mc_pensamiento "And it cost me."
-    mc_pensamiento "И это было дорого."
+    mc_pensamiento "И это мне дорого обошлось."
 
 # game/02_cap1_final_malo.rpy:1556
 translate russian final_malo_hub3_b7c53dc0:

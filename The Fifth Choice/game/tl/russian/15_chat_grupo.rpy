@@ -68,7 +68,7 @@ translate russian strings:
     # game/15_chat_grupo.rpy:24
     old "Yotsuba creó el grupo «¡Equipo Quintillizas + Tutor!»"
     # english: "Yotsuba created the group \"Team Quintuplets + Tutor!\""
-    new "Ёцуба создала группу «Команда Пятерняшек + Репетитор!»"
+    new "Ёцуба создала группу «Пятеро + Репетитор!»"
 
     # game/15_chat_grupo.rpy:24
     old "Yotsuba te añadió"
@@ -88,7 +88,7 @@ translate russian strings:
     # game/15_chat_grupo.rpy:24
     old "¡Todo lo de estudiar, aquí! ¡¡Sin excepciones!!"
     # english: "Everything study-related goes here! No exceptions!!"
-    new "Все об учебе здесь! Никаких исключений!!"
+    new "Всё об учёбе здесь! Никаких исключений!!"
 
     # game/15_chat_grupo.rpy:24
     old "¿¿Nino??"
@@ -123,7 +123,7 @@ translate russian strings:
     # game/15_chat_grupo.rpy:48
     old "Confío en las cinco. Pase lo que pase el lunes."
     # english: "I trust you five. Whatever happens Monday."
-    new "Я доверяю всем пятерым. Что бы ни случилось в понедельник."
+    new "Я доверяю всем пяти. Что бы ни случилось в понедельник."
 
     # game/15_chat_grupo.rpy:48
     old "¡¡¡¡¡GRACIAS!!!!!!"
@@ -138,7 +138,7 @@ translate russian strings:
     # game/15_chat_grupo.rpy:48
     old "¡La culpa no se paga, se comparte!"
     # english: "Blame's not your job, it's a team sport!"
-    new "Вина не оплачивается, она разделяется!"
+    new "Винить — не твоя работа, это командный вид спорта!"
 
     # game/15_chat_grupo.rpy:58
     old "jajaja"
@@ -163,7 +163,7 @@ translate russian strings:
     # game/15_chat_grupo.rpy:58
     old "Recibido."
     # english: "Acknowledged."
-    new "Получила."
+    new "Принято."
 
     # game/15_chat_grupo.rpy:93
     old "Sociales: cien."
@@ -183,7 +183,7 @@ translate russian strings:
     # game/15_chat_grupo.rpy:96
     old "¡¡¡CIEN EN JAPONÉS!!! ¡¡¡MIREN!!!"
     # english: "100 IN JAPANESE!!! LOOK!!!"
-    new "СТО ПО-ЯПОНСКИ!!! СМОТРИТЕ!!!"
+    new "СТО ПО ЯПОНСКОМУ!!! СМОТРИТЕ!!!"
 
     # game/15_chat_grupo.rpy:96
     old "¡¡Manden el suyo!! ¡¡Sin trampas!!"
@@ -218,7 +218,7 @@ translate russian strings:
     # game/15_chat_grupo.rpy:124
     old "{} salió del grupo"
     # english: "{} left the group"
-    new "{} покидает группу"
+    new "{} вышла из группы"
 
     # game/15_chat_grupo.rpy:128
     old "Yotsuba añadió a {}"
@@ -233,12 +233,12 @@ translate russian strings:
     # game/15_chat_grupo.rpy:449
     old "¡Equipo Quintillizas + Tutor!"
     # english: "Team Quintuplets + Tutor!"
-    new "Команда Пятерняшек + Репетитор!"
+    new "Пятеро + Репетитор!"
 
     # game/15_chat_grupo.rpy:462
     old "{} miembros"
     # english: "{} members"
-    new "{} участников"
+    new "Участников: {}"
 
     # game/15_chat_grupo.rpy:505
     old "Mensaje"

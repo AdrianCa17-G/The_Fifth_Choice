@@ -54,14 +54,14 @@ translate russian hub_Ichika_53606463:
 
     # narrador "A su lado había dos latas de energizante."
     # english: narrador "Next to her were two cans of energy drink."
-    narrador "Рядом с ним стояли две банки с энерджайзером."
+    narrador "Рядом с ней стояли две банки с энерджайзером."
 
 # game/02_cap1_Ichika.rpy:60
 translate russian hub_Ichika_10dd4cf6:
 
     # narrador "Una de ellas abollada, como si la hubiera apretado sin darse cuenta."
     # english: narrador "One of them was dented, as if she'd squeezed it without noticing."
-    narrador "Один из них помят, как будто он сжал его, даже не осознавая этого."
+    narrador "Одна из них помята, как будто она сжала её, даже не осознавая этого."
 
 # game/02_cap1_Ichika.rpy:62
 translate russian hub_Ichika_e1fbc869:
@@ -117,7 +117,7 @@ translate russian hub_Ichika_032b9c34:
 
     # narrador "El guion terminó de resbalarle de la mano y cayó al piso."
     # english: narrador "The script finally slid out of her hand and hit the floor."
-    narrador "В итоге сценарий выскользнул из его рук и упал на пол."
+    narrador "В итоге сценарий выскользнул из её рук и упал на пол."
 
 # game/02_cap1_Ichika.rpy:80
 translate russian hub_Ichika_113743c3:
@@ -131,7 +131,7 @@ translate russian hub_Ichika_ea7eac0c:
 
     # narrador "Abrió los ojos de golpe, sin saber todavía dónde estaba."
     # english: narrador "Her eyes snapped open, not yet knowing where she was."
-    narrador "Он внезапно открыл глаза, всё ещё не понимая, где находится."
+    narrador "Она внезапно открыла глаза, всё ещё не понимая, где находится."
 
 # game/02_cap1_Ichika.rpy:98
 translate russian hub_Ichika_d2e13757:
@@ -180,28 +180,28 @@ translate russian hub_Ichika_44ec7975:
 
     # narrador "Lo dijo plano. Sin exclamación."
     # english: narrador "She said it flat. No exclamation."
-    narrador "Он сказал это прямо. Никакого восклицания."
+    narrador "Она сказала это прямо. Никакого восклицания."
 
 # game/02_cap1_Ichika.rpy:112
 translate russian hub_Ichika_89dce28e:
 
     # narrador "Sin la pausa que pone antes de un chiste."
     # english: narrador "No pause, the kind she leaves before a joke."
-    narrador "Без паузы он ставит перед шуткой."
+    narrador "Без паузы она ставит перед шуткой."
 
 # game/02_cap1_Ichika.rpy:114
 translate russian hub_Ichika_b503f5fa:
 
     # mc_pensamiento "Esa no es su voz normal."
     # english: mc_pensamiento "That's not her normal voice."
-    mc_pensamiento "Это не его обычный голос."
+    mc_pensamiento "Это не её обычный голос."
 
 # game/02_cap1_Ichika.rpy:116
 translate russian hub_Ichika_750e926b:
 
     # mc_pensamiento "Su voz normal suena ensayada."
     # english: mc_pensamiento "Her normal voice sounds rehearsed."
-    mc_pensamiento "Его обычный голос звучит отрепетировано."
+    mc_pensamiento "Её обычный голос звучит отрепетировано."
 
 # game/02_cap1_Ichika.rpy:118
 translate russian hub_Ichika_0f3f270a:
@@ -250,7 +250,7 @@ translate russian hub_Ichika_f999561d:
 
     # mc "¿Entonces qué estabas haciendo?"
     # english: mc "Then what were you doing?"
-    mc "Так что ты делал?"
+    mc "Так что ты делала?"
 
 # game/02_cap1_Ichika.rpy:143
 translate russian hub_Ichika_b3bd9b91:
@@ -271,7 +271,7 @@ translate russian hub_Ichika_0668a5bf:
 
     # ichika "¡Es una técnica interpretativa! ¡Se llama... descanso escénico!"
     # english: ichika "It's an acting technique! It's called... stage rest!"
-    ichika "Это техника интерпретации! Это называется... сценический отдых!"
+    ichika "Это актёрская техника! Она называется... сценический отдых!"
 
 # game/02_cap1_Ichika.rpy:149
 translate russian hub_Ichika_810c9045:
@@ -292,14 +292,14 @@ translate russian hub_Ichika_3cc6b8a8:
 
     # narrador "Se rió de su propio chiste, un poco más fuerte."
     # english: narrador "She laughed at her own joke, a little too loud."
-    narrador "Он рассмеялся своей шутке, немного громче."
+    narrador "Она рассмеялась своей шутке, немного громче."
 
 # game/02_cap1_Ichika.rpy:158
 translate russian hub_Ichika_6ff6cf11:
 
     # mc_pensamiento "Cambió de tema tan rápido que casi no lo noto."
     # english: mc_pensamiento "She changed the subject so fast I almost missed it."
-    mc_pensamiento "Он сменил тему так быстро, что я почти не заметил."
+    mc_pensamiento "Она сменила тему так быстро, что я почти не заметил."
 
 # game/02_cap1_Ichika.rpy:160
 translate russian hub_Ichika_31af216d:
@@ -320,14 +320,14 @@ translate russian hub_Ichika_ac689a7f:
 
     # narrador "Recogió el guion del suelo con un solo movimiento, como si llevara ensayado también eso."
     # english: narrador "She scooped the script off the floor in one move, as if she'd rehearsed that too."
-    narrador "Он поднял сценарий с пола одним движением, как будто тоже репетировал его."
+    narrador "Она подняла сценарий с пола одним движением, как будто тоже репетировала его."
 
 # game/02_cap1_Ichika.rpy:166
 translate russian hub_Ichika_cb2ff2a1:
 
     # mc "¿Cuánto tiempo dormiste anoche?"
     # english: mc "How long did you sleep last night?"
-    mc "Как долго ты спал прошлой ночью?"
+    mc "Как долго ты спала прошлой ночью?"
 
 # game/02_cap1_Ichika.rpy:171
 translate russian hub_Ichika_27b02710:
@@ -355,14 +355,14 @@ translate russian hub_Ichika_85217e4c:
 
     # narrador "Sonrió. Y volvió a cambiar de tema. Ya iban dos."
     # english: narrador "She smiled. And changed the subject again. That made two."
-    narrador "Он улыбнулся. И он снова сменил тему. Их было уже двое."
+    narrador "Она улыбнулась. И снова сменила тему. Их было уже двое."
 
 # game/02_cap1_Ichika.rpy:181
 translate russian hub_Ichika_c9aa19af:
 
     # narrador "Guardó el horario doblándolo rápido."
     # english: narrador "She put the schedule away, folding it fast."
-    narrador "Он сохранил расписание, быстро сложив его."
+    narrador "Она убрала расписание, быстро сложив его."
 
 # game/02_cap1_Ichika.rpy:183
 translate russian hub_Ichika_ecf92909:
@@ -383,7 +383,7 @@ translate russian hub_Ichika_2ad32c22:
 
     # narrador "Se lo pregunté sin pensar mucho, solo para cambiar de tema yo también."
     # english: narrador "I asked without thinking much, just to change the subject myself."
-    narrador "Я спросил его, не долго думая, просто чтобы самому сменить тему."
+    narrador "Я спросил её, недолго думая, просто чтобы самому сменить тему."
 
 # game/02_cap1_Ichika.rpy:192
 translate russian hub_Ichika_70ff3426:
@@ -425,7 +425,7 @@ translate russian hub_Ichika_7f68fb33:
 
     # mc_pensamiento "Vaya, tiene un horario muy bien cronometrado."
     # english: mc_pensamiento "Wow, her schedule is timed down to the minute."
-    mc_pensamiento "Ого, у него очень хорошо расписанный график."
+    mc_pensamiento "Ого, у неё очень хорошо расписанный график."
 
 # game/02_cap1_Ichika.rpy:204
 translate russian hub_Ichika_91823512:
@@ -453,14 +453,14 @@ translate russian hub_Ichika_8122b87e:
 
     # ichika "¡Es que soy muy organizada! ¡Parte del oficio!"
     # english: ichika "I'm just very organized! Part of the job!"
-    ichika "Я очень организован! Часть работы!"
+    ichika "Я просто очень организованная! Часть работы!"
 
 # game/02_cap1_Ichika.rpy:215
 translate russian hub_Ichika_884ce044:
 
     # narrador "Se rió, tapando otra vez algo que se le había escapado sin querer."
     # english: narrador "She laughed, covering up something else that had slipped out."
-    narrador "Он засмеялся, снова прикрывая то, что случайно ускользнуло от него."
+    narrador "Она засмеялась, снова прикрывая то, что случайно ускользнуло от неё."
 
 # game/02_cap1_Ichika.rpy:217
 translate russian hub_Ichika_0efa87f2:
@@ -474,7 +474,7 @@ translate russian hub_Ichika_3bcf9d73:
 
     # mc_pensamiento "Un horario con algo tachado que no quiere que vea."
     # english: mc_pensamiento "A schedule with something crossed out that she doesn't want me to see."
-    mc_pensamiento "Расписание, в котором вычеркнуто что-то, что ты не хочешь, чтобы я видел."
+    mc_pensamiento "Расписание, в котором что-то вычеркнуто, а она не хочет, чтобы я это видел."
 
 # game/02_cap1_Ichika.rpy:221
 translate russian hub_Ichika_8373851d:
@@ -509,14 +509,14 @@ translate russian hub_Ichika_3d1db1ba:
 
     # narrador "Se sentó en una de las sillas plegables."
     # english: narrador "She sat down on one of the folding chairs."
-    narrador "Он сел на один из складных стульев."
+    narrador "Она села на один из складных стульев."
 
 # game/02_cap1_Ichika.rpy:246
 translate russian hub_Ichika_08d02c87:
 
     # narrador "Con el guion otra vez en la mano, y pasó una página sin leerla."
     # english: narrador "With the script back in her hand, she turned a page without reading it."
-    narrador "Снова сценарий в его руках, и он перевернул страницу, не читая её."
+    narrador "Снова сценарий в её руках, и она перевернула страницу, не читая её."
 
 # game/02_cap1_Ichika.rpy:248
 translate russian hub_Ichika_3a474d5e:
@@ -551,7 +551,7 @@ translate russian hub_Ichika_74993e97:
 
     # narrador "Sonrió, esperando la broma de vuelta."
     # english: narrador "She smiled, waiting for the joke to come back."
-    narrador "Он улыбнулся, ожидая, что шутка вернётся."
+    narrador "Она улыбнулась, ожидая, что шутка вернётся."
 
 # game/02_cap1_Ichika.rpy:258
 translate russian hub_Ichika_e9f22916:
@@ -705,14 +705,14 @@ translate russian ichika_m4a_f25d0f69:
 
     # narrador "Se quedó mirando el guion, sin pasar la página."
     # english: narrador "She kept staring at the script without turning the page."
-    narrador "Он смотрел на сценарий, не переворачивая страницу."
+    narrador "Она смотрела на сценарий, не переворачивая страницу."
 
 # game/02_cap1_Ichika.rpy:341
 translate russian ichika_m4a_b402bae2:
 
     # ichika "La audición que tenía cuando llegaste... no fui."
     # english: ichika "The audition I had when you showed up... I didn't go."
-    ichika "На прослушивание, которое у меня было, когда ты приехал... Я не пошла."
+    ichika "На прослушивание, которое у меня было, когда ты пришёл... Я не пошла."
 
 # game/02_cap1_Ichika.rpy:343
 translate russian ichika_m4a_b4045233:
@@ -726,14 +726,14 @@ translate russian ichika_m4a_abf9856d:
 
     # mc_pensamiento "Lo tachado del horario. Apostaría a que era eso."
     # english: mc_pensamiento "What was crossed out on the schedule. I'd bet that was it."
-    mc_pensamiento "Вычеркнул это из расписания. Могу поспорить, что это было так."
+    mc_pensamiento "То, что было вычеркнуто в расписании. Готов поспорить, это оно."
 
 # game/02_cap1_Ichika.rpy:347
 translate russian ichika_m4a_f314fb75:
 
     # mc_pensamiento "Y al día siguiente me abrió la puerta diciendo que había sido un éxito."
     # english: mc_pensamiento "And the next day she opened the door and told me it had been a success."
-    mc_pensamiento "А на следующий день он открыл мне дверь и сказал, что всё прошло успешно."
+    mc_pensamiento "А на следующий день она открыла мне дверь и сказала, что всё прошло успешно."
 
 # game/02_cap1_Ichika.rpy:352
 translate russian ichika_m4a_2a88e035:
@@ -747,7 +747,7 @@ translate russian ichika_m4a_e4371edb:
 
     # ichika "¿No vas a decir nada sobre esto?"
     # english: ichika "Aren't you going to turn this into a lesson?"
-    ichika "Ты ничего не собираешься сказать по этому поводу?"
+    ichika "Не собираешься превратить это в урок?"
 
 # game/02_cap1_Ichika.rpy:356
 translate russian ichika_m4a_741417ec:
@@ -761,7 +761,7 @@ translate russian ichika_m4a_cfdc81f3:
 
     # ichika "No sé. Algo de tutor."
     # english: ichika "I don't know. Something tutor-y."
-    ichika "Я не знаю. Какой-то репетитор."
+    ichika "Не знаю. Что-нибудь в стиле репетитора."
 
 # game/02_cap1_Ichika.rpy:360
 translate russian ichika_m4a_efeab5f1:
@@ -775,14 +775,14 @@ translate russian ichika_m4a_b577e0b4:
 
     # mc "Eso ya lo sabes tú sola."
     # english: mc "You already know that on your own."
-    mc "Ты уже сами это знаешь."
+    mc "Ты и сама это уже знаешь."
 
 # game/02_cap1_Ichika.rpy:364
 translate russian ichika_m4a_9254dbaf:
 
     # narrador "Sonrió, esta vez más despacio, sin la energía de antes."
     # english: narrador "She smiled, slower this time, without her earlier energy."
-    narrador "Он улыбнулся, на этот раз медленнее, без той энергии, которая была у него раньше."
+    narrador "Она улыбнулась, на этот раз медленнее, без той энергии, которая была у неё раньше."
 
 # game/02_cap1_Ichika.rpy:369
 translate russian ichika_m4a_bdb90174:
@@ -796,14 +796,14 @@ translate russian ichika_m4a_7f8c2efa:
 
     # narrador "Guardó el guion en la mochila, todavía sin volver a actuar del todo."
     # english: narrador "She put the script in her bag, still not quite back in character."
-    narrador "Он положил сценарий в свой рюкзак, всё ещё не сыграв в полной мере."
+    narrador "Она положила сценарий в свой рюкзак, всё ещё не сыграв в полной мере."
 
 # game/02_cap1_Ichika.rpy:376
 translate russian ichika_m4a_51948e86:
 
     # mc_pensamiento "Volvió a sonreír. Pero le costó."
     # english: mc_pensamiento "She smiled again. But it took her a while."
-    mc_pensamiento "Он снова улыбнулся. Но это стоило ему денег."
+    mc_pensamiento "Она снова улыбнулась. Но ей это далось нелегко."
 
 # game/02_cap1_Ichika.rpy:378
 translate russian ichika_m4a_ea405858:
@@ -831,7 +831,7 @@ translate russian ichika_m4b_6f7916da:
 
     # ichika "¡Eso es de telenovela de la tarde! Hay que innovar."
     # english: ichika "That's afternoon soap opera stuff! We have to innovate."
-    ichika "Это из дневной мыльной оперы! Ты должен внедрять инновации."
+    ichika "Это из дневной мыльной оперы! Надо внедрять инновации."
 
 # game/02_cap1_Ichika.rpy:401
 translate russian ichika_m4b_0f7c4f6f:
@@ -859,7 +859,7 @@ translate russian ichika_m4b_51809b6b:
 
     # narrador "Se rió, esta vez de verdad, y la conversación se fue por ahí un rato."
     # english: narrador "She laughed, really laughed this time, and the conversation wandered off that way for a while."
-    narrador "Он засмеялся, на этот раз по-настоящему, и разговор некоторое время шел в том же духе."
+    narrador "Она засмеялась, на этот раз по-настоящему, и разговор некоторое время шёл в том же духе."
 
 # game/02_cap1_Ichika.rpy:409
 translate russian ichika_m4b_da613409:
@@ -901,7 +901,7 @@ translate russian ichika_m4b_26ece722:
 
     # narrador "Siguió inventando detalles del dragón durante un rato más, cada uno más absurdo que el anterior."
     # english: narrador "She kept inventing dragon details for a while longer, each one more absurd than the last."
-    narrador "Он продолжал придумывать подробности о драконе ещё некоторое время, одна более абсурдная, чем предыдущая."
+    narrador "Она продолжала придумывать подробности о драконе ещё некоторое время, одна более абсурдная, чем предыдущая."
 
 # game/02_cap1_Ichika.rpy:424
 translate russian ichika_m4b_bc361f7a:
@@ -915,7 +915,7 @@ translate russian ichika_m4b_68fb1e3d:
 
     # narrador "Guardó el guion en la mochila sin volver a mirarlo."
     # english: narrador "She put the script in her bag without looking at it again."
-    narrador "Он положил сценарий в рюкзак, больше не глядя на него."
+    narrador "Она положила сценарий в рюкзак, больше не глядя на него."
 
 # game/02_cap1_Ichika.rpy:428
 translate russian ichika_m4b_4a88d343:
@@ -929,7 +929,7 @@ translate russian ichika_m4b_7b7f8909:
 
     # mc_pensamiento "No dijo nada más de lo que vi al entrar."
     # english: mc_pensamiento "She said nothing more than what I'd seen walking in."
-    mc_pensamiento "Он не сказал ничего, кроме того, что я увидел, когда вошёл."
+    mc_pensamiento "Она не сказала ничего, кроме того, что я увидел, когда вошёл."
 
 # game/02_cap1_Ichika.rpy:435
 translate russian ichika_m4b_a0d53543:
@@ -971,7 +971,7 @@ translate russian ichika_m4c_3c17c6eb:
 
     # narrador "Fue la voz más adulta que le había oído."
     # english: narrador "It was the most grown-up voice I'd ever heard from her."
-    narrador "Это был самый взрослый голос, который я когда-либо слышал от него."
+    narrador "Это был самый взрослый голос, который я когда-либо слышал от неё."
 
 # game/02_cap1_Ichika.rpy:465
 translate russian ichika_m4c_6f47d205:
@@ -985,14 +985,14 @@ translate russian ichika_m4c_380235b3:
 
     # narrador "Guardó el guion de un solo movimiento, rápido."
     # english: narrador "She stuffed the script away in one quick move."
-    narrador "Он сохранил сценарий одним быстрым движением."
+    narrador "Она убрала сценарий одним быстрым движением."
 
 # game/02_cap1_Ichika.rpy:472
 translate russian ichika_m4c_03c84224:
 
     # narrador "Sin doblar las páginas con cuidado como antes."
     # english: narrador "Without smoothing the pages carefully the way she used to."
-    narrador "Без тщательного складывания страниц, как раньше."
+    narrador "Не сложив страницы аккуратно, как раньше."
 
 # game/02_cap1_Ichika.rpy:474
 translate russian ichika_m4c_15860ca1:
@@ -1013,7 +1013,7 @@ translate russian ichika_m4c_9f0f2b3a:
 
     # narrador "Fue hasta la puerta antes que yo y me esperó ahí, sin mirarme."
     # english: narrador "She went to the door ahead of me and waited there, not looking at me."
-    narrador "Он подошел к двери впереди меня и ждал меня там, не глядя на меня."
+    narrador "Она подошла к двери впереди меня и ждала меня там, не глядя на меня."
 
 # game/02_cap1_Ichika.rpy:480
 translate russian ichika_m4c_e359a56c:
@@ -1027,21 +1027,21 @@ translate russian ichika_m5_483d30db:
 
     # narrador "Se estaba colgando la mochila cuando le vibró el teléfono en el bolsillo."
     # english: narrador "She was slinging her bag over her shoulder when the phone buzzed in her pocket."
-    narrador "Он вешал рюкзак, когда в кармане завибрировал телефон."
+    narrador "Она вешала рюкзак, когда в кармане завибрировал телефон."
 
 # game/02_cap1_Ichika.rpy:501
 translate russian ichika_m5_d3638b1b:
 
     # narrador "Lo sacó sin mirar quién era, por costumbre."
     # english: narrador "She pulled it out without looking at who it was, out of habit."
-    narrador "Он вынул его, по привычке, не глядя, кто это."
+    narrador "Она вынула его, по привычке, не глядя, кто это."
 
 # game/02_cap1_Ichika.rpy:503
 translate russian ichika_m5_c1d9379a:
 
     # narrador "Pero al ver la pantalla, se enderezó."
     # english: narrador "But when she saw the screen, she straightened up."
-    narrador "Но когда он увидел экран, он выпрямился."
+    narrador "Но когда она увидела экран, она выпрямилась."
 
 # game/02_cap1_Ichika.rpy:508
 translate russian ichika_m5_2a88e035:
@@ -1083,14 +1083,14 @@ translate russian ichika_m5_d0ced2ab:
 
     # narrador "Lo dijo con la voz de siempre, alta y rápida."
     # english: narrador "She said it in her usual voice, loud and fast."
-    narrador "Он сказал это своим обычным голосом, громко и быстро."
+    narrador "Она сказала это своим обычным голосом, громко и быстро."
 
 # game/02_cap1_Ichika.rpy:520
 translate russian ichika_m5_67461d7a:
 
     # narrador "Pero no sonrió al decirlo. No todavía."
     # english: narrador "But she didn't smile as she said it. Not yet."
-    narrador "Но он не улыбнулся, когда сказал это. Ещё нет."
+    narrador "Но она не улыбнулась, когда сказала это. Ещё нет."
 
 # game/02_cap1_Ichika.rpy:522
 translate russian ichika_m5_0e53721a:
@@ -1111,14 +1111,14 @@ translate russian ichika_m5_7fdbeb29:
 
     # narrador "Contestó demasiado rápido, antes de terminar de pensarlo."
     # english: narrador "She answered too fast, before she'd finished thinking it through."
-    narrador "Он ответил слишком быстро, прежде чем закончить думать об этом."
+    narrador "Она ответила слишком быстро, прежде чем закончить думать об этом."
 
 # game/02_cap1_Ichika.rpy:531
 translate russian ichika_m5_6acc5a5e:
 
     # mc_pensamiento "Un papel más. Sobre las audiciones que ya tiene. Sobre las clases que le faltan."
     # english: mc_pensamiento "One more part. On top of the auditions she already has. On top of the classes she's missing."
-    mc_pensamiento "Ещё одна роль. О прослушиваниях, которые у него уже были. О занятиях, которые он пропускает."
+    mc_pensamiento "Ещё одна роль. О прослушиваниях, которые у неё уже были. О занятиях, которые она пропускает."
 
 # game/02_cap1_Ichika.rpy:533
 translate russian ichika_m5_992d051f:
@@ -1174,7 +1174,7 @@ translate russian ichika_m5_d4f6ce47:
 
     # narrador "Se le escapó una risa. Esa sí era la de siempre."
     # english: narrador "A laugh slipped out. That one was her usual self."
-    narrador "У него вырвался смех. Это было то же самое, что и всегда."
+    narrador "У неё вырвался смех. Это была она — как всегда."
 
 # game/02_cap1_Ichika.rpy:555
 translate russian ichika_m5_b6cd774e:
@@ -1188,14 +1188,14 @@ translate russian ichika_m5_2c52f71b:
 
     # mc_pensamiento "No contestó el mensaje. Ni siquiera lo volvió a mirar."
     # english: mc_pensamiento "She didn't answer the message. She didn't even look at it again."
-    mc_pensamiento "Он не ответил на сообщение. Он даже больше на него не взглянул."
+    mc_pensamiento "Она не ответила на сообщение. Она даже больше на него не взглянула."
 
 # game/02_cap1_Ichika.rpy:562
 translate russian ichika_m5_fdae3d29:
 
     # mc_pensamiento "Solo lo guardó, como guarda todo lo demás."
     # english: mc_pensamiento "She just put it away, the way she puts away everything else."
-    mc_pensamiento "Он просто сохранил это, как и всё остальное."
+    mc_pensamiento "Она просто убрала это, как убирает всё остальное."
 
 # game/02_cap1_Ichika.rpy:582
 translate russian ichika_m6_84f8fd7e:
@@ -1223,21 +1223,21 @@ translate russian ichika_m6_47430c21:
 
     # mc_pensamiento "Quedan [tiempo_restante!t]."
     # english: mc_pensamiento "[tiempo_restante!tc] left."
-    mc_pensamiento "[tiempo_restante!t] ушёл."
+    mc_pensamiento "Осталось: [tiempo_restante!t]."
 
 # game/02_cap1_Ichika.rpy:593
 translate russian ichika_m6_2d141dd0:
 
     # mc_pensamiento "Dijo que no sabía cuánto más podía seguir así."
     # english: mc_pensamiento "She said she didn't know how much longer she could go on like this."
-    mc_pensamiento "Он сказал, что не знает, как долго ещё сможет продолжать в том же духе."
+    mc_pensamiento "Она сказала, что не знает, как долго ещё сможет продолжать в том же духе."
 
 # game/02_cap1_Ichika.rpy:595
 translate russian ichika_m6_a4b1520e:
 
     # mc_pensamiento "No sé si me lo dijo a mí o si se le escapó."
     # english: mc_pensamiento "I don't know if she said it to me or if it just slipped out."
-    mc_pensamiento "Я не знаю, сказал ли он мне или проговорился."
+    mc_pensamiento "Я не знаю, сказала ли она мне или проговорилась."
 
 # game/02_cap1_Ichika.rpy:597
 translate russian ichika_m6_ab1257b8:
@@ -1300,14 +1300,14 @@ translate russian ichika_m6_92cac049:
 
     # mc_pensamiento "Y cuando le ofrecieron el papel que quería, aceptó antes de que yo dijera nada."
     # english: mc_pensamiento "And when they offered her the part she wanted, she accepted before I'd said a word."
-    mc_pensamiento "И когда ему предложили роль, которую он хотел, он согласился прежде, чем я что-либо сказал."
+    mc_pensamiento "И когда ей предложили роль, которую она хотела, она согласилась прежде, чем я что-либо сказал."
 
 # game/02_cap1_Ichika.rpy:617
 translate russian ichika_m6_7385fe81:
 
     # mc_pensamiento "Ni una palabra sobre todo lo que ya tiene encima."
     # english: mc_pensamiento "Not a word about everything she already has on her plate."
-    mc_pensamiento "Ни слова обо всем, что у него уже есть."
+    mc_pensamiento "Ни слова обо всем, что у неё уже есть."
 
 # game/02_cap1_Ichika.rpy:621
 translate russian ichika_m6_eac03fa8:
@@ -1328,21 +1328,21 @@ translate russian ichika_m6_c269bef2:
 
     # mc_pensamiento "Sostuvo la puerta el tiempo justo. Ni un segundo más."
     # english: mc_pensamiento "She held the door just long enough. Not a second more."
-    mc_pensamiento "Он держал дверь достаточно долго. Ни секунды больше."
+    mc_pensamiento "Она держала дверь достаточно долго. Ни секунды больше."
 
 # game/02_cap1_Ichika.rpy:627
 translate russian ichika_m6_ae577c3e:
 
     # mc_pensamiento "Y aun con todo lo que le dije, aceptó un papel más antes de que llegáramos a la salida."
     # english: mc_pensamiento "And after everything I said to her, she took one more part before we even reached the exit."
-    mc_pensamiento "И даже несмотря на все, что я ему сказал, он принял ещё одну роль, прежде чем мы дошли до выхода."
+    mc_pensamiento "И даже несмотря на всё, что я ей сказал, она приняла ещё одну роль, прежде чем мы дошли до выхода."
 
 # game/02_cap1_Ichika.rpy:629
 translate russian ichika_m6_a024a020:
 
     # mc_pensamiento "Hoy solo le enseñé a disimular mejor."
     # english: mc_pensamiento "All I taught her today was to hide it better."
-    mc_pensamiento "Сегодня я просто научил его лучше прятаться."
+    mc_pensamiento "Сегодня я научил её только лучше это скрывать."
 
 translate russian strings:
 

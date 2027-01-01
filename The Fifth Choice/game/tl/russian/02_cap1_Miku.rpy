@@ -40,14 +40,14 @@ translate russian hub_Miku_8096cfe6:
 
     # narrador "Estaba al fondo, de espaldas a la puerta, con una pila de libros a la izquierda y los audífonos colgados del cuello."
     # english: narrador "She was at the back with her back to the door, books piled on her left, headphones around her neck."
-    narrador "Он сидел сзади, спиной к двери, слева от него лежала стопка книг, а на шее висели наушники."
+    narrador "Она сидела сзади, спиной к двери, слева от неё лежала стопка книг, а на шее висели наушники."
 
 # game/02_cap1_Miku.rpy:58
 translate russian hub_Miku_4ffc9cf2:
 
     # mc_pensamiento "Varios libros. Ninguno del temario."
     # english: mc_pensamiento "Several books. None of them from the syllabus."
-    mc_pensamiento "Различные книги. Ничего из повестки дня."
+    mc_pensamiento "Несколько книг. Ни одна из них не из учебной программы."
 
 # game/02_cap1_Miku.rpy:60
 translate russian hub_Miku_75db61d7:
@@ -61,7 +61,7 @@ translate russian hub_Miku_b8011a77:
 
     # narrador "No pasaba las páginas. Se quedaba en cada una bastante más de lo que se tarda en leerla."
     # english: narrador "She wasn't turning pages. She stayed on each one way longer than it takes to read it."
-    narrador "Я не переворачивал страницы. Он задерживался на каждом из них гораздо дольше, чем требуется, чтобы прочитать его."
+    narrador "Она не переворачивала страницы. Она задерживалась на каждой гораздо дольше, чем нужно, чтобы её прочитать."
 
 # game/02_cap1_Miku.rpy:64
 translate russian hub_Miku_6eb5a489:
@@ -103,21 +103,21 @@ translate russian hub_Miku_213c94d3:
 
     # mc_pensamiento "Me borró del mapa sin decir una palabra."
     # english: mc_pensamiento "She vanished on me without saying a word."
-    mc_pensamiento "Он стер меня с карты, не сказав ни слова."
+    mc_pensamiento "Она стер меня с карты, не сказав ни слова."
 
 # game/02_cap1_Miku.rpy:76
 translate russian hub_Miku_41dc5497:
 
     # mc_pensamiento "No los lleva para escuchar música."
     # english: mc_pensamiento "She doesn't wear them to listen to music."
-    mc_pensamiento "Он носит их не для того, чтобы слушать музыку."
+    mc_pensamiento "Она носит их не для того, чтобы слушать музыку."
 
 # game/02_cap1_Miku.rpy:78
 translate russian hub_Miku_c26433fc:
 
     # mc_pensamiento "Los lleva ahí abajo, listos, para el momento en que alguien se acerque."
     # english: mc_pensamiento "She keeps them down there, ready for the moment someone gets close."
-    mc_pensamiento "Он несёт их туда, готовые к тому моменту, когда кто-нибудь приблизится."
+    mc_pensamiento "Она держит их там внизу, готовые к моменту, когда кто-то подойдёт близко."
 
 # game/02_cap1_Miku.rpy:82
 translate russian hub_Miku_b51ad725:
@@ -131,7 +131,7 @@ translate russian hub_Miku_730840e5:
 
     # narrador "Tardó tres segundos largos en levantar la vista."
     # english: narrador "It took her three long seconds to look up."
-    narrador "Ему потребовалось три долгих секунды, чтобы поднять голову."
+    narrador "Ей потребовалось три долгих секунды, чтобы поднять голову."
 
 # game/02_cap1_Miku.rpy:92
 translate russian hub_Miku_5058e8da:
@@ -180,7 +180,7 @@ translate russian hub_Miku_711fe208:
 
     # narrador "Puso una cara rara al oírlo, tan rápido que no me dio tiempo a leerla."
     # english: narrador "She made a strange face at that, so fast I didn't have time to read it."
-    narrador "Услышав это, он сделал странное лицо, да так быстро, что я не успел прочитать."
+    narrador "Услышав это, она сделала странное лицо, да так быстро, что я не успел прочитать."
 
 # game/02_cap1_Miku.rpy:106
 translate russian hub_Miku_cbb424b3:
@@ -201,14 +201,14 @@ translate russian hub_Miku_59b597fc:
 
     # mc "Esta es la que te queda de camino a casa."
     # english: mc "This is the one on your way home."
-    mc "Это тот, который ты оставила по дороге домой."
+    mc "Это библиотека по дороге к тебе домой."
 
 # game/02_cap1_Miku.rpy:112
 translate russian hub_Miku_023bb3f1:
 
     # narrador "Bajó el libro dos dedos, lo justo para mirarme por encima del canto."
     # english: narrador "She lowered the book a couple of fingers, just enough to look at me over the edge."
-    narrador "Он опустил книгу на два пальца, ровно настолько, чтобы посмотреть на меня через край."
+    narrador "Она опустила книгу на два пальца, ровно настолько, чтобы посмотреть на меня через край."
 
 # game/02_cap1_Miku.rpy:114
 translate russian hub_Miku_0a09b3be:
@@ -306,7 +306,7 @@ translate russian hub_Miku_d12fb78a:
 
     # narrador "Bajó la vista al temario tres segundos y la volvió a subir al libro que tenía abierto."
     # english: narrador "She looked down at the syllabus for three seconds, then back up at the book she had open."
-    narrador "Он три секунды смотрел на учебную программу, а затем снова посмотрел на открытую книгу."
+    narrador "Она три секунды смотрела на учебную программу, а затем снова посмотрела на открытую книгу."
 
 # game/02_cap1_Miku.rpy:152
 translate russian hub_Miku_86b0a97f:
@@ -341,7 +341,7 @@ translate russian hub_Miku_c711300d:
 
     # mc_pensamiento "Uno: el primer día me habló de logística del período Sengoku sin que le preguntara."
     # english: mc_pensamiento "One: the first day, she talked to me about Sengoku-era logistics without my asking."
-    mc_pensamiento "Первое: в первый день он рассказал мне о логистике периода Сэнгоку, хотя я его не спрашивал."
+    mc_pensamiento "Первое: в первый день она рассказала мне о логистике периода Сэнгоку, хотя я её не спрашивал."
 
 # game/02_cap1_Miku.rpy:162
 translate russian hub_Miku_e676c274:
@@ -355,21 +355,21 @@ translate russian hub_Miku_74f86bec:
 
     # mc_pensamiento "Dos: en su hoja del segundo día había una marca de goma debajo de la respuesta equivocada."
     # english: mc_pensamiento "Two: on her worksheet from day two, there was an eraser smudge under the wrong answer."
-    mc_pensamiento "Второе: на его работе за второй день под неправильным ответом стояла резиновая отметка."
+    mc_pensamiento "Второе: на её листе за второй день под неправильным ответом был след ластика."
 
 # game/02_cap1_Miku.rpy:166
 translate russian hub_Miku_99ca97fe:
 
     # mc_pensamiento "Escribió la correcta primero y la borró."
     # english: mc_pensamiento "She'd written the right answer first and erased it."
-    mc_pensamiento "Он сначала написал правильный и удалил его."
+    mc_pensamiento "Она сначала написала правильный и удалила его."
 
 # game/02_cap1_Miku.rpy:168
 translate russian hub_Miku_0f442bb4:
 
     # mc_pensamiento "Tres: lleva unos audífonos apagados colgados del cuello."
     # english: mc_pensamiento "Three: she wears headphones around her neck that aren't even on."
-    mc_pensamiento "Третье: у него на шее висят выключенные наушники."
+    mc_pensamiento "Третье: у неё на шее висят выключенные наушники."
 
 # game/02_cap1_Miku.rpy:170
 translate russian hub_Miku_35301942:
@@ -383,7 +383,7 @@ translate russian hub_Miku_520c35e9:
 
     # mc_pensamiento "Sí sabe. Pero no va a hablar de lo que le importa con alguien que la va a calificar."
     # english: mc_pensamiento "She does know. But she won't talk about what matters to her with someone who's going to grade her."
-    mc_pensamiento "Да, он знает. Но она не собирается говорить о том, что для неё важно, с тем, кто собирается её оценить."
+    mc_pensamiento "Да, она знает. Но она не собирается говорить о том, что для неё важно, с тем, кто собирается её оценить."
 
 # game/02_cap1_Miku.rpy:174
 translate russian hub_Miku_5c0d2ed1:
@@ -404,14 +404,14 @@ translate russian hub_Miku_e0d3cdbb:
 
     # narrador "Cerré el temario y saqué de la mochila otro libro, con la misma etiqueta en el lomo que los suyos."
     # english: narrador "I closed the syllabus and took another book from my bag, with the same library label as hers."
-    narrador "Я закрыл учебный план и достал из рюкзака ещё одну книгу с той же этикеткой на корешке, что и у его книг."
+    narrador "Я закрыл учебный план и достал из рюкзака ещё одну книгу с той же этикеткой на корешке, что и у её книг."
 
 # game/02_cap1_Miku.rpy:188
 translate russian hub_Miku_abf8f18d:
 
     # narrador "Lo reconoció antes de que llegara a la mesa."
     # english: narrador "She recognized it before it even reached the table."
-    narrador "Он узнал его ещё до того, как оно достигло стола."
+    narrador "Она узнала её ещё до того, как оно достигло стола."
 
 # game/02_cap1_Miku.rpy:193
 translate russian hub_Miku_106302c0:
@@ -432,14 +432,14 @@ translate russian hub_Miku_f48153db:
 
     # miku "...¿Por qué?"
     # english: miku "...Why?"
-    miku "...Потому что?"
+    miku "...Почему?"
 
 # game/02_cap1_Miku.rpy:199
 translate russian hub_Miku_54f1d525:
 
     # mc "Porque el otro día dijiste que las batallas las gana quien mueve el arroz."
     # english: mc "Because the other day you said battles are won by whoever moves the rice."
-    mc "Потому что на днях ты сказала, что сражения выигрывают те, кто перемещает рис."
+    mc "Потому что на днях ты сказала, что битвы выигрывает тот, кто двигает рис."
 
 # game/02_cap1_Miku.rpy:201
 translate russian hub_Miku_4d01dd26:
@@ -453,14 +453,14 @@ translate russian hub_Miku_4d14b419:
 
     # mc "Y me quedé con la duda."
     # english: mc "It's been bugging me ever since."
-    mc "И у меня остались сомнения."
+    mc "И с тех пор меня это не отпускает."
 
 # game/02_cap1_Miku.rpy:205
 translate russian hub_Miku_1bd107fa:
 
     # narrador "No dijo nada. Pero tampoco volvió al libro."
     # english: narrador "She didn't say anything. But she didn't go back to her book either."
-    narrador "Он ничего не сказал. Но и к книге он не вернулся."
+    narrador "Она ничего не сказала. Но и к книге она не вернулась."
 
 # game/02_cap1_Miku.rpy:207
 translate russian hub_Miku_0315af14:
@@ -516,7 +516,7 @@ translate russian hub_Miku_499ed199:
 
     # mc_pensamiento "Por fin dejó de mirar a otro lado."
     # english: mc_pensamiento "She finally stopped looking somewhere else."
-    mc_pensamiento "Наконец он перестал отводить взгляд."
+    mc_pensamiento "Наконец она перестала отводить взгляд."
 
 # game/02_cap1_Miku.rpy:229
 translate russian hub_Miku_6579a48c:
@@ -621,21 +621,21 @@ translate russian hub_Miku_c7b41dee:
 
     # narrador "Hablaba más rápido."
     # english: narrador "She was talking faster."
-    narrador "Он говорил быстрее."
+    narrador "Она говорила быстрее."
 
 # game/02_cap1_Miku.rpy:262
 translate russian hub_Miku_cf3723b5:
 
     # narrador "No había subido la voz: seguíamos en una biblioteca."
     # english: narrador "She hadn't raised her voice; we were still in a library."
-    narrador "Я не повышал голос: мы всё ещё были в библиотеке."
+    narrador "Она не повышала голос; мы всё ещё были в библиотеке."
 
 # game/02_cap1_Miku.rpy:264
 translate russian hub_Miku_67f60388:
 
     # narrador "Pero las frases le habían dejado de empezar con una pausa."
     # english: narrador "But her sentences had stopped starting with a pause."
-    narrador "Но его предложения перестали начинаться с паузы."
+    narrador "Но её предложения перестали начинаться с паузы."
 
 # game/02_cap1_Miku.rpy:269
 translate russian hub_Miku_25984cb0:
@@ -719,7 +719,7 @@ translate russian hub_Miku_65b01729:
 
     # miku "«Mandarle sal al enemigo.» "
     # english: miku "\"Sending salt to the enemy.\""
-    miku "«Пошли соль врагу». "
+    miku "«Пошли соль врагу»."
 
 # game/02_cap1_Miku.rpy:293
 translate russian hub_Miku_1ba018e4:
@@ -747,7 +747,7 @@ translate russian hub_Miku_e8726fcf:
 
     # miku "Esa parte no aparece en ningún papel de la época."
     # english: miku "That part isn't in any document from the time."
-    miku "Эта часть не появляется ни в одной газете того времени."
+    miku "Этой части нет ни в одном документе того времени."
 
 # game/02_cap1_Miku.rpy:301
 translate russian hub_Miku_3bde6e55:
@@ -789,14 +789,14 @@ translate russian hub_Miku_2869e2a8:
 
     # narrador "Se paró en mitad de la palabra."
     # english: narrador "She stopped in the middle of a word."
-    narrador "Он остановился на полуслове."
+    narrador "Она остановилась на полуслове."
 
 # game/02_cap1_Miku.rpy:318
 translate russian hub_Miku_2bede631:
 
     # narrador "Se había oído: llevaba un minuto entero hablando en voz alta."
     # english: narrador "She'd heard herself: she'd been talking out loud for a whole minute."
-    narrador "Это было слышно: он говорил вслух целую минуту."
+    narrador "Это было слышно: она говорила вслух целую минуту."
 
 # game/02_cap1_Miku.rpy:320
 translate russian hub_Miku_5058e8da_4:
@@ -824,7 +824,7 @@ translate russian hub_Miku_92336fe0:
 
     # miku "...La gente pone una cara. Cuando hablo de esto."
     # english: miku "...People make a face. When I talk about this."
-    miku "...Люди корчат рожи. Когда я говорю об этом."
+    miku "...Люди делают такое лицо. Когда я говорю об этом."
 
 # game/02_cap1_Miku.rpy:328
 translate russian hub_Miku_2d25235f:
@@ -838,14 +838,14 @@ translate russian hub_Miku_ce512acc:
 
     # miku "...La de esperar a que termine."
     # english: miku "...The one where they wait for me to finish."
-    miku "...Жду завершения."
+    miku "...То, где ждут, пока я закончу."
 
 # game/02_cap1_Miku.rpy:335
 translate russian hub_Miku_34131564:
 
     # narrador "Y volvió a abrir el libro por donde tenía el dedo."
     # english: narrador "And she opened the book again, right where her finger was."
-    narrador "И он снова открыл книгу там, где держал палец."
+    narrador "И она снова открыла книгу там, где держала палец."
 
 # game/02_cap1_Miku.rpy:344
 translate russian hub_Miku_54502864:
@@ -859,14 +859,14 @@ translate russian hub_Miku_75174b79:
 
     # mc_pensamiento "Tercera vez que dice algo que nadie le pidió. Y otra vez, el perdón detrás."
     # english: mc_pensamiento "Third time she's said something nobody asked for. And the apology right behind it, again."
-    mc_pensamiento "В третий раз он говорит то, о чем его никто не просил. И снова прощение позади."
+    mc_pensamiento "В третий раз она говорит то, о чём её никто не просил. И снова извинение тут же следом."
 
 # game/02_cap1_Miku.rpy:348
 translate russian hub_Miku_4158b8e0:
 
     # mc_pensamiento "A callarse no la mandó nadie. Lo aprendió viendo las caras de la gente."
     # english: mc_pensamiento "Nobody told her to shut up. She learned it from watching people's faces."
-    mc_pensamiento "Никто не говорил ей заткнуться. Он научился этому, видя лица людей."
+    mc_pensamiento "Никто не говорил ей заткнуться. Она научилась этому, видя лица людей."
 
 # game/02_cap1_Miku.rpy:356
 translate russian hub_Miku_57a39a85:
@@ -936,21 +936,21 @@ translate russian miku_m4a_cbcb41f7:
 
     # miku "Eso es lo que a la gente se le esca—"
     # english: miku "That's what people over—"
-    miku "Вот чего не хватает людям —"
+    miku "Вот чего люди не замечают—"
 
 # game/02_cap1_Miku.rpy:403
 translate russian miku_m4a_7d3fd9f7:
 
     # narrador "Se detuvo otra vez."
     # english: narrador "She stopped again."
-    narrador "Он снова остановился."
+    narrador "Она снова остановилась."
 
 # game/02_cap1_Miku.rpy:405
 translate russian miku_m4a_1f7d0573:
 
     # narrador "Pero ahora me miraba a mí, no al libro."
     # english: narrador "But now she was looking at me, not at the book."
-    narrador "Но теперь он смотрел на меня, а не на книгу."
+    narrador "Но теперь она смотрела на меня, а не на книгу."
 
 # game/02_cap1_Miku.rpy:407
 translate russian miku_m4a_4e6d0084:
@@ -978,7 +978,7 @@ translate russian miku_m4a_82fa21d2:
 
     # mc "Estabas contestando una pregunta que te hice yo. Eso no se disculpa."
     # english: mc "You were answering a question I asked. You don't apologize for that."
-    mc "Ты отвечала на вопрос, который я тебе задал. Это не оправдано."
+    mc "Ты отвечала на вопрос, который я задал. Извиняться за это не нужно."
 
 # game/02_cap1_Miku.rpy:415
 translate russian miku_m4a_4ebcf3c3:
@@ -992,28 +992,28 @@ translate russian miku_m4a_2ef9ed9f:
 
     # narrador "Y entonces miró el ejemplar que yo había dejado sobre la mesa."
     # english: narrador "And then she looked at the copy I'd left on the table."
-    narrador "А потом он посмотрел на копию, которую я оставил на столе."
+    narrador "А потом она посмотрела на копию, которую я оставил на столе."
 
 # game/02_cap1_Miku.rpy:422
 translate russian miku_m4a_2fc1468d:
 
     # miku "...Dijiste que llegaste a la página noventa."
     # english: miku "...You said you got to page ninety."
-    miku "...Ты сказал, что дошли до девяностой страницы."
+    miku "...Ты сказал, что дошёл до девяностой страницы."
 
 # game/02_cap1_Miku.rpy:424
 translate russian miku_m4a_4a7f7da3:
 
     # mc "Noventa y dos."
     # english: mc "Ninety-two."
-    mc "Девяносто два."
+    mc "На девяносто вторую."
 
 # game/02_cap1_Miku.rpy:426
 translate russian miku_m4a_435d662f:
 
     # miku "...Lo de la sal está en la ciento veinte."
     # english: miku "...The salt part is on one-twenty."
-    miku "...Соль — сто двадцать."
+    miku "...Часть про соль — на сто двадцатой."
 
 # game/02_cap1_Miku.rpy:431
 translate russian miku_m4a_6b21fdaa:
@@ -1027,14 +1027,14 @@ translate russian miku_m4a_1cc6e298:
 
     # mc_pensamiento "Le daba igual que yo supiera del tema."
     # english: mc_pensamiento "She didn't care whether I knew the subject."
-    mc_pensamiento "Его не волновало, что я знаю об этом предмете."
+    mc_pensamiento "Её не волновало, знаю ли я предмет."
 
 # game/02_cap1_Miku.rpy:435
 translate russian miku_m4a_ea6b417d:
 
     # mc_pensamiento "Lo que le llegó es que, sin saber nada, me pasé la noche leyéndolo."
     # english: mc_pensamiento "What got to her was that, knowing nothing, I'd spent the night reading it."
-    mc_pensamiento "Ему пришло в голову, что я, ничего не зная, провел ночь, читая это."
+    mc_pensamiento "Её поразило то, что я, ничего не зная, провёл ночь, читая это."
 
 # game/02_cap1_Miku.rpy:437
 translate russian miku_m4a_92b924c1:
@@ -1048,7 +1048,7 @@ translate russian miku_m4a_a74f9916:
 
     # mc "Lo que acabas de contarme son tres preguntas del examen."
     # english: mc "What you just told me is three exam questions."
-    mc "То, что ты только что мне рассказал, — это три вопроса из экзамена."
+    mc "То, что ты только что мне рассказала, — это три вопроса из экзамена."
 
 # game/02_cap1_Miku.rpy:441
 translate russian miku_m4a_c728fc46:
@@ -1062,7 +1062,7 @@ translate russian miku_m4a_109d6408:
 
     # mc "No te falta la materia. "
     # english: mc "You're not missing the subject."
-    mc "У тебя нет недостатка в материале. "
+    mc "У тебя нет недостатка в материале."
 
 # game/02_cap1_Miku.rpy:445
 translate russian miku_m4a_2c21bd94:
@@ -1090,7 +1090,7 @@ translate russian miku_m4a_3b9b3896:
 
     # narrador "No me contestó."
     # english: narrador "She didn't answer."
-    narrador "Он мне не ответил."
+    narrador "Она мне не ответила."
 
 # game/02_cap1_Miku.rpy:459
 translate russian miku_m4a_bc66cd14:
@@ -1104,7 +1104,7 @@ translate russian miku_m4b_2ef8f245:
 
     # mc "Se te da bien esto."
     # english: mc "You're good at this."
-    mc "Ты хорош в этом."
+    mc "Ты хороша в этом."
 
 # game/02_cap1_Miku.rpy:478
 translate russian miku_m4b_1301842d:
@@ -1132,7 +1132,7 @@ translate russian miku_m4b_00d116b5:
 
     # narrador "Lo dijo sin ninguna gracia, como quien cierra una puerta con educación."
     # english: narrador "She said it with no humor at all, the way you politely close a door."
-    narrador "Он сказал это без всякого изящества, как будто кто-то вежливо закрыл дверь."
+    narrador "Она сказала это без всякого изящества, как будто кто-то вежливо закрыл дверь."
 
 # game/02_cap1_Miku.rpy:492
 translate russian miku_m4b_e69e3b87:
@@ -1153,7 +1153,7 @@ translate russian miku_m4b_77871b40:
 
     # narrador "El libro le subió hasta media cara, y ahí se quedó."
     # english: narrador "The book rose to half her face, and stayed there."
-    narrador "Книга поднялась до половины его лица и осталась там."
+    narrador "Книга поднялась до половины её лица и осталась там."
 
 # game/02_cap1_Miku.rpy:510
 translate russian miku_m4c_cdcb843f:
@@ -1181,14 +1181,14 @@ translate russian miku_m4c_6d725350:
 
     # narrador "No protestó. No se defendió."
     # english: narrador "She didn't protest. She didn't defend herself."
-    narrador "Он не протестовал. Он не защищался."
+    narrador "Она не протестовала. Она не защищалась."
 
 # game/02_cap1_Miku.rpy:518
 translate russian miku_m4c_124dcd25:
 
     # narrador "Asintió una vez, muy despacio. Eso ya se lo esperaba."
     # english: narrador "She nodded once, very slowly. She'd seen that one coming."
-    narrador "Он кивнул один раз, очень медленно. Он уже этого ожидал."
+    narrador "Она кивнула один раз, очень медленно. Она уже этого ожидала."
 
 # game/02_cap1_Miku.rpy:523
 translate russian miku_m4c_78db6ee4:
@@ -1202,7 +1202,7 @@ translate russian miku_m4c_642df493:
 
     # narrador "Miró un segundo el ejemplar que yo había dejado sobre la mesa, y después apartó la vista."
     # english: narrador "She looked for a second at the copy I'd left on the table, then looked away."
-    narrador "Он на секунду посмотрел на копию, которую я оставил на столе, а затем отвернулся."
+    narrador "Она на секунду посмотрела на копию, которую я оставил на столе, а затем отвернулась."
 
 # game/02_cap1_Miku.rpy:527
 translate russian miku_m4c_061a3acf:
@@ -1223,7 +1223,7 @@ translate russian miku_m4c_3d7a7cd3:
 
     # narrador "Recogió los cuatro libros, los apiló y se subió los audífonos."
     # english: narrador "She gathered her four books, stacked them, and put on her headphones."
-    narrador "Он взял четыре книги, сложил их стопкой и надел наушники."
+    narrador "Она взяла четыре книги, сложила их стопкой и надела наушники."
 
 # game/02_cap1_Miku.rpy:538
 translate russian miku_m4c_4afc7490:
@@ -1279,7 +1279,7 @@ translate russian miku_m5_47430c21:
 
     # mc_pensamiento "Quedan [tiempo_restante!t]."
     # english: mc_pensamiento "[tiempo_restante!tc] left."
-    mc_pensamiento "[tiempo_restante!t] ушёл."
+    mc_pensamiento "Осталось: [tiempo_restante!t]."
 
 # game/02_cap1_Miku.rpy:579
 translate russian miku_m5_1a0d9191:
@@ -1300,7 +1300,7 @@ translate russian miku_m5_f2b2e87b:
 
     # mc_pensamiento "Hoy me habló durante un minuto seguido sin que tuviera que pedírselo."
     # english: mc_pensamiento "Today she talked to me for a full minute without my having to ask."
-    mc_pensamiento "Сегодня он говорил со мной целую минуту, и мне не пришлось его спрашивать."
+    mc_pensamiento "Сегодня она говорила со мной целую минуту, и мне не пришлось её спрашивать."
 
 # game/02_cap1_Miku.rpy:585
 translate russian miku_m5_439218a8:
@@ -1314,21 +1314,21 @@ translate russian miku_m5_f710ef04:
 
     # mc_pensamiento "Le dije lo que odia escuchar."
     # english: mc_pensamiento "I told her what she hates to hear."
-    mc_pensamiento "Я сказал ему то, что он ненавидит слышать."
+    mc_pensamiento "Я сказал ей то, что она ненавидит слышать."
 
 # game/02_cap1_Miku.rpy:591
 translate russian miku_m5_4450bd74:
 
     # mc_pensamiento "No se defendió."
     # english: mc_pensamiento "She didn't defend herself."
-    mc_pensamiento "Он не защищался."
+    mc_pensamiento "Она не защищалась."
 
 # game/02_cap1_Miku.rpy:593
 translate russian miku_m5_a6a93d27:
 
     # mc_pensamiento "Dijo tres frases y volvió a esconderse."
     # english: mc_pensamiento "She said three sentences and went back into hiding."
-    mc_pensamiento "Он сказал три предложения и снова спрятался."
+    mc_pensamiento "Она сказала три предложения и снова спряталась."
 
 # game/02_cap1_Miku.rpy:595
 translate russian miku_m5_efe77f72:
@@ -1342,21 +1342,21 @@ translate russian miku_m5_b95f54a1:
 
     # mc_pensamiento "Tenía razón en lo del examen."
     # english: mc_pensamiento "I was right about the exam."
-    mc_pensamiento "Он был прав насчет экзамена."
+    mc_pensamiento "Я был прав насчёт экзамена."
 
 # game/02_cap1_Miku.rpy:601
 translate russian miku_m5_f5864c42:
 
     # mc_pensamiento "La sal no viene en el temario. Lo comprobé dos veces."
     # english: mc_pensamiento "Salt isn't on the syllabus. I checked twice."
-    mc_pensamiento "Соль не стоит на повестке дня. Я проверил это дважды."
+    mc_pensamiento "Соли нет в программе. Я проверил дважды."
 
 # game/02_cap1_Miku.rpy:603
 translate russian miku_m5_e85109e3:
 
     # mc_pensamiento "Hice bien al decirle que estudiara lo que realmente le iban a preguntar."
     # english: mc_pensamiento "I was right to tell her to study what they'll actually ask."
-    mc_pensamiento "Я был прав, сказав ему изучить то, о чем они на самом деле собирались его спросить."
+    mc_pensamiento "Я был прав, сказав ей изучить то, о чём её будут спрашивать на самом деле."
 
 # game/02_cap1_Miku.rpy:605
 translate russian miku_m5_53747958:

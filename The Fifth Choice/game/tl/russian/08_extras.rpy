@@ -45,12 +45,12 @@ translate russian strings:
     # game/08_extras.rpy:11
     old "Mi lugar de pensamientos"
     # english: "My Thinking Spot"
-    new "Моё место мыслей"
+    new "Моё место для размышлений"
 
     # game/08_extras.rpy:11
     old "Examen perfecto"
     # english: "Perfect Score"
-    new "Идеальный экзамен"
+    new "Максимальный балл"
 
     # game/08_extras.rpy:11
     old "¿Por qué estás en mi asiento?"
@@ -65,7 +65,7 @@ translate russian strings:
     # game/08_extras.rpy:11
     old "Abriendo mi sentencia"
     # english: "The Door to My Sentence"
-    new "Открывая свой приговор"
+    new "Дверь к моему приговору"
 
     # game/08_extras.rpy:11
     old "El contrato"
@@ -80,7 +80,7 @@ translate russian strings:
     # game/08_extras.rpy:11
     old "No me interesa tu asiento"
     # english: "I Don't Want Your Seat"
-    new "Меня не интересует твоё место"
+    new "Я не хочу твоё место"
 
     # game/08_extras.rpy:11
     old "¿Están tramando algo?"
@@ -95,7 +95,7 @@ translate russian strings:
     # game/08_extras.rpy:11
     old "Un avance no tan esperado"
     # english: "Unexpected Progress"
-    new "Не столь ожидаемый прогресс"
+    new "Неожиданный прогресс"
 
     # game/08_extras.rpy:11
     old "Resultados perfectos de un mes"
@@ -165,12 +165,12 @@ translate russian strings:
     # game/08_extras.rpy:11
     old "¿Está hablando de mí?"
     # english: "Is She Talking About Me?"
-    new "Ты говоришь обо мне?"
+    new "Она говорит обо мне?"
 
     # game/08_extras.rpy:11
     old "Una discusión intensa"
     # english: "A Heated Argument"
-    new "Интенсивная дискуссия"
+    new "Жаркий спор"
 
     # game/08_extras.rpy:11
     old "La crisis de Nino"
@@ -180,7 +180,7 @@ translate russian strings:
     # game/08_extras.rpy:11
     old "Se los dije"
     # english: "I Told You So"
-    new "Я им сказал"
+    new "Я же тебе говорил"
 
     # game/08_extras.rpy:11
     old "No te lo diré dos veces"
@@ -225,12 +225,12 @@ translate russian strings:
     # game/08_extras.rpy:11
     old "Una vuelta más"
     # english: "One More Lap"
-    new "Ещё один поворот"
+    new "Ещё один круг"
 
     # game/08_extras.rpy:11
     old "Solo me preocupan las demás"
     # english: "I Just Worry About Them"
-    new "Я беспокоюсь только о других"
+    new "Я просто беспокоюсь о них"
 
     # game/08_extras.rpy:11
     old "Esta vez no me rendí"
@@ -345,7 +345,7 @@ translate russian strings:
     # game/08_extras.rpy:98
     old "Cuando la paciencia de Maruo se acaba pronto."
     # english: "When Maruo's patience runs out early."
-    new "Когда терпение Маруо скоро закончится."
+    new "Когда терпение Маруо заканчивается раньше времени."
 
     # game/08_extras.rpy:98
     old "La despedida"
@@ -380,7 +380,7 @@ translate russian strings:
     # game/08_extras.rpy:552
     old "FINALES DESCUBIERTOS"
     # english: "ENDINGS FOUND"
-    new "ОТКРЫТЫЕ КОНЦОВКИ"
+    new "НАЙДЕННЫЕ КОНЦОВКИ"
 
     # game/08_extras.rpy:578
     old "Final de {}"
@@ -415,7 +415,7 @@ translate russian strings:
     # game/08_extras.rpy:653
     old "CONSEGUIDO"
     # english: "UNLOCKED"
-    new "ДОСТИЖЕНО"
+    new "РАЗБЛОКИРОВАНО"
 
     # game/08_extras.rpy:655
     old "CONSEGUIDO  ·  {}/2 VERSIONES"
@@ -475,7 +475,7 @@ translate russian strings:
     # game/08_extras.rpy:861
     old "Repetir"
     # english: "Replay"
-    new "Повторять"
+    new "Повторы"
 
     # game/08_extras.rpy:882
     old "Cortinillas"
@@ -600,7 +600,7 @@ translate russian strings:
     # game/08_extras.rpy:1000
     old "Empieza el Capítulo 1."
     # english: "Start Chapter 1."
-    new "Глава 1 начинается."
+    new "Начни главу 1."
 
     # game/08_extras.rpy:1000
     old "Tarde libre"
@@ -610,12 +610,12 @@ translate russian strings:
     # game/08_extras.rpy:1000
     old "Empieza tu decisión"
     # english: "Your Choice Begins"
-    new "Начни своё решение"
+    new "Твой выбор начинается"
 
     # game/08_extras.rpy:1000
     old "Llega a la primera tarde libre."
     # english: "Reach the first free afternoon."
-    new "Приходи в первый свободный день"
+    new "Доберись до первого свободного дня."
 
     # game/08_extras.rpy:1000
     old "El clímax"
@@ -695,7 +695,7 @@ translate russian strings:
     # game/08_extras.rpy:1038
     old "Cierre del Capítulo 1"
     # english: "Chapter 1 Finale"
-    new "Закрытие главы 1"
+    new "Концовка главы 1"
 
     # game/08_extras.rpy:1040
     old "Créditos"

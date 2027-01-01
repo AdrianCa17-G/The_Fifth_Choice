@@ -5,7 +5,7 @@ translate russian cap1_apertura_2a640927:
 
     # mc_pensamiento "Dormí cuatro horas. No por estudiar, por primera vez en meses."
     # english: mc_pensamiento "I slept four hours. Not from studying, for the first time in months."
-    mc_pensamiento "Я спал четыре часа. Не для учебы, впервые за несколько месяцев."
+    mc_pensamiento "Я спал четыре часа. Не из-за учёбы — впервые за несколько месяцев."
 
 # game/02_cap1_apertura.rpy:39
 translate russian cap1_apertura_9a0ac022:
@@ -26,7 +26,7 @@ translate russian cap1_apertura_981dafca:
 
     # mc_pensamiento "Y una palabra que no se me despegó en toda la noche."
     # english: mc_pensamiento "And one word that wouldn't leave me all night."
-    mc_pensamiento "И слово, которое не ускользало от меня всю ночь."
+    mc_pensamiento "И было слово, которое не отпускало меня всю ночь."
 
 # game/02_cap1_apertura.rpy:45
 translate russian cap1_apertura_313658da:
@@ -82,7 +82,7 @@ translate russian cap1_apertura_6bda9fa8:
 
     # mc_pensamiento "Me dejó el sitio a propósito."
     # english: mc_pensamiento "She left me the spot on purpose."
-    mc_pensamiento "Он специально оставил это место ради меня."
+    mc_pensamiento "Она специально оставила это место ради меня."
 
 # game/02_cap1_apertura.rpy:69
 translate russian cap1_apertura_f54fdc3c:
@@ -138,7 +138,7 @@ translate russian cap1_apertura_7a272791:
 
     # itsuki "Avisa lo que quieras. Yo no pienso estudiar contigo."
     # english: itsuki "Let me know all you like. I'm not studying with you."
-    itsuki "Сообщай что хочешь. Я не собираюсь с тобой заниматься"
+    itsuki "Сообщай что хочешь. Я не собираюсь с тобой заниматься."
 
 # game/02_cap1_apertura.rpy:93
 translate russian cap1_apertura_e38aef3d:
@@ -152,28 +152,28 @@ translate russian cap1_apertura_94dd5c10:
 
     # mc_pensamiento "Ni me mira. ¿Y yo qué hago con eso?" nointeract
     # english: mc_pensamiento "She won't even look at me. What am I supposed to do with that?" nointeract
-    mc_pensamiento "Он даже не смотрит на меня. И что мне с этим делать?" nointeract
+    mc_pensamiento "Она даже не смотрит на меня. И что мне с этим делать?" nointeract
 
 # game/02_cap1_apertura.rpy:102
 translate russian cap1_apertura_b5bfe03e:
 
     # mc_pensamiento "¡Bien!"
     # english: mc_pensamiento "Fine!"
-    mc_pensamiento "Хороший!"
+    mc_pensamiento "Хорошо!"
 
 # game/02_cap1_apertura.rpy:104
 translate russian cap1_apertura_d9e7ef67:
 
     # mc_pensamiento "Si quiere jugar a las distancias, a mí me sobra paciencia para eso."
     # english: mc_pensamiento "If she wants to play the distance game, I have patience to spare."
-    mc_pensamiento "Если ты хочешь играть на расстоянии, у меня хватит на это терпения."
+    mc_pensamiento "Если она хочет играть в молчанку, терпения у меня хватит."
 
 # game/02_cap1_apertura.rpy:106
 translate russian cap1_apertura_7c77ebdc:
 
     # mc_pensamiento "No es que necesite su compañía para nada."
     # english: mc_pensamiento "It's not like I need her company for anything."
-    mc_pensamiento "Не то чтобы мне вообще нужна его компания."
+    mc_pensamiento "Не то чтобы мне вообще нужна её компания."
 
 # game/02_cap1_apertura.rpy:110
 translate russian cap1_apertura_951ea2ca:
@@ -187,14 +187,14 @@ translate russian cap1_apertura_1a808fe6:
 
     # mc_pensamiento "Ayer gritaba que me odiaba y hoy ni siquiera se molesta en mirarme."
     # english: mc_pensamiento "Yesterday she was shouting that she hated me, and today she doesn't even bother to look at me."
-    mc_pensamiento "Вчера он кричал, что ненавидит меня, а сегодня даже не смотрит на меня."
+    mc_pensamiento "Вчера она кричала, что ненавидит меня, а сегодня даже не смотрит на меня."
 
 # game/02_cap1_apertura.rpy:114
 translate russian cap1_apertura_6c1a75a1:
 
     # mc_pensamiento "Como si ya hubiera decidido que no valgo ni para enojarse."
     # english: mc_pensamiento "As if she'd already decided I'm not even worth getting angry at."
-    mc_pensamiento "Как будто она уже решила, что я даже не стою того, чтобы на меня злиться"
+    mc_pensamiento "Как будто она уже решила, что я даже не стою того, чтобы на меня злиться."
 
 # game/02_cap1_apertura.rpy:118
 translate russian cap1_apertura_4fd2287f:
@@ -229,14 +229,14 @@ translate russian cap1_apertura_176843b6:
 
     # mc_pensamiento "Ahora iba a odiarme desde las 8 hasta las 3."
     # english: mc_pensamiento "Now she was going to hate me from 8 to 3."
-    mc_pensamiento "Теперь он будет ненавидеть меня с 8 до 3."
+    mc_pensamiento "Теперь она будет ненавидеть меня с 8 до 3."
 
 # game/02_cap1_apertura.rpy:132
 translate russian cap1_apertura_56d6adf2:
 
     # mc_pensamiento "Y después, desde las 4 hasta que me fuera de su casa."
     # english: mc_pensamiento "And then, from 4 until I left her house."
-    mc_pensamiento "И то, с 4 часов, пока я не вышел из его дома."
+    mc_pensamiento "И то, с 4 часов, пока я не вышел из её дома."
 
 # game/02_cap1_apertura.rpy:134
 translate russian cap1_apertura_e0fbecfa:
@@ -285,14 +285,14 @@ translate russian cap1_apertura_68d6d623:
 
     # narrador "No dijo de qué. Y se apartó de la puerta antes de que pudiera preguntar."
     # english: narrador "She didn't say at what. And she stepped away from the door before I could ask."
-    narrador "Он не сказал что. И он отвернулся от двери прежде, чем я успел спросить."
+    narrador "Она не сказала что. И она отвернулась от двери прежде, чем я успел спросить."
 
 # game/02_cap1_apertura.rpy:166
 translate russian cap1_apertura_0a6e2a56:
 
     # mc_pensamiento "Esta vez venía preparado."
     # english: mc_pensamiento "This time I came prepared."
-    mc_pensamiento "На этот раз он пришёл подготовленным."
+    mc_pensamiento "На этот раз я пришёл подготовленным."
 
 # game/02_cap1_apertura.rpy:168
 translate russian cap1_apertura_41fb75b0:
@@ -320,7 +320,7 @@ translate russian cap1_apertura_41b18aee:
 
     # narrador "Rectas. En silencio. Con los cuadernos abiertos."
     # english: narrador "Straight-backed. Silent. Notebooks open."
-    narrador "Прямой. В тишине. С открытыми тетрадями."
+    narrador "Ровные спины. Молчание. Открытые тетради."
 
 # game/02_cap1_apertura.rpy:181
 translate russian cap1_apertura_6cd18920:
@@ -411,7 +411,7 @@ translate russian cap1_apertura_cb1d3602:
 
     # mc "Ayer me dijiste que no ibas a gastar un solo segundo en esto."
     # english: mc "Yesterday you told me you wouldn't spend a single second on this."
-    mc "Вчера ты сказал мне, что не собираешься тратить на это ни секунды."
+    mc "Вчера ты сказала, что не потратишь на это ни секунды."
 
 # game/02_cap1_apertura.rpy:207
 translate russian cap1_apertura_f65526c4:
@@ -432,7 +432,7 @@ translate russian cap1_apertura_2dd37f5d:
 
     # narrador "Lo dijo sin apartar la mirada. Ninguna de las otras cuatro se movió."
     # english: narrador "She said it without looking away. None of the other four moved."
-    narrador "Он сказал это, не отводя взгляда. Никто из остальных четырех не пошевелился."
+    narrador "Она сказала это, не отводя взгляда. Никто из остальных четырех не пошевелился."
 
 # game/02_cap1_apertura.rpy:213
 translate russian cap1_apertura_93639567:
@@ -453,7 +453,7 @@ translate russian cap1_apertura_b5bfe03e_1:
 
     # mc_pensamiento "¡Bien!"
     # english: mc_pensamiento "Fine!"
-    mc_pensamiento "Хороший!"
+    mc_pensamiento "Хорошо!"
 
 # game/02_cap1_apertura.rpy:219
 translate russian cap1_apertura_cb5b73d9:
@@ -516,14 +516,14 @@ translate russian cap1_apertura_33a69617:
 
     # narrador "Corregí la primera hoja. Seis de seis mal."
     # english: narrador "I graded the first sheet. Six out of six wrong."
-    narrador "Я поправил первую страницу. Шесть из шести плохих."
+    narrador "Я проверил первый лист. Шесть из шести неверно."
 
 # game/02_cap1_apertura.rpy:241
 translate russian cap1_apertura_4eee37f5:
 
     # narrador "Corregí la segunda hoja. Seis de seis mal."
     # english: narrador "I graded the second sheet. Six out of six wrong."
-    narrador "Я исправил вторую страницу. Шесть из шести плохих."
+    narrador "Я проверил второй лист. Шесть из шести — неверно."
 
 # game/02_cap1_apertura.rpy:243
 translate russian cap1_apertura_6cd18920_1:
@@ -600,7 +600,7 @@ translate russian cap1_apertura_82d03f60:
 
     # mc "Si querían perder el tiempo, tenían formas más baratas."
     # english: mc "If you wanted to waste time, there were cheaper ways."
-    mc "Если они хотели потерять время, у них были более дешевые способы."
+    mc "Если ты хотела зря потратить время, были способы дешевле."
 
 # game/02_cap1_apertura.rpy:273
 translate russian cap1_apertura_1891dddd:
@@ -642,7 +642,7 @@ translate russian cap1_apertura_3e90f2ab:
 
     # mc "Vas a hacer que reprueben para que me despidan."
     # english: mc "You're going to make them fail so I get fired."
-    mc "Ты заставишь их потерпеть неудачу, чтобы они могли меня уволить."
+    mc "Ты заставишь их завалить всё, чтобы меня уволили."
 
 # game/02_cap1_apertura.rpy:285
 translate russian cap1_apertura_942bbd38:
@@ -684,14 +684,14 @@ translate russian cap1_apertura_7b4babe9:
 
     # mc_pensamiento "Iba a defenderme. Y se arrepintió a mitad de frase."
     # english: mc_pensamiento "She was about to defend me. And changed her mind halfway through the sentence."
-    mc_pensamiento "Она собиралась меня защитить. И передумала на полуслове"
+    mc_pensamiento "Она собиралась меня защитить. И передумала на полуслове."
 
 # game/02_cap1_apertura.rpy:315
 translate russian cap1_apertura_e699a3ea:
 
     # narrador "Se encogió en el sitio y se puso a alinear los bordes de su hoja con las dos manos, muy despacio, como si eso fuera una tarea."
     # english: narrador "She shrank back and slowly squared the edges of her sheet with both hands, as if it were a task."
-    narrador "Он сжался на месте и начал обеими руками выравнивать края бумаги, очень медленно, как будто это была какая-то задача."
+    narrador "Она сжалась и обеими руками медленно выравнивала край листа, будто это её задача."
 
 # game/02_cap1_apertura.rpy:318
 translate russian cap1_apertura_c5bb8959:
@@ -705,7 +705,7 @@ translate russian cap1_apertura_a41f90e3:
 
     # mc_pensamiento "Pero igual le hace caso."
     # english: mc_pensamiento "But she does what Nino says anyway."
-    mc_pensamiento "Но он всё равно обращает на него внимание."
+    mc_pensamiento "Но она всё равно делает, как Нино велит."
 
 # game/02_cap1_apertura.rpy:326
 translate russian cap1_apertura_9da0659d:
@@ -719,21 +719,21 @@ translate russian cap1_apertura_e537a7fe:
 
     # narrador "Lo dijo mirando a Yotsuba, no a mí. Yotsuba soltó el borde de la hoja."
     # english: narrador "She said it looking at Yotsuba, not me. Yotsuba let go of the edge of the sheet."
-    narrador "Он сказал это, глядя на Ёцубу, а не на меня. Ёцуба отпустила край листа."
+    narrador "Она сказала это, глядя на Ёцубу, а не на меня. Ёцуба отпустила край листа."
 
 # game/02_cap1_apertura.rpy:330
 translate russian cap1_apertura_25f05f5a:
 
     # ichika "Contestamos las seis. Nadie dijo que hubiera que acertarlas."
     # english: ichika "We answered all six. Nobody said we had to get them right."
-    ichika "Мы отвечаем шесть. Никто не говорил, что ты должен сделать их правильно."
+    ichika "Мы ответили на все шесть. Никто не говорил, что их надо решать правильно."
 
 # game/02_cap1_apertura.rpy:332
 translate russian cap1_apertura_924b5be4:
 
     # mc "Contestaron las seis igual de mal."
     # english: mc "You all answered the six equally wrong."
-    mc "Все шестеро ответили одинаково плохо."
+    mc "Вы все одинаково плохо ответили на шесть заданий."
 
 # game/02_cap1_apertura.rpy:334
 translate russian cap1_apertura_f306d8b1:
@@ -747,14 +747,14 @@ translate russian cap1_apertura_0c84646f:
 
     # ichika "Somos quintillizas, pensamos parecido."
     # english: ichika "We're quintuplets, we think alike."
-    ichika "Мы пятерняшки, мыслим одинаково"
+    ichika "Мы пятерняшки, мыслим одинаково."
 
 # game/02_cap1_apertura.rpy:338
 translate russian cap1_apertura_f4dd4d98:
 
     # mc_pensamiento "Mentía tan bien que casi daba gusto."
     # english: mc_pensamiento "She lied so well it was almost a pleasure."
-    mc_pensamiento "Он лгал так хорошо, что это было почти удовольствием."
+    mc_pensamiento "Она лгала так хорошо, что это было почти удовольствием."
 
 # game/02_cap1_apertura.rpy:343
 translate russian cap1_apertura_4066771f:
@@ -775,7 +775,7 @@ translate russian cap1_apertura_1e85788d:
 
     # mc_pensamiento "Y ahí se cayó la función."
     # english: mc_pensamiento "And that's where the show fell apart."
-    mc_pensamiento "И тут её игра развалилась"
+    mc_pensamiento "И тут её игра развалилась."
 
 # game/02_cap1_apertura.rpy:349
 translate russian cap1_apertura_62eb5936:
@@ -789,21 +789,21 @@ translate russian cap1_apertura_52c9ddf1:
 
     # narrador "Tenía los auriculares puestos y, esta vez, sonando."
     # english: narrador "She had her headphones on and, this time, they were actually playing."
-    narrador "У неё были наушники, и на этот раз они играли"
+    narrador "У неё были наушники, и на этот раз они играли."
 
 # game/02_cap1_apertura.rpy:353
 translate russian cap1_apertura_22634700:
 
     # narrador "Itsuki estaba con los brazos tensos y la cara torcida hacia la ventana."
     # english: narrador "Itsuki sat with tense arms and her face turned toward the window."
-    narrador "Ицуки стояла, напрягая руки и повернувшись лицом к окну."
+    narrador "Ицуки сидела, напрягая руки и повернувшись лицом к окну."
 
 # game/02_cap1_apertura.rpy:355
 translate russian cap1_apertura_4453415a:
 
     # mc_pensamiento "No participó en el plan, pero tampoco pensaba ayudarme."
     # english: mc_pensamiento "She hadn't joined the plan, but she wasn't going to help me either."
-    mc_pensamiento "Он не участвовал в плане, но и помогать мне не собирался."
+    mc_pensamiento "Она не участвовала в плане, но и помогать мне не собиралась."
 
 # game/02_cap1_apertura.rpy:357
 translate russian cap1_apertura_351131e9:
@@ -824,14 +824,14 @@ translate russian cap1_apertura_f04531b1:
 
     # mc "Veamos qué tal les va en inglés."
     # english: mc "Let's see how you do in English."
-    mc "Посмотрим, как они по-английски."
+    mc "Посмотрим, как вы справитесь с английским."
 
 # game/02_cap1_apertura.rpy:363
 translate russian cap1_apertura_b8228933:
 
     # narrador "Empecé a leerles una oración."
     # english: narrador "I started reading them a sentence."
-    narrador "Я стал читать им предложение"
+    narrador "Я стал читать им предложение."
 
 # game/02_cap1_apertura.rpy:365
 translate russian cap1_apertura_007a7276:
@@ -859,7 +859,7 @@ translate russian cap1_apertura_8c852206:
 
     # narrador "Se quedó en silencio."
     # english: narrador "She went silent."
-    narrador "Он молчал."
+    narrador "Она молчала."
 
 # game/02_cap1_apertura.rpy:382
 translate russian cap1_apertura_5d06c2b7:
@@ -887,7 +887,7 @@ translate russian cap1_apertura_6a1f62a4:
 
     # mc "Claro."
     # english: mc "Sure."
-    mc "Прозрачный."
+    mc "Ясно."
 
 # game/02_cap1_apertura.rpy:390
 translate russian cap1_apertura_7883848b:
@@ -922,7 +922,7 @@ translate russian cap1_apertura_07be4aeb:
 
     # narrador "Se detuvo a mitad del pasillo, de espaldas, con el libro apretado contra el pecho."
     # english: narrador "She stopped halfway down the hallway, her back to me, the book pressed to her chest."
-    narrador "Он остановился посреди коридора, лежа на спине, с книгой, прижатой к груди."
+    narrador "Она остановилась посреди коридора спиной ко мне, прижав книгу к груди."
 
 # game/02_cap1_apertura.rpy:411
 translate russian cap1_apertura_847e5e0a:
@@ -936,14 +936,14 @@ translate russian cap1_apertura_bfe1e136:
 
     # narrador "Lo dijo tan bajo que tardé un segundo en entenderlo."
     # english: narrador "She said it so quietly it took me a second to understand it."
-    narrador "Он сказал это так тихо, что мне потребовалась секунда, чтобы понять это."
+    narrador "Она сказала это так тихо, что мне потребовалась секунда, чтобы понять это."
 
 # game/02_cap1_apertura.rpy:415
 translate russian cap1_apertura_dc3a5d27:
 
     # narrador "Y en cuanto se oyó, se dio cuenta de lo que había dicho."
     # english: narrador "And as soon as she heard herself, she realized what she'd said."
-    narrador "И как только он это услышал, он понял, что сказал."
+    narrador "И как только она это услышала, она поняла, что сказала."
 
 # game/02_cap1_apertura.rpy:417
 translate russian cap1_apertura_02210516:
@@ -964,14 +964,14 @@ translate russian cap1_apertura_4dd09698:
 
     # mc_pensamiento "Esta vez, además, pidió perdón."
     # english: mc_pensamiento "This time, she also apologized."
-    mc_pensamiento "На этот раз он тоже попросил прощения."
+    mc_pensamiento "На этот раз она тоже попросила прощения."
 
 # game/02_cap1_apertura.rpy:426
 translate russian cap1_apertura_c96d08c2:
 
     # mc_pensamiento "Si pide perdón por decir la verdad, es que ya le salió caro antes."
     # english: mc_pensamiento "If she apologizes for telling the truth, it's cost her before."
-    mc_pensamiento "Если он извиняется за то, что сказал правду, то это потому, что раньше это ему дорого обошлось."
+    mc_pensamiento "Если она извиняется за то, что сказала правду, то это потому, что раньше это ей дорого обошлось."
 
 # game/02_cap1_apertura.rpy:428
 translate russian cap1_apertura_d2fb33a5:
@@ -999,7 +999,7 @@ translate russian cap1_apertura_985a1e1e:
 
     # maruo "Vi las hojas."
     # english: maruo "I saw the sheets."
-    maruo "Я видел листы"
+    maruo "Я видел листы."
 
 # game/02_cap1_apertura.rpy:447
 translate russian cap1_apertura_29b09b65:
@@ -1034,7 +1034,7 @@ translate russian cap1_apertura_2ddbc561:
 
     # maruo "¿Y bien?"
     # english: maruo "And so?"
-    maruo "Хорошо?"
+    maruo "И что?"
 
 # game/02_cap1_apertura.rpy:457
 translate russian cap1_apertura_f8ee9e82:
@@ -1139,7 +1139,7 @@ translate russian cap1_apertura_b90b0b29:
 
     # isanari "¿Cansado, o el trabajo ya te está pasando factura?"
     # english: isanari "Tired, or is the job already taking its toll?"
-    isanari "Устали или работа уже сказывается на тебя?"
+    isanari "Устал? Или работа уже сказывается?"
 
 # game/02_cap1_apertura.rpy:512
 translate russian cap1_apertura_265e5ae8:
@@ -1160,7 +1160,7 @@ translate russian cap1_apertura_ff6c12d7:
 
     # mc_pensamiento "¿Cuánto les cuento?" nointeract
     # english: mc_pensamiento "How much do I tell them?" nointeract
-    mc_pensamiento "Сколько я тебе скажу?" nointeract
+    mc_pensamiento "Сколько я им расскажу?" nointeract
 
 # game/02_cap1_apertura.rpy:525
 translate russian cap1_apertura_392a4c62:
@@ -1300,7 +1300,7 @@ translate russian cap1_apertura_569ae05b:
 
     # isanari "Tómalo como otro examen sorpresa."
     # english: isanari "Think of it as another pop quiz."
-    isanari "Воспринимай это как ещё одну популярную викторину."
+    isanari "Воспринимай это как ещё одну внезапную контрольную."
 
 # game/02_cap1_apertura.rpy:594
 translate russian cap1_apertura_df102e71:
@@ -1321,7 +1321,7 @@ translate russian cap1_apertura_93d7d23b:
 
     # narrador "Terminada la cena, subí a mi habitación con las cinco hojas bajo el brazo."
     # english: narrador "After dinner, I went up to my room with the five sheets under my arm."
-    narrador "После ужина я поднялся в свою комнату с пятью страницами под мышкой."
+    narrador "После ужина я поднялся в свою комнату с пятью листами под мышкой."
 
 # game/02_cap1_apertura.rpy:616
 translate russian cap1_apertura_8e22470c:
@@ -1398,7 +1398,7 @@ translate russian cap1_apertura_c92bead0:
 
     # raiha "¿Son de las chicas a las que les das clase?"
     # english: raiha "Are they from the girls you're teaching?"
-    raiha "Это одна из девочек, которых ты учишь?"
+    raiha "Это от девочек, которых ты учишь?"
 
 # game/02_cap1_apertura.rpy:649
 translate russian cap1_apertura_494a6419:
@@ -1489,7 +1489,7 @@ translate russian cap1_apertura_12c02aa3:
 
     # mc "Tengo una duda algo rara."
     # english: mc "I've got a slightly weird question."
-    mc "У меня есть несколько странное сомнение."
+    mc "У меня есть один странный вопрос."
 
 # game/02_cap1_apertura.rpy:689
 translate russian cap1_apertura_c4e68d2b:
@@ -1503,7 +1503,7 @@ translate russian cap1_apertura_93e725a8:
 
     # mc "¿Por dónde empezarías?"
     # english: mc "Where would you start?"
-    mc "С чего бы ты начал?"
+    mc "С чего бы ты начала?"
 
 # game/02_cap1_apertura.rpy:693
 translate russian cap1_apertura_a51b9cd2:
@@ -1517,7 +1517,7 @@ translate russian cap1_apertura_34ff6c6a:
 
     # raiha "Tú solo cuéntame cómo es cada una y yo te digo dónde la buscaría."
     # english: raiha "Just tell me what each one is like and I'll tell you where I'd look for her."
-    raiha "Ты просто скажи мне, на что похож каждый из них, и я скажу тебе, где я буду его искать."
+    raiha "Ты просто скажи мне, что каждая из них за человек, и я скажу, где бы я её искала."
 
 # game/02_cap1_apertura.rpy:697
 translate russian cap1_apertura_72163378:
@@ -1545,7 +1545,7 @@ translate russian cap1_adivinanza_hermanas_f04e14e5:
 
     # mc "Hay una que se llama {color=#C2185B}{b}Ichika{/b}{/color}."
     # english: mc "There's one named {color=#C2185B}{b}Ichika{/b}{/color}."
-    mc "Одна из них называется {color=#C2185B}{b}Ичика{/b}{/color}."
+    mc "Одну из них зовут {color=#C2185B}{b}Ичика{/b}{/color}."
 
 # game/02_cap1_apertura.rpy:715
 translate russian cap1_adivinanza_hermanas_bde97b50:
@@ -1559,7 +1559,7 @@ translate russian cap1_adivinanza_hermanas_9879094d:
 
     # mc "Duerme en cualquier parte y dice que tiene audiciones."
     # english: mc "She sleeps anywhere and says she has auditions."
-    mc "Он спит где угодно и говорит, что у него прослушивания."
+    mc "Она спит где угодно и говорит, что у неё прослушивания."
 
 # game/02_cap1_apertura.rpy:719
 translate russian cap1_adivinanza_hermanas_683bea97:
@@ -1573,7 +1573,7 @@ translate russian cap1_adivinanza_hermanas_82a974fd:
 
     # raiha "Si anda con audiciones, seguro se pasa las horas ensayando en la {color=#AD1457}{b}sala de ensayo{/b}{/color} del colegio."
     # english: raiha "If she's got auditions, she's probably spending hours rehearsing in the school's {color=#AD1457}{b}rehearsal room{/b}{/color}."
-    raiha "Если у неё прослушивания, она наверняка проводит часы за репетициями в {color=#AD1457}{b}комнате для репетиций{/b}{/color} в школе."
+    raiha "Если у неё прослушивания, она часами репетирует в {color=#AD1457}{b}комнате для репетиций{/b}{/color} в школе."
 
 # game/02_cap1_apertura.rpy:724
 translate russian cap1_adivinanza_hermanas_9fe6d749:
@@ -1594,21 +1594,21 @@ translate russian cap1_adivinanza_hermanas_43f05dae:
 
     # mc "¡Sí! Probablemente ahí hace sus audiciones."
     # english: mc "Yes! She probably does her auditions there."
-    mc "Ага! Вероятно, именно там он и проводит прослушивания."
+    mc "Ага! Вероятно, именно там она и проводит прослушивания."
 
 # game/02_cap1_apertura.rpy:730
 translate russian cap1_adivinanza_hermanas_395e515e:
 
     # mc "Bien. Anotado."
     # english: mc "Fine. Noted."
-    mc "Хороший. Отмеченный."
+    mc "Хорошо. Записал."
 
 # game/02_cap1_apertura.rpy:736
 translate russian cap1_adivinanza_hermanas_a1072453:
 
     # mc "Hay una que se llama {color=#C39BD3}{b}Nino{/b}{/color}."
     # english: mc "There's one named {color=#C39BD3}{b}Nino{/b}{/color}."
-    mc "Одна из них называется {color=#C39BD3}{b}Нино{/b}{/color}."
+    mc "Одну из них зовут {color=#C39BD3}{b}Нино{/b}{/color}."
 
 # game/02_cap1_apertura.rpy:738
 translate russian cap1_adivinanza_hermanas_e1c4474f:
@@ -1622,7 +1622,7 @@ translate russian cap1_adivinanza_hermanas_56329983:
 
     # mc "Manda sobre las demás."
     # english: mc "She bosses the others around."
-    mc "Командуй остальными."
+    mc "Она командует остальными."
 
 # game/02_cap1_apertura.rpy:742
 translate russian cap1_adivinanza_hermanas_b5d14cec:
@@ -1636,7 +1636,7 @@ translate russian cap1_adivinanza_hermanas_986693cb:
 
     # mc "Hasta me corrigió mi pronunciación en inglés."
     # english: mc "She even corrected my English pronunciation."
-    mc "Он даже исправил моё английское произношение."
+    mc "Она даже исправила моё английское произношение."
 
 # game/02_cap1_apertura.rpy:746
 translate russian cap1_adivinanza_hermanas_c91163b2:
@@ -1678,14 +1678,14 @@ translate russian cap1_adivinanza_hermanas_395e515e_1:
 
     # mc "Bien. Anotado."
     # english: mc "Fine. Noted."
-    mc "Хороший. Отмеченный."
+    mc "Хорошо. Записал."
 
 # game/02_cap1_apertura.rpy:763
 translate russian cap1_adivinanza_hermanas_ff8c7736:
 
     # mc "Hay una que se llama {color=#5DADE2}{b}Miku{/b}{/color}."
     # english: mc "There's one named {color=#5DADE2}{b}Miku{/b}{/color}."
-    mc "Одна из них называется {color=#5DADE2}{b}Мику{/b}{/color}."
+    mc "Одну из них зовут {color=#5DADE2}{b}Мику{/b}{/color}."
 
 # game/02_cap1_apertura.rpy:765
 translate russian cap1_adivinanza_hermanas_56d3cb13:
@@ -1706,14 +1706,14 @@ translate russian cap1_adivinanza_hermanas_63cfe12f:
 
     # mc "Casi no habla y usa sus audífonos todo el tiempo."
     # english: mc "She barely talks and wears her headphones all the time."
-    mc "Она почти не разговаривает и всё время носит наушники"
+    mc "Она почти не разговаривает и всё время носит наушники."
 
 # game/02_cap1_apertura.rpy:771
 translate russian cap1_adivinanza_hermanas_18845728:
 
     # raiha "Con lo calladita que es, seguro se esconde entre libros en la {color=#3D8FC7}{b}biblioteca{/b}{/color}, sin que nadie la moleste."
     # english: raiha "As quiet as she is, she's probably hiding among books in the {color=#3D8FC7}{b}library{/b}{/color}, where nobody bothers her."
-    raiha "Какая бы тихая она ни была, она наверняка прячется среди книг в {color=#3D8FC7}{b}библиотеке{/b}{/color} — там ей никто не мешает."
+    raiha "Какая бы тихая она ни была, она прячется среди книг в {color=#3D8FC7}{b}библиотеке{/b}{/color} — никто не мешает."
 
 # game/02_cap1_apertura.rpy:774
 translate russian cap1_adivinanza_hermanas_756eb8be:
@@ -1741,14 +1741,14 @@ translate russian cap1_adivinanza_hermanas_395e515e_2:
 
     # mc "Bien. Anotado."
     # english: mc "Fine. Noted."
-    mc "Хороший. Отмеченный."
+    mc "Хорошо. Записал."
 
 # game/02_cap1_apertura.rpy:786
 translate russian cap1_adivinanza_hermanas_8aa17df2:
 
     # mc "Hay una que se llama {color=#58D68D}{b}Yotsuba{/b}{/color}."
     # english: mc "There's one named {color=#58D68D}{b}Yotsuba{/b}{/color}."
-    mc "Одна из них называется {color=#58D68D}{b}Ёцуба{/b}{/color}."
+    mc "Одну из них зовут {color=#58D68D}{b}Ёцуба{/b}{/color}."
 
 # game/02_cap1_apertura.rpy:788
 translate russian cap1_adivinanza_hermanas_faef3218:
@@ -1762,21 +1762,21 @@ translate russian cap1_adivinanza_hermanas_050eacdb:
 
     # mc "Rebosa de energía, es muy alegre."
     # english: mc "She's overflowing with energy, very cheerful."
-    mc "Он полон энергии, он очень счастлив."
+    mc "Она полна энергии, очень весёлая."
 
 # game/02_cap1_apertura.rpy:792
 translate russian cap1_adivinanza_hermanas_cb2a2ead:
 
     # mc "Corrió por el pasillo para conocerme."
     # english: mc "She ran down the hallway to meet me."
-    mc "Он побежал по коридору навстречу мне."
+    mc "Она побежала по коридору навстречу мне."
 
 # game/02_cap1_apertura.rpy:794
 translate russian cap1_adivinanza_hermanas_6a0e476a:
 
     # raiha "¡Esa me cae bien solo de escucharla!"
     # english: raiha "I like her just from hearing about her!"
-    raiha "Мне нравится это, просто слушая это!"
+    raiha "Она мне уже нравится, хотя я только о ней услышала!"
 
 # game/02_cap1_apertura.rpy:796
 translate russian cap1_adivinanza_hermanas_11a54a07:
@@ -1818,35 +1818,35 @@ translate russian cap1_adivinanza_hermanas_395e515e_3:
 
     # mc "Bien. Anotado."
     # english: mc "Fine. Noted."
-    mc "Хороший. Отмеченный."
+    mc "Хорошо. Записал."
 
 # game/02_cap1_apertura.rpy:814
 translate russian cap1_adivinanza_hermanas_6a869de6:
 
     # mc "Hay una que se llama {color=#EC7063}{b}Itsuki{/b}{/color}."
     # english: mc "There's one named {color=#EC7063}{b}Itsuki{/b}{/color}."
-    mc "Одна из них называется {color=#EC7063}{b}Ицуки{/b}{/color}."
+    mc "Одну из них зовут {color=#EC7063}{b}Ицуки{/b}{/color}."
 
 # game/02_cap1_apertura.rpy:816
 translate russian cap1_adivinanza_hermanas_a7a5c0af:
 
     # mc "Es la última hermana de las cinco. La menor."
     # english: mc "She's the last of the five sisters. The youngest."
-    mc "Она последняя сестра из пяти. Самый младший"
+    mc "Она последняя из пяти сестёр. Самая младшая."
 
 # game/02_cap1_apertura.rpy:818
 translate russian cap1_adivinanza_hermanas_3af009c8:
 
     # mc "La que se sentó en mi puesto el primer día."
     # english: mc "The one who sat in my seat the first day."
-    mc "Тот самый, который сидел на моём месте в первый день."
+    mc "Та самая, которая сидела на моём месте в первый день."
 
 # game/02_cap1_apertura.rpy:820
 translate russian cap1_adivinanza_hermanas_7cb2882b:
 
     # mc "Y la que más problemas me ha causado."
     # english: mc "And the one who's given me the most trouble."
-    mc "И тот, который доставил мне больше всего проблем."
+    mc "И та, которая доставила мне больше всего проблем."
 
 # game/02_cap1_apertura.rpy:825
 translate russian cap1_adivinanza_hermanas_244b17f8:
@@ -1881,7 +1881,7 @@ translate russian cap1_adivinanza_hermanas_5ddc4b9a:
 
     # mc "Es bastante aplicada, eso sí. Se queda repasando después de que terminan las clases, aunque nadie se lo pida."
     # english: mc "She's pretty diligent, though. She stays to review after class even when nobody asks her to."
-    mc "Это вполне применимо, да. Он продолжает повторять уроки после окончания занятий, даже если его об этом никто не просит."
+    mc "Она довольно старательна. Остаётся повторять после занятий, даже если её не просят."
 
 # game/02_cap1_apertura.rpy:839
 translate russian cap1_adivinanza_hermanas_727c5001:
@@ -1909,7 +1909,7 @@ translate russian cap1_adivinanza_hermanas_412b97b0:
 
     # mc "Listo. Anotado."
     # english: mc "Done. Noted."
-    mc "Готовый. Отмеченный."
+    mc "Готово. Записал."
 
 # game/02_cap1_apertura.rpy:850
 translate russian cap1_adivinanza_hermanas_1556cabd:
@@ -1986,7 +1986,7 @@ translate russian cap1_adivinanza_hermanas_da63ad50:
 
     # mc_pensamiento "Y sostenerlo delante de mí sin que falle ninguna."
     # english: mc_pensamiento "And holding it in front of me without anyone slipping."
-    mc_pensamiento "И держи его перед собой без каких-либо сбоев."
+    mc_pensamiento "И всё это прямо у меня перед носом, и никто не прокололся."
 
 # game/02_cap1_apertura.rpy:875
 translate russian cap1_adivinanza_hermanas_98c36c8e:
@@ -2021,28 +2021,28 @@ translate russian cap1_adivinanza_hermanas_2725d384:
 
     # narrador "En la de Miku, debajo de la respuesta equivocada, había una marca de goma mal borrada."
     # english: narrador "On Miku's, beneath the wrong answer, there was the smudge of a badly erased one."
-    narrador "У Мику под неверным ответом была плохо стертая резиновая отметка."
+    narrador "У Мику под неверным ответом остался плохо стёртый след ластика."
 
 # game/02_cap1_apertura.rpy:885
 translate russian cap1_adivinanza_hermanas_355ed1a0:
 
     # mc_pensamiento "Escribió la correcta primero."
     # english: mc_pensamiento "She wrote the right one first."
-    mc_pensamiento "Он первым написал правильное."
+    mc_pensamiento "Она первой написала правильное."
 
 # game/02_cap1_apertura.rpy:887
 translate russian cap1_adivinanza_hermanas_cfd6c4e6:
 
     # mc_pensamiento "Y después la borró."
     # english: mc_pensamiento "And then she erased it."
-    mc_pensamiento "А потом удалил."
+    mc_pensamiento "А потом стёрла."
 
 # game/02_cap1_apertura.rpy:889
 translate russian cap1_adivinanza_hermanas_6b589e91:
 
     # mc_pensamiento "Ayer me habló de logística del período Sengoku sin que nadie se lo preguntara."
     # english: mc_pensamiento "Yesterday she told me about Sengoku-period logistics without anyone asking."
-    mc_pensamiento "Вчера он рассказал мне о логистике периода Сэнгоку, и никто его не спросил."
+    mc_pensamiento "Вчера она рассказала мне о логистике периода Сэнгоку, и никто её не спросила."
 
 # game/02_cap1_apertura.rpy:891
 translate russian cap1_adivinanza_hermanas_cb19a329:
@@ -2131,7 +2131,7 @@ translate russian strings:
     # game/02_cap1_apertura.rpy:101
     old "Pagarle con la misma moneda."
     # english: "Pay her back in kind."
-    new "Отплатить ему той же монетой."
+    new "Отплатить ей той же монетой."
 
     # game/02_cap1_apertura.rpy:109
     old "Preguntarme qué cambió desde ayer."
@@ -2141,7 +2141,7 @@ translate russian strings:
     # game/02_cap1_apertura.rpy:117
     old "Agradecer el silencio."
     # english: "Welcome the silence."
-    new "Поблагодарить за молчание."
+    new "Приветствовать тишину."
 
     # game/02_cap1_apertura.rpy:522
     old "La verdad: se pusieron de acuerdo para fallar."

@@ -19,7 +19,7 @@ translate russian prologo_53f29ec3:
 
     # narrador "Y las que no."
     # english: narrador "And the ones who can't."
-    narrador "И те, которые этого не делают."
+    narrador "И те, кто не может."
 
 # game/01_prologo.rpy:69
 translate russian prologo_2b8eb266:
@@ -40,7 +40,7 @@ translate russian prologo_1d2a1938:
 
     # mc_pensamiento "El restaurante que abrió con mi padre cerró poco después. La deuda sigue ahí."
     # english: mc_pensamiento "The restaurant she opened with my father closed soon after. The debt's still here."
-    mc_pensamiento "Ресторан, который он открыл вместе с моим отцом, вскоре закрылся. Долг ещё есть."
+    mc_pensamiento "Ресторан, который она открыла вместе с моим отцом, вскоре закрылся. Долг ещё есть."
 
 # game/01_prologo.rpy:80
 translate russian prologo_6ca985c3:
@@ -124,7 +124,7 @@ translate russian prologo_40cdc0a1:
 
     # raiha "¡Hermanito! ¡Baja a cenar de una vez!"
     # english: raiha "[mc]! Come down for dinner already!"
-    raiha "Братишка! Спускайся ужинать уже!"
+    raiha "[mc]! Спускайся ужинать уже!"
 
 # game/01_prologo.rpy:107
 translate russian prologo_96f92b83:
@@ -145,7 +145,7 @@ translate russian prologo_c073fe57:
 
     # mc_pensamiento "(¿Curry? ¿Hoy no tocaba solo sopa de miso...?)"
     # english: mc_pensamiento "(Curry? Wasn't tonight just miso soup...?)"
-    mc_pensamiento "(Карри? Сегодня был не просто мисо-суп...?)"
+    mc_pensamiento "(Карри? Сегодня же должен был быть только мисо-суп...?)"
 
 # game/01_prologo.rpy:113
 translate russian prologo_8f568cb5:
@@ -236,21 +236,21 @@ translate russian prologo_b5931cef:
 
     # mc "La parte de dormir es negociable."
     # english: mc "The sleeping part is negotiable."
-    mc "Спальная часть по договоренности."
+    mc "Часть со сном можно обсудить."
 
 # game/01_prologo.rpy:150
 translate russian prologo_d61f09f0:
 
     # raiha "¡No lo es! ¡Cuidar tu salud durmiendo bien también es importante!"
     # english: raiha "It's not! Taking care of your health by sleeping well matters too!"
-    raiha "Это не! Забота о своем здоровье и хороший сон также важны!"
+    raiha "Нет! Заботиться о здоровье и нормально спать — тоже важно!"
 
 # game/01_prologo.rpy:155
 translate russian prologo_0104dad0:
 
     # raiha "...Anoche también te escuché pasar páginas a las 3."
     # english: raiha "...I heard you turning pages at 3 last night, too."
-    raiha "...Вчера вечером я также слышала, как ты перелистывал страницы в 3."
+    raiha "...Прошлой ночью я тоже слышала, как ты перелистывал страницы в три часа."
 
 # game/01_prologo.rpy:157
 translate russian prologo_2c0a1e35:
@@ -264,7 +264,7 @@ translate russian prologo_f7473115:
 
     # mc_pensamiento "Se lo tomó tan en serio que casi me sentí culpable. Casi."
     # english: mc_pensamiento "She took it so seriously I almost felt guilty. Almost."
-    mc_pensamiento "Он отнесся к этому настолько серьезно, что я почти почувствовал себя виноватым. Почти."
+    mc_pensamiento "Она отнеслась к этому настолько серьезно, что я почти почувствовал себя виноватым. Почти."
 
 # game/01_prologo.rpy:170
 translate russian prologo_b531d1dc:
@@ -390,7 +390,7 @@ translate russian prologo_f0ff8817:
 
     # mc "¿Y el truco?"
     # english: mc "And the catch?"
-    mc "И трюк?"
+    mc "А подвох?"
 
 # game/01_prologo.rpy:216
 translate russian prologo_5184b20c:
@@ -404,14 +404,14 @@ translate russian prologo_52f773a3:
 
     # mc "Porque nadie paga cinco veces más por algo que se consigue por una."
     # english: mc "Because nobody pays five times more for something you can get for one."
-    mc "Потому что никто не платит в пять раз больше за то, что получает за один раз."
+    mc "Потому что никто не платит в пять раз больше за то, что можно получить за одну ставку."
 
 # game/01_prologo.rpy:223
 translate russian prologo_f0fbb484:
 
     # narrador "Mi padre sonrió. Aquello significaba que el truco existía."
     # english: narrador "My father smiled. That meant the catch existed."
-    narrador "Мой отец улыбнулся. Это означало, что трюк существовал."
+    narrador "Мой отец улыбнулся. Это означало, что подвох всё-таки есть."
 
 # game/01_prologo.rpy:225
 translate russian prologo_4f556a77:
@@ -453,14 +453,14 @@ translate russian prologo_da0272f9:
 
     # mc_pensamiento "Y siempre la toca cuando necesita algo de mí."
     # english: mc_pensamiento "And he always pushes it when he needs something from me."
-    mc_pensamiento "И он всегда прикасается к ней, когда ей что-то от меня нужно."
+    mc_pensamiento "И он всегда на неё давит, когда ему что-то от меня нужно."
 
 # game/01_prologo.rpy:240
 translate russian prologo_e4a846da:
 
     # raiha "¡Hermanito, deberías aceptar!"
     # english: raiha "[mc], you should say yes!"
-    raiha "Маленький брат, ты должен принять!"
+    raiha "[mc], ты должен согласиться!"
 
 # game/01_prologo.rpy:242
 translate russian prologo_48273306:
@@ -481,14 +481,14 @@ translate russian prologo_f75472bc:
 
     # mc_pensamiento "«Cada cosa que compramos». Lo dijo en plural."
     # english: mc_pensamiento "\"Every single thing we buy.\" She said \"we.\""
-    mc_pensamiento "«Все, что мы покупаем». Он сказал это во множественном числе."
+    mc_pensamiento "«Всё, что мы покупаем». Она сказала „мы“."
 
 # game/01_prologo.rpy:250
 translate russian prologo_c25f9ee6:
 
     # mc_pensamiento "Ella también hace las cuentas. Nunca le pedí que las hiciera."
     # english: mc_pensamiento "She does the math too. I never asked her to."
-    mc_pensamiento "Она также занимается математикой. Я никогда не просил его делать это."
+    mc_pensamiento "Она тоже считает расходы. Я никогда не просил её об этом."
 
 # game/01_prologo.rpy:252
 translate russian prologo_532324bd:
@@ -572,7 +572,7 @@ translate russian prologo_56bb4b17:
 
     # isanari "Mejor así. Ya le había dicho a Maruo que sí."
     # english: isanari "Better this way. I'd already told Maruo yes."
-    isanari "Лучше так. Он уже сказал Маруо «да»."
+    isanari "Лучше так. Я уже сказал Маруо «да»."
 
 # game/01_prologo.rpy:294
 translate russian prologo_2aa8ef48:
@@ -691,7 +691,7 @@ translate russian prologo_ca2b947c:
 
     # mc_pensamiento "¿Quién se cree que es para tomar mi lugar?"
     # english: mc_pensamiento "Who does she think she is, taking my spot?"
-    mc_pensamiento "Кем он возомнил себя, чтобы занять моё место?"
+    mc_pensamiento "Кем она возомнила себя, чтобы занять моё место?"
 
 # game/01_prologo.rpy:355
 translate russian prologo_8cf60adc:
@@ -719,7 +719,7 @@ translate russian prologo_774f912c:
 
     # mc_pensamiento "Como si cargara con un problema, o los exámenes le hubieran salido fatal."
     # english: mc_pensamiento "Like she was carrying a problem, or her exams had gone terribly."
-    mc_pensamiento "Как будто у него была проблема или его экзамены прошли плохо."
+    mc_pensamiento "Как будто у неё была проблема или её экзамены прошли плохо."
 
 # game/01_prologo.rpy:363
 translate russian prologo_4fb83fb8:
@@ -733,7 +733,7 @@ translate russian prologo_0ffe885a:
 
     # narrador "Sostuvo los palillos a mitad de camino y fijó su mirada en la hoja de examen que llevaba en la mano."
     # english: narrador "She froze with her chopsticks halfway up, eyes on the exam in my hand."
-    narrador "Он держал палочки наполовину и пристально смотрел на экзаменационный лист в руке."
+    narrador "Она застыла, подняв палочки на полпути, и уставилась на лист экзамена у меня в руке."
 
 # game/01_prologo.rpy:373
 translate russian prologo_859337e5:
@@ -817,7 +817,7 @@ translate russian prologo_b3f998e3:
 
     # mc "Ahora, si me disculpas, necesito mi asiento."
     # english: mc "Now, if you'll excuse me, I need my seat."
-    mc "А теперь, если ты меня извини, мне нужно моё место."
+    mc "А теперь, извини, мне нужно моё место."
 
 # game/01_prologo.rpy:400
 translate russian prologo_abbe121d:
@@ -838,7 +838,7 @@ translate russian prologo_930d5600:
 
     # narrador "Después se levantó en silencio."
     # english: narrador "Then she stood up in silence."
-    narrador "Затем он молча встал."
+    narrador "Затем она молча встала."
 
 # game/01_prologo.rpy:412
 translate russian prologo_c58a502e:
@@ -866,7 +866,7 @@ translate russian prologo_6123d893:
 
     # narrador "Recogió sus cosas rápidamente y abandonó el aula sin ocultar su indignación."
     # english: narrador "She gathered her things and stormed out, making no effort to hide her indignation."
-    narrador "Он быстро собрал свои вещи и вышел из класса, не скрывая своего негодования."
+    narrador "Она быстро собрала свои вещи и вышла из класса, не скрывая своего негодования."
 
 # game/01_prologo.rpy:424
 translate russian prologo_6cd18920:
@@ -1041,7 +1041,7 @@ translate russian prologo_d8df815f:
 
     # mc "El temario del próximo examen no se va a repasar solo."
     # english: mc "The material for the next exam won't review itself."
-    mc "Программа следующего экзамена не будет пересматриваться отдельно."
+    mc "Материал к следующему экзамену сам себя не повторит."
 
 # game/01_prologo.rpy:502
 translate russian prologo_7fc02c75:
@@ -1055,7 +1055,7 @@ translate russian prologo_1cc94e4d:
 
     # mc "Me lo dicen bastante."
     # english: mc "I get told that a lot."
-    mc "Они мне это часто говорят."
+    mc "Мне часто это говорят."
 
 # game/01_prologo.rpy:506
 translate russian prologo_0be6c983:
@@ -1125,7 +1125,7 @@ translate russian prologo_20683cd7:
 
     # mc_pensamiento "Una tregua que ninguno de los dos iba a admitir."
     # english: mc_pensamiento "A truce neither of us was going to admit to."
-    mc_pensamiento "Перемирие, которое ни один из них не собирался признавать."
+    mc_pensamiento "Перемирие, которое мы оба не собирались признавать."
 
 # game/01_prologo.rpy:537
 translate russian prologo_9f8c92d7:
@@ -1139,7 +1139,7 @@ translate russian prologo_3c5f8e87:
 
     # mc_pensamiento "Yo no sabía el suyo, y no lo pregunté."
     # english: mc_pensamiento "I didn't know hers, and I didn't ask."
-    mc_pensamiento "Я его не знал и не спрашивал."
+    mc_pensamiento "Я её не знал и не спрашивал."
 
 # game/01_prologo.rpy:546
 translate russian prologo_fd72bb7e:
@@ -1160,7 +1160,7 @@ translate russian prologo_e900e8e9:
 
     # mc_pensamiento "Tenía un mensaje de mi padre con una dirección y una instrucción clara:"
     # english: mc_pensamiento "There was a message from my father with an address and a clear instruction:"
-    mc_pensamiento "Я получил сообщение от отца с четкими указаниями и инструкциями:"
+    mc_pensamiento "От отца пришло сообщение с адресом и чёткой инструкцией:"
 
 # game/01_prologo.rpy:556
 translate russian prologo_1b018e9d:
@@ -1174,7 +1174,7 @@ translate russian prologo_7396299d:
 
     # mc_pensamiento "Acepté el trabajo sin dudarlo, pero no imaginaba a dónde me mandaba."
     # english: mc_pensamiento "I'd accepted the job without hesitation, but I had no idea where he was sending me."
-    mc_pensamiento "Я без колебаний согласился на эту работу, но понятия не имел, куда она меня приведет."
+    mc_pensamiento "Я без колебаний согласился на эту работу, но понятия не имел, куда он меня отправляет."
 
 # game/01_prologo.rpy:565
 translate russian prologo_d57e9f97:
@@ -1216,7 +1216,7 @@ translate russian prologo_ff4fe0fd:
 
     # mc_pensamiento "Priorizar las materias con más peso para el examen."
     # english: mc_pensamiento "Prioritize the subjects with the most weight on the exam."
-    mc_pensamiento "Расставьте приоритеты по предметам, имеющим наибольший вес на экзамене."
+    mc_pensamiento "Расставить приоритеты по предметам, имеющим наибольший вес на экзамене."
 
 # game/01_prologo.rpy:580
 translate russian prologo_a271e662:
@@ -1293,7 +1293,7 @@ translate russian prologo_ee280c4b:
 
     # narrador "Sostenía la perilla como si llevara un buen rato esperando al otro lado."
     # english: narrador "She held the knob as if she'd been waiting on the other side for a good while."
-    narrador "Он держал ручку так, будто уже давно ждал на другой стороне."
+    narrador "Она держала ручку так, будто уже давно ждала на другой стороне."
 
 # game/01_prologo.rpy:626
 translate russian prologo_58a7993f:
@@ -1307,21 +1307,21 @@ translate russian prologo_cc1642b9:
 
     # mc "[mc]. Vengo por el empleo."
     # english: mc "[mc]. I'm here about the job."
-    mc "[mc]. Я прихожу на работу."
+    mc "[mc]. Я по поводу работы."
 
 # game/01_prologo.rpy:630
 translate russian prologo_c7927050:
 
     # ichika "Ichika. La mayor... aunque entre nosotras eso no sirva de mucho."
     # english: ichika "Ichika. The eldest... though among us that doesn't count for much."
-    ichika "Ичика. Самый старший... хотя между нами это не сильно помогает."
+    ichika "Ичика. Самая старшая... хотя между нами это не сильно помогает."
 
 # game/01_prologo.rpy:632
 translate russian prologo_1d838d89:
 
     # mc_pensamiento "¿La mayor?"
     # english: mc_pensamiento "The eldest?"
-    mc_pensamiento "Самый старый?"
+    mc_pensamiento "Старшая?"
 
 # game/01_prologo.rpy:634
 translate russian prologo_52d48da4:
@@ -1363,7 +1363,7 @@ translate russian prologo_c71a2aa8:
 
     # narrador "Y no estaba desierto."
     # english: narrador "And it wasn't empty."
-    narrador "И оно не было пустынным."
+    narrador "И он не был пустым."
 
 # game/01_prologo.rpy:651
 translate russian prologo_6d1204cd:
@@ -1391,7 +1391,7 @@ translate russian prologo_967e457e:
 
     # narrador "Solo entonces desvió su mirada hacia mí, evaluándome de pies a cabeza con desdén."
     # english: narrador "Only then did she turn her gaze to me, sizing me up from head to toe with disdain."
-    narrador "Только тогда он перевел на меня взгляд, оценив меня с головы до пят с презрением."
+    narrador "Только тогда она перевела на меня взгляд, оценив меня с головы до пят с презрением."
 
 # game/01_prologo.rpy:659
 translate russian prologo_4559de87:
@@ -1405,7 +1405,7 @@ translate russian prologo_00146479:
 
     # mc "Tampoco es que me hayas dado la oportunidad de presentarme..."
     # english: mc "You haven't exactly given me the chance to introduce myself..."
-    mc "Ты не дал мне возможности представиться..."
+    mc "Ты не дала мне возможности представиться..."
 
 # game/01_prologo.rpy:663
 translate russian prologo_47846701:
@@ -1496,7 +1496,7 @@ translate russian prologo_b0b79945:
 
     # narrador "Levantó la vista antes de que terminara la pregunta."
     # english: narrador "She looked up before I finished the question."
-    narrador "Он поднял глаза прежде, чем закончить вопрос."
+    narrador "Она подняла глаза прежде, чем я закончил вопрос."
 
 # game/01_prologo.rpy:697
 translate russian prologo_6197847d:
@@ -1510,7 +1510,7 @@ translate russian prologo_bf6c6bd4:
 
     # narrador "Cerró el libro contra el pecho, como si lo hubiera atrapado leyendo algo que no debía."
     # english: narrador "She pressed the book to her chest, as if I'd caught her reading something she shouldn't."
-    narrador "Он прижал книгу к груди, как будто его застали за чтением чего-то, чего ему не следовало читать."
+    narrador "Она прижала книгу к груди, как будто я застал её за чтением чего-то, чего ей не следовало читать."
 
 # game/01_prologo.rpy:701
 translate russian prologo_509e941c:
@@ -1524,14 +1524,14 @@ translate russian prologo_8f02e081:
 
     # narrador "Nada más. Volvió a bajar la mirada, aunque el libro siguió cerrado un rato largo."
     # english: narrador "Nothing more. She lowered her eyes again, though the book stayed closed for a long while."
-    narrador "Ничего больше. Он снова посмотрел вниз, хотя книга долгое время оставалась закрытой."
+    narrador "Ничего больше. Она снова посмотрела вниз, хотя книга долгое время оставалась закрытой."
 
 # game/01_prologo.rpy:705
 translate russian prologo_0d7c3af1:
 
     # narrador "Alcancé a leer el título antes de que lo apartara de su vista."
     # english: narrador "I managed to read the title before she moved it out of my sight."
-    narrador "Мне удалось прочитать заголовок, прежде чем он убрал его из поля зрения."
+    narrador "Мне удалось прочитать заголовок, прежде чем она убрала его из поля зрения."
 
 # game/01_prologo.rpy:707
 translate russian prologo_6cc78629:
@@ -1559,21 +1559,21 @@ translate russian prologo_5f87f753:
 
     # narrador "Contestó sin levantar la vista y sin pensarlo."
     # english: narrador "She answered without looking up and without thinking."
-    narrador "Он ответил, не поднимая глаз и не думая."
+    narrador "Она ответила, не поднимая глаз и не думая."
 
 # game/01_prologo.rpy:715
 translate russian prologo_3735cb33:
 
     # miku "Las batallas las gana quien mueve el arroz. No quien mueve la espada."
     # english: miku "Battles are won by whoever moves the rice. Not whoever moves the sword."
-    miku "Битвы выигрывает тот, кто передвигает рис. Не тот, кто двигает мечом."
+    miku "Битвы выигрывает тот, кто двигает рис. Не тот, кто двигает мечом."
 
 # game/01_prologo.rpy:717
 translate russian prologo_58811c3e:
 
     # narrador "Entonces pareció darse cuenta de que había hablado, y el libro volvió a subirle hasta media cara."
     # english: narrador "Then she seemed to realize she'd spoken, and the book rose back up to cover half her face."
-    narrador "Потом он, казалось, понял, что сказал, и книга снова поднялась до половины его лица."
+    narrador "Потом она, казалось, поняла, что сказала, и книга снова поднялась до половины её лица."
 
 # game/01_prologo.rpy:719
 translate russian prologo_ba1ce81f:
@@ -1629,7 +1629,7 @@ translate russian prologo_9dd77de7:
 
     # narrador "No se me ocurrió nada que contestar que no fuera exactamente lo que ya había dicho."
     # english: narrador "I couldn't think of anything to say that wasn't exactly what I'd already said."
-    narrador "Я не мог придумать, что сказать в ответ, это было не совсем то, что я уже сказал."
+    narrador "Я не мог придумать, что сказать: всё это я уже говорил."
 
 # game/01_prologo.rpy:762
 translate russian prologo_d977ce8c:
@@ -1671,7 +1671,7 @@ translate russian prologo_1a5388ad:
 
     # narrador "Se frenó a medio metro de mí."
     # english: narrador "She skidded to a stop two feet from me."
-    narrador "Он остановился в полуметре от меня."
+    narrador "Она остановилась в полуметре от меня."
 
 # game/01_prologo.rpy:784
 translate russian prologo_dca02103:
@@ -1762,14 +1762,14 @@ translate russian prologo_0b75963a:
 
     # nino "Yotsuba, no le des falsas esperanzas."
     # english: nino "Yotsuba, don't give him false hope."
-    nino "Ёцуба, не давай ей ложной надежды."
+    nino "Ёцуба, не давай ему ложной надежды."
 
 # game/01_prologo.rpy:810
 translate russian prologo_0337a548:
 
     # yotsuba "¡Alguien tiene que dárselas!"
     # english: yotsuba "Somebody has to!"
-    yotsuba "Кто-то должен им их отдать!"
+    yotsuba "Кто-то же должен!"
 
 # game/01_prologo.rpy:815
 translate russian prologo_683a1770:
@@ -1804,7 +1804,7 @@ translate russian prologo_f086c449:
 
     # narrador "Antes de que pudiera terminar la palabra, la puerta al fondo del pasillo se abrió de golpe."
     # english: narrador "Before I could finish the sentence, the door at the end of the hallway flew open."
-    narrador "Прежде чем он успел закончить слово, дверь в конце коридора распахнулась."
+    narrador "Прежде чем я успел закончить фразу, дверь в конце коридора распахнулась."
 
 # game/01_prologo.rpy:835
 translate russian prologo_4184706b:
@@ -1867,14 +1867,14 @@ translate russian prologo_3223b02a:
 
     # mc "...Ah. Claro."
     # english: mc "...Ah. Right."
-    mc "...Ах. Прозрачный."
+    mc "...Ах. Точно."
 
 # game/01_prologo.rpy:861
 translate russian prologo_f517b534:
 
     # mc_pensamiento "De entre todos los departamentos de la ciudad, tenía que ser el suyo."
     # english: mc_pensamiento "Out of every apartment in the city, it had to be hers."
-    mc_pensamiento "Из всех департаментов города этот должен был принадлежать ему."
+    mc_pensamiento "Из всех квартир в городе это должна была быть именно её."
 
 # game/01_prologo.rpy:863
 translate russian prologo_d71d9934:
@@ -1923,7 +1923,7 @@ translate russian prologo_bd43e268:
 
     # mc "Lo que escuchaste."
     # english: mc "You heard me."
-    mc "То, что ты слышал."
+    mc "То, что ты слышала."
 
 # game/01_prologo.rpy:877
 translate russian prologo_3ac712bc:
@@ -1965,21 +1965,21 @@ translate russian prologo_4172fb92:
 
     # mc_pensamiento "Llevamos discutiendo desde la mañana y apenas me entero de cómo se llama."
     # english: mc_pensamiento "We've been arguing since this morning and I'm only now finding out her name."
-    mc_pensamiento "Мы ссоримся с утра, и я едва знаю, как его зовут."
+    mc_pensamiento "Мы ссоримся с утра, и я едва знаю, как её зовут."
 
 # game/01_prologo.rpy:889
 translate russian prologo_07b2421f:
 
     # mc_pensamiento "Sentí un golpe de culpa... aunque ni loco se lo admitiría en la cara."
     # english: mc_pensamiento "I felt a pang of guilt... though no way would I admit it to her face."
-    mc_pensamiento "Я почувствовал волну вины... хотя не признался бы в этом ему в лицо."
+    mc_pensamiento "Я почувствовал волну вины... хотя ни за что не признался бы ей в этом в лицо."
 
 # game/01_prologo.rpy:897
 translate russian prologo_c1365147:
 
     # ichika "Vaya, vaya... Veo que no necesitan presentación."
     # english: ichika "Well, well... I see you two don't need introductions."
-    ichika "Ух, ух... Я вижу, они не нуждаются в представлении."
+    ichika "Ух, ух... Я вижу, вы двое не нуждаетесь в представлении."
 
 # game/01_prologo.rpy:909
 translate russian prologo_2f61ae99:
@@ -2014,7 +2014,7 @@ translate russian prologo_c4852b79:
 
     # yotsuba "¡O sea que ya se conocían! ¡Qué coincidencia tan increíble!"
     # english: yotsuba "So you already knew each other! What an incredible coincidence!"
-    yotsuba "Значит, они уже знали друг друга! Какое невероятное совпадение!"
+    yotsuba "Значит, вы уже знали друг друга! Какое невероятное совпадение!"
 
 # game/01_prologo.rpy:939
 translate russian prologo_379d049c:
@@ -2042,7 +2042,7 @@ translate russian prologo_de05c5f2:
 
     # nino "Resulta que es el sujeto con el que se peleó en la mañana."
     # english: nino "It turns out he's the guy she fought with this morning."
-    nino "Оказывается, это тот парень, с которым он подрался тем утром."
+    nino "Оказывается, это тот парень, с которым она подралась тем утром."
 
 # game/01_prologo.rpy:965
 translate russian prologo_13116a78:
@@ -2056,7 +2056,7 @@ translate russian prologo_df4351d2:
 
     # miku "...Avisen cuando terminen de gritar."
     # english: miku "...Tell us when you're done yelling."
-    miku "...Дай им знать, когда они перестанут кричать."
+    miku "...Дайте знать, когда закончите кричать."
 
 # game/01_prologo.rpy:976
 translate russian prologo_53b3e072:
@@ -2077,7 +2077,7 @@ translate russian prologo_4d9f407c:
 
     # mc "¿Cinco? Pero entonces ustedes son..."
     # english: mc "Five? But then you're all..."
-    mc "Пять? Но тогда ты..."
+    mc "Пять? Но тогда вы все..."
 
 # game/01_prologo.rpy:988
 translate russian prologo_8d41c08f:
@@ -2126,7 +2126,7 @@ translate russian prologo_e1220c26:
 
     # narrador "Cuando la figura de su padre apareció en el umbral."
     # english: narrador "Because their father's figure had appeared in the doorway."
-    narrador "Когда на пороге появилась фигура его отца."
+    narrador "Потому что на пороге появилась фигура их отца."
 
 # game/01_prologo.rpy:1015
 translate russian prologo_dec046e2:
@@ -2252,7 +2252,7 @@ translate russian prologo_75135c6c:
 
     # mc_pensamiento "Por él, que dio la cara. Y por Raiha."
     # english: mc_pensamiento "For him, who put himself on the line. And for Raiha."
-    mc_pensamiento "Для того, кто показал своё лицо. И для Райхи."
+    mc_pensamiento "Для того, кто поставил себя под удар. И для Райхи."
 
 # game/01_prologo.rpy:1059
 translate russian prologo_6296410b:
@@ -2308,7 +2308,7 @@ translate russian prologo_250f901a:
 
     # maruo "Si una sola de ellas reprueba, estás despedido en ese mismo instante."
     # english: maruo "If even one of them fails, you are fired on the spot."
-    maruo "Если хотя бы один из них провалится, тебя сразу же уволят."
+    maruo "Если хотя бы одна из них завалит экзамен, тебя сразу же уволят."
 
 # game/01_prologo.rpy:1080
 translate russian prologo_37f019fa:
@@ -2399,7 +2399,7 @@ translate russian prologo_5df63da5:
 
     # narrador "Caminé hasta la mesa del centro, solté la mochila y saqué mi material sin pedir permiso."
     # english: narrador "I walked to the middle table, dropped my bag and took out my materials without asking permission."
-    narrador "Я подошел к центральному столу, бросил рюкзак и, не спрашивая разрешения, достал свои припасы."
+    narrador "Я подошёл к центральному столу, бросил рюкзак и, не спрашивая разрешения, достал свои принадлежности."
 
 # game/01_prologo.rpy:1122
 translate russian prologo_9f1f29c1:
@@ -2427,14 +2427,14 @@ translate russian prologo_60378c33:
 
     # mc "Bien. Vamos a empezar por lo básico."
     # english: mc "All right. Let's start with the basics."
-    mc "Хороший. Начнем с основ."
+    mc "Хорошо. Начнём с основ."
 
 # game/01_prologo.rpy:1137
 translate russian prologo_ef7a6298:
 
     # mc "Necesito saber qué tanto saben... o qué tanto no saben."
     # english: mc "I need to know how much you know... or how much you don't."
-    mc "Мне нужно знать, как много они знают... или как много они не знают."
+    mc "Мне нужно знать, как много вы знаете... или как много вы не знаете."
 
 # game/01_prologo.rpy:1139
 translate russian prologo_c035d399:
@@ -2455,7 +2455,7 @@ translate russian prologo_9da1a29c:
 
     # mc "Tu audición es mañana. La hoja es para hoy."
     # english: mc "Your audition is tomorrow. The sheet is for today."
-    mc "Твоё прослушивание завтра. Табличка на сегодня."
+    mc "Твоё прослушивание завтра. Лист — на сегодня."
 
 # game/01_prologo.rpy:1145
 translate russian prologo_893cd822:
@@ -2469,7 +2469,7 @@ translate russian prologo_c9cafe6b:
 
     # narrador "Cerró los ojos al instante."
     # english: narrador "She closed her eyes instantly."
-    narrador "Он мгновенно закрыл глаза."
+    narrador "Она мгновенно закрыла глаза."
 
 # game/01_prologo.rpy:1149
 translate russian prologo_505ddd5d:
@@ -2483,7 +2483,7 @@ translate russian prologo_0a93b1f0:
 
     # narrador "Se subió los audífonos y me borró del mapa por completo."
     # english: narrador "She pulled up her headphones and erased me from the map completely."
-    narrador "Он надел наушники и полностью стер меня с карты."
+    narrador "Она надела наушники и полностью стер меня с карты."
 
 # game/01_prologo.rpy:1153
 translate russian prologo_8d1b4ee0:
@@ -2511,7 +2511,7 @@ translate russian prologo_50066d20:
 
     # narrador "Solo su nombre..."
     # english: narrador "Only her name..."
-    narrador "Просто его имя..."
+    narrador "Просто её имя..."
 
 # game/01_prologo.rpy:1161
 translate russian prologo_93e49cfe:
@@ -2525,7 +2525,7 @@ translate russian prologo_a3493a7a:
 
     # yotsuba "¡Pero un uno por ciento bien hecho! ¡Poco a poco se llega lejos!"
     # english: yotsuba "But one percent done right! A little at a time gets you far!"
-    yotsuba "Но один процент молодца! Мало-помалу ты далеко пойдёшь!"
+    yotsuba "Но ведь один процент — и то правильно! Мало-помалу далеко уйдёшь!"
 
 # game/01_prologo.rpy:1165
 translate russian prologo_b48db87f:
@@ -2574,7 +2574,7 @@ translate russian prologo_eb223b6b:
 
     # narrador "Se quedó mirándome con los brazos cruzados."
     # english: narrador "She just stared at me with her arms crossed."
-    narrador "Он стоял и смотрел на меня, скрестив руки."
+    narrador "Она стояла и смотрела на меня, скрестив руки."
 
 # game/01_prologo.rpy:1179
 translate russian prologo_098eb388:
@@ -2616,14 +2616,14 @@ translate russian prologo_9128fae9:
 
     # narrador "Agarró su hoja sin tocar el lápiz y se retiró a su habitación, cerrando la puerta con fuerza."
     # english: narrador "She snatched her sheet, left the pencil alone and stormed off to her room, slamming the door."
-    narrador "Он схватил бумагу, не прикасаясь к карандашу, и удалился в свою комнату, плотно хлопнув дверью."
+    narrador "Она схватила свой лист, не притронувшись к карандашу, и ушла в свою комнату, громко хлопнув дверью."
 
 # game/01_prologo.rpy:1195
 translate russian prologo_45681e35:
 
     # narrador "Su salida fue solo el detonante de un fracaso que ya se veía venir."
     # english: narrador "Her exit just set off a collapse that had been coming all along."
-    narrador "Его уход стал лишь толчком к провалу, который уже можно было предвидеть."
+    narrador "Её уход стал лишь толчком к провалу, который уже можно было предвидеть."
 
 # game/01_prologo.rpy:1200
 translate russian prologo_468dfc46:
@@ -2637,7 +2637,7 @@ translate russian prologo_7e1f911b:
 
     # narrador "Alegó que el estrés le arruinaría la piel para su audición de mañana."
     # english: narrador "She claimed stress would ruin her skin before tomorrow's audition."
-    narrador "Он утверждал, что стресс испортит ему кожу перед завтрашним прослушиванием."
+    narrador "Она утверждала, что стресс испортит ей кожу перед завтрашним прослушиванием."
 
 # game/01_prologo.rpy:1206
 translate russian prologo_3f161c5d:
@@ -2651,7 +2651,7 @@ translate russian prologo_d3c3ec05:
 
     # narrador "Simplemente se ajustó los audífonos y se marchó a su habitación en completo silencio."
     # english: narrador "She simply adjusted her headphones and went to her room in complete silence."
-    narrador "Он просто надел наушники и в полной тишине пошёл в свою комнату."
+    narrador "Она просто надела наушники и в полной тишине пошла в свою комнату."
 
 # game/01_prologo.rpy:1212
 translate russian prologo_e3b27ef3:
@@ -2665,7 +2665,7 @@ translate russian prologo_a1f377e5:
 
     # narrador "Con reverencias. Y salió huyendo a su cuarto, prometiendo «estudiar el doble mañana»."
     # english: narrador "With bows. Then she fled to her room, promising to \"study twice as hard tomorrow.\""
-    narrador "С бантиками. И он убежал в свою комнату, пообещав «завтра учиться в два раза усерднее»."
+    narrador "С бантиками. И она убежала в свою комнату, пообещав «завтра учиться в два раза усерднее»."
 
 # game/01_prologo.rpy:1218
 translate russian prologo_02b95112:
@@ -2770,14 +2770,14 @@ translate russian prologo_9de89850:
 
     # itsuki "Mis hermanas y yo no somos un problema de matemáticas."
     # english: itsuki "My sisters and I are not a math problem."
-    itsuki "У нас с сестрами нет проблем с математикой."
+    itsuki "Мы с сёстрами — не математическая задача."
 
 # game/01_prologo.rpy:1270
 translate russian prologo_0789f591:
 
     # mc "Todavía no sé lo que son."
     # english: mc "I don't know what you are yet."
-    mc "Я до сих пор не знаю, что они из себя представляют."
+    mc "Я пока не знаю, что вы из себя представляете."
 
 # game/01_prologo.rpy:1276
 translate russian prologo_9b6b9021:
@@ -2798,7 +2798,7 @@ translate russian prologo_10b95e3f:
 
     # narrador "No sé qué fue lo que interpretó, pero no volvió a insistir."
     # english: narrador "I don't know what she read into it, but she didn't press the matter again."
-    narrador "Не знаю, что он истолковал, но он снова не стал настаивать."
+    narrador "Не знаю, что она истолковала, но больше она к этому не возвращалась."
 
 # game/01_prologo.rpy:1289
 translate russian prologo_65b62bc6:
@@ -2819,7 +2819,7 @@ translate russian prologo_5e09954b:
 
     # raiha "¡Hermanito! ¡Por fin!"
     # english: raiha "[mc]! Finally!"
-    raiha "Маленький брат! Наконец!"
+    raiha "[mc]! Наконец!"
 
 # game/01_prologo.rpy:1301
 translate russian prologo_eccdda0e:
@@ -2882,21 +2882,21 @@ translate russian prologo_a87659e0:
 
     # raiha "Mañana le ganas. ¡Tú siempre sacas el primer lugar!"
     # english: raiha "Beat her tomorrow! You always take first place!"
-    raiha "Завтра ты победишь его. Ты всегда на первом месте!"
+    raiha "Завтра ты победишь её. Ты всегда на первом месте!"
 
 # game/01_prologo.rpy:1328
 translate russian prologo_ee01d93a:
 
     # narrador "Se fue a su cuarto sin esperar a que le contestara."
     # english: narrador "She went off to her room without waiting for my answer."
-    narrador "Он ушёл в свою комнату, не дожидаясь моего ответа."
+    narrador "Она ушла в свою комнату, не дожидаясь моего ответа."
 
 # game/01_prologo.rpy:1330
 translate russian prologo_b691f933:
 
     # narrador "Me había esperado despierta solo para eso."
     # english: narrador "She'd stayed up waiting for me just for that."
-    narrador "Я ждал именно этого."
+    narrador "Она не спала и ждала меня только ради этого."
 
 # game/01_prologo.rpy:1335
 translate russian prologo_ccd7cb49:
@@ -2938,7 +2938,7 @@ translate russian prologo_e8e8cd42:
 
     # mc_pensamiento "Bien. Que sea difícil."
     # english: mc_pensamiento "Fine. Let it be hard."
-    mc_pensamiento "Хороший. Пусть это будет сложно."
+    mc_pensamiento "Хорошо. Пусть это будет сложно."
 
 # game/01_prologo.rpy:1350
 translate russian prologo_6ab2e41e:
@@ -3007,12 +3007,12 @@ translate russian strings:
     # game/01_prologo.rpy:490
     old "Sacar los apuntes. No le debo conversación."
     # english: "Notes out. I owe her no conversation."
-    new "Достать конспекты. Я не обязан с ним разговаривать."
+    new "Достать конспекты. Я не обязан с ней разговаривать."
 
     # game/01_prologo.rpy:509
     old "Explicarle por qué fui tan seco."
     # english: "Explain why I was so curt."
-    new "Объяснить ему, почему я был так резок."
+    new "Объяснить ей, почему я был так резок."
 
     # game/01_prologo.rpy:1243
     old "Porque me pagan."

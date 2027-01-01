@@ -54,14 +54,14 @@ translate russian beat_casa_5f60aa54:
 
     # narrador "Raiha estaba en la mesa, con su propio cuaderno abierto y la cena ya servida y fría."
     # english: narrador "Raiha was at the table, her own notebook open and dinner already served and cold."
-    narrador "Райха сидела за столом со своим открытой тетрадью, а ужин уже был подан и остыл."
+    narrador "Райха сидела за столом со своей открытой тетрадью, а ужин уже был подан и остыл."
 
 # game/02_cap1_beat_casa.rpy:53
 translate russian beat_casa_d9077e97:
 
     # raiha "¡Hermanito!"
     # english: raiha "[mc]!"
-    raiha "Маленький брат!"
+    raiha "[mc]!"
 
 # game/02_cap1_beat_casa.rpy:55
 translate russian beat_casa_5854804d:
@@ -89,14 +89,14 @@ translate russian beat_casa_80e67789:
 
     # raiha "Desde que eres tutor, siempre llegas tarde."
     # english: raiha "Ever since you became a tutor, you're always late."
-    raiha "Поскольку ты был репетитором, ты всегда опаздываешь."
+    raiha "С тех пор как ты стал репетитором, ты всегда опаздываешь."
 
 # game/02_cap1_beat_casa.rpy:66
 translate russian beat_casa_01339946:
 
     # narrador "Ya llevaba la cuenta."
     # english: narrador "She'd been keeping count."
-    narrador "Она уже вела счёт"
+    narrador "Она уже вела счёт."
 
 # game/02_cap1_beat_casa.rpy:74
 translate russian beat_casa_a6c75f14:
@@ -159,14 +159,14 @@ translate russian beat_casa_c30e9ef5:
 
     # raiha "¿Cuál?"
     # english: raiha "Which one?"
-    raiha "Который?"
+    raiha "Какую?"
 
 # game/02_cap1_beat_casa.rpy:95
 translate russian beat_casa_c276d614:
 
     # mc "Esta. No te la voy a resolver."
     # english: mc "This one. I'm not going to solve it for you."
-    mc "Этот. Я не собираюсь решать это за тебя."
+    mc "Вот эту. Я не собираюсь решать за тебя."
 
 # game/02_cap1_beat_casa.rpy:97
 translate russian beat_casa_024521c9:
@@ -180,14 +180,14 @@ translate russian beat_casa_ba6d65d5:
 
     # narrador "Levantó la vista de la hoja antes de corregir."
     # english: narrador "She looked up from the sheet before correcting it."
-    narrador "Прежде чем исправить, он оторвался от страницы."
+    narrador "Она подняла взгляд от листа, прежде чем исправить его."
 
 # game/02_cap1_beat_casa.rpy:103
 translate russian beat_casa_cc437ce5:
 
     # narrador "Dejó el lápiz sobre la mesa, despacio."
     # english: narrador "She set the pencil down on the table, slowly."
-    narrador "Он медленно положил карандаш на стол."
+    narrador "Она медленно положила карандаш на стол."
 
 # game/02_cap1_beat_casa.rpy:105
 translate russian beat_casa_15c469f9:
@@ -222,7 +222,7 @@ translate russian beat_casa_710a763e:
 
     # narrador "Lo dijo sin mala intención."
     # english: narrador "She said it without meaning anything by it."
-    narrador "Он сказал это без плохих намерений."
+    narrador "Она сказала это без плохих намерений."
 
 # game/02_cap1_beat_casa.rpy:115
 translate russian beat_casa_76cab158:
@@ -236,7 +236,7 @@ translate russian beat_casa_ac6688d5:
 
     # mc_pensamiento "Llevo semanas diciéndoles a cinco personas «no te lo voy a resolver, solo mira si está bien»."
     # english: mc_pensamiento "For weeks I've been telling five people \"I won't solve it for you, just check if it's right.\""
-    mc_pensamiento "Я уже несколько недель говорил пяти людям: «Я не собираюсь решать эту проблему за тебя, просто посмотри, все ли в порядке»."
+    mc_pensamiento "Я уже несколько недель говорю пятерым: «За тебя не решу, просто проверь, верно ли»."
 
 # game/02_cap1_beat_casa.rpy:119
 translate russian beat_casa_dd27313c:
@@ -271,7 +271,7 @@ translate russian beat_casa_8ba2b53e:
 
     # narrador "Volvió a mirar su hoja, ya sin el mismo ánimo de antes."
     # english: narrador "She went back to her sheet, her spirits not what they'd been."
-    narrador "Он снова взглянул на свою газету, уже не в том духе, как прежде."
+    narrador "Она снова взглянула на свой лист, уже не в том духе, как прежде."
 
 # game/02_cap1_beat_casa.rpy:129
 translate russian beat_casa_82622c66:
@@ -369,7 +369,7 @@ translate russian beat_casa_85a7eb1c:
 
     # mc "El mío ya lo rendí hace un mes, cuando dijiste que sí por mí."
     # english: mc "Mine I took a month ago, when you said yes for me."
-    mc "Мой я уже сдавал месяц назад, когда ты сказал мне «да»."
+    mc "Свой я уже сдал месяц назад, когда ты сказал за меня «да»."
 
 # game/02_cap1_beat_casa.rpy:176
 translate russian beat_casa_12b45cd6:
@@ -432,7 +432,7 @@ translate russian beat_casa_ac360412:
 
     # raiha "Pregúntale cómo está, no cuánto pagan."
     # english: raiha "Ask him how he is, not how much they're paying."
-    raiha "Спрашивай их, как они, а не сколько они платят."
+    raiha "Спроси его, как он, а не сколько платят."
 
 # game/02_cap1_beat_casa.rpy:197
 translate russian beat_casa_7a173849:
@@ -460,7 +460,7 @@ translate russian beat_casa_74bf1fd6:
 
     # mc "Las cinco van a salir bien."
     # english: mc "All five will pass."
-    mc "У всех пятерых всё будет хорошо."
+    mc "Все пять сдадут."
 
 # game/02_cap1_beat_casa.rpy:205
 translate russian beat_casa_0bc2ab0a:
@@ -523,7 +523,7 @@ translate russian beat_casa_11959dbd:
 
     # narrador "Raiha se quedó mirando la puerta de su cuarto un momento más de lo necesario."
     # english: narrador "Raiha kept looking at his door a moment longer than she needed to."
-    narrador "Райха смотрела на дверь своей комнаты на мгновение дольше, чем необходимо."
+    narrador "Райха дольше необходимого смотрела на дверь его комнаты."
 
 # game/02_cap1_beat_casa.rpy:231
 translate russian beat_casa_685459be:
@@ -558,14 +558,14 @@ translate russian beat_casa_e6b2a6dd:
 
     # raiha "La de estar haciendo cuentas."
     # english: raiha "The one where you're doing the math."
-    raiha "Это делать математику."
+    raiha "То, где ты ведёшь подсчёты."
 
 # game/02_cap1_beat_casa.rpy:244
 translate russian beat_casa_26bb3e75:
 
     # mc_pensamiento "No le contesté. No sabía si era verdad."
     # english: mc_pensamiento "I didn't answer. I didn't know if it was true."
-    mc_pensamiento "Я ему не ответил. Я не знал, правда ли это."
+    mc_pensamiento "Я ей не ответил. Я не знал, правда ли это."
 
 # game/02_cap1_beat_casa.rpy:259
 translate russian beat_casa_4bd44ea7:
@@ -628,7 +628,7 @@ translate russian beat_casa_196182ef:
 
     # mc_pensamiento "Ninguna aprobó todavía."
     # english: mc_pensamiento "None of them has passed yet."
-    mc_pensamiento "Ни одна ещё не сдала"
+    mc_pensamiento "Ни одна ещё не сдала."
 
 # game/02_cap1_beat_casa.rpy:284
 translate russian beat_casa_f81e4341:
@@ -670,35 +670,35 @@ translate russian bcl_ichika_78006a06:
 
     # mc_pensamiento "Ichika fue la primera cara que vi en ese departamento."
     # english: mc_pensamiento "Ichika was the first face I saw in that apartment."
-    mc_pensamiento "Ичика была первой лицом, которое я увидел в этой квартире."
+    mc_pensamiento "Ичика была первым лицом, которое я увидел в этой квартире."
 
 # game/02_cap1_beat_casa.rpy:369
 translate russian bcl_ichika_57dea60d:
 
     # mc_pensamiento "Me abrió la puerta con una sonrisa fácil, como si llevara un rato esperándome."
     # english: mc_pensamiento "She opened the door with an easy smile, as if she'd been waiting for me a while."
-    mc_pensamiento "Он открыл мне дверь с легкой улыбкой, как будто ждал меня какое-то время."
+    mc_pensamiento "Она открыла мне дверь с легкой улыбкой, как будто ждала меня какое-то время."
 
 # game/02_cap1_beat_casa.rpy:371
 translate russian bcl_ichika_81179cc9:
 
     # mc_pensamiento "Pidió perdón por adelantado por el desorden, el ruido y todo lo que iba a ver."
     # english: mc_pensamiento "She apologized in advance for the mess, the noise, and everything I was about to see."
-    mc_pensamiento "Он заранее извинился за беспорядок, шум и все, что ему предстояло увидеть."
+    mc_pensamiento "Она заранее извинилась за беспорядок, шум и всё, что мне предстояло увидеть."
 
 # game/02_cap1_beat_casa.rpy:373
 translate russian bcl_ichika_e49073b3:
 
     # mc_pensamiento "Resultó que lo decía en serio."
     # english: mc_pensamiento "Turns out she meant it."
-    mc_pensamiento "Оказалось, что он имел это в виду."
+    mc_pensamiento "Оказалось, что она имела это в виду."
 
 # game/02_cap1_beat_casa.rpy:375
 translate russian bcl_ichika_26a8d439:
 
     # mc_pensamiento "Al día siguiente fingió dormir para no contestar una hoja que ya habían decidido fallar."
     # english: mc_pensamiento "The next day she faked sleep to avoid a sheet they'd all agreed to fail."
-    mc_pensamiento "На следующий день он притворился спящим, чтобы не отвечать на статью, которую они уже решили провалить."
+    mc_pensamiento "На следующий день она притворилась спящей, чтобы не отвечать на лист, который они уже решили провалить."
 
 # game/02_cap1_beat_casa.rpy:377
 translate russian bcl_ichika_71e20d90:
@@ -712,7 +712,7 @@ translate russian bcl_ichika_d4bcd53b:
 
     # mc_pensamiento "Mentía tan bien que casi daba gusto. Casi."
     # english: mc_pensamiento "She lied so well it was almost a pleasure. Almost."
-    mc_pensamiento "Он лгал так хорошо, что это было почти удовольствием. Почти."
+    mc_pensamiento "Она лгала так хорошо, что это было почти удовольствием. Почти."
 
 # game/02_cap1_beat_casa.rpy:383
 translate russian bcl_ichika_6d8a9f80:
@@ -733,28 +733,28 @@ translate russian bcl_ichika_a69bdbc7:
 
     # mc_pensamiento "A su lado, dos latas de energizante. Una de ellas, abollada."
     # english: mc_pensamiento "Next to her, two cans of energy drink. One of them dented."
-    mc_pensamiento "Рядом с ним две банки энерджайзера. Один из них, помятый."
+    mc_pensamiento "Рядом с ней две банки энергетика. Одна помятая."
 
 # game/02_cap1_beat_casa.rpy:389
 translate russian bcl_ichika_d89b6a17:
 
     # mc_pensamiento "Y un horario con tres columnas superpuestas y algo tachado que no quiso que leyera."
     # english: mc_pensamiento "And a schedule with three overlapping columns and something crossed out she didn't want me to read."
-    mc_pensamiento "И расписание с тремя перекрывающимися столбцами и чем-то перечеркнутым, что он не хотел, чтобы я читал."
+    mc_pensamiento "И расписание с тремя перекрывающимися столбцами и чем-то перечеркнутым, что она не хотела, чтобы я читал."
 
 # game/02_cap1_beat_casa.rpy:391
 translate russian bcl_ichika_cc537d41:
 
     # mc_pensamiento "Al despertar, durante medio segundo, no hubo actuación."
     # english: mc_pensamiento "When she woke up, for half a second, there was no act."
-    mc_pensamiento "Когда я проснулся, полсекунды не было никаких действий."
+    mc_pensamiento "Когда она проснулась, полсекунды не было никакой игры."
 
 # game/02_cap1_beat_casa.rpy:393
 translate russian bcl_ichika_292e57fb:
 
     # mc_pensamiento "Dijo «perdí la tarde entera» sin nada de teatro en la voz."
     # english: mc_pensamiento "She said \"I lost the whole afternoon\" with no theater in her voice at all."
-    mc_pensamiento "Он сказал: «Я потратил весь день впустую» без всякого театральности в голосе."
+    mc_pensamiento "Она сказала: «Я потратила весь день впустую» без всякого театральности в голосе."
 
 # game/02_cap1_beat_casa.rpy:395
 translate russian bcl_ichika_6b06d1dd:
@@ -782,28 +782,28 @@ translate russian bcl_ichika_c3252961:
 
     # mc_pensamiento "Las audiciones, las clases, fingir que puede con las dos."
     # english: mc_pensamiento "The auditions, the classes, pretending she can handle both."
-    mc_pensamiento "Прослушивания, занятия, притворяясь, что он может делать и то, и другое."
+    mc_pensamiento "Прослушивания, занятия, притворяясь, что она может делать и то, и другое."
 
 # game/02_cap1_beat_casa.rpy:405
 translate russian bcl_ichika_f4b089da:
 
     # mc_pensamiento "Y que a la audición del primer día no llegó. Se durmió en el tren."
     # english: mc_pensamiento "And that she never made it to the first day's audition. She fell asleep on the train."
-    mc_pensamiento "И он не пришёл на прослушивание в первый день. Он уснул в поезде."
+    mc_pensamiento "И она не пришла на прослушивание в первый день. Она уснула в поезде."
 
 # game/02_cap1_beat_casa.rpy:407
 translate russian bcl_ichika_50e80e5a:
 
     # mc_pensamiento "No creo que me lo dijera a mí. Creo que se le escapó."
     # english: mc_pensamiento "I don't think she meant to tell me. I think it slipped out."
-    mc_pensamiento "Я не думаю, что он сказал это мне. Я думаю, он это пропустил."
+    mc_pensamiento "Я не думаю, что она сказала это мне. Я думаю, это у неё вырвалось."
 
 # game/02_cap1_beat_casa.rpy:409
 translate russian bcl_ichika_44bca4e6:
 
     # mc_pensamiento "Al día siguiente me contó que había dormido siete horas y cuarto. Y que redondeaba hacia arriba."
     # english: mc_pensamiento "The next day she told me she'd slept seven and a quarter hours. And that she rounded up."
-    mc_pensamiento "На следующий день он рассказал мне, что проспал семь с четвертью часов. И это округлилось."
+    mc_pensamiento "На следующий день она рассказала мне, что проспала семь с четвертью часов. И что округлила."
 
 # game/02_cap1_beat_casa.rpy:411
 translate russian bcl_ichika_028793da:
@@ -831,42 +831,42 @@ translate russian bcl_ichika_e4fde5ac:
 
     # mc_pensamiento "Se rió de verdad. Fue un buen rato."
     # english: mc_pensamiento "She laughed for real. It was a good while."
-    mc_pensamiento "Он действительно смеялся. Это было хорошее время."
+    mc_pensamiento "Она смеялась по-настоящему. Довольно долго."
 
 # game/02_cap1_beat_casa.rpy:421
 translate russian bcl_ichika_cc24bff4:
 
     # mc_pensamiento "Pero mientras hablábamos del dragón, las latas siguieron sin explicación."
     # english: mc_pensamiento "But while we talked about the dragon, the cans stayed unexplained."
-    mc_pensamiento "Но пока мы говорили о драконе, банки продолжали без объяснений."
+    mc_pensamiento "Но пока мы говорили о драконе, банки так и остались без объяснений."
 
 # game/02_cap1_beat_casa.rpy:423
 translate russian bcl_ichika_51e5f224:
 
     # mc_pensamiento "Al día siguiente bautizó al dragón «Contrato». Dice que es su mejor material."
     # english: mc_pensamiento "The next day she named the dragon \"Contract.\" She says it's her best material."
-    mc_pensamiento "На следующий день он назвал дракона «Контракт». Он говорит, что это его лучший материал."
+    mc_pensamiento "На следующий день она назвала дракона «Контракт». Она говорит, что это её лучший материал."
 
 # game/02_cap1_beat_casa.rpy:427
 translate russian bcl_ichika_8b765788:
 
     # mc_pensamiento "Le dije que si tenía energía para chistes, la tenía para estudiar."
     # english: mc_pensamiento "I told her that if she had the energy for jokes, she had the energy to study."
-    mc_pensamiento "Я сказал ему, что если у него есть энергия для шуток, то она есть для учебы."
+    mc_pensamiento "Я сказал ей, что если у неё есть энергия для шуток, то она есть и для учёбы."
 
 # game/02_cap1_beat_casa.rpy:429
 translate russian bcl_ichika_7df1aaf7:
 
     # mc_pensamiento "No se enfadó. Contestó «tienes razón» sonriendo y guardó el guion sin doblarlo."
     # english: mc_pensamiento "She didn't get angry. She said \"you're right,\" smiling, and put the script away without folding it."
-    mc_pensamiento "Он не рассердился. Он ответил: «Ты прав», улыбаясь, и убрал сценарий, не складывая его."
+    mc_pensamiento "Она не рассердилась. Она ответила: «Ты прав», улыбаясь, и убрала сценарий, не складывая его."
 
 # game/02_cap1_beat_casa.rpy:431
 translate russian bcl_ichika_2caba786:
 
     # mc_pensamiento "Fue correcta conmigo. Solo... correcta."
     # english: mc_pensamiento "She was polite with me. Just... polite."
-    mc_pensamiento "Она была вежлива со мной. Просто... вежлива"
+    mc_pensamiento "Она была вежлива со мной. Просто... вежлива."
 
 # game/02_cap1_beat_casa.rpy:433
 translate russian bcl_ichika_eb5a4ce9:
@@ -880,28 +880,28 @@ translate russian bcl_ichika_77efec47:
 
     # mc_pensamiento "Me recibió con mi nombre y nada más."
     # english: mc_pensamiento "She greeted me by name and nothing more."
-    mc_pensamiento "Он приветствовал меня, назвав моё имя и ничего больше."
+    mc_pensamiento "Она приветствовала меня, назвав моё имя и ничего больше."
 
 # game/02_cap1_beat_casa.rpy:437
 translate russian bcl_ichika_0b47b198:
 
     # mc_pensamiento "Antes de irnos le llegó un mensaje: un papel nuevo en la obra de primavera."
     # english: mc_pensamiento "Before we left she got a message: a new part in the spring play."
-    mc_pensamiento "Перед нашим отъездом он получил сообщение: новая роль в весеннем спектакле."
+    mc_pensamiento "Перед нашим отъездом она получила сообщение: новая роль в весеннем спектакле."
 
 # game/02_cap1_beat_casa.rpy:439
 translate russian bcl_ichika_413d1aae:
 
     # mc_pensamiento "Dijo que sí sin pensarlo, con una agenda que ya no le cabía."
     # english: mc_pensamiento "She said yes without thinking, with a schedule that no longer had room."
-    mc_pensamiento "Он сказал «да», не задумываясь об этом, с повесткой дня, которая ему больше не подходила."
+    mc_pensamiento "Она сказала «да», не задумываясь, с расписанием, в которое уже ничего не влезало."
 
 # game/02_cap1_beat_casa.rpy:441
 translate russian bcl_ichika_cb812c7a:
 
     # mc_pensamiento "Ni siquiera contestó el mensaje. Lo guardó, como guarda todo lo demás."
     # english: mc_pensamiento "She didn't even answer the message. She stored it away, like everything else."
-    mc_pensamiento "Он даже не ответил на сообщение. Он сохранил это, как и всё остальное."
+    mc_pensamiento "Она даже не ответила на сообщение. Она убрала его, как убирает всё остальное."
 
 # game/02_cap1_beat_casa.rpy:445
 translate russian bcl_ichika_dbd63c04:
@@ -915,21 +915,21 @@ translate russian bcl_ichika_e49d2560:
 
     # mc_pensamiento "No sabe cuántas horas durmió."
     # english: mc_pensamiento "She doesn't know how many hours she slept."
-    mc_pensamiento "Он не знает, сколько часов он спал."
+    mc_pensamiento "Она не знает, сколько часов она спала."
 
 # game/02_cap1_beat_casa.rpy:449
 translate russian bcl_ichika_efdf0a39:
 
     # mc_pensamiento "Pero sabe cuánto tarda un tren, cuánto la estación y cuánto cambiarse."
     # english: mc_pensamiento "But she knows how long the train takes, how long the station, and how long to change."
-    mc_pensamiento "Но он знает, сколько времени идёт поезд, сколько времени занимает станция и сколько нужно пересаживаться."
+    mc_pensamiento "Но она знает, сколько времени идёт поезд, сколько времени занимает станция и сколько нужно пересаживаться."
 
 # game/02_cap1_beat_casa.rpy:451
 translate russian bcl_ichika_5dc84379:
 
     # mc_pensamiento "Lo dijo de corrido, sin contar con los dedos. Y después lo llamó «ser organizada»."
     # english: mc_pensamiento "She rattled it off, no counting on her fingers. And then called it \"being organized.\""
-    mc_pensamiento "Он сказал это сразу, не считая пальцев. И тогда он назвал это «организованностью»."
+    mc_pensamiento "Она сказала это сразу, не считая пальцев. И тогда она назвала это «организованностью»."
 
 # game/02_cap1_beat_casa.rpy:453
 translate russian bcl_ichika_3a14f24f:
@@ -943,28 +943,28 @@ translate russian bcl_ichika_39e0ffbc:
 
     # mc_pensamiento "A Ichika no fui a buscarla."
     # english: mc_pensamiento "I didn't go looking for Ichika."
-    mc_pensamiento "Я не искал Ичика."
+    mc_pensamiento "Я не искал Ичику."
 
 # game/02_cap1_beat_casa.rpy:463
 translate russian bcl_ichika_53f82ca3:
 
     # mc_pensamiento "La primera vez me abrió la puerta con una sonrisa fácil y una disculpa por adelantado."
     # english: mc_pensamiento "The first time, she opened the door with an easy smile and an apology in advance."
-    mc_pensamiento "В первый раз он открыл мне дверь с легкой улыбкой и заранее извинившись."
+    mc_pensamiento "В первый раз она открыла мне дверь с легкой улыбкой и заранее извинившись."
 
 # game/02_cap1_beat_casa.rpy:465
 translate russian bcl_ichika_9aa32e06:
 
     # mc_pensamiento "Al día siguiente me dijo que su audición había sido un éxito. No dijo de qué."
     # english: mc_pensamiento "The next day she told me her audition had been a success. She didn't say for what."
-    mc_pensamiento "На следующий день он сообщил мне, что его прослушивание прошло успешно. Он не сказал что."
+    mc_pensamiento "На следующий день она сообщила мне, что её прослушивание прошло успешно. Она не сказала что."
 
 # game/02_cap1_beat_casa.rpy:467
 translate russian bcl_ichika_f69b4bdc:
 
     # mc_pensamiento "Después fingió dormir para tapar una hoja que había contestado mal a propósito."
     # english: mc_pensamiento "Then she faked sleep to cover a sheet she'd answered wrong on purpose."
-    mc_pensamiento "Затем он притворился спящим, чтобы прикрыть листок бумаги, на который он специально ответил неправильно."
+    mc_pensamiento "Затем она притворилась спящей, чтобы прикрыть листок бумаги, на который она специально ответила неправильно."
 
 # game/02_cap1_beat_casa.rpy:469
 translate russian bcl_ichika_694ec301:
@@ -978,7 +978,7 @@ translate russian bcl_ichika_baa93128:
 
     # mc_pensamiento "Cuando se enteró de que no la había elegido, soltó que había ensayado tres reacciones."
     # english: mc_pensamiento "When she found out I hadn't picked her, she blurted out that she'd rehearsed three reactions."
-    mc_pensamiento "Когда она узнала, что он не выбрал её, она сказала, что отрепетировала три реакции."
+    mc_pensamiento "Когда она узнала, что я не выбрал её, она сказала, что отрепетировала три реакции."
 
 # game/02_cap1_beat_casa.rpy:473
 translate russian bcl_ichika_35bbbdc5:
@@ -999,35 +999,35 @@ translate russian bcl_ichika_68584b70:
 
     # mc_pensamiento "Cuando sonríe, parece que se acomoda un disfraz."
     # english: mc_pensamiento "When she smiles, it looks like she's adjusting a costume."
-    mc_pensamiento "Когда он улыбается, кажется, что он надевает костюм."
+    mc_pensamiento "Когда она улыбается, кажется, что она надевает костюм."
 
 # game/02_cap1_beat_casa.rpy:479
 translate russian bcl_ichika_ab238ef0:
 
     # mc_pensamiento "No sé si sigue actuando o si dejó de hacerlo."
     # english: mc_pensamiento "I can't tell if she's still acting or if she stopped."
-    mc_pensamiento "Я не знаю, продолжает ли он играть или перестал играть."
+    mc_pensamiento "Я не знаю, продолжает ли она играть или перестала играть."
 
 # game/02_cap1_beat_casa.rpy:500
 translate russian bcl_nino_f98af9d1:
 
     # mc_pensamiento "Nino fue la segunda, y la primera en dejarme claro que sobraba."
     # english: mc_pensamiento "Nino was the second, and the first to make it clear I was in the way."
-    mc_pensamiento "Нино была второй и первой, кто дала мне понять, что я здесь лишний."
+    mc_pensamiento "Нино была второй и первой, кто заставил меня понять, что я здесь лишний."
 
 # game/02_cap1_beat_casa.rpy:502
 translate russian bcl_nino_ed20ab6c:
 
     # mc_pensamiento "«¿A quién diablos le abriste la puerta?», dijo, sin saber siquiera mi nombre."
     # english: mc_pensamiento "\"Who the heck did you just open the door for?\" she said, not even knowing my name."
-    mc_pensamiento "— Кому, чёрт возьми, ты открыл дверь? — сказал он, даже не зная моего имени."
+    mc_pensamiento "— Кому, чёрт возьми, ты открыл дверь? — сказала она, даже не зная моего имени."
 
 # game/02_cap1_beat_casa.rpy:504
 translate russian bcl_nino_ee82f6ed:
 
     # mc_pensamiento "Me dio una semana. Después dijo que el último tutor había durado cuatro días."
     # english: mc_pensamiento "She gave me a week. Then she said the last tutor had lasted four days."
-    mc_pensamiento "Он дал мне неделю. Потом он сказал, что последний репетитор продержался четыре дня."
+    mc_pensamiento "Она дала мне неделю. Потом она сказала, что последний репетитор продержался четыре дня."
 
 # game/02_cap1_beat_casa.rpy:506
 translate russian bcl_nino_c0dab4b1:
@@ -1041,28 +1041,28 @@ translate russian bcl_nino_970f2289:
 
     # mc_pensamiento "Al día siguiente organizó a las cinco para que contestaran igual de mal."
     # english: mc_pensamiento "The next day she got all five of them to answer equally badly."
-    mc_pensamiento "На следующий день он организовал пятерку, чтобы ответить так же плохо."
+    mc_pensamiento "На следующий день она организовала всех пятерых, чтобы они ответили так же плохо."
 
 # game/02_cap1_beat_casa.rpy:510
 translate russian bcl_nino_b69b5ff3:
 
     # mc_pensamiento "Cinco hojas, seis errores idénticos y un informe listo para su padre."
     # english: mc_pensamiento "Five sheets, six identical mistakes, and a report ready for her father."
-    mc_pensamiento "Пять страниц, шесть одинаковых ошибок и отчет для отца готов."
+    mc_pensamiento "Пять листов, шесть одинаковых ошибок, и отчёт для отца готов."
 
 # game/02_cap1_beat_casa.rpy:512
 translate russian bcl_nino_57493a12:
 
     # mc_pensamiento "Pero cuando leí una frase en inglés con mi peor acento, no pudo evitarlo."
     # english: mc_pensamiento "But when I read an English sentence in my worst accent, she couldn't help herself."
-    mc_pensamiento "Но когда я прочитал предложение на английском языке с моим худшим акцентом, он не смог сдержаться."
+    mc_pensamiento "Но когда я прочитал предложение на английском языке с моим худшим акцентом, она не смогла сдержаться."
 
 # game/02_cap1_beat_casa.rpy:514
 translate russian bcl_nino_8323ffaa:
 
     # mc_pensamiento "Me corrigió. Molesta, en mitad de la discusión, sin pensarlo."
     # english: mc_pensamiento "She corrected me. Annoyed, mid-argument, without thinking."
-    mc_pensamiento "Он поправил меня. Раздраженный, в середине обсуждения, не задумываясь об этом."
+    mc_pensamiento "Она поправила меня. Раздражённая, в середине обсуждения, не задумываясь об этом."
 
 # game/02_cap1_beat_casa.rpy:516
 translate russian bcl_nino_9331753d:
@@ -1083,35 +1083,35 @@ translate russian bcl_nino_03467670:
 
     # mc_pensamiento "Leía las etiquetas de corrido, moviendo apenas los labios."
     # english: mc_pensamiento "She was reading the labels straight through, barely moving her lips."
-    mc_pensamiento "Он быстро прочитал этикетки, едва шевеля губами."
+    mc_pensamiento "Она быстро прочитала этикетки, едва шевеля губами."
 
 # game/02_cap1_beat_casa.rpy:524
 translate russian bcl_nino_ad3e4e34:
 
     # mc_pensamiento "Llevaba una tarjeta de receta escrita a mano, vieja, de alguien que no era ella."
     # english: mc_pensamiento "She carried a handwritten recipe card, old, from someone who wasn't her."
-    mc_pensamiento "У неё была старая рукописная карточка с рецептами, полученная кем-то другим, кроме неё."
+    mc_pensamiento "У неё была старая рукописная карточка с рецептами, написанная кем-то другим, не ею."
 
 # game/02_cap1_beat_casa.rpy:526
 translate russian bcl_nino_756c16d3:
 
     # mc_pensamiento "Lo leyó todo sin buscar una sola palabra. Y cuando intentó explicar cómo, se trabó."
     # english: mc_pensamiento "She read all of it without looking up a single word. And when she tried to explain how, she stalled."
-    mc_pensamiento "Он прочитал всё это, не ища ни единого слова. И когда он попытался объяснить, как это сделать, он застрял."
+    mc_pensamiento "Она прочитала всё, не ища ни слова. И когда пыталась объяснить как, запнулась."
 
 # game/02_cap1_beat_casa.rpy:528
 translate russian bcl_nino_c9c7bb09:
 
     # mc_pensamiento "«No es lo mismo leer que...» Y no terminó la frase."
     # english: mc_pensamiento "\"Reading isn't the same as...\" And she didn't finish the sentence."
-    mc_pensamiento "«Чтение – это не то же самое, что…» И он не закончил предложение."
+    mc_pensamiento "«Чтение – это не то же самое, что…» И она не закончила предложение."
 
 # game/02_cap1_beat_casa.rpy:530
 translate russian bcl_nino_660cf7b1:
 
     # mc_pensamiento "Luego, por una vez, habló de más: dijo que los tutores anteriores también sonreían el primer día."
     # english: mc_pensamiento "Then, for once, she said too much: the earlier tutors smiled on the first day too."
-    mc_pensamiento "Потом на этот раз он слишком много говорил: сказал, что предыдущие репетиторы тоже улыбались в первый день."
+    mc_pensamiento "Потом она впервые сказала лишнее: предыдущие репетиторы в первый день тоже улыбались."
 
 # game/02_cap1_beat_casa.rpy:532
 translate russian bcl_nino_0dafda5e:
@@ -1125,77 +1125,77 @@ translate russian bcl_nino_ab122f0f:
 
     # mc_pensamiento "Su desconfianza es con cualquiera que ocupe este puesto."
     # english: mc_pensamiento "Her distrust is for whoever holds this job."
-    mc_pensamiento "Его недоверие относится ко всем, кто занимает эту позицию."
+    mc_pensamiento "Её недоверие относится ко всем, кто занимает эту позицию."
 
 # game/02_cap1_beat_casa.rpy:538
 translate russian bcl_nino_a0c299e2:
 
     # mc_pensamiento "Le dije que tenía razón en desconfiar y que solo el tiempo lo demostraría."
     # english: mc_pensamiento "I told her she was right not to trust me, and that only time would prove it."
-    mc_pensamiento "Я сказал ему, что он прав в своих подозрениях и что только время это докажет."
+    mc_pensamiento "Я сказал ей, что она права в своих подозрениях и что только время это докажет."
 
 # game/02_cap1_beat_casa.rpy:540
 translate russian bcl_nino_3e550729:
 
     # mc_pensamiento "Dijo que era la primera vez que alguien no le prometía nada."
     # english: mc_pensamiento "She said it was the first time anyone hadn't promised her anything."
-    mc_pensamiento "Он сказал, что это первый раз, когда ему ничего не обещали."
+    mc_pensamiento "Она сказала, что это первый раз, когда ей ничего не обещали."
 
 # game/02_cap1_beat_casa.rpy:542
 translate russian bcl_nino_2e19c30e:
 
     # mc_pensamiento "Eso no significa que confíe en mí. Lo dejó bien claro."
     # english: mc_pensamiento "That doesn't mean she trusts me. She made that very clear."
-    mc_pensamiento "Это не значит, что он мне доверяет. Он дал это очень ясно."
+    mc_pensamiento "Это не значит, что она мне доверяет. Она дала это очень ясно."
 
 # game/02_cap1_beat_casa.rpy:544
 translate russian bcl_nino_7352613b:
 
     # mc_pensamiento "Pero al día siguiente me ordenó comer algo antes de clases, y se le olvidó cruzar los brazos."
     # english: mc_pensamiento "But the next day she ordered me to eat something before class, and forgot to cross her arms."
-    mc_pensamiento "Но на следующий день он велел мне что-нибудь съесть перед уроком и забыл скрестить руки."
+    mc_pensamiento "Но на следующий день она велела мне что-нибудь съесть перед уроком и забыла скрестить руки."
 
 # game/02_cap1_beat_casa.rpy:548
 translate russian bcl_nino_00e01477:
 
     # mc_pensamiento "Le cargué una cesta sin decir nada y terminó caminando a mi lado sin discutirlo."
     # english: mc_pensamiento "I carried her basket without a word, and she ended up walking beside me without arguing."
-    mc_pensamiento "Я понёс ему корзину, ничего не сказав, и в итоге он пошёл рядом со мной, не споря."
+    mc_pensamiento "Я нёс её корзину, ничего не сказав, и в итоге она пошла рядом со мной, не споря."
 
 # game/02_cap1_beat_casa.rpy:550
 translate russian bcl_nino_5a34f4cd:
 
     # mc_pensamiento "«Esto no significa nada», dijo. Fue lo más parecido a un gracias que iba a sacarle."
     # english: mc_pensamiento "\"This doesn't mean anything,\" she said. It was the closest thing to a thank-you I'd get out of her."
-    mc_pensamiento "«Это ничего не значит», — сказал он. Это было самое близкое к благодарности, которое я собирался получить от него."
+    mc_pensamiento "«Это ничего не значит», — сказала она. Ближе к «спасибо» я от неё не дождусь."
 
 # game/02_cap1_beat_casa.rpy:554
 translate russian bcl_nino_a6bfa3c0:
 
     # mc_pensamiento "Le prometí que yo sí iba a durar."
     # english: mc_pensamiento "I promised her I would last."
-    mc_pensamiento "Я пообещал ему, что продержусь."
+    mc_pensamiento "Я пообещал ей, что продержусь."
 
 # game/02_cap1_beat_casa.rpy:556
 translate russian bcl_nino_94ba9a70:
 
     # mc_pensamiento "Se rió, pero no de gracia: eso mismo había dicho el que llegó antes que yo."
     # english: mc_pensamiento "She laughed, but not because it was funny: the one before me had said exactly that."
-    mc_pensamiento "Он засмеялся, но не от юмора: так сказал тот, кто приехал раньше меня."
+    mc_pensamiento "Она засмеялась, но не от юмора: то же самое сказал тот, кто пришёл раньше меня."
 
 # game/02_cap1_beat_casa.rpy:558
 translate russian bcl_nino_80af353e:
 
     # mc_pensamiento "Me dijo que anotara la fecha. Que cuando me fuera, me la iba a recordar."
     # english: mc_pensamiento "She told me to write down the date. That when I left, she'd remind me of it."
-    mc_pensamiento "Он сказал мне записать дату. Что, когда я уйду, он напомнит мне о ней."
+    mc_pensamiento "Она сказала мне записать дату. Что, когда я уйду, она напомнит мне о ней."
 
 # game/02_cap1_beat_casa.rpy:560
 translate russian bcl_nino_47259f82:
 
     # mc_pensamiento "Mientras la acompañaba a la salida, la llamó su padre."
     # english: mc_pensamiento "While I walked her to the exit, her father called."
-    mc_pensamiento "Когда он проводил её, ей позвонил отец."
+    mc_pensamiento "Пока я провожал её к выходу, ей позвонил отец."
 
 # game/02_cap1_beat_casa.rpy:562
 translate russian bcl_nino_fcb7020b:
@@ -1230,7 +1230,7 @@ translate russian bcl_nino_a34cfc27:
 
     # mc_pensamiento "Dijo que no se trataba de mí, sino de que iba a durar lo mismo que los anteriores."
     # english: mc_pensamiento "She said it wasn't about me, but about how I'd last as long as the others."
-    mc_pensamiento "Он сказал, что это не обо мне, но что это продлится так же, как и предыдущие."
+    mc_pensamiento "Она сказала, что это не обо мне, но что это продлится так же, как и предыдущие."
 
 # game/02_cap1_beat_casa.rpy:574
 translate russian bcl_nino_4cbdff67:
@@ -1251,7 +1251,7 @@ translate russian bcl_nino_76d04cf5:
 
     # mc_pensamiento "Y que a ella le toca juntar los pedazos de las cuatro porque es la única que nunca se ilusionó."
     # english: mc_pensamiento "And that she's stuck picking up the pieces for all four, since she's the only one who never hoped."
-    mc_pensamiento "И что настала её очередь складывать кусочки этой четверки воедино, потому что она единственная, кто никогда не волновался."
+    mc_pensamiento "И ей приходится собирать кусочки всех четырёх, ведь она единственная, кто не ждёт хорошего."
 
 # game/02_cap1_beat_casa.rpy:580
 translate russian bcl_nino_6bf45a0d:
@@ -1265,14 +1265,14 @@ translate russian bcl_nino_637efb45:
 
     # mc_pensamiento "Se detuvo con la taza a medio camino y dijo que no había dicho nada de eso."
     # english: mc_pensamiento "She stopped with the cup halfway up and said she hadn't said any of that."
-    mc_pensamiento "Он остановился с чашкой на полпути и сказал, что ничего подобного не говорил."
+    mc_pensamiento "Она остановилась с чашкой на полпути и сказала, что ничего подобного не говорила."
 
 # game/02_cap1_beat_casa.rpy:584
 translate russian bcl_nino_169af1fa:
 
     # mc_pensamiento "Lo había dicho todo."
     # english: mc_pensamiento "She had said all of it."
-    mc_pensamiento "Он все сказал."
+    mc_pensamiento "Она все сказала."
 
 # game/02_cap1_beat_casa.rpy:588
 translate russian bcl_nino_3cf2b1d5:
@@ -1293,7 +1293,7 @@ translate russian bcl_nino_9dcdfbd0:
 
     # mc_pensamiento "Desde el segundo día: organizó a las cinco para que fallaran juntas."
     # english: mc_pensamiento "Since the second day: she got all five of them to fail together."
-    mc_pensamiento "Со второго дня: он организовал пятёрку, чтобы они вместе потерпели неудачу."
+    mc_pensamiento "Со второго дня: она организовала пятёрку, чтобы они вместе потерпели неудачу."
 
 # game/02_cap1_beat_casa.rpy:594
 translate russian bcl_nino_a45df594:
@@ -1314,14 +1314,14 @@ translate russian bcl_nino_4dff0169:
 
     # mc_pensamiento "Cuando supo que no la había buscado dijo que le daba igual."
     # english: mc_pensamiento "When she found out I hadn't gone looking for her, she said she didn't care."
-    mc_pensamiento "Когда она узнала, что он её не искал, она сказала, что ей всё равно."
+    mc_pensamiento "Когда она узнала, что я её не искал, она сказала, что ей всё равно."
 
 # game/02_cap1_beat_casa.rpy:600
 translate russian bcl_nino_3de974e1:
 
     # mc_pensamiento "Que ya me había visto en su casa de sobra."
     # english: mc_pensamiento "That she'd seen more than enough of me at her house."
-    mc_pensamiento "Что он уже достаточно видел меня у себя дома."
+    mc_pensamiento "Что она уже достаточно видела меня у себя дома."
 
 # game/02_cap1_beat_casa.rpy:602
 translate russian bcl_nino_513d9eee:
@@ -1349,7 +1349,7 @@ translate russian bcl_nino_55e0412d:
 
     # mc_pensamiento "Habló de sus hermanas una por una, y de sí misma como la única que nunca se ilusionó."
     # english: mc_pensamiento "She went through her sisters one by one, and herself as the only one who never got her hopes up."
-    mc_pensamiento "Она рассказывала о своих сестрах одну за другой и о себе как о единственной, кто никогда не волновался."
+    mc_pensamiento "Она рассказывала о своих сестрах одну за другой и о себе как о единственной, кто никогда не волновалась."
 
 # game/02_cap1_beat_casa.rpy:614
 translate russian bcl_nino_f2439391:
@@ -1363,7 +1363,7 @@ translate russian bcl_nino_6c58d092:
 
     # mc_pensamiento "No supo qué contestar, y me puso a cortar cebollas."
     # english: mc_pensamiento "She didn't know what to say, and put me to work cutting onions."
-    mc_pensamiento "Он не знал, что ответить, и заставил меня нарезать лук."
+    mc_pensamiento "Она не знала, что ответить, и заставила меня нарезать лук."
 
 # game/02_cap1_beat_casa.rpy:618
 translate russian bcl_nino_66c5fd70:
@@ -1377,28 +1377,28 @@ translate russian bcl_nino_e3eb6d2d:
 
     # mc_pensamiento "No dije nada. Recogí su taza y la lavé en silencio."
     # english: mc_pensamiento "I said nothing. I picked up her cup and washed it in silence."
-    mc_pensamiento "Я ничего не сказал. Я взял его чашку и молча вымыл её."
+    mc_pensamiento "Я ничего не сказал. Я взял её чашку и молча вымыл её."
 
 # game/02_cap1_beat_casa.rpy:624
 translate russian bcl_nino_84b41d62:
 
     # mc_pensamiento "No me echó, pero tampoco me dejó quedarme de verdad."
     # english: mc_pensamiento "She didn't throw me out, but she didn't really let me stay either."
-    mc_pensamiento "Он не выгнал меня, но и не позволил мне остаться."
+    mc_pensamiento "Она не выгнала меня, но и не позволила мне остаться."
 
 # game/02_cap1_beat_casa.rpy:628
 translate russian bcl_nino_5a5ae598:
 
     # mc_pensamiento "Le dije que se ocupara de lo suyo y dejara de juntar los pedazos de las demás."
     # english: mc_pensamiento "I told her to take care of her own and stop picking up everyone else's pieces."
-    mc_pensamiento "Я посоветовал ему заняться своими делами и перестать собирать чужие осколки."
+    mc_pensamiento "Я посоветовал ей заняться своими делами и перестать собирать чужие осколки."
 
 # game/02_cap1_beat_casa.rpy:630
 translate russian bcl_nino_b183ea6c:
 
     # mc_pensamiento "Contestó que ahora entendía por qué su padre había firmado conmigo: hablamos el mismo idioma."
     # english: mc_pensamiento "She answered that now she understood why her father had signed me: we speak the same language."
-    mc_pensamiento "Он ответил, что теперь понимает, почему его отец подписал со мной контракт: мы говорили на одном языке."
+    mc_pensamiento "Она ответила, что теперь понимает, почему её отец подписал со мной контракт: мы говорили на одном языке."
 
 # game/02_cap1_beat_casa.rpy:632
 translate russian bcl_nino_576ad175:
@@ -1426,14 +1426,14 @@ translate russian bcl_nino_18973208:
 
     # mc_pensamiento "Lee de corrido un idioma que no es el suyo y corrige un error sin pensarlo."
     # english: mc_pensamiento "She reads a language that isn't hers fluently and corrects a mistake without thinking."
-    mc_pensamiento "Он читает на чужом языке и исправляет ошибку, не задумываясь об этом."
+    mc_pensamiento "Она читает на чужом языке и исправляет ошибку, не задумываясь об этом."
 
 # game/02_cap1_beat_casa.rpy:644
 translate russian bcl_nino_02d8974e:
 
     # mc_pensamiento "Lo único que no puede hacer es explicarlo en voz alta sin trabarse."
     # english: mc_pensamiento "The only thing she can't do is explain it out loud without stalling."
-    mc_pensamiento "Единственное, чего он не может, — это объяснить это вслух, не застревая."
+    mc_pensamiento "Единственное, чего она не может, — это объяснить это вслух, не застревая."
 
 # game/02_cap1_beat_casa.rpy:646
 translate russian bcl_nino_7f8e6c10:
@@ -1461,7 +1461,7 @@ translate russian bcl_miku_3f8a0ac6:
 
     # mc_pensamiento "Estaba en el sofá, con unos audífonos azules colgando del cuello."
     # english: mc_pensamiento "She was on the sofa, blue headphones hanging around her neck."
-    mc_pensamiento "Он лежал на диване, на шее у него висели синие наушники."
+    mc_pensamiento "Она лежала на диване, на шее у неё висели синие наушники."
 
 # game/02_cap1_beat_casa.rpy:679
 translate russian bcl_miku_c87a4f6c:
@@ -1475,49 +1475,49 @@ translate russian bcl_miku_d496b275:
 
     # mc_pensamiento "Le pregunté si eso eran samuráis y duelos. Dijo «no, es logística» sin levantar la vista."
     # english: mc_pensamiento "I asked if that meant samurai and duels. She said \"no, it's logistics\" without looking up."
-    mc_pensamiento "Я спросил его, были ли это самураи и дуэли. Он сказал: «Нет, это логистика», не поднимая глаз."
+    mc_pensamiento "Я спросил её, были ли это самураи и дуэли. Она сказала: «Нет, это логистика», не поднимая глаз."
 
 # game/02_cap1_beat_casa.rpy:683
 translate russian bcl_miku_791e0a76:
 
     # mc_pensamiento "«Las batallas las gana quien mueve el arroz.» Y se escondió detrás del libro al darse cuenta."
     # english: mc_pensamiento "\"Battles are won by whoever moves the rice.\" And she hid behind the book once she noticed."
-    mc_pensamiento "«Битвы выигрывают те, кто перемещает рис». И он спрятался за книгой, когда понял это."
+    mc_pensamiento "«Битвы выигрывает тот, кто двигает рис». И она спряталась за книгой, когда поняла это."
 
 # game/02_cap1_beat_casa.rpy:685
 translate russian bcl_miku_d97c2f14:
 
     # mc_pensamiento "Esa misma tarde, en la mesa, se subió los audífonos en cuanto saqué las hojas."
     # english: mc_pensamiento "That same afternoon, at the table, she put her headphones on the moment I took out the sheets."
-    mc_pensamiento "В тот же день за столом он надел наушники, как только я вынул страницы."
+    mc_pensamiento "В тот же день за столом она надела наушники, как только я достал листы."
 
 # game/02_cap1_beat_casa.rpy:687
 translate russian bcl_miku_213c94d3:
 
     # mc_pensamiento "Me borró del mapa sin decir una palabra."
     # english: mc_pensamiento "She wiped me off the map without a word."
-    mc_pensamiento "Он стер меня с карты, не сказав ни слова."
+    mc_pensamiento "Она стер меня с карты, не сказав ни слова."
 
 # game/02_cap1_beat_casa.rpy:689
 translate russian bcl_miku_36756f33:
 
     # mc_pensamiento "Al irse se detuvo en el pasillo y dijo «no fue idea mía». Y enseguida pidió perdón."
     # english: mc_pensamiento "On her way out she stopped in the hallway and said \"it wasn't my idea.\" And immediately apologized."
-    mc_pensamiento "Уходя, он остановился в коридоре и сказал: «Это была не моя идея». И он тут же извинился."
+    mc_pensamiento "Уходя, она остановилась в коридоре и сказала: «Это была не моя идея». И она тут же извинилась."
 
 # game/02_cap1_beat_casa.rpy:691
 translate russian bcl_miku_ab2e9ef1:
 
     # mc_pensamiento "En su hoja había una marca de goma debajo de la respuesta equivocada."
     # english: mc_pensamiento "On her sheet there was an eraser mark under the wrong answer."
-    mc_pensamiento "На его бумаге под неправильным ответом стояла резиновая отметка."
+    mc_pensamiento "На её листе под неправильным ответом остался след от ластика."
 
 # game/02_cap1_beat_casa.rpy:693
 translate russian bcl_miku_51da46b8:
 
     # mc_pensamiento "Escribió la correcta primero. Y la borró."
     # english: mc_pensamiento "She'd written the right one first. And erased it."
-    mc_pensamiento "Он первым написал правильное. И он удалил его."
+    mc_pensamiento "Она сначала написала правильный ответ. И стёрла его."
 
 # game/02_cap1_beat_casa.rpy:695
 translate russian bcl_miku_05804292:
@@ -1531,7 +1531,7 @@ translate russian bcl_miku_70606fec:
 
     # mc_pensamiento "En la biblioteca estaba al fondo, de espaldas a la puerta."
     # english: mc_pensamiento "In the library she was at the back, her back to the door."
-    mc_pensamiento "В библиотеке он стоял сзади, спиной к двери."
+    mc_pensamiento "В библиотеке она стояла сзади, спиной к двери."
 
 # game/02_cap1_beat_casa.rpy:701
 translate russian bcl_miku_5fc8045e:
@@ -1545,14 +1545,14 @@ translate russian bcl_miku_93483ee4:
 
     # mc_pensamiento "Los audífonos colgando, apagados. No los lleva para escuchar música."
     # english: mc_pensamiento "Her headphones hanging there, off. She doesn't wear them to listen to music."
-    mc_pensamiento "Наушники висят, выключены. Он носит их не для того, чтобы слушать музыку."
+    mc_pensamiento "Наушники висят, выключены. Она носит их не для того, чтобы слушать музыку."
 
 # game/02_cap1_beat_casa.rpy:705
 translate russian bcl_miku_dea1e18f:
 
     # mc_pensamiento "Los lleva ahí, listos, para el momento en que alguien se acerque."
     # english: mc_pensamiento "She wears them there, ready, for the moment someone comes close."
-    mc_pensamiento "Он несёт их туда, готовые к тому моменту, когда кто-нибудь приблизится."
+    mc_pensamiento "Она несёт их туда, готовые к тому моменту, когда кто-нибудь приблизится."
 
 # game/02_cap1_beat_casa.rpy:707
 translate russian bcl_miku_2945c748:
@@ -1566,21 +1566,21 @@ translate russian bcl_miku_dc984030:
 
     # mc_pensamiento "Se quedó mirando el ejemplar sobre la mesa."
     # english: mc_pensamiento "She stared at the copy on the table."
-    mc_pensamiento "Он уставился на копию на столе."
+    mc_pensamiento "Она уставилась на копию на столе."
 
 # game/02_cap1_beat_casa.rpy:711
 translate russian bcl_miku_6a34bf09:
 
     # mc_pensamiento "Y por fin miró fuera del libro."
     # english: mc_pensamiento "And she finally looked out past the book."
-    mc_pensamiento "И наконец он выглянул из книги."
+    mc_pensamiento "И наконец она выглянула из книги."
 
 # game/02_cap1_beat_casa.rpy:713
 translate russian bcl_miku_e08c3b47:
 
     # mc_pensamiento "Me contó lo de la sal de Takeda Shingen."
     # english: mc_pensamiento "She told me about Takeda Shingen's salt."
-    mc_pensamiento "Он рассказал мне о соли Такэда Сингэн."
+    mc_pensamiento "Она рассказала мне о соли Такэда Сингэн."
 
 # game/02_cap1_beat_casa.rpy:715
 translate russian bcl_miku_8417e017:
@@ -1594,7 +1594,7 @@ translate russian bcl_miku_4708f284:
 
     # mc_pensamiento "Hablaba más rápido, sin la pausa de siempre delante de cada frase."
     # english: mc_pensamiento "She spoke faster, without her usual pause before every sentence."
-    mc_pensamiento "Он говорил быстрее, без привычной паузы перед каждым предложением."
+    mc_pensamiento "Она говорила быстрее, без привычной паузы перед каждым предложением."
 
 # game/02_cap1_beat_casa.rpy:719
 translate russian bcl_miku_23088420:
@@ -1608,35 +1608,35 @@ translate russian bcl_miku_5dd6f352:
 
     # mc_pensamiento "Le hice una pregunta concreta y siguió contestando."
     # english: mc_pensamiento "I asked her a specific question and she kept answering."
-    mc_pensamiento "Я задал ему конкретный вопрос, и он продолжил отвечать."
+    mc_pensamiento "Я задал ей конкретный вопрос, и она продолжила отвечать."
 
 # game/02_cap1_beat_casa.rpy:725
 translate russian bcl_miku_f7d52c4b:
 
     # mc_pensamiento "Cuando fue a disculparse, la corté: eso no se disculpa."
     # english: mc_pensamiento "When she went to apologize, I cut her off: you don't apologize for that."
-    mc_pensamiento "Когда она пошла извиняться, я её перебил: это не извинения."
+    mc_pensamiento "Когда она начала извиняться, я её перебил: за такое не извиняются."
 
 # game/02_cap1_beat_casa.rpy:727
 translate russian bcl_miku_3da30f2a:
 
     # mc_pensamiento "Me dijo que lo de la sal estaba en la página ciento veinte."
     # english: mc_pensamiento "She told me the salt part was on page one-twenty."
-    mc_pensamiento "Он сказал мне, что соль была на странице сто двадцать."
+    mc_pensamiento "Она сказала мне, что соль была на странице сто двадцать."
 
 # game/02_cap1_beat_casa.rpy:729
 translate russian bcl_miku_30af61b2:
 
     # mc_pensamiento "Al día siguiente me pidió que le avisara al llegar a esa página. Quería ver mi cara."
     # english: mc_pensamiento "The next day she asked me to tell her when I reached that page. She wanted to see my face."
-    mc_pensamiento "На следующий день он попросил меня сообщить ему, когда я доберусь до этой страницы. Он хотел увидеть моё лицо."
+    mc_pensamiento "На другой день она попросила сообщить, когда дойду до страницы: хотела увидеть моё лицо."
 
 # game/02_cap1_beat_casa.rpy:733
 translate russian bcl_miku_4e1f443c:
 
     # mc_pensamiento "Le dije que se le daba bien. Contestó que solo lo había leído."
     # english: mc_pensamiento "I told her she was good at it. She said she'd only read it."
-    mc_pensamiento "Я сказал ему, что у него это хорошо получается. Он ответил, что только прочитал."
+    mc_pensamiento "Я сказал ей, что у неё это хорошо получается. Она ответила, что только прочитала."
 
 # game/02_cap1_beat_casa.rpy:735
 translate russian bcl_miku_7f630f98:
@@ -1650,28 +1650,28 @@ translate russian bcl_miku_f0871297:
 
     # mc_pensamiento "El libro le subió hasta media cara y ahí se quedó."
     # english: mc_pensamiento "The book rose to cover half her face and stayed there."
-    mc_pensamiento "Книга поднялась к середине его лица и осталась там."
+    mc_pensamiento "Книга поднялась к середине её лица и осталась там."
 
 # game/02_cap1_beat_casa.rpy:741
 translate russian bcl_miku_e57ab66e:
 
     # mc_pensamiento "Le dije que lo de la sal no entraba en el examen."
     # english: mc_pensamiento "I told her the salt part wasn't on the exam."
-    mc_pensamiento "Я сказал ему, что соль не включена в экзамен."
+    mc_pensamiento "Я сказал ей, что части про соль на экзамене не будет."
 
 # game/02_cap1_beat_casa.rpy:743
 translate russian bcl_miku_e8184be6:
 
     # mc_pensamiento "No protestó. Recogió sus libros, se subió los audífonos y esta vez sí sonaba la música."
     # english: mc_pensamiento "She didn't protest. She gathered her books, put her headphones on, and this time there was music."
-    mc_pensamiento "Он не протестовал. Он взял книги, надел наушники, и на этот раз играла музыка."
+    mc_pensamiento "Она не протестовала. Она взяла книги, надела наушники, и на этот раз играла музыка."
 
 # game/02_cap1_beat_casa.rpy:745
 translate russian bcl_miku_3fa98e88:
 
     # mc_pensamiento "Dijo «hoy no»."
     # english: mc_pensamiento "She said \"not today.\""
-    mc_pensamiento "Он сказал: «Не сегодня»."
+    mc_pensamiento "Она сказала: «Не сегодня»."
 
 # game/02_cap1_beat_casa.rpy:747
 translate russian bcl_miku_d5cfd54e:
@@ -1685,28 +1685,28 @@ translate russian bcl_miku_de0f189f:
 
     # mc_pensamiento "No le falta saber. Eso lo tengo claro."
     # english: mc_pensamiento "She doesn't lack knowledge. That much is clear to me."
-    mc_pensamiento "Ей не недостаёт знаний. Мне это ясно"
+    mc_pensamiento "Ей не недостаёт знаний. Мне это ясно."
 
 # game/02_cap1_beat_casa.rpy:753
 translate russian bcl_miku_6691328c:
 
     # mc_pensamiento "Sabe cómo se sostiene un lugar entero y por qué se cae."
     # english: mc_pensamiento "She knows how a whole place holds together and why it falls."
-    mc_pensamiento "Он знает, как стоит всё это место и почему оно рушится."
+    mc_pensamiento "Она знает, как стоит всё это место и почему оно рушится."
 
 # game/02_cap1_beat_casa.rpy:755
 translate russian bcl_miku_f814695f:
 
     # mc_pensamiento "Lo cuenta como si lo hubiera vivido."
     # english: mc_pensamiento "She tells it like she lived it."
-    mc_pensamiento "Он рассказывает это так, как будто прожил это."
+    mc_pensamiento "Она рассказывает это так, как будто прожила это."
 
 # game/02_cap1_beat_casa.rpy:757
 translate russian bcl_miku_5f9a09ee:
 
     # mc_pensamiento "Y después borra la respuesta antes de que alguien la lea."
     # english: mc_pensamiento "And then she erases the answer before anyone can read it."
-    mc_pensamiento "А затем удали ответ, прежде чем его кто-нибудь прочитает."
+    mc_pensamiento "А затем она удаляет ответ, прежде чем его кто-нибудь прочитает."
 
 # game/02_cap1_beat_casa.rpy:765
 translate russian bcl_miku_f85d060d:
@@ -1727,7 +1727,7 @@ translate russian bcl_miku_15a301bb:
 
     # mc_pensamiento "«Las batallas las gana quien mueve el arroz.» Y detrás del libro."
     # english: mc_pensamiento "\"Battles are won by whoever moves the rice.\" And behind the book."
-    mc_pensamiento "«Битвы выигрывают те, кто перемещает рис». И за книгой."
+    mc_pensamiento "«Битвы выигрывает тот, кто двигает рис». И за книгой."
 
 # game/02_cap1_beat_casa.rpy:771
 translate russian bcl_miku_97f0f9b7:
@@ -1741,7 +1741,7 @@ translate russian bcl_miku_28a63fd7:
 
     # mc_pensamiento "Sabía la respuesta y no confió lo bastante en ella para dejarla ahí."
     # english: mc_pensamiento "She knew the answer and didn't trust it enough to leave it there."
-    mc_pensamiento "Он знал ответ, но не доверял ему настолько, чтобы оставить все как есть."
+    mc_pensamiento "Она знала ответ, но не доверяла ему настолько, чтобы оставить его как есть."
 
 # game/02_cap1_beat_casa.rpy:775
 translate russian bcl_miku_787374f3:
@@ -1755,28 +1755,28 @@ translate russian bcl_miku_a42337fd:
 
     # mc_pensamiento "Después me dijo que así estuvo bien. Pero que habría acertado con el sitio."
     # english: mc_pensamiento "Later she told me it had been fine that way. But that I'd have guessed the right place."
-    mc_pensamiento "Потом он сказал мне, что это было хорошо. Но это было бы подходящим местом."
+    mc_pensamiento "Потом она сказала мне, что это было хорошо. Но это было бы подходящим местом."
 
 # game/02_cap1_beat_casa.rpy:779
 translate russian bcl_miku_e78b5650:
 
     # mc_pensamiento "Que hay una silla vacía enfrente de la suya."
     # english: mc_pensamiento "That there's an empty chair across from hers."
-    mc_pensamiento "Что перед твоим стоит пустой стул."
+    mc_pensamiento "Что напротив её места стоит пустой стул."
 
 # game/02_cap1_beat_casa.rpy:781
 translate russian bcl_miku_68edcc73:
 
     # mc_pensamiento "Y que dejó un libro abierto dos días, por si hacía falta una excusa."
     # english: mc_pensamiento "And that she left a book open for two days, in case someone needed an excuse."
-    mc_pensamiento "И что он оставил книгу открытой на два дня, на случай, если понадобится оправдание."
+    mc_pensamiento "И что она оставила книгу открытой на два дня, на случай, если понадобится оправдание."
 
 # game/02_cap1_beat_casa.rpy:783
 translate russian bcl_miku_d4ed348c:
 
     # mc_pensamiento "Dijo que no pasaba nada. Y pidió perdón por haber sonado triste."
     # english: mc_pensamiento "She said it was nothing. And apologized for sounding sad."
-    mc_pensamiento "Он сказал, что ничего не происходит. И он извинился за то, что звучал грустно."
+    mc_pensamiento "Она сказала, что ничего не происходит. И извинилась за то, что звучала грустно."
 
 # game/02_cap1_beat_casa.rpy:785
 translate russian bcl_miku_ea449114:
@@ -1797,7 +1797,7 @@ translate russian bcl_yotsuba_21b9a470:
 
     # mc_pensamiento "Se frenó a medio metro, con una sonrisa que ocupaba media habitación."
     # english: mc_pensamiento "She stopped a few feet away, with a smile that filled half the room."
-    mc_pensamiento "Он остановился в двух футах от меня с улыбкой, которая занимала половину комнаты."
+    mc_pensamiento "Она остановилась в полуметре от меня с улыбкой, которая занимала половину комнаты."
 
 # game/02_cap1_beat_casa.rpy:810
 translate russian bcl_yotsuba_092764fb:
@@ -1811,14 +1811,14 @@ translate russian bcl_yotsuba_44221391:
 
     # mc_pensamiento "Y se corrigió al instante: «¡Digo, claro que sí!»"
     # english: mc_pensamiento "And she corrected herself at once: \"I mean, of course you will!\""
-    mc_pensamiento "И тут же поправился: «Я имею в виду, конечно!»"
+    mc_pensamiento "И тут же поправилась: «Я имею в виду, конечно!»"
 
 # game/02_cap1_beat_casa.rpy:814
 translate russian bcl_yotsuba_34b266d9:
 
     # mc_pensamiento "Esa primera tarde escribió su nombre en la hoja con un entusiasmo desmedido. Solo su nombre."
     # english: mc_pensamiento "That first afternoon she wrote her name on the sheet with outsized enthusiasm. Just her name."
-    mc_pensamiento "В тот первый день она с чрезмерным энтузиазмом написала на странице своё имя. Просто её имя."
+    mc_pensamiento "В тот первый день она с чрезмерным энтузиазмом написала на листе своё имя. Просто своё имя."
 
 # game/02_cap1_beat_casa.rpy:816
 translate russian bcl_yotsuba_0258d507:
@@ -1846,7 +1846,7 @@ translate russian bcl_yotsuba_6acb56f0:
 
     # mc_pensamiento "Se puso a alinear los bordes de su hoja, como si eso fuera una tarea."
     # english: mc_pensamiento "She started lining up the edges of her sheet, like that was a task."
-    mc_pensamiento "Он начал выравнивать края бумаги, как будто это была задача."
+    mc_pensamiento "Она принялась выравнивать края своего листа, как будто это было задание."
 
 # game/02_cap1_beat_casa.rpy:826
 translate russian bcl_yotsuba_25a977ce:
@@ -1867,14 +1867,14 @@ translate russian bcl_yotsuba_eb59a1cc:
 
     # mc_pensamiento "Llevaba la cuenta anotada en la muñeca con rotulador. Si no, pierde el número."
     # english: mc_pensamiento "She kept the count in marker on her wrist. Otherwise, she loses the number."
-    mc_pensamiento "Счёт был записан у него на запястье маркером. В противном случае ты потеряешь номер."
+    mc_pensamiento "Счёт был записан у неё на запястье маркером. Иначе она сбивается со счёта."
 
 # game/02_cap1_beat_casa.rpy:832
 translate russian bcl_yotsuba_d6aa7145:
 
     # mc_pensamiento "Primero dijo 25 series. Después, 30."
     # english: mc_pensamiento "First she said 25 sets. Then 30."
-    mc_pensamiento "Сначала он сказал 25 серий. Потом 30."
+    mc_pensamiento "Сначала она сказала 25 серий. Потом 30."
 
 # game/02_cap1_beat_casa.rpy:834
 translate russian bcl_yotsuba_0247550a:
@@ -1888,49 +1888,49 @@ translate russian bcl_yotsuba_070a0416:
 
     # mc_pensamiento "«Yo corro y animo.» Lo dijo sonriendo, como quien dice que va a llover."
     # english: mc_pensamiento "\"I run and cheer.\" She said it smiling, like someone saying it's going to rain."
-    mc_pensamiento "«Я бегаю и поощряю». Он сказал это с улыбкой, как будто кто-то говорит, что будет дождь."
+    mc_pensamiento "«Я бегаю и болею за других». Она сказала это с улыбкой, как будто кто-то говорит, что будет дождь."
 
 # game/02_cap1_beat_casa.rpy:840
 translate russian bcl_yotsuba_9dfda34a:
 
     # mc_pensamiento "Le conté lo que yo había notado."
     # english: mc_pensamiento "I told her what I'd noticed."
-    mc_pensamiento "Я рассказал ему, что заметил."
+    mc_pensamiento "Я рассказал ей, что заметил."
 
 # game/02_cap1_beat_casa.rpy:842
 translate russian bcl_yotsuba_821a3b62:
 
     # mc_pensamiento "Que supo que Nino no había dormido antes de que Nino dijera nada."
     # english: mc_pensamiento "That she knew Nino hadn't slept before Nino said anything."
-    mc_pensamiento "Что он знал, что Нино не спала до того, как Нино что-то сказала."
+    mc_pensamiento "Что она знала, что Нино не спала до того, как Нино что-то сказала."
 
 # game/02_cap1_beat_casa.rpy:844
 translate russian bcl_yotsuba_1b996351:
 
     # mc_pensamiento "Que sabía dónde dejaba Miku su libro, y que bajaba la voz cuando Ichika se dormía."
     # english: mc_pensamiento "That she knew where Miku left her book, and lowered her voice when Ichika fell asleep."
-    mc_pensamiento "Что он знал, где Мику оставила свою книгу, и что он понизил голос, когда Ичика заснула."
+    mc_pensamiento "Что она знала, где Мику оставила свою книгу, и что она понизила голос, когда Ичика заснула."
 
 # game/02_cap1_beat_casa.rpy:846
 translate russian bcl_yotsuba_0c531bc6:
 
     # mc_pensamiento "Le dije que su punto de partida no era cero. Que nunca lo había sido."
     # english: mc_pensamiento "I told her her starting point wasn't zero. That it never had been."
-    mc_pensamiento "Я сказал ему, что его отправная точка не равна нулю. Чего никогда не было."
+    mc_pensamiento "Я сказал ей, что её отправная точка не равна нулю. Да она никогда и не была."
 
 # game/02_cap1_beat_casa.rpy:848
 translate russian bcl_yotsuba_91abd36c:
 
     # mc_pensamiento "En la vuelta veinticuatro siguió contando en voz alta. El tiempo se lo decía yo."
     # english: mc_pensamiento "On lap twenty-four she kept counting out loud. I was the one calling her time."
-    mc_pensamiento "На двадцать четвертом круге он продолжил считать вслух. Я сказал тебе время."
+    mc_pensamiento "На двадцать четвёртом круге она не переставала считать вслух. Время ей засекал я."
 
 # game/02_cap1_beat_casa.rpy:850
 translate russian bcl_yotsuba_f91f9a8a:
 
     # mc_pensamiento "Al día siguiente me escribió un «1» en la muñeca con un corazón torcido. Dijo que era una vuelta."
     # english: mc_pensamiento "The next day she wrote a \"1\" on my wrist with a crooked heart. She said it was one lap."
-    mc_pensamiento "На следующий день он кривым сердечком написал мне на запястье цифру «1». Он сказал, что это поворот."
+    mc_pensamiento "На следующий день она кривым сердечком написала мне на запястье цифру «1». Она сказала, что это один круг."
 
 # game/02_cap1_beat_casa.rpy:854
 translate russian bcl_yotsuba_9eff3bb3:
@@ -1944,7 +1944,7 @@ translate russian bcl_yotsuba_cb5d9f6f:
 
     # mc_pensamiento "Se rió, esquivó el tema y dijo que sus piernas le hablan en un idioma secreto."
     # english: mc_pensamiento "She laughed, dodged the subject, and said her legs talk to her in a secret language."
-    mc_pensamiento "Он засмеялся, уклонился от темы и сказал, что его ноги говорили с ним на секретном языке."
+    mc_pensamiento "Она засмеялась, уклонилась от темы и сказала, что её ноги говорят с ней на секретном языке."
 
 # game/02_cap1_beat_casa.rpy:858
 translate russian bcl_yotsuba_9d915a39:
@@ -1958,14 +1958,14 @@ translate russian bcl_yotsuba_fcecdcf5:
 
     # mc_pensamiento "Le dije que se concentrara en correr."
     # english: mc_pensamiento "I told her to focus on running."
-    mc_pensamiento "Я сказал ему сосредоточиться на беге."
+    mc_pensamiento "Я сказал ей сосредоточиться на беге."
 
 # game/02_cap1_beat_casa.rpy:864
 translate russian bcl_yotsuba_ab10fb2a:
 
     # mc_pensamiento "Asintió con la misma sonrisa y dejó de contar en voz alta."
     # english: mc_pensamiento "She nodded with the same smile and stopped counting out loud."
-    mc_pensamiento "Он кивнул с той же улыбкой и перестал считать вслух."
+    mc_pensamiento "Она кивнула с той же улыбкой и перестала считать вслух."
 
 # game/02_cap1_beat_casa.rpy:866
 translate russian bcl_yotsuba_35e8422e:
@@ -1986,28 +1986,28 @@ translate russian bcl_yotsuba_45f8b50a:
 
     # mc_pensamiento "Cuando me fui, ya había vuelto a la pista. No se despidió, ninguno de los dos lo hizo."
     # english: mc_pensamiento "When I left, she'd already gone back to the track. She didn't say goodbye, and neither did I."
-    mc_pensamiento "Когда я ушёл, он уже вернулся на трассу. Он не попрощался, и никто из нас этого не сделал."
+    mc_pensamiento "Когда я ушёл, она уже вернулась на трассу. Она не попрощалась, и никто из нас этого не сделал."
 
 # game/02_cap1_beat_casa.rpy:874
 translate russian bcl_yotsuba_f500e5c0:
 
     # mc_pensamiento "Y sin embargo hay algo que sí lee, y lo lee mejor que yo."
     # english: mc_pensamiento "And yet there's something she does read, and she reads it better than I do."
-    mc_pensamiento "И все же кое-что он читает, и читает лучше меня."
+    mc_pensamiento "И все же кое-что она читает, и читает лучше меня."
 
 # game/02_cap1_beat_casa.rpy:876
 translate russian bcl_yotsuba_6992a909:
 
     # mc_pensamiento "Sabe quién no durmió, quién busca algo y quién necesita silencio, sin que se lo digan."
     # english: mc_pensamiento "She knows who didn't sleep, who's looking for something, and who needs quiet, without being told."
-    mc_pensamiento "Он знает, кто не спал, кто что-то ищет и кому нужна тишина, даже не говоря об этом."
+    mc_pensamiento "Она знает, кто не спала, кто что-то ищет и кому нужна тишина, даже не говоря об этом."
 
 # game/02_cap1_beat_casa.rpy:878
 translate russian bcl_yotsuba_61d9b41b:
 
     # mc_pensamiento "Lo hace con cinco personas a la vez, y ni siquiera lo cuenta como un mérito."
     # english: mc_pensamiento "She does it with five people at once, and doesn't even count it as a merit."
-    mc_pensamiento "Он делает это с пятью людьми одновременно и даже не считает это за заслугу."
+    mc_pensamiento "Она делает это с пятью людьми одновременно и даже не считает это за заслугу."
 
 # game/02_cap1_beat_casa.rpy:886
 translate russian bcl_yotsuba_53fd909b:
@@ -2028,7 +2028,7 @@ translate russian bcl_yotsuba_ded79cf8:
 
     # mc_pensamiento "El primer día escribió su nombre en la hoja. Solo su nombre."
     # english: mc_pensamiento "The first day she wrote her name on the sheet. Just her name."
-    mc_pensamiento "В первый день он написал своё имя на листе. Просто его имя."
+    mc_pensamiento "В первый день она написала своё имя на листе. Просто её имя."
 
 # game/02_cap1_beat_casa.rpy:892
 translate russian bcl_yotsuba_762f6110:
@@ -2049,21 +2049,21 @@ translate russian bcl_yotsuba_3f59a290:
 
     # mc_pensamiento "Pero entrenó quince minutos más cada tarde, por si yo iba. Los contó."
     # english: mc_pensamiento "But she trained fifteen extra minutes every afternoon, in case I showed up. She counted them."
-    mc_pensamiento "Но каждый день он тренировался ещё пятнадцать минут на случай, если я уйду. Он их пересчитал."
+    mc_pensamiento "Но каждый день она тренировалась ещё пятнадцать минут на случай, если я приду. Она их считала."
 
 # game/02_cap1_beat_casa.rpy:898
 translate russian bcl_yotsuba_3086dbe7:
 
     # mc_pensamiento "«Si nadie me necesita, ¿para qué me sobra tanta energía?»"
     # english: mc_pensamiento "\"If nobody needs me, why do I have so much energy left over?\""
-    mc_pensamiento "«Если я никому не нужен, почему у меня осталось столько энергии?»"
+    mc_pensamiento "«Если я никому не нужна, почему у меня осталось столько энергии?»"
 
 # game/02_cap1_beat_casa.rpy:900
 translate russian bcl_yotsuba_4516e1c0:
 
     # mc_pensamiento "Se fue corriendo y, al doblar la esquina, bajó el ritmo."
     # english: mc_pensamiento "She ran off and, rounding the corner, slowed down."
-    mc_pensamiento "Он убежал и, завернув за угол, замедлил ход."
+    mc_pensamiento "Она убежала и, завернув за угол, замедлила ход."
 
 # game/02_cap1_beat_casa.rpy:902
 translate russian bcl_yotsuba_a3de6c14:
@@ -2077,35 +2077,35 @@ translate russian bcl_yotsuba_aad3a696:
 
     # mc_pensamiento "Solo conozco la sonrisa. Se la pone hasta cuando no toca."
     # english: mc_pensamiento "I only know the smile. She puts it on even when it doesn't belong."
-    mc_pensamiento "Я знаю только улыбку. Он носит его, даже когда не играет."
+    mc_pensamiento "Я знаю только улыбку. Она носит её, даже когда не играет."
 
 # game/02_cap1_beat_casa.rpy:925
 translate russian bcl_itsuki_f796f532:
 
     # mc_pensamiento "A Itsuki la conocí antes de saber su nombre."
     # english: mc_pensamiento "I met Itsuki before I knew her name."
-    mc_pensamiento "Я знал Ицуки ещё до того, как узнал её имя."
+    mc_pensamiento "С Ицуки я познакомился ещё до того, как узнал её имя."
 
 # game/02_cap1_beat_casa.rpy:927
 translate russian bcl_itsuki_7fd9a9da:
 
     # mc_pensamiento "Estaba sentada en mi sitio, almorzando, y me pidió que le enseñara un poco."
     # english: mc_pensamiento "She was sitting in my seat, eating lunch, and asked me to teach her a little."
-    mc_pensamiento "Она сидела на моём месте, обедала и попросила меня немного её научить"
+    mc_pensamiento "Она сидела на моём месте, обедала и попросила меня немного её подучить."
 
 # game/02_cap1_beat_casa.rpy:929
 translate russian bcl_itsuki_7f7fb01a:
 
     # mc_pensamiento "Le dije que no. Que aprender es un proceso personal."
     # english: mc_pensamiento "I said no. That learning is a personal process."
-    mc_pensamiento "Я сказал ему нет. Обучение – это личный процесс."
+    mc_pensamiento "Я сказал ей, что нет. Обучение — это личный процесс."
 
 # game/02_cap1_beat_casa.rpy:931
 translate russian bcl_itsuki_67602562:
 
     # mc_pensamiento "Me devolvió una frase que todavía recuerdo: arrogante y carente de empatía."
     # english: mc_pensamiento "She threw a phrase back at me that I still remember: arrogant, with no empathy."
-    mc_pensamiento "Он ответил фразой, которую я до сих пор помню: высокомерный и лишенный сочувствия."
+    mc_pensamiento "Она бросила мне в ответ фразу, которую я до сих пор помню: «высокомерный и лишённый сочувствия»."
 
 # game/02_cap1_beat_casa.rpy:933
 translate russian bcl_itsuki_be49ac21:
@@ -2126,7 +2126,7 @@ translate russian bcl_itsuki_569a71a7:
 
     # mc_pensamiento "Dijo que prefería reprobar todos los exámenes antes que recibir una sola clase mía."
     # english: mc_pensamiento "She said she'd rather fail every exam than take a single lesson from me."
-    mc_pensamiento "Она сказала, что лучше завалит все экзамены, чем пройдёт хоть один урок со мной."
+    mc_pensamiento "Она сказала, что скорее провалит все экзамены, чем возьмёт у меня хоть одно занятие."
 
 # game/02_cap1_beat_casa.rpy:939
 translate russian bcl_itsuki_a04918d3:
@@ -2140,14 +2140,14 @@ translate russian bcl_itsuki_36cbf0a0:
 
     # mc_pensamiento "Al día siguiente me dejó mi asiento libre a propósito. Eso también era un mensaje."
     # english: mc_pensamiento "The next day she left my seat free on purpose. That was a message too."
-    mc_pensamiento "На следующий день он намеренно оставил моё место свободным. Это тоже было послание."
+    mc_pensamiento "На следующий день она намеренно оставила моё место свободным. Это тоже было послание."
 
 # game/02_cap1_beat_casa.rpy:943
 translate russian bcl_itsuki_e4a124db:
 
     # mc_pensamiento "Dijo que no pensaba estudiar conmigo."
     # english: mc_pensamiento "She said she had no intention of studying with me."
-    mc_pensamiento "Он сказал, что не планирует учиться со мной."
+    mc_pensamiento "Она сказала, что не планирует учиться со мной."
 
 # game/02_cap1_beat_casa.rpy:945
 translate russian bcl_itsuki_0b906a2d:
@@ -2161,28 +2161,28 @@ translate russian bcl_itsuki_4a591b36:
 
     # mc_pensamiento "Y dijo que no pensaba esconderse. Que estaría donde siempre."
     # english: mc_pensamiento "And she said she wouldn't hide. That she'd be where she always is."
-    mc_pensamiento "И он сказал, что не собирается скрываться. Что оно будет там, где оно всегда было."
+    mc_pensamiento "И она сказала, что не собирается скрываться. Что она будет там, где всегда была."
 
 # game/02_cap1_beat_casa.rpy:951
 translate russian bcl_itsuki_a4dc247f:
 
     # mc_pensamiento "Estaba en el aula vacía, con la luz entrando de lado."
     # english: mc_pensamiento "She was in the empty classroom, the light coming in sideways."
-    mc_pensamiento "Я был в пустом классе, свет падал сбоку."
+    mc_pensamiento "Она была в пустом классе, свет падал сбоку."
 
 # game/02_cap1_beat_casa.rpy:953
 translate russian bcl_itsuki_08da3a21:
 
     # mc_pensamiento "Tenía el lápiz levantado, quieto, y tres respuestas tachadas con la misma cifra al final."
     # english: mc_pensamiento "Her pencil was raised, still, and three answers crossed out with the same figure at the end."
-    mc_pensamiento "Он всё ещё держал карандаш поднятым, и три ответа были зачеркнуты с одинаковым числом в конце."
+    mc_pensamiento "Она всё ещё держала карандаш поднятым, и три ответа были зачёркнуты с одинаковым числом в конце."
 
 # game/02_cap1_beat_casa.rpy:955
 translate russian bcl_itsuki_4f999d5c:
 
     # mc_pensamiento "«El tiempo que hace falta», contestó. Luego lo repitió casi igual. Eso la delató."
     # english: mc_pensamiento "\"As long as it takes,\" she answered. Then she repeated it, almost the same. That gave her away."
-    mc_pensamiento "«Столько, сколько потребуется», — ответил он. Потом он повторил почти то же самое. Это её выдало."
+    mc_pensamiento "«Столько, сколько потребуется», — ответила она. Потом она повторила почти то же самое. Это её выдало."
 
 # game/02_cap1_beat_casa.rpy:957
 translate russian bcl_itsuki_3400efa3:
@@ -2196,14 +2196,14 @@ translate russian bcl_itsuki_2b60dae9:
 
     # mc_pensamiento "Y enseguida: «olvida lo que dije»."
     # english: mc_pensamiento "And right after: \"forget what I said.\""
-    mc_pensamiento "И сразу: «забудь, что я сказал»."
+    mc_pensamiento "И сразу: «забудь, что я сказала»."
 
 # game/02_cap1_beat_casa.rpy:961
 translate russian bcl_itsuki_98f655d3:
 
     # mc_pensamiento "Se hundió sobre el cuaderno, y entendí por qué no le preguntaba a nadie."
     # english: mc_pensamiento "She sank over the notebook, and I understood why she didn't ask anyone."
-    mc_pensamiento "Она опустилась на тетрадь, и я понял, почему она никого не спросила."
+    mc_pensamiento "Она поникла над тетрадью, и я понял, почему она никого не спрашивала."
 
 # game/02_cap1_beat_casa.rpy:963
 translate russian bcl_itsuki_895f0ba8:
@@ -2224,7 +2224,7 @@ translate russian bcl_itsuki_7b4438d9:
 
     # mc_pensamiento "Le señalé el segundo paso, sin decirle qué estaba mal."
     # english: mc_pensamiento "I pointed to the second step without telling her what was wrong."
-    mc_pensamiento "Я указал на второй шаг, не сказав ему, в чем дело."
+    mc_pensamiento "Я указал на второй шаг, не сказав ей, в чём дело."
 
 # game/02_cap1_beat_casa.rpy:971
 translate russian bcl_itsuki_112cfc8b:
@@ -2238,14 +2238,14 @@ translate russian bcl_itsuki_1b17f504:
 
     # mc_pensamiento "No me dio las gracias. Tampoco me pidió que me fuera."
     # english: mc_pensamiento "She didn't thank me. She didn't tell me to leave, either."
-    mc_pensamiento "Он не поблагодарил меня. Он тоже не просил меня уйти."
+    mc_pensamiento "Она не поблагодарила меня. Она тоже не просила меня уйти."
 
 # game/02_cap1_beat_casa.rpy:975
 translate russian bcl_itsuki_b7bd90f3:
 
     # mc_pensamiento "Al día siguiente me contó que había rehecho el ejercicio desde el principio."
     # english: mc_pensamiento "The next day she told me she'd redone the exercise from the start."
-    mc_pensamiento "На следующий день он сказал мне, что переделал упражнение с самого начала."
+    mc_pensamiento "На следующий день она сказала мне, что переделала упражнение с самого начала."
 
 # game/02_cap1_beat_casa.rpy:977
 translate russian bcl_itsuki_5bece3f0:
@@ -2266,7 +2266,7 @@ translate russian bcl_itsuki_dd97f49a:
 
     # mc_pensamiento "Le ofrecí revisarlo desde el principio y dijo que no antes de saber qué iba a explicarle."
     # english: mc_pensamiento "I offered to go over it from the start and she said no before knowing what I'd explain."
-    mc_pensamiento "Я предложил просмотреть его с самого начала, но он отказался, прежде чем понял, что я собираюсь объяснить."
+    mc_pensamiento "Я предложил просмотреть его с самого начала, но она отказалась, прежде чем поняла, что я собираюсь объяснить."
 
 # game/02_cap1_beat_casa.rpy:985
 translate russian bcl_itsuki_88850266:
@@ -2280,14 +2280,14 @@ translate russian bcl_itsuki_8326a132:
 
     # mc_pensamiento "Al día siguiente dijo que todavía no necesitaba mi ayuda. Y que «todavía» era solo una expresión."
     # english: mc_pensamiento "The next day she said she didn't need my help yet. And that \"yet\" was just a figure of speech."
-    mc_pensamiento "На следующий день он сказал, что моя помощь ему пока не нужна. И это «всё ещё» было всего лишь выражением."
+    mc_pensamiento "На следующий день она сказала, что моя помощь ей пока не нужна. И это «всё ещё» было всего лишь выражением."
 
 # game/02_cap1_beat_casa.rpy:991
 translate russian bcl_itsuki_83d90008:
 
     # mc_pensamiento "Le quité el cuaderno y se lo resolví yo, de pie, con su propio lápiz."
     # english: mc_pensamiento "I took the notebook and solved it for her, standing, with her own pencil."
-    mc_pensamiento "Я взял у него тетрадь и решил за него, стоя, его же карандашом."
+    mc_pensamiento "Я взял у неё тетрадь и решил за неё, стоя, её же карандашом."
 
 # game/02_cap1_beat_casa.rpy:993
 translate russian bcl_itsuki_45371e65:
@@ -2308,7 +2308,7 @@ translate russian bcl_itsuki_385f0c59:
 
     # mc_pensamiento "«Lo que hiciste ayer no cuenta. Quería que fuera mío.»"
     # english: mc_pensamiento "\"What you did yesterday doesn't count. I wanted it to be mine.\""
-    mc_pensamiento "«То, что ты сделал вчера, не в счёт. Я хотел, чтобы оно было моим."
+    mc_pensamiento "«То, что ты сделал вчера, не в счёт. Я хотела, чтобы оно было моим.»"
 
 # game/02_cap1_beat_casa.rpy:1001
 translate russian bcl_itsuki_77f8ab79:
@@ -2322,42 +2322,42 @@ translate russian bcl_itsuki_e77fe70d:
 
     # mc_pensamiento "A Itsuki la conocí por un asiento, y ella a mí por arrogante. No le faltó razón."
     # english: mc_pensamiento "I met Itsuki over a seat, and she met me as arrogant. She wasn't wrong."
-    mc_pensamiento "Я знал Ицуки по сиденью, а она знала меня по своему высокомерию. Она была права."
+    mc_pensamiento "С Ицуки я познакомился из-за места, а она узнала меня как высокомерного. Она была права."
 
 # game/02_cap1_beat_casa.rpy:1005
 translate russian bcl_itsuki_4ebae3ec:
 
     # mc_pensamiento "Dijo que prefería reprobar todos los exámenes antes que recibir una clase mía."
     # english: mc_pensamiento "She said she'd rather fail every exam than take a lesson from me."
-    mc_pensamiento "Она сказала, что лучше завалит все экзамены, чем пойдёт учиться у меня."
+    mc_pensamiento "Она сказала, что скорее провалит все экзамены, чем возьмёт у меня хоть одно занятие."
 
 # game/02_cap1_beat_casa.rpy:1007
 translate russian bcl_itsuki_0b906a2d_1:
 
     # mc_pensamiento "Aun así, fue ella quien se inventó el juego de busca y encuentra."
     # english: mc_pensamiento "Even so, she was the one who invented the hide-and-seek game."
-    mc_pensamiento "Несмотря на это, именно она изобрела игру «найди и найди»."
+    mc_pensamiento "Несмотря на это, именно она изобрела игру в прятки."
 
 # game/02_cap1_beat_casa.rpy:1009
 translate russian bcl_itsuki_a399a037:
 
     # mc_pensamiento "Cuando supo que no la había ido a buscar, dijo que había ganado el juego."
     # english: mc_pensamiento "When she found out I hadn't gone looking for her, she said she'd won the game."
-    mc_pensamiento "Когда она узнала, что он не искал её, она сказала, что выиграла игру."
+    mc_pensamiento "Когда она узнала, что я её не искал, она сказала, что выиграла игру."
 
 # game/02_cap1_beat_casa.rpy:1011
 translate russian bcl_itsuki_05aec194:
 
     # mc_pensamiento "Que tener razón es lo único que siempre le sale bien."
     # english: mc_pensamiento "That being right is the only thing she always does well."
-    mc_pensamiento "Быть правым — это единственное, что всегда оказывается правильным."
+    mc_pensamiento "Что быть правой — единственное, что у неё всегда хорошо получается."
 
 # game/02_cap1_beat_casa.rpy:1013
 translate russian bcl_itsuki_39afc0d9:
 
     # mc_pensamiento "Y que, si hubiera ido, no me habría echado. No inmediatamente."
     # english: mc_pensamiento "And that, if I had gone, she wouldn't have thrown me out. Not right away."
-    mc_pensamiento "И что, если бы я ушёл, он бы меня не выгнал. Не сразу."
+    mc_pensamiento "И что, если бы я пришёл, она бы меня не выгнала. Не сразу."
 
 # game/02_cap1_beat_casa.rpy:1017
 translate russian bcl_itsuki_b2151d78:
@@ -2371,28 +2371,28 @@ translate russian bcl_itsuki_718a6603:
 
     # mc_pensamiento "Antes de que lo cerrara alcancé a ver la página: un ejercicio con un círculo a lápiz."
     # english: mc_pensamiento "Before she closed it, I caught the page: an exercise circled in pencil."
-    mc_pensamiento "Прежде чем он закрыл её, я успел увидеть страницу: упражнение с кружочком, нарисованным карандашом."
+    mc_pensamiento "Прежде чем она закрыла её, я успел увидеть страницу: упражнение с кружочком, нарисованным карандашом."
 
 # game/02_cap1_beat_casa.rpy:1023
 translate russian bcl_itsuki_dc1508c2:
 
     # mc_pensamiento "Repasado tantas veces que había hundido el papel. Era el de la hoja de diagnóstico del primer día."
     # english: mc_pensamiento "Gone over so many times it had dented the paper. It was from day one's diagnostic sheet."
-    mc_pensamiento "Бумага была пересмотрена так много раз, что промялась. Это тот самый лист, что был в диагностической работе с первого дня."
+    mc_pensamiento "Бумага была пересмотрена десятки раз и промялась. Это лист из диагностики первого дня."
 
 # game/02_cap1_beat_casa.rpy:1025
 translate russian bcl_itsuki_74d08632:
 
     # mc_pensamiento "Ya no le quedaba ningún sitio donde no tuviera que estudiar."
     # english: mc_pensamiento "She had no place left where she didn't have to study."
-    mc_pensamiento "Не осталось места, где бы ему не пришлось учиться."
+    mc_pensamiento "Не осталось места, где бы ей не пришлось учиться."
 
 # game/02_cap1_beat_casa.rpy:1027
 translate russian bcl_itsuki_5ba91cbd:
 
     # mc_pensamiento "Tenía las manos quietas sobre la tapa, sin una mancha de tinta."
     # english: mc_pensamiento "Her hands rested on the cover, still, without a single ink smudge."
-    mc_pensamiento "Его руки всё ещё лежали на обложке, без чернильного пятна."
+    mc_pensamiento "Её руки всё ещё лежали на обложке, без чернильного пятна."
 
 # game/02_cap1_beat_casa.rpy:1029
 translate russian bcl_itsuki_50f1ff71:
@@ -2406,7 +2406,7 @@ translate russian bcl_itsuki_88eb0e7f:
 
     # mc_pensamiento "Se me voló una hoja hasta la valla y ninguno fue a buscarla."
     # english: mc_pensamiento "A page of mine blew off to the fence and neither of us went after it."
-    mc_pensamiento "Лист прилетел на забор и никто не пошёл его искать."
+    mc_pensamiento "Лист улетел к забору, и никто из нас не пошёл его искать."
 
 # game/02_cap1_beat_casa.rpy:1033
 translate russian bcl_itsuki_bdda6ee8:
@@ -2434,14 +2434,14 @@ translate russian bcl_itsuki_1dc10195:
 
     # mc_pensamiento "A veces le basta con que alguien le diga dónde mirar para ver todo lo demás."
     # english: mc_pensamiento "Sometimes all she needs is for someone to tell her where to look, and she sees everything else."
-    mc_pensamiento "Иногда достаточно, чтобы кто-то сказал тебе, где посмотреть, чтобы увидеть всё остальное."
+    mc_pensamiento "Иногда достаточно, чтобы кто-то сказал ей, где посмотреть, чтобы увидеть всё остальное."
 
 # game/02_cap1_beat_casa.rpy:1045
 translate russian bcl_itsuki_00c3e2bd:
 
     # mc_pensamiento "Lo que le falta no es método. Tampoco es esfuerzo."
     # english: mc_pensamiento "What she lacks isn't method. It isn't effort either."
-    mc_pensamiento "Ему не хватает не метода. Это тоже не усилие."
+    mc_pensamiento "Ей не хватает не метода. Это тоже не усилие."
 
 # game/02_cap1_beat_casa.rpy:1053
 translate russian bcl_itsuki_579eb0a1:
@@ -2455,7 +2455,7 @@ translate russian bcl_itsuki_9ee50288:
 
     # mc_pensamiento "Y no sé cómo ofrecerle ayuda sin que la tome como una derrota."
     # english: mc_pensamiento "And I don't know how to offer help without her taking it as a defeat."
-    mc_pensamiento "И я не знаю, как предложить ему помощь, не воспринимая это как поражение."
+    mc_pensamiento "И я не знаю, как предложить ей помощь, не воспринимая это как поражение."
 
 # game/02_cap1_beat_casa.rpy:1070
 translate russian beat_casa_cierre_e783900b:

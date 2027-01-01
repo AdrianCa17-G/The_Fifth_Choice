@@ -5,7 +5,7 @@ translate russian strings:
     # game/10_mj_ichika.rpy:9
     old "¡Llegué justo a tiempo! ¡Siempre llego justo a tiempo!"
     # english: "Made it just in time! I always make it just in time!"
-    new "Я прибыла как раз вовремя! Я всегда прихожу вовремя!"
+    new "Я как раз успела вовремя! Я всегда прихожу вовремя!"
 
     # game/10_mj_ichika.rpy:9
     old "Llevo toda la semana llegando justa."
@@ -45,7 +45,7 @@ translate russian strings:
     # game/10_mj_ichika.rpy:9
     old "¡El público me adora, aunque esté vacío!"
     # english: "The crowd loves me, even when there's no one there!"
-    new "Публика меня обожает, даже если она пуста!"
+    new "Публика меня обожает, даже если зал пуст!"
 
     # game/10_mj_ichika.rpy:9
     old "A veces actúo para una sala vacía."
@@ -115,17 +115,17 @@ translate russian strings:
     # game/10_mj_ichika.rpy:9
     old "No tengo que poder con todo."
     # english: "I don't have to handle everything."
-    new "Мне не обязательно уметь делать все."
+    new "Не обязательно справляться со всем."
 
     # game/10_mj_ichika.rpy:141
     old "Sin energía: solo puedes actuar. Actuar la recupera."
     # english: "No energy: you can only act. Acting restores it."
-    new "Без энергии: ты можешь только играть. Игра её восстанавливает."
+    new "Без энергии: только играть. Игра восстанавливает энергию."
 
     # game/10_mj_ichika.rpy:143
     old "La máscara pesa. Una sincera la baja."
     # english: "The mask is heavy. An honest line lowers it."
-    new "Маска тяжёлая. Искренняя строка её снижает."
+    new "Маска тяжёлая. Искренняя строка снижает маску."
 
     # game/10_mj_ichika.rpy:145
     old "Poca máscara: actuar sale barato y recupera energía."
@@ -225,7 +225,7 @@ translate russian strings:
     # game/10_mj_ichika.rpy:520
     old "Al llegar a 100 %, se queda en blanco."
     # english: "At 100 %, she goes blank."
-    new "Достигнув 100%, она теряет мысль."
+    new "При 100% в голове пусто."
 
     # game/10_mj_ichika.rpy:531
     old "ÚLTIMA LÍNEA  ·  SIN PRISA  ·  SOLO PUEDE SER SINCERA"

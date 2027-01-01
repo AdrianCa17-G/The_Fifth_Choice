@@ -15,7 +15,7 @@ translate russian strings:
     # game/10_minijuegos.rpy:26
     old "Sociales"
     # english: "Social Studies"
-    new "Обществознание"
+    new "Обществозн."
 
     # game/10_minijuegos.rpy:26
     old "Japonés"
@@ -25,7 +25,7 @@ translate russian strings:
     # game/10_minijuegos.rpy:26
     old "Ciencias"
     # english: "Science"
-    new "Естествознание"
+    new "Естествозн."
 
     # game/10_minijuegos.rpy:112
     old "¡Otra vez!"
@@ -50,7 +50,7 @@ translate russian strings:
     # game/10_minijuegos.rpy:112
     old "La sonrisa tardó un poco más en volver."
     # english: "The smile took a little longer to come back."
-    new "Улыбке потребовалось немного больше времени, чтобы вернуться."
+    new "Улыбка вернулась чуть позже."
 
     # game/10_minijuegos.rpy:112
     old "Esta vez no sonrió. Respiró, y empezó otra vez."
@@ -120,7 +120,7 @@ translate russian strings:
     # game/10_minijuegos.rpy:739
     old "ACIERTOS"
     # english: "HITS"
-    new "ВЕРНЫЕ ОТВЕТЫ"
+    new "ВЕРНО"
 
     # game/10_minijuegos.rpy:739
     old "TIEMPO"

@@ -40,7 +40,7 @@ translate russian reaccion_ichika_2daded08:
 
     # ichika "...Tú deberías hacer lo mismo. Dormir, digo."
     # english: ichika "...You should do the same. Sleep, I mean."
-    ichika "...Тебе следует сделать то же самое. Спи, говорю."
+    ichika "...Тебе следует сделать то же самое. Поспать, я имею в виду."
 
 # game/02_cap1_conexiones.rpy:69
 translate russian reaccion_ichika_cb936efe:
@@ -229,14 +229,14 @@ translate russian reaccion_nino_18a0a8bf:
 
     # nino "Bien. ...Y come algo antes de clases."
     # english: nino "Good. ...And eat something before class."
-    nino "Хороший. ...И съешь что-нибудь перед уроком."
+    nino "Хорошо. ...И съешь что-нибудь перед уроком."
 
 # game/02_cap1_conexiones.rpy:176
 translate russian reaccion_nino_60b17f91:
 
     # nino "Tienes la peor cara de no haber desayunado en semanas."
     # english: nino "You look like you haven't had breakfast in weeks."
-    nino "Ты выглядишь хуже всего, потому что не завтракал несколько недель."
+    nino "Ты выглядишь так, будто не завтракал несколько недель."
 
 # game/02_cap1_conexiones.rpy:178
 translate russian reaccion_nino_e7241bd8:
@@ -292,7 +292,7 @@ translate russian reaccion_nino_a3a7fc07:
 
     # narrador "Se fue rápido. Pero esta vez se le olvidó cruzar los brazos."
     # english: narrador "She left quickly. But this time she forgot to cross her arms."
-    narrador "Все прошло быстро. Но на этот раз он забыл скрестить руки."
+    narrador "Все прошло быстро. Но на этот раз она забыла скрестить руки."
 
 # game/02_cap1_conexiones.rpy:208
 translate russian reaccion_nino_b878b08a:
@@ -320,7 +320,7 @@ translate russian reaccion_nino_23d17817:
 
     # narrador "Pero se tomó la molestia de buscarme solo para decirlo."
     # english: narrador "But she'd gone out of her way to find me just to say it."
-    narrador "Но он пошёл на поиски меня, просто чтобы сказать это."
+    narrador "Но она пошла на поиски меня, просто чтобы сказать это."
 
 # game/02_cap1_conexiones.rpy:224
 translate russian reaccion_nino_69b551eb:
@@ -376,7 +376,7 @@ translate russian reaccion_nino_98e28bbe:
 
     # narrador "Pasó a mi lado sin rozarme. Ni siquiera con el hombro."
     # english: narrador "She walked past me without touching me. Not even with a shoulder."
-    narrador "Он прошел мимо меня, не коснувшись меня. Даже плечом."
+    narrador "Она прошла мимо меня, не коснувшись меня. Даже плечом."
 
 # game/02_cap1_conexiones.rpy:262
 translate russian reaccion_miku_439ee237:
@@ -390,7 +390,7 @@ translate russian reaccion_miku_d291e9c4:
 
     # miku "...¿Ya llegaste a la página ciento veinte?"
     # english: miku "...Have you gotten to page one-twenty yet?"
-    miku "...Ты уже дошёл до сто двадцатой страницы?"
+    miku "...Ты уже дошёл до ста двадцатой страницы?"
 
 # game/02_cap1_conexiones.rpy:266
 translate russian reaccion_miku_de605afb:
@@ -446,7 +446,7 @@ translate russian reaccion_miku_ce512acc:
 
     # miku "...La de esperar a que termine."
     # english: miku "...The one that's waiting for me to finish."
-    miku "...Жду завершения."
+    miku "...То, которое ждёт, пока я закончу."
 
 # game/02_cap1_conexiones.rpy:285
 translate russian reaccion_miku_22a0df5e:
@@ -474,7 +474,7 @@ translate russian reaccion_miku_e5af6c48:
 
     # narrador "Me tendió una lata. Verde, de una marca que no conocía."
     # english: narrador "She held out a can. Green, from a brand I didn't know."
-    narrador "Он протянул мне банку. Зелёную, марки, которой я не знал."
+    narrador "Она протянула мне банку. Зелёную, марки, которой я не знал."
 
 # game/02_cap1_conexiones.rpy:293
 translate russian reaccion_miku_6c4ab229:
@@ -516,14 +516,14 @@ translate russian reaccion_miku_34b0718a:
 
     # narrador "Me la terminé entera. No le dije por qué. Tampoco lo sabía."
     # english: narrador "I finished the whole thing. I didn't tell her why. I didn't know either."
-    narrador "Я закончил всё это. Я не сказал ему, почему. Я тоже этого не знал."
+    narrador "Я закончил всё это. Я не сказал ей, почему. Я тоже этого не знал."
 
 # game/02_cap1_conexiones.rpy:311
 translate russian reaccion_miku_d8ad604c:
 
     # narrador "Se fue con los audífonos al cuello. Sin tocarlos."
     # english: narrador "She left with her headphones around her neck. Not touching them."
-    narrador "Он ушёл с наушниками на шее. Не касаясь их."
+    narrador "Она ушла с наушниками на шее. Не касаясь их."
 
 # game/02_cap1_conexiones.rpy:318
 translate russian reaccion_miku_b7aefb3a:
@@ -537,7 +537,7 @@ translate russian reaccion_miku_3da7bf96:
 
     # narrador "Lo dijo con el libro a media cara."
     # english: narrador "She said it with her book covering half her face."
-    narrador "Он сказал это с книгой в половину лица."
+    narrador "Она сказала это, прикрыв половину лица книгой."
 
 # game/02_cap1_conexiones.rpy:325
 translate russian reaccion_miku_79453dac:
@@ -593,7 +593,7 @@ translate russian reaccion_miku_44fa0dbd:
 
     # narrador "Eso fue lo peor: sonó a que aceptaba un reglamento."
     # english: narrador "That was the worst part: it sounded like she was accepting a rulebook."
-    narrador "Это было самое худшее: казалось, что он принимает какое-то правило."
+    narrador "Это было самое худшее: казалось, что она принимает какое-то правило."
 
 # game/02_cap1_conexiones.rpy:371
 translate russian reaccion_yotsuba_7167a37b:
@@ -628,7 +628,7 @@ translate russian reaccion_yotsuba_99bb57a4:
 
     # mc "No lo es."
     # english: mc "It isn't."
-    mc "Это не."
+    mc "Это не так."
 
 # game/02_cap1_conexiones.rpy:381
 translate russian reaccion_yotsuba_8e91fd32:
@@ -656,7 +656,7 @@ translate russian reaccion_yotsuba_90e5a41f:
 
     # yotsuba "Nadie me había dicho algo así sin pedirme que sonriera."
     # english: yotsuba "Nobody ever said something like that to me without asking me to smile."
-    yotsuba "Никто никогда не говорил мне ничего подобного, не попросив меня улыбнуться."
+    yotsuba "Никто никогда не говорил мне ничего подобного без просьбы улыбнуться."
 
 # game/02_cap1_conexiones.rpy:395
 translate russian reaccion_yotsuba_b945681a:
@@ -677,7 +677,7 @@ translate russian reaccion_yotsuba_4d64f53a:
 
     # narrador "Sacó el rotulador y escribió en mi muñeca antes de que pudiera decir que no."
     # english: narrador "She pulled out her marker and wrote on my wrist before I could say no."
-    narrador "Он достал маркер и написал на моём запястье, прежде чем я успел сказать «нет»."
+    narrador "Она достала маркер и написала на моём запястье, прежде чем я успел сказать «нет»."
 
 # game/02_cap1_conexiones.rpy:401
 translate russian reaccion_yotsuba_96f675a2:
@@ -705,14 +705,14 @@ translate russian reaccion_yotsuba_b59f1ea4:
 
     # yotsuba "¡Mira! ¡1:14!"
     # english: yotsuba "Look! 1:14!"
-    yotsuba "Смотреть! 1:14!"
+    yotsuba "Смотри! 1:14!"
 
 # game/02_cap1_conexiones.rpy:420
 translate russian reaccion_yotsuba_bc2da795:
 
     # narrador "Levantó el brazo: lo había anotado en la muñeca con rotulador, otra vez."
     # english: narrador "She held up her arm: she'd written it on her wrist in marker again."
-    narrador "Он поднял руку: он снова написал это на запястье маркером."
+    narrador "Она подняла руку: она снова написала это на запястье маркером."
 
 # game/02_cap1_conexiones.rpy:422
 translate russian reaccion_yotsuba_f52b9d46:
@@ -775,7 +775,7 @@ translate russian reaccion_yotsuba_5a70587c:
 
     # narrador "Lo anotó en la muñeca. No me miró mientras lo hacía."
     # english: narrador "She wrote it on her wrist. She didn't look at me while she did."
-    narrador "Он записал это на своем запястье. Он не смотрел на меня, пока делал это."
+    narrador "Она записала это на своем запястье. Она не смотрела на меня, пока делала это."
 
 # game/02_cap1_conexiones.rpy:474
 translate russian reaccion_itsuki_81c3383a:
@@ -852,14 +852,14 @@ translate russian reaccion_itsuki_e5d201ee:
 
     # itsuki "...Salió bien."
     # english: itsuki "...It came out right."
-    itsuki "...Все прошло хорошо."
+    itsuki "...Получилось верно."
 
 # game/02_cap1_conexiones.rpy:499
 translate russian reaccion_itsuki_9612f0ba:
 
     # itsuki "Lo logré sola. Del todo."
     # english: itsuki "I did it myself. All of it."
-    itsuki "Я сделала это одна. В целом."
+    itsuki "Я сама это сделала. Всё."
 
 # game/02_cap1_conexiones.rpy:504
 translate russian reaccion_itsuki_0754b2f7:
@@ -880,7 +880,7 @@ translate russian reaccion_itsuki_3739e1bc:
 
     # itsuki "Bien. Porque solo era una conversión."
     # english: itsuki "Good. Because it was only a conversion."
-    itsuki "Хороший. Потому что это было всего лишь обращение."
+    itsuki "Хорошо. Потому что это был всего лишь перевод единиц."
 
 # game/02_cap1_conexiones.rpy:510
 translate russian reaccion_itsuki_f61eb085:
@@ -901,7 +901,7 @@ translate russian reaccion_itsuki_f4c2e2eb:
 
     # narrador "No me miró. Pero tampoco giró la silla hacia la ventana."
     # english: narrador "She didn't look at me. But she didn't turn her chair toward the window either."
-    narrador "Он не смотрел на меня. Но он не повернул стул и к окну."
+    narrador "Но и стул к окну она не повернула."
 
 # game/02_cap1_conexiones.rpy:519
 translate russian reaccion_itsuki_7abbd2c7:
@@ -943,14 +943,14 @@ translate russian reaccion_itsuki_331e89d5:
 
     # itsuki "Porque te quedaste mirando mi cuaderno más tiempo del necesario."
     # english: itsuki "Because you stared at my notebook longer than necessary."
-    itsuki "Потому что ты смотрел в моя тетрадь дольше, чем нужно."
+    itsuki "Потому что ты смотрел на мою тетрадь дольше, чем нужно."
 
 # game/02_cap1_conexiones.rpy:536
 translate russian reaccion_itsuki_4ca2764c:
 
     # itsuki "Tienes la costumbre de mirar como si fueras a corregir."
     # english: itsuki "You have a habit of looking as though you're about to correct something."
-    itsuki "У тебя есть привычка выглядеть так, будто ты собираешься меня поправить."
+    itsuki "У тебя есть привычка смотреть так, будто ты собираешься что-то исправить."
 
 # game/02_cap1_conexiones.rpy:538
 translate russian reaccion_itsuki_884f8aa9:
@@ -971,14 +971,14 @@ translate russian reaccion_itsuki_78959eef:
 
     # itsuki "...Todavía."
     # english: itsuki "...Yet."
-    itsuki "...Всё ещё."
+    itsuki "...Пока."
 
 # game/02_cap1_conexiones.rpy:547
 translate russian reaccion_itsuki_8ab797c7:
 
     # mc "¿Todavía qué?"
     # english: mc "Yet what?"
-    mc "Ещё что?"
+    mc "Что „пока“?"
 
 # game/02_cap1_conexiones.rpy:549
 translate russian reaccion_itsuki_c84647c5:
@@ -1111,7 +1111,7 @@ translate russian reaccion_itsuki_899650e5:
 
     # mc_pensamiento "Le había quitado la respuesta."
     # english: mc_pensamiento "I'd taken her answer away."
-    mc_pensamiento "Он забрал ответ."
+    mc_pensamiento "Я забрал её ответ."
 
 # game/02_cap1_conexiones.rpy:601
 translate russian reaccion_itsuki_d2542918:
@@ -1251,7 +1251,7 @@ translate russian queja_ichika_b5b953c9:
 
     # narrador "Se fue con la sonrisa puesta."
     # english: narrador "She left with her smile still on."
-    narrador "Он ушёл с улыбкой."
+    narrador "Она ушла с улыбкой."
 
 # game/02_cap1_conexiones.rpy:675
 translate russian queja_ichika_9cf2eb82:
@@ -1314,7 +1314,7 @@ translate russian queja_nino_7cb8b689:
 
     # mc "¿Eso fue un «me hubiera gustado»?"
     # english: mc "Was that a \"wish you'd come\"?"
-    mc "Это было «мне бы хотелось»?"
+    mc "Это было «хотела, чтобы я пришёл»?"
 
 # game/02_cap1_conexiones.rpy:708
 translate russian queja_nino_4073aa39:
@@ -1328,7 +1328,7 @@ translate russian queja_nino_25d6d6d4:
 
     # nino "...Mira. No esperaba nada."
     # english: nino "...Look. I didn't expect anything."
-    nino "...Смотреть. Я ничего не ожидала."
+    nino "...Слушай. Я ничего не ожидала."
 
 # game/02_cap1_conexiones.rpy:715
 translate russian queja_nino_3494ccc3:
@@ -1384,7 +1384,7 @@ translate russian queja_nino_45e4d005:
 
     # mc "Queda clarísimo."
     # english: mc "Crystal clear."
-    mc "Это очень ясно."
+    mc "Кристально ясно."
 
 # game/02_cap1_conexiones.rpy:734
 translate russian queja_nino_1b421292:
@@ -1398,7 +1398,7 @@ translate russian queja_nino_eb5d9630:
 
     # narrador "Se fue a paso rápido antes de que pudiera contestar. Había hablado de más."
     # english: narrador "She hurried off before I could answer. She'd said too much."
-    narrador "Он быстро ушёл, прежде чем я успел ответить. Он слишком много говорил."
+    narrador "Она быстро ушла, прежде чем я успел ответить. Она слишком много говорила."
 
 # game/02_cap1_conexiones.rpy:756
 translate russian queja_miku_f0045840:
@@ -1426,28 +1426,28 @@ translate russian queja_miku_0e54282c:
 
     # miku "...Así estuvo bien. Estuve tranquila."
     # english: miku "...It was fine. I was calm."
-    miku "...Это было хорошо. Я была спокойна."
+    miku "...Всё было хорошо. Я была спокойна."
 
 # game/02_cap1_conexiones.rpy:764
 translate russian queja_miku_2bce1464:
 
     # miku "...Pero habrías acertado, por cierto."
     # english: miku "...But you would have gotten it right, by the way."
-    miku "...Но ты, кстати, был бы прав."
+    miku "...Но ты, кстати, угадал бы."
 
 # game/02_cap1_conexiones.rpy:766
 translate russian queja_miku_bbd09602:
 
     # mc "¿Con el sitio?"
     # english: mc "The spot?"
-    mc "С сайтом?"
+    mc "С местом?"
 
 # game/02_cap1_conexiones.rpy:768
 translate russian queja_miku_6702bd04:
 
     # miku "...Con el sitio."
     # english: miku "...The spot."
-    miku "...С сайта."
+    miku "...С местом."
 
 # game/02_cap1_conexiones.rpy:770
 translate russian queja_miku_20a40419:
@@ -1461,7 +1461,7 @@ translate russian queja_miku_ca3780b8:
 
     # narrador "Lo dijo mirando el libro. Pero esta vez no lo subió hasta media cara."
     # english: narrador "She said it looking at her book. But this time she didn't raise it to cover half her face."
-    narrador "Он сказал это, глядя на книгу. Но на этот раз он не поднял его наполовину."
+    narrador "Но на этот раз она не подняла её, чтобы прикрыть пол-лица."
 
 # game/02_cap1_conexiones.rpy:777
 translate russian queja_miku_5ee7aa8a:
@@ -1524,7 +1524,7 @@ translate russian queja_miku_5171db1a:
 
     # narrador "Se subió el libro hasta media cara. Esta vez sí."
     # english: narrador "She pulled the book up over half her face. This time she did."
-    narrador "Он поднёс книгу к середине лица. На этот раз да."
+    narrador "Она подняла книгу, закрыв половину лица. На этот раз да."
 
 # game/02_cap1_conexiones.rpy:813
 translate russian queja_yotsuba_46514d0d:
@@ -1566,7 +1566,7 @@ translate russian queja_yotsuba_a2d65b2c:
 
     # yotsuba "Me quedé quince minutos más cada tarde. Los conté."
     # english: yotsuba "I stayed fifteen extra minutes every afternoon. I counted."
-    yotsuba "Каждый день я оставалась на пятнадцать минут дольше. Я их пересчитала."
+    yotsuba "Каждый день я оставалась на пятнадцать минут дольше. Я считала."
 
 # game/02_cap1_conexiones.rpy:828
 translate russian queja_yotsuba_fc0ffaf6:
@@ -1594,7 +1594,7 @@ translate russian queja_yotsuba_46ad4975:
 
     # yotsuba "Y si nadie me necesita, ¿para qué me sobra tanta energía?"
     # english: yotsuba "And if nobody needs me, what's all this extra energy for?"
-    yotsuba "А если я никому не нужен, то почему у меня остается столько энергии?"
+    yotsuba "А если я никому не нужна, зачем мне столько лишней энергии?"
 
 # game/02_cap1_conexiones.rpy:839
 translate russian queja_yotsuba_38b6516c:
@@ -1615,7 +1615,7 @@ translate russian queja_yotsuba_32a416fe:
 
     # mc "Dijiste dos."
     # english: mc "You said two."
-    mc "Ты сказал два."
+    mc "Ты сказала два."
 
 # game/02_cap1_conexiones.rpy:845
 translate russian queja_yotsuba_cbf2bbab:
@@ -1629,14 +1629,14 @@ translate russian queja_yotsuba_2bb6b22d:
 
     # narrador "Se fue corriendo, con la sonrisa puesta."
     # english: narrador "She ran off, smile still on."
-    narrador "Он убежал, улыбаясь."
+    narrador "Она убежала, улыбаясь."
 
 # game/02_cap1_conexiones.rpy:852
 translate russian queja_yotsuba_c913a46c:
 
     # narrador "Pero al doblar la esquina bajó el ritmo y siguió caminando."
     # english: narrador "But around the corner she slowed down and kept walking."
-    narrador "Но когда он повернул за угол, он замедлил шаг и продолжил идти."
+    narrador "Но когда она повернула за угол, она замедлила шаг и продолжила идти."
 
 # game/02_cap1_conexiones.rpy:866
 translate russian queja_itsuki_758a709a:
@@ -1783,14 +1783,14 @@ translate russian cap1_interconexion_1_72fdf694:
 
     # mc_pensamiento "Pero esta vez llegaba con un plan."
     # english: mc_pensamiento "But this time I came with a plan."
-    mc_pensamiento "Но на этот раз он пришёл с планом."
+    mc_pensamiento "Но на этот раз я пришёл с планом."
 
 # game/02_cap1_conexiones.rpy:944
 translate russian cap1_interconexion_1_714eae7e:
 
     # mc_pensamiento "Ir de una en una. Es la única forma de hacerlas estudiar."
     # english: mc_pensamiento "One at a time. It's the only way to get them to study."
-    mc_pensamiento "Ходить по одному. Это единственный способ заставить их учиться."
+    mc_pensamiento "По одной. Это единственный способ заставить их учиться."
 
 # game/02_cap1_conexiones.rpy:946
 translate russian cap1_interconexion_1_34d88442:
@@ -1811,7 +1811,7 @@ translate russian cap1_interconexion_1_a5410405:
 
     # mc_pensamiento "No venía a obligarlas a estudiar todas juntas. Eso ya sé que no funciona."
     # english: mc_pensamiento "I hadn't come to force them to study together. I already know that doesn't work."
-    mc_pensamiento "Я пришёл не для того, чтобы заставлять их учиться всем вместе. Я уже знаю, что это не работает."
+    mc_pensamiento "Я пришёл не заставлять их учиться вместе. Я уже знаю: это не работает."
 
 # game/02_cap1_conexiones.rpy:955
 translate russian cap1_interconexion_1_cb4373f1:
@@ -1846,7 +1846,7 @@ translate russian cap1_interconexion_1_627a8b9f:
 
     # mc "Veo que siguen igual de desorganizadas que siempre."
     # english: mc "I see you're as disorganized as ever."
-    mc "Я вижу, что они все так же не организованы, как и прежде."
+    mc "Я вижу, вы всё так же неорганизованны, как и прежде."
 
 # game/02_cap1_conexiones.rpy:974
 translate russian cap1_interconexion_1_bfd5fb9a:
@@ -1958,7 +1958,7 @@ translate russian cap1_interconexion_1_dab0341f:
 
     # itsuki "Supongo que consiste en hacernos estudiar de día y de noche."
     # english: itsuki "I suppose it involves making us study day and night."
-    itsuki "Полагаю, оно состоит в том, чтобы заставить нас учиться день и ночь."
+    itsuki "Полагаю, он заключается в том, чтобы заставить нас учиться день и ночь."
 
 # game/02_cap1_conexiones.rpy:1029
 translate russian cap1_interconexion_1_5058e8da:
@@ -2042,14 +2042,14 @@ translate russian cap1_interconexion_1_bb01eac0:
 
     # mc "Sé que no siempre están juntas."
     # english: mc "I know you're not always together."
-    mc "Я знаю, что они не всегда вместе."
+    mc "Я знаю, что вы не всегда вместе."
 
 # game/02_cap1_conexiones.rpy:1079
 translate russian cap1_interconexion_1_45808b95:
 
     # mc "Aunque sean iguales, sus rutinas y pasatiempos no lo son."
     # english: mc "You may look alike, but your routines and hobbies aren't the same."
-    mc "Хотя они одинаковы, их распорядок дня и хобби различаются."
+    mc "Вы можете быть похожи, но распорядок дня и увлечения у вас разные."
 
 # game/02_cap1_conexiones.rpy:1088
 translate russian cap1_interconexion_1_528bd4fd:
@@ -2063,7 +2063,7 @@ translate russian cap1_interconexion_1_43f6e314:
 
     # mc_pensamiento "Fue la única que lo entendió. Y fue la que menos habló."
     # english: mc_pensamiento "She was the only one who got it. And the one who spoke the least."
-    mc_pensamiento "Она была единственной, кто это понимал. И она была той, кто говорил меньше всего."
+    mc_pensamiento "Она была единственной, кто это понимала. И она была той, кто говорила меньше всего."
 
 # game/02_cap1_conexiones.rpy:1095
 translate russian cap1_interconexion_1_82a5bd51:
@@ -2168,21 +2168,21 @@ translate russian cap1_interconexion_1_2292b02a:
 
     # yotsuba "¿Estilo quintillizas? ¡Hurra! ¡Yo quiero jugar!"
     # english: yotsuba "Quintuplet style? Hooray! I want to play!"
-    yotsuba "Пятиместный стиль? Ура! Я хочу играть!"
+    yotsuba "В стиле пятерняшек? Ура! Я хочу играть!"
 
 # game/02_cap1_conexiones.rpy:1144
 translate russian cap1_interconexion_1_7c28da2b:
 
     # miku "...Itsuki. Eso es justo lo que él quería."
     # english: miku "...Itsuki. That's exactly what he wanted."
-    miku "...Ицуки. Это именно то, чего она хотела."
+    miku "...Ицуки. Это именно то, чего он хотел."
 
 # game/02_cap1_conexiones.rpy:1150
 translate russian cap1_interconexion_1_840fa643:
 
     # itsuki "No. Él quería que se lo dijéramos. Yo le propongo que lo descubra."
     # english: itsuki "No. He wanted us to tell him. I'm proposing he figure it out himself."
-    itsuki "Нет. Он хотел, чтобы мы ему сказали. Предлагаю тебе это выяснить."
+    itsuki "Нет. Он хотел, чтобы мы ему сказали. Предлагаю ему самому это выяснить."
 
 # game/02_cap1_conexiones.rpy:1152
 translate russian cap1_interconexion_1_80c35131:
@@ -2245,14 +2245,14 @@ translate russian cap1_interconexion_1_7dfdc6cf:
 
     # mc "Sin querer me acabas de ayudar con mi plan. Bien hecho."
     # english: mc "You just helped me with my plan without meaning to. Well done."
-    mc "Ты просто случайно помог мне с моим планом. Отличная работа."
+    mc "Ты случайно помогла мне с моим планом. Отличная работа."
 
 # game/02_cap1_conexiones.rpy:1176
 translate russian cap1_interconexion_1_d87aa23b:
 
     # itsuki "No me felicites. Solo te estoy complicando las cosas."
     # english: itsuki "Don't congratulate me. I'm only making things harder for you."
-    itsuki "Не поздравляйте меня. Я просто усложняю тебе задачу."
+    itsuki "Не поздравляй меня. Я просто усложняю тебе задачу."
 
 # game/02_cap1_conexiones.rpy:1178
 translate russian cap1_interconexion_1_8dc633ff:
@@ -2273,7 +2273,7 @@ translate russian cap1_interconexion_1_9c612dd8:
 
     # mc_pensamiento "Tenía razón."
     # english: mc_pensamiento "She was right."
-    mc_pensamiento "Он был прав."
+    mc_pensamiento "Она была права."
 
 # game/02_cap1_conexiones.rpy:1184
 translate russian cap1_interconexion_1_d853c219:
@@ -2301,7 +2301,7 @@ translate russian cap1_interconexion_1_7a9c9d3c:
 
     # ichika "¿Entonces pasarás la tarde con tu quintilliza favorita?"
     # english: ichika "So you'll spend the afternoon with your favorite quintuplet?"
-    ichika "Итак, ты проведешь день со своей любимой пятёркой?"
+    ichika "Итак, ты проведёшь послеобеденное время со своей любимой пятерняшкой?"
 
 # game/02_cap1_conexiones.rpy:1196
 translate russian cap1_interconexion_1_955e2140:
@@ -2315,7 +2315,7 @@ translate russian cap1_interconexion_1_0f221fa4:
 
     # mc "Tienen la misma cara."
     # english: mc "You all have the same face."
-    mc "У них одинаковое лицо."
+    mc "У вас всех одинаковое лицо."
 
 # game/02_cap1_conexiones.rpy:1200
 translate russian cap1_interconexion_1_0fd172eb:
@@ -2329,7 +2329,7 @@ translate russian cap1_interconexion_1_bf58b73c:
 
     # nino "Ichika, no te rebajes. ¿Quién querría estar con ese nerd?"
     # english: nino "Ichika, don't lower yourself. Who'd want to spend time with that nerd?"
-    nino "Ичика, не наклоняйся. Кто захочет быть с этим ботаном?"
+    nino "Ичика, не опускайся. Кто захочет быть с этим ботаном?"
 
 # game/02_cap1_conexiones.rpy:1212
 translate russian cap1_interconexion_1_e0ed9b9b:
@@ -2357,7 +2357,7 @@ translate russian cap1_interconexion_1_4a54b356:
 
     # narrador "Se subió los audífonos antes de que pudiera contestar."
     # english: narrador "She pulled her headphones up before I could answer."
-    narrador "Он надел наушники прежде, чем я успел ответить."
+    narrador "Она надела наушники прежде, чем я успел ответить."
 
 # game/02_cap1_conexiones.rpy:1224
 translate russian cap1_interconexion_1_10e1df39:
@@ -2476,7 +2476,7 @@ translate russian cap1_interconexion_2_78461abd:
 
     # mc_pensamiento "Con [nombre_h!t] algo se movió esta tarde. Poco, pero se movió."
     # english: mc_pensamiento "Something shifted with [nombre_h!t] this afternoon. Not much, but it shifted."
-    mc_pensamiento "Сегодня днём что-то произошло с [nombre_h!t]. Немного, но оно двинулось."
+    mc_pensamiento "Сегодня днём [nombre_h!t] и я — между нами что-то сдвинулось. Немного, но сдвинулось."
 
 # game/02_cap1_conexiones.rpy:1308
 translate russian cap1_interconexion_2_504206c7:
@@ -2497,7 +2497,7 @@ translate russian cap1_interconexion_2_e8a577ae:
 
     # mc_pensamiento "Con [nombre_h!t] la tarde pasó sin que nada saliera mal."
     # english: mc_pensamiento "The afternoon with [nombre_h!t] went by without anything going wrong."
-    mc_pensamiento "С [nombre_h!t] день прошел без каких-либо проблем."
+    mc_pensamiento "[nombre_h!t] и я провели день без каких-либо проблем."
 
 # game/02_cap1_conexiones.rpy:1316
 translate russian cap1_interconexion_2_2eb59cba:
@@ -2518,14 +2518,14 @@ translate russian cap1_interconexion_2_363d6fa0:
 
     # mc_pensamiento "Repasé lo que le dije a [nombre_h!t] más veces de las que voy a admitir."
     # english: mc_pensamiento "I replayed what I said to [nombre_h!t] more times than I'll admit."
-    mc_pensamiento "Я повторил то, что сказал [nombre_h!t], больше раз, чем признаюсь."
+    mc_pensamiento "[nombre_h!t] — я прокручивал в голове то, что ей сказал, больше раз, чем признаюсь."
 
 # game/02_cap1_conexiones.rpy:1324
 translate russian cap1_interconexion_2_40d69a80:
 
     # mc_pensamiento "Tenía razón. Eso no hacía que sonara mejor."
     # english: mc_pensamiento "I was right. That didn't make it sound any better."
-    mc_pensamiento "Он был прав. Это не сделало его звучание лучше."
+    mc_pensamiento "Я был прав. От этого оно не стало звучать лучше."
 
 # game/02_cap1_conexiones.rpy:1336
 translate russian cap1_interconexion_2_6846f078:
@@ -2539,7 +2539,7 @@ translate russian cap1_interconexion_2_759bc9de:
 
     # narrador "Me llamó al comedor muy alegre."
     # english: narrador "She called me to the dining room, all cheerful."
-    narrador "Он позвал меня в столовую очень весёлый."
+    narrador "Она позвала меня в столовую очень весёлая."
 
 # game/02_cap1_conexiones.rpy:1340
 translate russian cap1_interconexion_2_e2d911c5:
@@ -2553,7 +2553,7 @@ translate russian cap1_interconexion_2_2cb5ec09:
 
     # raiha "¡Buenos días, hermanito!"
     # english: raiha "Good morning, [mc]!"
-    raiha "Доброе утро, младший брат!"
+    raiha "Доброе утро, [mc]!"
 
 # game/02_cap1_conexiones.rpy:1347
 translate russian cap1_interconexion_2_1297602f:
@@ -2567,7 +2567,7 @@ translate russian cap1_interconexion_2_63bcc12f:
 
     # mc_pensamiento "¿Qué le pido?" nointeract
     # english: mc_pensamiento "What do I tell her?" nointeract
-    mc_pensamiento "Что мне от тебя попросить?" nointeract
+    mc_pensamiento "Что мне ей сказать?" nointeract
 
 # game/02_cap1_conexiones.rpy:1357
 translate russian cap1_interconexion_2_9dda3103:
@@ -2581,7 +2581,7 @@ translate russian cap1_interconexion_2_47501e0a:
 
     # raiha "¡El curry es amor líquido, hermanito!"
     # english: raiha "Curry is liquid love, big brother!"
-    raiha "Карри — это жидкая любовь, братишка!"
+    raiha "Карри — это жидкая любовь, старший брат!"
 
 # game/02_cap1_conexiones.rpy:1364
 translate russian cap1_interconexion_2_f34110c4:
@@ -2602,7 +2602,7 @@ translate russian cap1_interconexion_2_f06e8aec:
 
     # raiha "¡No! ¡Hay arroz, tortilla y un pulpito de salchicha!"
     # english: raiha "No! There's rice, omelet, and a little sausage octopus!"
-    raiha "Нет! Есть рис, лепешка и осьминог с колбасой!"
+    raiha "Нет! Есть рис, омлет и маленький осьминожек из сосиски!"
 
 # game/02_cap1_conexiones.rpy:1374
 translate russian cap1_interconexion_2_4d8ee7a6:
@@ -2651,7 +2651,7 @@ translate russian cap1_interconexion_2_23f80cef:
 
     # raiha "¡Y no lo dejes olvidado en la mochila como la última vez!"
     # english: raiha "And don't forget it in your bag like last time!"
-    raiha "И не оставляйте его забытым в рюкзаке, как в прошлый раз!"
+    raiha "И не забудь его в рюкзаке, как в прошлый раз!"
 
 # game/02_cap1_conexiones.rpy:1401
 translate russian cap1_interconexion_2_018ee1fb:
@@ -2665,7 +2665,7 @@ translate russian cap1_interconexion_2_c6d27d26:
 
     # narrador "Me lo entregó envuelto en un pañuelo, con el nudo más apretado que he visto en mi vida."
     # english: narrador "She handed it over wrapped in a cloth, tied in the tightest knot I've ever seen."
-    narrador "Он протянул мне его, завернутый в носовой платок, с самым тугим узлом, который я когда-либо видел в своей жизни."
+    narrador "Она протянула мне его в платке с самым тугим узлом, какой я видел."
 
 # game/02_cap1_conexiones.rpy:1408
 translate russian cap1_interconexion_2_4e9327ad:
@@ -2707,7 +2707,7 @@ translate russian cap1_interconexion_2_9f9f1e50:
 
     # nino "¿Qué le hiciste a [nombre_h!t]?"
     # english: nino "What did you do to [nombre_h!t]?"
-    nino "Что ты сделал с [nombre_h!t]?"
+    nino "А [nombre_h!t]? Что ты с ней сделал?"
 
 # game/02_cap1_conexiones.rpy:1453
 translate russian cap1_interconexion_2_16a9db4d:
@@ -2728,7 +2728,7 @@ translate russian cap1_interconexion_2_adb6de60:
 
     # nino "¿Qué es lo que pretendes con [nombre_h!t]?"
     # english: nino "What are you after with [nombre_h!t]?"
-    nino "Чего ты хочешь от [nombre_h!t]?"
+    nino "А [nombre_h!t]? Чего ты от неё хочешь?"
 
 # game/02_cap1_conexiones.rpy:1459
 translate russian cap1_interconexion_2_ffa96970:
@@ -2798,7 +2798,7 @@ translate russian cap1_interconexion_2_1ef1a716:
 
     # nino "Yo organizo esta casa. Las cosas pasan por mí."
     # english: nino "I run this house. Things go through me."
-    nino "Я организую этот дом. Со мной что-то случается."
+    nino "Я здесь главная. Всё идёт через меня."
 
 # game/02_cap1_conexiones.rpy:1485
 translate russian cap1_interconexion_2_4a602f09:
@@ -2826,7 +2826,7 @@ translate russian cap1_interconexion_2_0c332c9f:
 
     # nino "Si le haces daño, te las vas a ver conmigo."
     # english: nino "If you hurt her, you'll have to deal with me."
-    nino "Если ты причинишь ему вред, ты будешь иметь дело со мной."
+    nino "Если ты причинишь ей вред, ты будешь иметь дело со мной."
 
 # game/02_cap1_conexiones.rpy:1496
 translate russian cap1_interconexion_2_62c10e36:
@@ -2840,7 +2840,7 @@ translate russian cap1_interconexion_2_f2822430:
 
     # nino "Me importa que no se ilusione."
     # english: nino "I care that she doesn't get her hopes up."
-    nino "Меня волнует, что она может обнадежиться."
+    nino "Мне важно, чтобы она не питала ложных надежд."
 
 # game/02_cap1_conexiones.rpy:1500
 translate russian cap1_interconexion_2_8d6f5a0c:
@@ -2854,21 +2854,21 @@ translate russian cap1_interconexion_2_db1b6cd1:
 
     # narrador "Se fue rápido, con la cara girada hacia el pasillo."
     # english: narrador "She left fast, her face turned toward the hallway."
-    narrador "Он быстро ушёл, повернувшись лицом к коридору."
+    narrador "Она быстро ушла, повернувшись лицом к коридору."
 
 # game/02_cap1_conexiones.rpy:1507
 translate russian cap1_interconexion_2_f0d4f881:
 
     # mc_pensamiento "No pude ver si estaba roja."
     # english: mc_pensamiento "I couldn't tell if it was red."
-    mc_pensamiento "Я не мог видеть, был ли он красным."
+    mc_pensamiento "Я не мог разглядеть, покраснело ли оно."
 
 # game/02_cap1_conexiones.rpy:1509
 translate russian cap1_interconexion_2_9c56dba0:
 
     # mc_pensamiento "Preguntó rápido. La excusa tardó más."
     # english: mc_pensamiento "The question came out fast. The excuse took longer."
-    mc_pensamiento "— быстро спросил он. Оправдание заняло больше времени."
+    mc_pensamiento "Вопрос прозвучал быстро. Оправдание заняло больше времени."
 
 # game/02_cap1_conexiones.rpy:1516
 translate russian cap1_interconexion_2_07da98d6:
@@ -2903,7 +2903,7 @@ translate russian cap1_interconexion_2_e1345dfa:
 
     # nino "Bien. Es lo único que te reconozco: no armas escándalo."
     # english: nino "Good. It's the one thing I'll give you: you don't make a scene."
-    nino "Хороший. Это единственное, в чем я тебе признаюсь: ты не суетишься."
+    nino "Хорошо. Это единственное, что я в тебе признаю: ты не устраиваешь сцен."
 
 # game/02_cap1_conexiones.rpy:1526
 translate russian cap1_interconexion_2_e4054b59:
@@ -2938,7 +2938,7 @@ translate russian cap1_interconexion_2_7fe5e839:
 
     # narrador "Se fue con la misma cara con la que llegó."
     # english: narrador "She left with the same face she came with."
-    narrador "Он ушёл с тем же лицом, с каким пришёл."
+    narrador "Она ушла с тем же лицом, с каким пришла."
 
 # game/02_cap1_conexiones.rpy:1542
 translate russian cap1_interconexion_2_da058dd7:
@@ -2973,7 +2973,7 @@ translate russian cap1_interconexion_2_d19ae7f7:
 
     # nino "Se encerró en su cuarto con una mirada perdida."
     # english: nino "She shut herself in her room with a faraway look."
-    nino "Он заперся в своей комнате с потерянным видом."
+    nino "Она заперлась в своей комнате с потерянным видом."
 
 # game/02_cap1_conexiones.rpy:1561
 translate russian cap1_interconexion_2_b9ed6417:
@@ -2987,7 +2987,7 @@ translate russian cap1_interconexion_2_1cb51305:
 
     # nino "Dijo que estaba bien. Lo dijo tres veces."
     # english: nino "She said she was fine. She said it three times."
-    nino "Он сказал, что все в порядке. Он сказал это три раза."
+    nino "Она сказала, что все в порядке. Она сказала это три раза."
 
 # game/02_cap1_conexiones.rpy:1565
 translate russian cap1_interconexion_2_59b728d1:
@@ -3001,21 +3001,21 @@ translate russian cap1_interconexion_2_5a3e8e21:
 
     # mc "No fue mi intención..."
     # english: mc "I didn't mean to..."
-    mc "Это не было моим намерением..."
+    mc "Я не хотел..."
 
 # game/02_cap1_conexiones.rpy:1569
 translate russian cap1_interconexion_2_8a19a1f9:
 
     # nino "Nunca lo es."
     # english: nino "You never do."
-    nino "Это никогда не так."
+    nino "Ты никогда не нарочно."
 
 # game/02_cap1_conexiones.rpy:1571
 translate russian cap1_interconexion_2_35f8065d:
 
     # nino "Te dije que ibas a hacerles daño. No pensé que tardarías tan poco."
     # english: nino "I told you you'd hurt them. I just didn't think it'd happen this fast."
-    nino "Я говорила тебе, что ты собираешься причинить им вред. Я не думала, что это займёт так мало времени."
+    nino "Я говорила тебе, что ты причинишь им вред. Не думала, что так быстро."
 
 # game/02_cap1_conexiones.rpy:1573
 translate russian cap1_interconexion_2_2d688fc1:
@@ -3036,14 +3036,14 @@ translate russian cap1_interconexion_2_ebd03b60:
 
     # nino "No le expliques nada. Déjala."
     # english: nino "Don't explain anything. Leave her alone."
-    nino "Не объясняйте ему ничего. Оставь её."
+    nino "Не объясняй ей ничего. Оставь её в покое."
 
 # game/02_cap1_conexiones.rpy:1582
 translate russian cap1_interconexion_2_c61d7eae:
 
     # narrador "Se fue sin mirarme. No hubo insultos, porque no hacía falta."
     # english: narrador "She left without looking at me. No insults. She didn't need any."
-    narrador "Он ушёл, не взглянув на меня. Никаких оскорблений не было, потому что в этом не было необходимости."
+    narrador "Она ушла, не взглянув на меня. Оскорблений не было — они были не нужны."
 
 # game/02_cap1_conexiones.rpy:1584
 translate russian cap1_interconexion_2_d7512319:
@@ -3057,7 +3057,7 @@ translate russian cap1_interconexion_2_41832b8e:
 
     # mc_pensamiento "Pero no sabía si tenía derecho a decirlo en voz alta."
     # english: mc_pensamiento "But I didn't know if I had the right to say it out loud."
-    mc_pensamiento "Но я не знала, имею ли я право говорить это вслух."
+    mc_pensamiento "Но я не знал, имею ли я право говорить это вслух."
 
 # game/02_cap1_conexiones.rpy:1595
 translate russian cap1_interconexion_2_bd543fd2:
@@ -3099,7 +3099,7 @@ translate russian cap1_interconexion_2_d1d76538:
 
     # mc_pensamiento "No hacía falta preguntar adónde iba."
     # english: mc_pensamiento "No need to ask where she was going."
-    mc_pensamiento "Не было необходимости спрашивать, куда он идёт."
+    mc_pensamiento "Не было необходимости спрашивать, куда она идёт."
 
 # game/02_cap1_conexiones.rpy:1611
 translate russian cap1_interconexion_2_8073c99d:
@@ -3127,14 +3127,14 @@ translate russian cap1_interconexion_3_3a591cc4:
 
     # mc_pensamiento "No era difícil. Un paso de conversión, nada más."
     # english: mc_pensamiento "It wasn't hard. One conversion step, nothing more."
-    mc_pensamiento "Это было несложно. Конверсионный этап, не более того."
+    mc_pensamiento "Один этап перевода единиц, не более того."
 
 # game/02_cap1_conexiones.rpy:1647
 translate russian cap1_interconexion_3_7b217acb:
 
     # mc_pensamiento "Y llevaba días repasándolo sin ver dónde se le torcía."
     # english: mc_pensamiento "And she'd been going over it for days without seeing where it went wrong."
-    mc_pensamiento "И он просматривал его несколько дней, не видя, где что-то пошло не так."
+    mc_pensamiento "И она просматривала его несколько дней, не видя, где что-то пошло не так."
 
 # game/02_cap1_conexiones.rpy:1649
 translate russian cap1_interconexion_3_12d17ddf:
@@ -3148,7 +3148,7 @@ translate russian cap1_interconexion_3_817c842f:
 
     # mc_pensamiento "Nadie le ha dicho dónde mirar. Y ella no va a pedirlo."
     # english: mc_pensamiento "Nobody's told her where to look. And she's not going to ask."
-    mc_pensamiento "Никто не сказал ему, где искать. И она не собирается об этом просить."
+    mc_pensamiento "Никто не сказал ей, где искать. И она не собирается об этом просить."
 
 # game/02_cap1_conexiones.rpy:1655
 translate russian cap1_interconexion_3_29925c6c:
@@ -3162,14 +3162,14 @@ translate russian cap1_interconexion_3_ae9ba0bc:
 
     # mc_pensamiento "En el aula se atascó y se encerró sobre el cuaderno."
     # english: mc_pensamiento "In class she got stuck and hunched over her notebook."
-    mc_pensamiento "На уроке он застрял и заперся в тетради."
+    mc_pensamiento "На уроке она застряла и склонилась над тетрадью."
 
 # game/02_cap1_conexiones.rpy:1659
 translate russian cap1_interconexion_3_74624351:
 
     # mc_pensamiento "En la azotea ni siquiera lo abrió."
     # english: mc_pensamiento "On the rooftop she didn't even open it."
-    mc_pensamiento "На крыше он даже не открыл её."
+    mc_pensamiento "На крыше она даже не открыла её."
 
 # game/02_cap1_conexiones.rpy:1661
 translate russian cap1_interconexion_3_32f1396a:
@@ -3302,7 +3302,7 @@ translate russian cap1_interconexion_3_7c89a101:
 
     # mc_pensamiento "Antes de cerrar, miró la libreta abierta sobre mi escritorio. No preguntó nada."
     # english: mc_pensamiento "Before closing the door, he glanced at the notebook open on my desk. He didn't ask anything."
-    mc_pensamiento "Прежде чем закончить, он посмотрел на открытый блокнот на моём столе. Ни о чём не спросил."
+    mc_pensamiento "Прежде чем закрыть дверь, он взглянул на блокнот на моём столе и ни о чём не спросил."
 
 # game/02_cap1_conexiones.rpy:1710
 translate russian cap1_interconexion_3_fa8751b3:
@@ -3358,7 +3358,7 @@ translate russian cap1_interconexion_3_9c0e4e4f:
 
     # narrador "Lo dijo mirando la pizarra."
     # english: narrador "She said it looking at the board."
-    narrador "Он сказал это, глядя на доску."
+    narrador "Она сказала это, глядя на доску."
 
 # game/02_cap1_conexiones.rpy:1765
 translate russian cap1_interconexion_3_2eac33d2:
@@ -3442,21 +3442,21 @@ translate russian cap1_interconexion_3_44fe9fbc:
 
     # miku "...Es verdad igual."
     # english: miku "...It's still true."
-    miku "...Это правда то же самое."
+    miku "...Это всё ещё правда."
 
 # game/02_cap1_conexiones.rpy:1805
 translate russian cap1_interconexion_3_aaf445ed:
 
     # nino "Van casi diez días. Y seguimos igual."
     # english: nino "Almost ten days now. And nothing's changed."
-    nino "Прошло почти десять дней. И мы продолжаем то же самое."
+    nino "Прошло почти десять дней. И ничего не изменилось."
 
 # game/02_cap1_conexiones.rpy:1807
 translate russian cap1_interconexion_3_ae67ebfd:
 
     # mc "No seguimos igual."
     # english: mc "Things have changed."
-    mc "Мы не остаемся прежними."
+    mc "Всё изменилось."
 
 # game/02_cap1_conexiones.rpy:1809
 translate russian cap1_interconexion_3_e2b705e5:
@@ -3477,14 +3477,14 @@ translate russian cap1_interconexion_3_fd0ea5b8:
 
     # narrador "El «1» seguía ahí, a medio borrar."
     # english: narrador "The \"1\" was still there, half rubbed out."
-    narrador "Цифра «1» всё ещё была здесь, наполовину стертая."
+    narrador "Цифра «1» всё ещё была на месте, наполовину стёртая."
 
 # game/02_cap1_conexiones.rpy:1825
 translate russian cap1_interconexion_3_63aac0d7:
 
     # narrador "Sonrió. El resultado le cuadraba."
     # english: narrador "She smiled. The numbers added up."
-    narrador "Он улыбнулся. Результат его устроил."
+    narrador "Она улыбнулась. Цифры сошлись."
 
 # game/02_cap1_conexiones.rpy:1829
 translate russian cap1_interconexion_3_62668801:
@@ -3498,7 +3498,7 @@ translate russian cap1_interconexion_3_30394fd9:
 
     # narrador "Después volvió a su sitio y se puso a ordenar la mochila. No me miró más."
     # english: narrador "Then she turned back to her bag and started sorting it. She didn't look at me again."
-    narrador "Затем он вернулся на своё место и начал наводить порядок в своем рюкзаке. Он больше не смотрел на меня."
+    narrador "Затем она вернулась на место и стала рыться в рюкзаке. На меня больше не смотрела."
 
 # game/02_cap1_conexiones.rpy:1841
 translate russian cap1_interconexion_3_aa9757b6:
@@ -3603,7 +3603,7 @@ translate russian cap1_interconexion_3_7e31de5a:
 
     # mc "Bien. A ver a quién busco hoy."
     # english: mc "Okay. Let's see who I go looking for today."
-    mc "Хороший. Давайте посмотрим, кого я ищу сегодня."
+    mc "Хорошо. Посмотрим, кого я сегодня найду."
 
 # game/02_cap1_conexiones.rpy:1927
 translate russian cap1_interconexion_4_3c22b34c:
@@ -3624,7 +3624,7 @@ translate russian cap1_interconexion_4_fe4162cb:
 
     # mc_pensamiento "Con [nombre_h!t] encontré por dónde entrar."
     # english: mc_pensamiento "With [nombre_h!t], I found a way in."
-    mc_pensamiento "Вместе с [nombre_h!t] я нашёл способ войти."
+    mc_pensamiento "[nombre_h!t] и я нашли способ войти."
 
 # game/02_cap1_conexiones.rpy:1935
 translate russian cap1_interconexion_4_80187300:
@@ -3645,7 +3645,7 @@ translate russian cap1_interconexion_4_324d256b:
 
     # mc_pensamiento "Con [nombre_h!t] no gané nada. Tampoco perdí nada."
     # english: mc_pensamiento "I didn't gain anything with [nombre_h!t]. I didn't lose anything, either."
-    mc_pensamiento "С [nombre_h!t] я ничего не добился. Я тоже ничего не потерял."
+    mc_pensamiento "[nombre_h!t] — с ней я ничего не добился. И ничего не потерял."
 
 # game/02_cap1_conexiones.rpy:1943
 translate russian cap1_interconexion_4_bbf469a2:
@@ -3666,7 +3666,7 @@ translate russian cap1_interconexion_4_f7ee22bb:
 
     # mc_pensamiento "A [nombre_h!t] le dije lo que me pareció correcto."
     # english: mc_pensamiento "I told [nombre_h!t] what seemed right to me."
-    mc_pensamiento "Я сказал [nombre_h!t] то, что мне показалось правильным."
+    mc_pensamiento "[nombre_h!t] — я сказал ей то, что мне показалось правильным."
 
 # game/02_cap1_conexiones.rpy:1951
 translate russian cap1_interconexion_4_2caa80e2:
@@ -3701,7 +3701,7 @@ translate russian cap1_interconexion_4_0a766f00:
 
     # mc_pensamiento "O por todos los días que llevo aguantando a esas cinco."
     # english: mc_pensamiento "Or all the days I've spent putting up with those five."
-    mc_pensamiento "Или за все те дни, что я терпел эти пятеро."
+    mc_pensamiento "Или за все те дни, что я терпел эту пятёрку."
 
 # game/02_cap1_conexiones.rpy:1973
 translate russian cap1_interconexion_4_229c36bd:
@@ -3743,7 +3743,7 @@ translate russian cap1_interconexion_4_7f819599:
 
     # mc_pensamiento "Seguro lo tienen. Seguro tiene un nombre ridículo."
     # english: mc_pensamiento "They must have one. It must have a ridiculous name."
-    mc_pensamiento "У них оно точно есть. У него конечно смешное название."
+    mc_pensamiento "У них наверняка есть для этого название. И наверняка нелепое."
 
 # game/02_cap1_conexiones.rpy:1989
 translate russian cap1_interconexion_4_81a1b2a8:
@@ -3771,7 +3771,7 @@ translate russian cap1_interconexion_4_8051d02e:
 
     # mc_pensamiento "Me concedí cuatro cuadras de silencio."
     # english: mc_pensamiento "I gave myself four blocks of silence."
-    mc_pensamiento "Я дал себе четыре блока молчания."
+    mc_pensamiento "Я дал себе четыре квартала тишины."
 
 # game/02_cap1_conexiones.rpy:1999
 translate russian cap1_interconexion_4_d4600924:
@@ -3813,7 +3813,7 @@ translate russian cap1_interconexion_4_416078c5:
 
     # yotsuba "¡Es un secreto! ¡Rápido!"
     # english: yotsuba "It's a secret! Hurry!"
-    yotsuba "Это секрет! Быстрый!"
+    yotsuba "Это секрет! Быстро!"
 
 # game/02_cap1_conexiones.rpy:2043
 translate russian cap1_interconexion_4_5ececab6:
@@ -3855,7 +3855,7 @@ translate russian cap1_interconexion_4_4890d4fe:
 
     # yotsuba "Que lo que le dijiste, o lo que hiciste, le dejó algo bueno por dentro."
     # english: yotsuba "That whatever you said, or did, left something good inside her."
-    yotsuba "То, что ты сказал ему или сделал, оставило внутри что-то хорошее."
+    yotsuba "То, что ты сказал ей или сделал, оставило внутри что-то хорошее."
 
 # game/02_cap1_conexiones.rpy:2059
 translate russian cap1_interconexion_4_4389cf42:
@@ -3869,14 +3869,14 @@ translate russian cap1_interconexion_4_dbd24b8e:
 
     # narrador "Antes de irse me miró la muñeca. El «1» ya casi no se veía."
     # english: narrador "Before leaving she looked at my wrist. The \"1\" was almost gone."
-    narrador "Прежде чем уйти, он посмотрел на моё запястье. Цифру «1» уже почти не было видно."
+    narrador "Прежде чем уйти, она посмотрела на моё запястье. Цифру «1» уже почти не было видно."
 
 # game/02_cap1_conexiones.rpy:2065
 translate russian cap1_interconexion_4_afb2bff9:
 
     # narrador "No dijo nada de eso. Se fue dando saltitos, igual que siempre."
     # english: narrador "She didn't say anything about it. She skipped off, same as always."
-    narrador "Он ничего такого не говорил. Он убежал, как всегда."
+    narrador "Она ничего такого не говорила. Она убежала, как всегда."
 
 # game/02_cap1_conexiones.rpy:2077
 translate russian cap1_interconexion_4_452e637b:
@@ -3904,7 +3904,7 @@ translate russian cap1_interconexion_4_d72964d9:
 
     # narrador "Sonreía, pero los ojos tardaron en seguirla."
     # english: narrador "She was smiling, but her eyes were slow to catch up."
-    narrador "Она улыбалась, но ей потребовалось некоторое время, чтобы её глаза проследили за ней."
+    narrador "Она улыбалась, но глаза не сразу догнали улыбку."
 
 # game/02_cap1_conexiones.rpy:2090
 translate russian cap1_interconexion_4_2a90e30e:
@@ -3918,7 +3918,7 @@ translate russian cap1_interconexion_4_b3961c59:
 
     # mc "¿Por qué?"
     # english: mc "Why?"
-    mc "Потому что?"
+    mc "Почему?"
 
 # game/02_cap1_conexiones.rpy:2094
 translate russian cap1_interconexion_4_e1a11e1e:
@@ -4016,7 +4016,7 @@ translate russian cap1_interconexion_4_ad7b9d46:
 
     # narrador "Me saludó sin pausa antes de la primera palabra."
     # english: narrador "She greeted me without the usual pause before the first word."
-    narrador "Он приветствовал меня без паузы перед первым словом."
+    narrador "Она приветствовала меня без паузы перед первым словом."
 
 # game/02_cap1_conexiones.rpy:2152
 translate russian cap1_interconexion_4_c383d435:
@@ -4065,7 +4065,7 @@ translate russian cap1_interconexion_4_7686a756:
 
     # miku "...Y sonreía."
     # english: miku "...And smiling."
-    miku "...И он улыбнулся."
+    miku "...И улыбалась."
 
 # game/02_cap1_conexiones.rpy:2171
 translate russian cap1_interconexion_4_f9117a4a:
@@ -4086,14 +4086,14 @@ translate russian cap1_interconexion_4_8a71abfb:
 
     # miku "...Está más rara de lo normal. Pero contenta."
     # english: miku "...She's weirder than usual. But happy."
-    miku "...Это страннее, чем обычно. Но счастлив."
+    miku "...Она страннее обычного. Но счастлива."
 
 # game/02_cap1_conexiones.rpy:2177
 translate russian cap1_interconexion_4_fb00e969:
 
     # miku "...Eso casi no pasa."
     # english: miku "...That hardly ever happens."
-    miku "...Этого почти не произошло."
+    miku "...Такое почти не случается."
 
 # game/02_cap1_conexiones.rpy:2179
 translate russian cap1_interconexion_4_6e7b3533:
@@ -4135,7 +4135,7 @@ translate russian cap1_interconexion_4_4bd73453:
 
     # narrador "Más que un reproche, parecía algo que llevaba rato pensando."
     # english: narrador "Less a complaint than something she'd been thinking about for a while."
-    narrador "Это было больше, чем упрек, это было похоже на то, о чём он уже давно думал."
+    narrador "Это было не столько упреком, сколько тем, о чём она давно думала."
 
 # game/02_cap1_conexiones.rpy:2204
 translate russian cap1_interconexion_4_439ee237:
@@ -4149,35 +4149,35 @@ translate russian cap1_interconexion_4_dcafd669:
 
     # narrador "Lo dijo mirándome una vez. Después volvió al libro."
     # english: narrador "She said it looking at me once. Then she went back to her book."
-    narrador "Однажды он сказал это, глядя на меня. Затем он вернулся к книге."
+    narrador "Однажды она сказала это, глядя на меня. Затем она вернулась к книге."
 
 # game/02_cap1_conexiones.rpy:2208
 translate russian cap1_interconexion_4_364de503:
 
     # miku "...Yotsuba llegó anoche a la hora de siempre."
     # english: miku "...Yotsuba got home at the usual time last night."
-    miku "...Ёцуба прибыла вчера вечером в обычное время."
+    miku "...Ёцуба вчера вечером вернулась домой в обычное время."
 
 # game/02_cap1_conexiones.rpy:2210
 translate russian cap1_interconexion_4_e19bbf2c:
 
     # miku "...Cenó dos platos. Hizo ruido. Normal."
     # english: miku "...She ate two plates. Made noise. Normal."
-    miku "...На ужин у него было два блюда. Это произвело шум. Нормальный."
+    miku "...Она съела два блюда. Шумела. Нормально."
 
 # game/02_cap1_conexiones.rpy:2212
 translate russian cap1_interconexion_4_88a8a0d0:
 
     # miku "...Tenía números escritos en el brazo. Como siempre."
     # english: miku "...She had numbers written on her arm. Like always."
-    miku "...У него на руке были написаны цифры. По-прежнему."
+    miku "...У неё на руке были написаны цифры. По-прежнему."
 
 # game/02_cap1_conexiones.rpy:2214
 translate russian cap1_interconexion_4_6ef92eb6:
 
     # miku "...Pero esta vez se los quedó mirando un buen rato antes de lavárselos."
     # english: miku "...But this time she stared at them for a good while before washing them off."
-    miku "...Но на этот раз он долго смотрел на них, прежде чем мыть."
+    miku "...Но на этот раз она долго смотрела на них, прежде чем мыть."
 
 # game/02_cap1_conexiones.rpy:2216
 translate russian cap1_interconexion_4_2fe105d3:
@@ -4205,7 +4205,7 @@ translate russian cap1_interconexion_4_b2bb9404:
 
     # narrador "Tenía los audífonos a medias: una oreja libre y la otra no."
     # english: narrador "She had her headphones half on: one ear free, the other not."
-    narrador "Наушники у меня были на полпути: одно ухо свободно, другое нет."
+    narrador "Наушники у неё были надеты наполовину: одно ухо свободно, другое нет."
 
 # game/02_cap1_conexiones.rpy:2232
 translate russian cap1_interconexion_4_f1a7b3fc:
@@ -4226,21 +4226,21 @@ translate russian cap1_interconexion_4_8877e7a4:
 
     # miku "...Yotsuba llegó tarde anoche. Con el brazo lleno de rotulador."
     # english: miku "...Yotsuba got home late last night. Arm covered in marker."
-    miku "...Ёцуба прибыла вчера поздно вечером. С рукой, полной маркера."
+    miku "...Ёцуба вчера поздно вернулась домой. Рука вся в маркере."
 
 # game/02_cap1_conexiones.rpy:2238
 translate russian cap1_interconexion_4_88a4594f:
 
     # miku "...No se lo lavó. Se acostó con él."
     # english: miku "...She didn't wash it off. She went to bed with it on."
-    miku "...Он не мыл его. Она спала с ним."
+    miku "...Она не смывала его. Она легла спать с ним на руке."
 
 # game/02_cap1_conexiones.rpy:2240
 translate russian cap1_interconexion_4_f18ab57f:
 
     # miku "...No hizo ruido en toda la cena."
     # english: miku "...She didn't make a sound all through dinner."
-    miku "...В течение всего ужина он не издал ни звука."
+    miku "...В течение всего ужина она не издала ни звука."
 
 # game/02_cap1_conexiones.rpy:2242
 translate russian cap1_interconexion_4_9dc2c8c9:
@@ -4254,7 +4254,7 @@ translate russian cap1_interconexion_4_e0bfb754:
 
     # narrador "Lo dijo mirando el libro. Pero las páginas no se movían."
     # english: narrador "She said it looking at her book. But the pages weren't turning."
-    narrador "Он сказал это, глядя на книгу. Но страницы не двигались."
+    narrador "Она сказала это, глядя на книгу. Но страницы не двигались."
 
 # game/02_cap1_conexiones.rpy:2246
 translate russian cap1_interconexion_4_5fed8868:
@@ -4289,21 +4289,21 @@ translate russian cap1_interconexion_4_e4e42332:
 
     # narrador "Su mochila ya no estaba."
     # english: narrador "Her bag was gone."
-    narrador "Её рюкзак больше не был там."
+    narrador "Её рюкзака уже не было."
 
 # game/02_cap1_conexiones.rpy:2276
 translate russian cap1_interconexion_4_6e8dceb4:
 
     # narrador "Las otras cuatro seguían ahí."
     # english: narrador "The other four were still there."
-    narrador "Остальные четверо всё ещё были там."
+    narrador "Остальные четыре сестры всё ещё были там."
 
 # game/02_cap1_conexiones.rpy:2278
 translate russian cap1_interconexion_4_e4902c26:
 
     # narrador "El hueco entre Ichika y Miku se notaba mucho."
     # english: narrador "The gap between Ichika and Miku really stood out."
-    narrador "Разрыв между Ичикой и Мику был очень заметен."
+    narrador "Пустое место между Ичикой и Мику особенно бросалось в глаза."
 
 # game/02_cap1_conexiones.rpy:2280
 translate russian cap1_interconexion_4_f19c45ec:
@@ -4338,7 +4338,7 @@ translate russian cap1_interconexion_4_87a477f1:
 
     # narrador "Lo preguntó en broma. Pero se quedó esperando la respuesta un segundo de más."
     # english: narrador "She asked it as a joke. But she waited for the answer a second too long."
-    narrador "Он спросил это в шутку. Но он слишком долго ждал ответа."
+    narrador "Она спросила это в шутку. Но она слишком долго ждала ответа."
 
 # game/02_cap1_conexiones.rpy:2298
 translate russian cap1_interconexion_4_845facf9:
@@ -4352,7 +4352,7 @@ translate russian cap1_interconexion_4_70881c8f:
 
     # ichika "Pues salió de manera apresurada."
     # english: ichika "Well, she left in a hurry."
-    ichika "Ну, он ушёл в спешке."
+    ichika "Ну, она ушла в спешке."
 
 # game/02_cap1_conexiones.rpy:2305
 translate russian cap1_interconexion_4_b1932f75:
@@ -4366,7 +4366,7 @@ translate russian cap1_interconexion_4_ee399da7:
 
     # ichika "Dijo que iba a hablar de algo urgente con nuestro papá."
     # english: ichika "She said she was going to talk to our dad about something urgent."
-    ichika "Он сказал, что собирается поговорить с нашим отцом о чем-то срочном."
+    ichika "Она сказала, что собирается поговорить с нашим отцом о чем-то срочном."
 
 # game/02_cap1_conexiones.rpy:2309
 translate russian cap1_interconexion_4_77907a47:
@@ -4380,14 +4380,14 @@ translate russian cap1_interconexion_4_3cb4325a:
 
     # ichika "...Al tercer intento. Pero me contesta."
     # english: ichika "...On the third try. But she picks up."
-    ichika "...С третьей попытки. Но он мне отвечает."
+    ichika "...С третьей попытки. Но она мне отвечает."
 
 # game/02_cap1_conexiones.rpy:2317
 translate russian cap1_interconexion_4_d2e1dfbe:
 
     # yotsuba "¡Seguro se reunirán en nuestra casa!"
     # english: yotsuba "They're probably meeting at our place!"
-    yotsuba "Они обязательно встретятся у нас дома!"
+    yotsuba "Они, наверное, встретятся у нас дома!"
 
 # game/02_cap1_conexiones.rpy:2319
 translate russian cap1_interconexion_4_7e69e35d:
@@ -4401,7 +4401,7 @@ translate russian cap1_interconexion_4_3dbec2ee:
 
     # yotsuba "...Aunque cuando sale así, es porque es un asunto serio."
     # english: yotsuba "...Although when she storms off like that, it means something serious."
-    yotsuba "...Хотя когда это выходит так, то это потому, что дело серьезное."
+    yotsuba "...Хотя когда она так уходит, значит, дело серьёзное."
 
 # game/02_cap1_conexiones.rpy:2330
 translate russian cap1_interconexion_4_011dcce6:
@@ -4485,7 +4485,7 @@ translate russian cap1_interconexion_4_0cf6d4f7:
 
     # itsuki "Si se fue, tiene un motivo."
     # english: itsuki "If she left, she has a reason."
-    itsuki "Если он ушёл, у него есть причина."
+    itsuki "Если она ушла, у неё есть причина."
 
 # game/02_cap1_conexiones.rpy:2367
 translate russian cap1_interconexion_4_5ef00515:
@@ -4569,7 +4569,7 @@ translate russian cap1_interconexion_5_029169f5:
 
     # mc_pensamiento "Y en lo que le dije yo después."
     # english: mc_pensamiento "And what I said to her afterward."
-    mc_pensamiento "И в том, что я ему сказал потом."
+    mc_pensamiento "И в том, что я сказал ей потом."
 
 # game/02_cap1_conexiones.rpy:2431
 translate russian cap1_interconexion_5_63f04799:
@@ -4590,14 +4590,14 @@ translate russian cap1_interconexion_5_c6e26eb3:
 
     # mc_pensamiento "Se quedó en silencio... pero tampoco me devolvió la pregunta."
     # english: mc_pensamiento "She went quiet... but she didn't throw the question back at me, either."
-    mc_pensamiento "Он промолчал... но и на мой вопрос не ответил."
+    mc_pensamiento "Она промолчала... но и на мой вопрос не ответила."
 
 # game/02_cap1_conexiones.rpy:2439
 translate russian cap1_interconexion_5_4e4baa8e:
 
     # mc_pensamiento "Al final solo lavé una taza y ya."
     # english: mc_pensamiento "In the end I just washed a cup, and that was it."
-    mc_pensamiento "В итоге я вымыла только одну чашку и всё."
+    mc_pensamiento "В итоге я вымыл только одну чашку и всё."
 
 # game/02_cap1_conexiones.rpy:2441
 translate russian cap1_interconexion_5_a8c9c411:
@@ -4618,7 +4618,7 @@ translate russian cap1_interconexion_5_1f301da6:
 
     # mc_pensamiento "Y lo que no debí haberle dicho."
     # english: mc_pensamiento "And what I shouldn't have said to her."
-    mc_pensamiento "И то, чего мне не следовало ему говорить."
+    mc_pensamiento "И то, чего мне не следовало ей говорить."
 
 # game/02_cap1_conexiones.rpy:2449
 translate russian cap1_interconexion_5_27a8bb27:
@@ -4632,7 +4632,7 @@ translate russian cap1_interconexion_5_e200a069:
 
     # mc_pensamiento "En su cocina fue un desastre."
     # english: mc_pensamiento "In her kitchen it was a disaster."
-    mc_pensamiento "На его кухне случилась катастрофа."
+    mc_pensamiento "На её кухне случилась катастрофа."
 
 # game/02_cap1_conexiones.rpy:2453
 translate russian cap1_interconexion_5_3823885b:
@@ -4688,7 +4688,7 @@ translate russian cap1_interconexion_5_8f08c970:
 
     # narrador "Un sobre del banco. Lo dejó boca abajo en mi escritorio, como si así pesara menos."
     # english: narrador "A bank envelope. She set it face down on my desk, as if that would make it weigh less."
-    narrador "Конверт из банка. Он оставил его на моём столе лицом вниз, как будто он весил меньше."
+    narrador "Конверт из банка. Она оставила его на моём столе лицом вниз, как будто он весил меньше."
 
 # game/02_cap1_conexiones.rpy:2479
 translate russian cap1_interconexion_5_307dc3c9:
@@ -4716,14 +4716,14 @@ translate russian cap1_interconexion_5_1869323c:
 
     # narrador "En la otra mano llevaba una hoja doblada."
     # english: narrador "In her other hand she had a folded sheet of paper."
-    narrador "В другой руке он держал сложенный лист бумаги."
+    narrador "В другой руке она держала сложенный лист бумаги."
 
 # game/02_cap1_conexiones.rpy:2490
 translate russian cap1_interconexion_5_3aee05a3:
 
     # mc "¿Y eso?"
     # english: mc "What's that?"
-    mc "И так?"
+    mc "А это что?"
 
 # game/02_cap1_conexiones.rpy:2495
 translate russian cap1_interconexion_5_dd05e366:
@@ -4758,7 +4758,7 @@ translate russian cap1_interconexion_5_f4c580bc:
 
     # raiha "¡Buenas noches, hermanito!"
     # english: raiha "Good night, [mc]!"
-    raiha "Спокойной ночи, братишка!"
+    raiha "Спокойной ночи, [mc]!"
 
 # game/02_cap1_conexiones.rpy:2511
 translate russian cap1_interconexion_5_aa916f23:
@@ -4772,14 +4772,14 @@ translate russian cap1_interconexion_5_6e5b6877:
 
     # mc_pensamiento "Yo hacía lo mismo a su edad. No sabía que ella también."
     # english: mc_pensamiento "I used to do the same at her age. I didn't know she did too."
-    mc_pensamiento "Я сделал то же самое в его возрасте. Я не знал, что она тоже."
+    mc_pensamiento "Я сделал то же самое в её возрасте. Я не знал, что она тоже."
 
 # game/02_cap1_conexiones.rpy:2515
 translate russian cap1_interconexion_5_cb8fd8ec:
 
     # narrador "Esperé a oír su puerta y bajé con el sobre."
     # english: narrador "I waited until I heard her door, then went downstairs with the envelope."
-    narrador "Я подождал, пока он услышит дверь, и спустился с конвертом."
+    narrador "Я подождал, пока услышу её дверь, и спустился с конвертом."
 
 # game/02_cap1_conexiones.rpy:2520
 translate russian cap1_interconexion_5_313c9421:
@@ -4912,7 +4912,7 @@ translate russian cap1_interconexion_5_bcd08a78:
 
     # isanari "No me quites la culpa. Esa es mía."
     # english: isanari "Don't take the blame off me. That one's mine."
-    isanari "Не принимай вину с меня. Это моё."
+    isanari "Не снимай с меня вину. Она моя."
 
 # game/02_cap1_conexiones.rpy:2567
 translate russian cap1_interconexion_5_2fce6d55:
@@ -4933,14 +4933,14 @@ translate russian cap1_interconexion_5_52f72a6b:
 
     # mc_pensamiento "Raiha tenía razón. Se ponía serio con esos sobres."
     # english: mc_pensamiento "Raiha was right. He did get serious over those envelopes."
-    mc_pensamiento "Райха была права. Он серьезно отнесся к этим конвертам."
+    mc_pensamiento "Райха была права. С этими конвертами он становился серьёзным."
 
 # game/02_cap1_conexiones.rpy:2576
 translate russian cap1_interconexion_5_1b3eeeff:
 
     # mc_pensamiento "Solo que nunca delante de nosotros."
     # english: mc_pensamiento "Just never in front of us."
-    mc_pensamiento "Только никогда перед нами."
+    mc_pensamiento "Только никогда при нас."
 
 # game/02_cap1_conexiones.rpy:2583
 translate russian cap1_interconexion_5_dafb8b8f:
@@ -5052,14 +5052,14 @@ translate russian cap1_interconexion_5_5314f221:
 
     # maruo "Ya."
     # english: maruo "Right."
-    maruo "Уже."
+    maruo "Понятно."
 
 # game/02_cap1_conexiones.rpy:2621
 translate russian cap1_interconexion_5_fd935a1d:
 
     # maruo "Es todo. Buenas noches, [mc]."
     # english: maruo "That is all. Good night, [mc]."
-    maruo "Вот и все. Добрый вечер, [mc]."
+    maruo "Вот и всё. Спокойной ночи, [mc]."
 
 # game/02_cap1_conexiones.rpy:2623
 translate russian cap1_interconexion_5_61ad566e:
@@ -5227,14 +5227,14 @@ translate russian cap1_interconexion_5_a76bc738:
 
     # narrador "Antes de llegar, una de ellas se me cruzó en el camino."
     # english: narrador "Before I got there, one of them stepped into my path."
-    narrador "Прежде чем прийти, один из них перешел мне дорогу."
+    narrador "Не дойдя до них, одна из них преградила мне путь."
 
 # game/02_cap1_conexiones.rpy:2712
 translate russian cap1_interconexion_5_f34fa2db:
 
     # mc_pensamiento "Ya sabía quién era antes de verle la cara. Solo una se me cruza así."
     # english: mc_pensamiento "I knew who it was before seeing her face. Only one of them cuts me off like that."
-    mc_pensamiento "Я уже знал, кто он такой, ещё до того, как увидел его лицо. Только один перебегает мне дорогу подобным образом."
+    mc_pensamiento "Я узнал её, ещё не видя лица. Только одна так меня перехватывает."
 
 # game/02_cap1_conexiones.rpy:2721
 translate russian cap1_interconexion_5_a28e0eab:
@@ -5290,7 +5290,7 @@ translate russian cap1_interconexion_5_7eec0378:
 
     # mc "Pero no te quejaste."
     # english: mc "But you didn't complain."
-    mc "Но ты не жаловался."
+    mc "Но ты не жаловалась."
 
 # game/02_cap1_conexiones.rpy:2746
 translate russian cap1_interconexion_5_083d74f9:
@@ -5353,14 +5353,14 @@ translate russian cap1_interconexion_5_07fb638a:
 
     # nino "Más te vale."
     # english: nino "You'd better not."
-    nino "Тебе лучше."
+    nino "Лучше тебе этого не делать."
 
 # game/02_cap1_conexiones.rpy:2775
 translate russian cap1_interconexion_5_ef3c0499:
 
     # narrador "Se quedó mirando su cuaderno cerrado. Tardó en volver a hablar."
     # english: narrador "She stared at her closed notebook. It took her a while to speak again."
-    narrador "Она уставилась на свою закрытую тетрадь. Ей потребовалось некоторое время, чтобы снова заговорить."
+    narrador "Она смотрела на закрытую тетрадь. Не сразу заговорила снова."
 
 # game/02_cap1_conexiones.rpy:2780
 translate russian cap1_interconexion_5_c65502db:
@@ -5402,7 +5402,7 @@ translate russian cap1_interconexion_5_7bf7df2a:
 
     # narrador "Fue lo más parecido a un «gracias» que iba a sacarle."
     # english: narrador "It was the closest thing to a \"thank you\" I was going to get out of her."
-    narrador "Это было самое близкое к «спасибо», которое я собирался выжать из него."
+    narrador "Это было самое близкое к «спасибо», которое я собирался выжать из неё."
 
 # game/02_cap1_conexiones.rpy:2800
 translate russian cap1_interconexion_5_dbb97551:
@@ -5416,7 +5416,7 @@ translate russian cap1_interconexion_5_1000075e:
 
     # narrador "No contestó. No giró la cabeza ni para ignorarme."
     # english: narrador "She didn't answer. She didn't even turn her head to ignore me."
-    narrador "Он не ответил. Он даже не повернул головы, чтобы игнорировать меня."
+    narrador "Она не ответила. Она даже не повернула головы, чтобы игнорировать меня."
 
 # game/02_cap1_conexiones.rpy:2804
 translate russian cap1_interconexion_5_45f2a0f3:
@@ -5430,7 +5430,7 @@ translate russian cap1_interconexion_5_0bc5741c:
 
     # nino "No lo repitas."
     # english: nino "Don't repeat it."
-    nino "Не повторяйте это."
+    nino "Не повторяй это."
 
 # game/02_cap1_conexiones.rpy:2811
 translate russian cap1_interconexion_5_2af1bbb5:
@@ -5444,42 +5444,42 @@ translate russian cap1_interconexion_5_2c9c8456:
 
     # nino "Y eso voy a hacer. Empezando por no hablarte."
     # english: nino "And that's what I'll do. Starting with not talking to you."
-    nino "И это то, что я собираюсь сделать. Начнём с того, что не разговариваем с тобой."
+    nino "И так я и сделаю. Начну с того, что перестану с тобой разговаривать."
 
 # game/02_cap1_conexiones.rpy:2818
 translate russian cap1_interconexion_5_7babfdfd:
 
     # narrador "Lo dijo sin elevar la voz."
     # english: narrador "She said it without raising her voice."
-    narrador "Он сказал это, не повышая голоса."
+    narrador "Она сказала это, не повышая голоса."
 
 # game/02_cap1_conexiones.rpy:2820
 translate russian cap1_interconexion_5_ba0b3264:
 
     # narrador "Con la misma calma que su padre."
     # english: narrador "With the same calm as her father."
-    narrador "С таким же спокойствием, как и его отец."
+    narrador "С таким же спокойствием, как и её отец."
 
 # game/02_cap1_conexiones.rpy:2822
 translate russian cap1_interconexion_5_13533ffc:
 
     # mc_pensamiento "Esa calma la sacó de él."
     # english: mc_pensamiento "She gets that calm from him."
-    mc_pensamiento "Это спокойствие отняло её у него."
+    mc_pensamiento "Это спокойствие она взяла от него."
 
 # game/02_cap1_conexiones.rpy:2824
 translate russian cap1_interconexion_5_70bc47c8:
 
     # mc_pensamiento "Y la estaba usando por mi culpa."
     # english: mc_pensamiento "And she was using it because of me."
-    mc_pensamiento "И он использовал его из-за меня."
+    mc_pensamiento "И она использовала его из-за меня."
 
 # game/02_cap1_conexiones.rpy:2839
 translate russian cap1_interconexion_5_fec64cf2:
 
     # narrador "Las otras cuatro fueron llegando de a una. Esta vez nadie hizo ruido."
     # english: narrador "The other four trickled in one by one. This time nobody made any noise."
-    narrador "Остальные четверо прибыли один за другим. На этот раз никто не издал ни звука."
+    narrador "Остальные четверо подтягивались по одному. На этот раз никто не шумел."
 
 # game/02_cap1_conexiones.rpy:2841
 translate russian cap1_interconexion_5_99f61bf4:
@@ -5493,21 +5493,21 @@ translate russian cap1_interconexion_5_ebea290d:
 
     # mc "Muy bien, escuchen: los exámenes están a la vuelta de la esquina."
     # english: mc "All right, listen up: the exams are right around the corner."
-    mc "Ладно, слушай: экзамены не за горами."
+    mc "Ладно, слушайте: экзамены не за горами."
 
 # game/02_cap1_conexiones.rpy:2847
 translate russian cap1_interconexion_5_2fc0a77c:
 
     # mc "Hemos estudiado mucho en estas semanas, así que no se atrevan a reprobar."
     # english: mc "We've studied hard these past weeks, so don't you dare fail."
-    mc "За эти недели мы многому научились, так что не смей потерпеть неудачу."
+    mc "За эти недели мы многому научились, так что не смейте потерпеть неудачу."
 
 # game/02_cap1_conexiones.rpy:2849
 translate russian cap1_interconexion_5_bd1e5461:
 
     # mc "Arruinarían mi reputación como tutor. Y mi trabajo."
     # english: mc "You'd ruin my reputation as a tutor. And my job."
-    mc "Они испортят мою репутацию репетитора. И моя работа."
+    mc "Вы испортите мою репутацию репетитора. И лишите меня работы."
 
 # game/02_cap1_conexiones.rpy:2851
 translate russian cap1_interconexion_5_5b9358f2:
@@ -5598,7 +5598,7 @@ translate russian cap1_interconexion_5_6bded300:
 
     # mc_pensamiento "Las demás. Ella no se contó."
     # english: mc_pensamiento "The others. She didn't count herself."
-    mc_pensamiento "Остальные. Её не учитывали."
+    mc_pensamiento "Остальные. Себя она не считала."
 
 # game/02_cap1_conexiones.rpy:2893
 translate russian cap1_interconexion_5_ff42a4c8:
@@ -5647,14 +5647,14 @@ translate russian cap1_interconexion_5_c83802f0:
 
     # mc_pensamiento "No sé si lo soltó por soltar, pero la frase se me quedó dando vueltas."
     # english: mc_pensamiento "I don't know if she just said it to say something, but the line stuck with me."
-    mc_pensamiento "Не знаю, выпалил ли он это просто, но фраза застряла у меня в голове."
+    mc_pensamiento "Не знаю, выпалила ли она это просто, но фраза застряла у меня в голове."
 
 # game/02_cap1_conexiones.rpy:2922
 translate russian cap1_interconexion_5_e2c58176:
 
     # yotsuba "¡Una materia para cada una! ¡Como un equipo de relevos!"
     # english: yotsuba "One subject each! Like a relay team!"
-    yotsuba "Тема для каждого! Как эстафетная команда!"
+    yotsuba "Один предмет для каждой! Как эстафетная команда!"
 
 # game/02_cap1_conexiones.rpy:2928
 translate russian cap1_interconexion_5_44bfaf4a:
@@ -5689,14 +5689,14 @@ translate russian cap1_interconexion_5_a762e66e:
 
     # miku "...Que eso no se disculpa."
     # english: miku "...That you don't apologize for that."
-    miku "...Это не оправдано."
+    miku "...Что за это не извиняются."
 
 # game/02_cap1_conexiones.rpy:2946
 translate russian cap1_interconexion_5_e6126bd3:
 
     # narrador "Lo repitió como una lección que todavía no se cree. Pero la repitió."
     # english: narrador "She repeated it like a lesson she didn't quite believe yet. But she repeated it."
-    narrador "Он повторил это как урок, которому до сих пор не верят. Но он повторил это."
+    narrador "Она повторила это как урок, которому до сих пор не верят. Но она повторила это."
 
 # game/02_cap1_conexiones.rpy:2953
 translate russian cap1_interconexion_5_8915b74b:
@@ -5724,7 +5724,7 @@ translate russian cap1_interconexion_5_d7e0050f:
 
     # narrador "Asintió por educación, como si le hablara en otro idioma."
     # english: narrador "She nodded to be polite, as if I'd spoken another language."
-    narrador "Он вежливо кивнул, как будто говоря с ним на другом языке."
+    narrador "Она вежливо кивнула, как будто я говорил с ней на другом языке."
 
 # game/02_cap1_conexiones.rpy:2966
 translate russian cap1_interconexion_5_539c14c1:
@@ -5738,7 +5738,7 @@ translate russian cap1_interconexion_5_94d833d2:
 
     # narrador "Y eso que esta vez ni siquiera lo iba leyendo."
     # english: narrador "And this time she wasn't even reading it."
-    narrador "А в этот раз я его даже не читал."
+    narrador "А в этот раз она его даже не читала."
 
 # game/02_cap1_conexiones.rpy:2973
 translate russian cap1_interconexion_5_fdfe8143:
@@ -5752,7 +5752,7 @@ translate russian cap1_interconexion_5_280264b1:
 
     # itsuki "Estoy repasando."
     # english: itsuki "I'm reviewing."
-    itsuki "Я просматриваю."
+    itsuki "Я повторяю."
 
 # game/02_cap1_conexiones.rpy:2977
 translate russian cap1_interconexion_5_8973cf39:
@@ -5766,7 +5766,7 @@ translate russian cap1_interconexion_5_41160765:
 
     # itsuki "Estoy repasando con profundidad."
     # english: itsuki "I'm reviewing in depth."
-    itsuki "Я рассматриваю подробно."
+    itsuki "Я подробно повторяю."
 
 # game/02_cap1_conexiones.rpy:2983
 translate russian cap1_interconexion_5_ab6b4c4c:
@@ -5780,14 +5780,14 @@ translate russian cap1_interconexion_5_7b72d11d:
 
     # itsuki "Me preocupa llegar el día del examen y que no salgan."
     # english: itsuki "What worries me is reaching exam day and blanking."
-    itsuki "Я волнуюсь, что приеду в день экзамена, а они не выйдут."
+    itsuki "Я боюсь, что на экзамене у меня всё вылетит из головы."
 
 # game/02_cap1_conexiones.rpy:2987
 translate russian cap1_interconexion_5_1a8e03ca:
 
     # mc "Saldrán. Confía en ti."
     # english: mc "It'll come. Trust yourself."
-    mc "Они выйдут. Доверяйте себе."
+    mc "Всё вспомнится. Верь в себя."
 
 # game/02_cap1_conexiones.rpy:2989
 translate russian cap1_interconexion_5_3b6e3900:
@@ -5801,7 +5801,7 @@ translate russian cap1_interconexion_5_d810f3ca:
 
     # narrador "No dio las gracias. Pero tampoco me pidió que me callara."
     # english: narrador "She didn't say thanks. But she didn't tell me to be quiet, either."
-    narrador "Он не сказал спасибо. Но он и не просил меня молчать."
+    narrador "Она не сказала спасибо. Но и не попросила меня замолчать."
 
 # game/02_cap1_conexiones.rpy:3001
 translate russian cap1_interconexion_5_8e298c11:
@@ -5815,7 +5815,7 @@ translate russian cap1_interconexion_5_926f7a07:
 
     # itsuki "Yo siempre llego preparada."
     # english: itsuki "I always show up prepared."
-    itsuki "Я всегда прихожу подготовленным."
+    itsuki "Я всегда прихожу подготовленной."
 
 # game/02_cap1_conexiones.rpy:3005
 translate russian cap1_interconexion_5_50d8828a:
@@ -5829,21 +5829,21 @@ translate russian cap1_interconexion_5_e0244ac7:
 
     # itsuki "Entonces deja de mirarme el cuaderno."
     # english: itsuki "Then stop looking at my notebook."
-    itsuki "Тогда перестань смотреть в моя тетрадь."
+    itsuki "Тогда перестань смотреть на мою тетрадь."
 
 # game/02_cap1_conexiones.rpy:3009
 translate russian cap1_interconexion_5_d243c367:
 
     # itsuki "Y quita esa cara de querer intrometerte."
     # english: itsuki "And drop that look like you're about to meddle."
-    itsuki "И избавься от этого лица, желающего вмешаться."
+    itsuki "И перестань смотреть так, будто собираешься вмешаться."
 
 # game/02_cap1_conexiones.rpy:3014
 translate russian cap1_interconexion_5_f957b81b:
 
     # narrador "Lo cerró con las dos manos. Y siguió sin mirarme."
     # english: narrador "She closed it with both hands. And still didn't look at me."
-    narrador "Он закрыл её обеими руками. И он продолжил, не глядя на меня."
+    narrador "Она закрыла её обеими руками. И всё равно не смотрела на меня."
 
 # game/02_cap1_conexiones.rpy:3021
 translate russian cap1_interconexion_5_3e79844e:
@@ -5899,28 +5899,28 @@ translate russian cap1_interconexion_5_cdebc8d7:
 
     # narrador "Bajito. Sin chiste detrás."
     # english: narrador "Quietly. No joke behind it."
-    narrador "Короткий. Никакой шутки за этим нет."
+    narrador "Тихо. Никакой шутки за этим нет."
 
 # game/02_cap1_conexiones.rpy:3048
 translate russian cap1_interconexion_5_be8699f6:
 
     # ichika "Solo... elige a quien de verdad lo necesite."
     # english: ichika "Just... pick whoever really needs it."
-    ichika "Просто... выберите, кому это действительно нужно."
+    ichika "Просто... выбери, кому это действительно нужно."
 
 # game/02_cap1_conexiones.rpy:3050
 translate russian cap1_interconexion_5_d013c589:
 
     # ichika "No a la que mejor lo disimule."
     # english: ichika "Not whoever hides it best."
-    ichika "Не тот, кто лучше всех это скрывает."
+    ichika "Не ту, которая лучше всех это скрывает."
 
 # game/02_cap1_conexiones.rpy:3052
 translate russian cap1_interconexion_5_69d9386e:
 
     # ichika "Todas te necesitan. A su manera."
     # english: ichika "We all need you. In our own way."
-    ichika "Они все нуждаются в тебе. По-своему."
+    ichika "Все они нуждаются в тебе. Каждая по-своему."
 
 # game/02_cap1_conexiones.rpy:3054
 translate russian cap1_interconexion_5_ef6ccbaa:
@@ -5941,21 +5941,21 @@ translate russian cap1_interconexion_5_cd015748:
 
     # mc_pensamiento "No era la primera en esa casa que me decía «estoy bien» sin sonar convencida."
     # english: mc_pensamiento "She wasn't the first one in that house to tell me \"I'm fine\" without sounding convinced."
-    mc_pensamiento "Она была не первой в этом доме, кто сказал мне: «Со мной все в порядке», не выглядя при этом убежденным."
+    mc_pensamiento "Она не первая сказала мне «Со мной всё в порядке», не выглядя убеждённой."
 
 # game/02_cap1_conexiones.rpy:3068
 translate russian cap1_interconexion_5_be8699f6_1:
 
     # ichika "Solo... elige a quien de verdad lo necesite."
     # english: ichika "Just... pick whoever really needs it."
-    ichika "Просто... выберите, кому это действительно нужно."
+    ichika "Просто... выбери, кому это действительно нужно."
 
 # game/02_cap1_conexiones.rpy:3070
 translate russian cap1_interconexion_5_d013c589_1:
 
     # ichika "No a la que mejor lo disimule."
     # english: ichika "Not whoever hides it best."
-    ichika "Не тот, кто лучше всех это скрывает."
+    ichika "Не ту, которая лучше всех это скрывает."
 
 # game/02_cap1_conexiones.rpy:3072
 translate russian cap1_interconexion_5_69d9386e_1:
@@ -5976,14 +5976,14 @@ translate russian cap1_interconexion_5_be8699f6_2:
 
     # ichika "Solo... elige a quien de verdad lo necesite."
     # english: ichika "Just... pick whoever really needs it."
-    ichika "Просто... выберите, кому это действительно нужно."
+    ichika "Просто... выбери, кому это действительно нужно."
 
 # game/02_cap1_conexiones.rpy:3078
 translate russian cap1_interconexion_5_d013c589_2:
 
     # ichika "No a la que mejor lo disimule."
     # english: ichika "Not whoever hides it best."
-    ichika "Не тот, кто лучше всех это скрывает."
+    ichika "Не ту, которая лучше всех это скрывает."
 
 # game/02_cap1_conexiones.rpy:3080
 translate russian cap1_interconexion_5_69d9386e_2:
@@ -6095,14 +6095,14 @@ translate russian cap1_interconexion_5_1cfd18e2:
 
     # mc_pensamiento "Ichika dijo que ya sabía que no la iba a elegir."
     # english: mc_pensamiento "Ichika said she already knew I wouldn't pick her."
-    mc_pensamiento "Ичика сказала, что она уже знала, что он не выберет её."
+    mc_pensamiento "Ичика сказала, что она уже знала, что я не выберу её."
 
 # game/02_cap1_conexiones.rpy:3154
 translate russian cap1_interconexion_5_f03c005e:
 
     # mc_pensamiento "Lo dijo en broma. Más o menos."
     # english: mc_pensamiento "She said it as a joke. Sort of."
-    mc_pensamiento "Он сказал это в шутку. Более или менее."
+    mc_pensamiento "Она сказала это в шутку. Более или менее."
 
 # game/02_cap1_conexiones.rpy:3158
 translate russian cap1_interconexion_5_291c39fb:
@@ -6179,7 +6179,7 @@ translate russian cap1_interconexion_6_de994cb5:
 
     # mc_pensamiento "Con [nombre_h!t], la última tarde salió mejor de lo que esperaba."
     # english: mc_pensamiento "The last afternoon with [nombre_h!t] went better than I expected."
-    mc_pensamiento "С [nombre_h!t] последний день прошел лучше, чем я ожидал."
+    mc_pensamiento "[nombre_h!t] — последний день с ней прошёл лучше, чем я ожидал."
 
 # game/02_cap1_conexiones.rpy:3227
 translate russian cap1_interconexion_6_5407a410:
@@ -6207,7 +6207,7 @@ translate russian cap1_interconexion_6_ed71c05d:
 
     # mc_pensamiento "Con [nombre_h!t], la última tarde no sumó ni restó."
     # english: mc_pensamiento "The last afternoon with [nombre_h!t] didn't add or subtract anything."
-    mc_pensamiento "С [nombre_h!t] последний день ничего не прибавил и не отнял."
+    mc_pensamiento "[nombre_h!t] — последний день с ней ничего не прибавил и не отнял."
 
 # game/02_cap1_conexiones.rpy:3237
 translate russian cap1_interconexion_6_4892cf3c:
@@ -6235,7 +6235,7 @@ translate russian cap1_interconexion_6_6a9afc65:
 
     # mc_pensamiento "Tenía una sola tarde, y la usé para decirle eso a [nombre_h!t]."
     # english: mc_pensamiento "I had one afternoon, and I used it to say that to [nombre_h!t]."
-    mc_pensamiento "У меня был только один день, и я использовал его, чтобы сказать об этом [nombre_h!t]."
+    mc_pensamiento "[nombre_h!t] — у меня был только один день, и я использовал его, чтобы сказать ей об этом."
 
 # game/02_cap1_conexiones.rpy:3247
 translate russian cap1_interconexion_6_edae77f9:
@@ -6256,7 +6256,7 @@ translate russian cap1_interconexion_6_a9782a81:
 
     # mc_pensamiento "Sabía que algo se había roto con Maruo. Lo que no sabía era cuánto."
     # english: mc_pensamiento "I knew something had broken with Maruo. What I didn't know was how badly."
-    mc_pensamiento "Он знал, что с Маруо что-то сломалось. Чего я не знал, так это сколько."
+    mc_pensamiento "Я знал, что с Маруо что-то сломалось. А вот насколько — не знал."
 
 # game/02_cap1_conexiones.rpy:3255
 translate russian cap1_interconexion_6_59f0c7ff:
@@ -6270,7 +6270,7 @@ translate russian cap1_interconexion_6_a220126b:
 
     # mc_pensamiento "Cuando vea reprobar a sus hijas."
     # english: mc_pensamiento "When I watch his daughters fail."
-    mc_pensamiento "Когда видишь, что твои дочери терпят неудачу."
+    mc_pensamiento "Когда я увижу, как его дочери терпят неудачу."
 
 # game/02_cap1_conexiones.rpy:3259
 translate russian cap1_interconexion_6_966e103a:
@@ -6298,7 +6298,7 @@ translate russian cap1_interconexion_6_615cbe23:
 
     # mc_pensamiento "Pero esta vez, por los pelos, le había ganado."
     # english: mc_pensamiento "But this time, by a hair, I'd beaten it."
-    mc_pensamiento "Но на этот раз он победил его изо всех сил."
+    mc_pensamiento "Но на этот раз я его едва одолел."
 
 # game/02_cap1_conexiones.rpy:3269
 translate russian cap1_interconexion_6_20fb25f9:
@@ -6354,7 +6354,7 @@ translate russian cap1_interconexion_6_5dc916ab:
 
     # narrador "Hasta los alumnos que nunca estudian tenían un cuaderno abierto."
     # english: narrador "Even the students who never study had a notebook open."
-    narrador "Даже у студентов, которые никогда не учились, была открыта тетрадь."
+    narrador "Даже у учеников, которые никогда не учатся, была открыта тетрадь."
 
 # game/02_cap1_conexiones.rpy:3299
 translate russian cap1_interconexion_6_566cc354:
@@ -6431,14 +6431,14 @@ translate russian cap1_interconexion_6_022ef673:
 
     # narrador "Faltaba la cereza del pastel."
     # english: narrador "All that was missing was the cherry on top."
-    narrador "Вишенка на торте отсутствовала."
+    narrador "Только вишенки на торте не хватало."
 
 # game/02_cap1_conexiones.rpy:3359
 translate russian cap1_interconexion_6_a0b933c8:
 
     # narrador "Y la puso la que había empezado el juego. Con su frialdad de siempre."
     # english: narrador "And it came from the one who started the game. With her usual coolness."
-    narrador "И поставил её тот, кто запустил игру. Со своей обычной холодностью."
+    narrador "И это исходило от той, кто начала игру. С её обычной холодностью."
 
 # game/02_cap1_conexiones.rpy:3370
 translate russian cap1_interconexion_6_f9ed82c5:
@@ -6508,14 +6508,14 @@ translate russian cap1_interconexion_6_c3f9ed4d:
 
     # itsuki "Es un aprobado a medias, Yotsuba."
     # english: itsuki "It's a barely-passing grade, Yotsuba."
-    itsuki "Это полдела, Ёцуба."
+    itsuki "Это оценка на грани сдачи, Ёцуба."
 
 # game/02_cap1_conexiones.rpy:3398
 translate russian cap1_interconexion_6_e59adc18:
 
     # itsuki "Hay algo de esfuerzo, pero no lo suficiente."
     # english: itsuki "There's some effort, but not enough."
-    itsuki "Есть определенные усилия, но их недостаточно."
+    itsuki "Ты немного постаралась, но этого недостаточно."
 
 # game/02_cap1_conexiones.rpy:3404
 translate russian cap1_interconexion_6_ff87fe90:
@@ -6536,7 +6536,7 @@ translate russian cap1_interconexion_6_4ecb6adc:
 
     # ichika "A mí me encontró dormida en el suelo."
     # english: ichika "He found me asleep on the floor."
-    ichika "Он нашёл меня спящим на полу."
+    ichika "Он нашёл меня спящей на полу."
 
 # game/02_cap1_conexiones.rpy:3414
 translate russian cap1_interconexion_6_182aa232_1:
@@ -6599,14 +6599,14 @@ translate russian cap1_interconexion_6_dec2abf0:
 
     # nino "Nada relevante."
     # english: nino "Nothing special."
-    nino "Ничего актуального."
+    nino "Ничего особенного."
 
 # game/02_cap1_conexiones.rpy:3438
 translate russian cap1_interconexion_6_a8370f4e:
 
     # nino "...Pero pensándolo bien."
     # english: nino "...But come to think of it."
-    nino "...Но подумав об этом."
+    nino "...Но, если подумать."
 
 # game/02_cap1_conexiones.rpy:3440
 translate russian cap1_interconexion_6_1cd560ad:
@@ -6634,7 +6634,7 @@ translate russian cap1_interconexion_6_4326f4e2:
 
     # narrador "Se volteó con la cara sonrojada."
     # english: narrador "She turned away, her face flushed."
-    narrador "Он обернулся с покрасневшим лицом."
+    narrador "Она обернулась с покрасневшим лицом."
 
 # game/02_cap1_conexiones.rpy:3451
 translate russian cap1_interconexion_6_cc98f57b:
@@ -6704,7 +6704,7 @@ translate russian cap1_interconexion_6_c468032b:
 
     # mc_pensamiento "No le discutí, tiene razón."
     # english: mc_pensamiento "I didn't argue. She's right."
-    mc_pensamiento "Я с ним не спорил, он прав."
+    mc_pensamiento "Я с ней не спорил, она права."
 
 # game/02_cap1_conexiones.rpy:3477
 translate russian cap1_interconexion_6_ac99b2f2:
@@ -6823,7 +6823,7 @@ translate russian cap1_interconexion_6_8eadd401:
 
     # yotsuba "¡[mc] ha hecho un buen trabajo con sus tutorías!"
     # english: yotsuba "[mc] did a great job with the tutoring!"
-    yotsuba "[mc] проделал хорошую работу по обучению!"
+    yotsuba "[mc] отлично справился с репетиторством!"
 
 # game/02_cap1_conexiones.rpy:3538
 translate russian cap1_interconexion_6_de97f8a7:
@@ -6844,7 +6844,7 @@ translate russian cap1_interconexion_6_131fe0a0:
 
     # itsuki "En la semana de exámenes se lo agradeceremos, si se lo merece."
     # english: itsuki "We'll thank him during exam week, if he earns it."
-    itsuki "Во время экзаменационной недели мы будем тебе благодарны, если ты этого заслуживаешь."
+    itsuki "Мы поблагодарим его на экзаменационной неделе, если он это заслужит."
 
 # game/02_cap1_conexiones.rpy:3551
 translate russian cap1_interconexion_6_bbbbc59f:
@@ -6998,7 +6998,7 @@ translate russian cap1_interconexion_6_17562f0a:
 
     # narrador "No sé si sabía qué estaba subrayando, pero lo hacía con muchísimo entusiasmo."
     # english: narrador "I don't know if she knew what she was highlighting, but she did it with a ton of enthusiasm."
-    narrador "Не знаю, знал ли он, на что делает упор, но делал это с большим энтузиазмом."
+    narrador "Не знаю, понимала ли она, что выделяет, но делала это с огромным энтузиазмом."
 
 # game/02_cap1_conexiones.rpy:3644
 translate russian cap1_interconexion_6_b27a0c6d:
@@ -7040,21 +7040,21 @@ translate russian cap1_interconexion_6_d4235706:
 
     # narrador "Ya no estaba en su burbuja, esta vez era diferente."
     # english: narrador "She wasn't in her bubble anymore. This time was different."
-    narrador "Он больше не был в своем пузыре, на этот раз всё было по-другому."
+    narrador "Она больше не была в своем пузыре, на этот раз всё было по-другому."
 
 # game/02_cap1_conexiones.rpy:3656
 translate russian cap1_interconexion_6_8b7b3d50:
 
     # narrador "Itsuki tenía el cuaderno abierto de verdad."
     # english: narrador "Itsuki had her notebook actually open."
-    narrador "Ицуки действительно держала тетрадь открытым."
+    narrador "У Ицуки и правда была открыта тетрадь."
 
 # game/02_cap1_conexiones.rpy:3658
 translate russian cap1_interconexion_6_371c9430:
 
     # narrador "Esta vez sí lo estaba leyendo."
     # english: narrador "This time she was really reading it."
-    narrador "На этот раз я это читал."
+    narrador "На этот раз она действительно её читала."
 
 # game/02_cap1_conexiones.rpy:3660
 translate russian cap1_interconexion_6_3e3501bd:
@@ -7124,7 +7124,7 @@ translate russian cap1_interconexion_6_72481a27:
 
     # narrador "Y la mano lejos de ellos. Para ella, eso era un avance enorme."
     # english: narrador "And her hand nowhere near them. For her, that was huge progress."
-    narrador "И рука от них. Для неё это было огромным достижением."
+    narrador "А её рука даже близко к ним не лежала. Для неё это был огромный прогресс."
 
 # game/02_cap1_conexiones.rpy:3687
 translate russian cap1_interconexion_6_5962b179:
@@ -7201,7 +7201,7 @@ translate russian cap1_interconexion_6_2641f889:
 
     # narrador "Esta vez no parecía fingir."
     # english: narrador "This time she didn't seem to be faking."
-    narrador "На этот раз он, похоже, не притворялся."
+    narrador "На этот раз она, похоже, не притворялась."
 
 # game/02_cap1_conexiones.rpy:3716
 translate russian cap1_interconexion_6_4b6d877a:
@@ -7215,14 +7215,14 @@ translate russian cap1_interconexion_6_357a806b:
 
     # narrador "Nino, con los brazos cruzados y la hoja en blanco, mirándome como si yo fuera el problema."
     # english: narrador "Nino, arms crossed, her sheet blank, glaring at me like I was the problem."
-    narrador "Нино, скрестив руки на груди и глядя на чистую страницу, смотрит на меня так, словно проблема во мне."
+    narrador "Нино, скрестив руки, с чистым листом смотрит на меня, будто я проблема."
 
 # game/02_cap1_conexiones.rpy:3720
 translate russian cap1_interconexion_6_3c258839:
 
     # narrador "Yotsuba sonreía enorme sobre una hoja casi vacía."
     # english: narrador "Yotsuba grinned wide over a nearly empty sheet."
-    narrador "Ёцуба широко улыбнулась на почти пустой странице."
+    narrador "Ёцуба широко улыбалась над почти пустым листом."
 
 # game/02_cap1_conexiones.rpy:3722
 translate russian cap1_interconexion_6_7905446f:
@@ -7264,7 +7264,7 @@ translate russian cap1_interconexion_6_fbb79513:
 
     # narrador "Los zapatos de la entrada eran suyos."
     # english: narrador "The shoes by the door were his."
-    narrador "Туфли у входа были её."
+    narrador "Туфли у входа были его."
 
 # game/02_cap1_conexiones.rpy:3747
 translate russian cap1_interconexion_6_cbe82050:
@@ -7320,7 +7320,7 @@ translate russian cap1_interconexion_6_c3660936:
 
     # narrador "Cerró con la calma de siempre."
     # english: narrador "He shut the door with his usual calm."
-    narrador "Он закрылся с обычным спокойствием."
+    narrador "Он закрыл дверь с обычным спокойствием."
 
 # game/02_cap1_conexiones.rpy:3767
 translate russian cap1_interconexion_6_a91e7a3c:
@@ -7411,14 +7411,14 @@ translate russian cap1_interconexion_6_cd724de1:
 
     # mc_pensamiento "Pero cuando me fui, sus zapatos seguían en la entrada."
     # english: mc_pensamiento "But when I left, his shoes were still by the door."
-    mc_pensamiento "Но когда я ушёл, её туфли всё ещё стояли в прихожей."
+    mc_pensamiento "Но когда я ушёл, его туфли всё ещё стояли в прихожей."
 
 # game/02_cap1_conexiones.rpy:3809
 translate russian cap1_interconexion_6_d44413c6:
 
     # mc_pensamiento "No sé a qué hora llegó. No sé cuánto escuchó."
     # english: mc_pensamiento "I don't know when he got there. I don't know how much he heard."
-    mc_pensamiento "Я не знаю, в какое время оно прибыло. Я не знаю, насколько он слушал."
+    mc_pensamiento "Я не знаю, когда он пришёл. Не знаю, сколько он услышал."
 
 # game/02_cap1_conexiones.rpy:3811
 translate russian cap1_interconexion_6_628e6243:
@@ -7446,7 +7446,7 @@ translate russian cap1_interconexion_6_177b570f:
 
     # mc_pensamiento "Aunque sus zapatos seguían en la entrada cuando me fui."
     # english: mc_pensamiento "Though his shoes were still by the door when I left."
-    mc_pensamiento "Хотя её туфли всё ещё стояли в прихожей, когда я ушёл."
+    mc_pensamiento "Хотя его туфли всё ещё стояли в прихожей, когда я ушёл."
 
 # game/02_cap1_conexiones.rpy:3821
 translate russian cap1_interconexion_6_6987988c:
@@ -7488,42 +7488,42 @@ translate russian cap1_interconexion_6_6f210dc7:
 
     # mc "Esa ya la dijiste tres veces."
     # english: mc "You've said that three times already."
-    mc "Ты уже сказал это три раза."
+    mc "Ты уже сказала это три раза."
 
 # game/02_cap1_conexiones.rpy:3836
 translate russian cap1_interconexion_6_ff00c164:
 
     # yotsuba "¡Y las tres iba en serio!"
     # english: yotsuba "And I meant it all three times!"
-    yotsuba "И все трое были серьезны!"
+    yotsuba "И все три раза я говорила серьёзно!"
 
 # game/02_cap1_conexiones.rpy:3838
 translate russian cap1_interconexion_6_09bf44ca:
 
     # narrador "Ichika se estiró y soltó un bostezo de verdad. No de actuación."
     # english: narrador "Ichika stretched and let out a real yawn. Not an act."
-    narrador "Ичика потянулась и по-настоящему зевнула. Не играю."
+    narrador "Ичика потянулась и по-настоящему зевнула. Без игры."
 
 # game/02_cap1_conexiones.rpy:3840
 translate russian cap1_interconexion_6_ac5d5130:
 
     # narrador "Y esta vez no dijo que el estrés le arruinaba la piel."
     # english: narrador "And this time she didn't say the stress was ruining her skin."
-    narrador "И на этот раз он не сказал, что стресс испортил его кожу."
+    narrador "И на этот раз она не сказала, что стресс портит ей кожу."
 
 # game/02_cap1_conexiones.rpy:3842
 translate russian cap1_interconexion_6_6b21f1a9:
 
     # narrador "Nino e Itsuki seguían comparando respuestas. Ya no discutían. Se corregían."
     # english: narrador "Nino and Itsuki were still comparing answers. They'd stopped arguing. They corrected each other."
-    narrador "Нино и Ицуки всё ещё сравнивали ответы. Они больше не спорили. Они исправились."
+    narrador "Нино и Ицуки всё ещё сравнивали ответы. Они больше не спорили. Они исправляли друг друга."
 
 # game/02_cap1_conexiones.rpy:3844
 translate russian cap1_interconexion_6_ba7a7b4c:
 
     # nino "Tu tercer paso estaba bien. La que no lo había entendido era yo."
     # english: nino "Your third step was right. I was the one who didn't get it."
-    nino "Твой третий шаг был прекрасен. Единственным, кто этого не понял, был я."
+    nino "Твой третий шаг был верным. Это я его не поняла."
 
 # game/02_cap1_conexiones.rpy:3846
 translate russian cap1_interconexion_6_739f11a5:
@@ -7544,7 +7544,7 @@ translate russian cap1_interconexion_6_f7020fa3:
 
     # narrador "Miku fue la última en guardar el libro. Antes de irse se detuvo en la puerta."
     # english: narrador "Miku was the last to put her book away. Before leaving, she paused at the door."
-    narrador "Мику была последней, кто убрала книгу. Прежде чем уйти, она остановилась у двери."
+    narrador "Последней книгу убрала Мику. Прежде чем уйти, она остановилась у двери."
 
 # game/02_cap1_conexiones.rpy:3852
 translate russian cap1_interconexion_6_997d7fc7:
@@ -7635,7 +7635,7 @@ translate russian cap1_interconexion_6_ec29a107:
 
     # narrador "Guardó los lápices más lento de lo necesario, esperando respuesta."
     # english: narrador "She put the pencils away slower than needed, waiting for an answer."
-    narrador "Он убрал карандаши медленнее, чем необходимо, ожидая ответа."
+    narrador "Она убрала карандаши медленнее, чем необходимо, ожидая ответа."
 
 # game/02_cap1_conexiones.rpy:3880
 translate russian cap1_interconexion_6_7d0f5309:
@@ -7656,7 +7656,7 @@ translate russian cap1_interconexion_6_e4b90508:
 
     # narrador "No me pidió ayuda. Tampoco me pidió que me fuera."
     # english: narrador "She didn't ask for help. She didn't ask me to leave, either."
-    narrador "Он не просил меня о помощи. Он тоже не просил меня уйти."
+    narrador "Она не просила меня о помощи. Она тоже не просила меня уйти."
 
 # game/02_cap1_conexiones.rpy:3886
 translate russian cap1_interconexion_6_5d005e68:
@@ -7719,7 +7719,7 @@ translate russian cap1_interconexion_6_ca2b3580:
 
     # narrador "Se frotó la cara y dijo «mañana me pongo al día»."
     # english: narrador "She rubbed her face and said, \"I'll catch up tomorrow.\""
-    narrador "Он потер лицо и сказал: «Я догоню завтра»."
+    narrador "Она потёрла лицо и сказала: «Я завтра наверстаю»."
 
 # game/02_cap1_conexiones.rpy:3906
 translate russian cap1_interconexion_6_a46df618:
@@ -7740,7 +7740,7 @@ translate russian cap1_interconexion_6_ace83179:
 
     # narrador "Me miró una vez, de reojo, y no dijo nada."
     # english: narrador "She glanced at me once, sideways, and said nothing."
-    narrador "Он посмотрел на меня один раз краем глаза и ничего не сказал."
+    narrador "Она посмотрела на меня один раз краем глаза и ничего не сказала."
 
 # game/02_cap1_conexiones.rpy:3912
 translate russian cap1_interconexion_6_cb8cb3c1:
@@ -7754,7 +7754,7 @@ translate russian cap1_interconexion_6_6238d7ad:
 
     # narrador "Se la llevó en vez de dejarla. Como una prueba."
     # english: narrador "She took it with her instead of leaving it. Like evidence."
-    narrador "Он взял её вместо того, чтобы оставить. Как тест."
+    narrador "Она взяла её вместо того, чтобы оставить. Как тест."
 
 # game/02_cap1_conexiones.rpy:3916
 translate russian cap1_interconexion_6_4360b091:
@@ -7768,14 +7768,14 @@ translate russian cap1_interconexion_6_a3b869f8:
 
     # narrador "Sonreía con la hoja casi vacía en la mano."
     # english: narrador "She was smiling, the nearly blank sheet in her hand."
-    narrador "Он улыбнулся, держа в руке почти пустую страницу."
+    narrador "Она улыбалась, держа в руке почти пустой лист."
 
 # game/02_cap1_conexiones.rpy:3920
 translate russian cap1_interconexion_6_9d5af914:
 
     # narrador "Ya no sabía si me lo decía a mí o se lo decía a ella."
     # english: narrador "I couldn't tell anymore if she was saying it to me or to herself."
-    narrador "Я уже не знала, говорит ли он мне или ей."
+    narrador "Я уже не знал, говорит ли она мне это или себе."
 
 # game/02_cap1_conexiones.rpy:3922
 translate russian cap1_interconexion_6_c11aee52:
@@ -7887,14 +7887,14 @@ translate russian cap1_interconexion_6_f98e5879:
 
     # mc_pensamiento "Mitad broma, mitad cierto."
     # english: mc_pensamiento "Half joke, half true."
-    mc_pensamiento "Полушутка,полуправда."
+    mc_pensamiento "Полушутка, полуправда."
 
 # game/02_cap1_conexiones.rpy:3991
 translate russian cap1_interconexion_6_41e62b02:
 
     # mc_pensamiento "Cuatro segundos. Ni había soltado el celular."
     # english: mc_pensamiento "Four seconds. I hadn't even put the phone down."
-    mc_pensamiento "Четыре секунды. Он даже не выпустил из рук свой сотовый телефон."
+    mc_pensamiento "Четыре секунды. Я ещё даже телефон из рук не выпустил."
 
 # game/02_cap1_conexiones.rpy:3995
 translate russian cap1_interconexion_6_7347389d:
@@ -7908,14 +7908,14 @@ translate russian cap1_interconexion_6_37c31c9f:
 
     # mc_pensamiento "Lo escribió la que siempre se queda con la culpa de las cinco."
     # english: mc_pensamiento "It was written by the one who always takes the blame for all five."
-    mc_pensamiento "Это написал тот, кто всегда берёт на себя вину за пятерых."
+    mc_pensamiento "Это написала та, кто всегда берёт на себя вину за пятерых."
 
 # game/02_cap1_conexiones.rpy:4001
 translate russian cap1_interconexion_6_9606e0ce:
 
     # mc_pensamiento "A ella nadie se lo dice."
     # english: mc_pensamiento "Nobody ever says that to her."
-    mc_pensamiento "Ей никто не говорит."
+    mc_pensamiento "Ей никто никогда такого не говорит."
 
 # game/02_cap1_conexiones.rpy:4005
 translate russian cap1_interconexion_6_847a4ea1:
@@ -7929,7 +7929,7 @@ translate russian cap1_interconexion_6_498d4651:
 
     # mc_pensamiento "Pensé que me iban a humillar, pero resultó lo contrario."
     # english: mc_pensamiento "I thought they'd humiliate me, but it turned out the opposite."
-    mc_pensamiento "Я думала, меня собираются унизить, но получилось иначе."
+    mc_pensamiento "Я думал, меня собираются унизить, но получилось иначе."
 
 # game/02_cap1_conexiones.rpy:4009
 translate russian cap1_interconexion_6_fbe25d3a:
@@ -7999,7 +7999,7 @@ translate russian cap1_interconexion_6_6fda3b22:
 
     # narrador "Pasé el día repasando papeles que ya sabía de memoria."
     # english: narrador "I spent the day going over papers I already knew by heart."
-    narrador "Я провел день, просматривая статьи, которые уже знал наизусть."
+    narrador "Я провёл день, просматривая бумаги, которые уже знал наизусть."
 
 # game/02_cap1_conexiones.rpy:4050
 translate russian cap1_interconexion_6_48262801:
@@ -8062,14 +8062,14 @@ translate russian cap1_interconexion_6_8f3ea392:
 
     # mc_pensamiento "No supe si me preocupaba más la luz encendida o las que no lo estaban."
     # english: mc_pensamiento "I couldn't tell what worried me more: the light that was on, or the ones that weren't."
-    mc_pensamiento "Я не знала, беспокоился ли я больше о включенном свете или о том, которого не было."
+    mc_pensamiento "Я не знал, беспокоился ли я больше о включенном свете или о том, которого не было."
 
 # game/02_cap1_conexiones.rpy:4080
 translate russian cap1_interconexion_6_dac7d50b:
 
     # mc_pensamiento "Y si Maruo cumplía lo que dijo, quizá ni siquiera estaría ahí para ver cómo les iba."
     # english: mc_pensamiento "And if Maruo followed through on what he said, I might not even be there to see how they did."
-    mc_pensamiento "И если Маруо выполнит то, что сказал, меня, возможно, даже не будет рядом, чтобы посмотреть, как у них дела."
+    mc_pensamiento "Если Маруо сдержит слово, меня может даже не быть рядом, когда они сдадут."
 
 # game/02_cap1_conexiones.rpy:4082
 translate russian cap1_interconexion_6_039094c6:
@@ -8083,14 +8083,14 @@ translate russian cap1_interconexion_6_66a89db3:
 
     # mc_pensamiento "Esa noche, por primera vez, la nota que más me importaba no era la mía."
     # english: mc_pensamiento "That night, for the first time, the grade I cared about most wasn't mine."
-    mc_pensamiento "В тот вечер впервые оценка, которая имела для меня наибольшее значение, оказалась не моей."
+    mc_pensamiento "В тот вечер впервые оценка, важнее которой для меня не было, оказалась не моей."
 
 # game/02_cap1_conexiones.rpy:4086
 translate russian cap1_interconexion_6_8195b307:
 
     # mc_pensamiento "Y no había nada que pudiera hacer para controlarla."
     # english: mc_pensamiento "And there was nothing I could do to control it."
-    mc_pensamiento "И он ничего не мог сделать, чтобы это контролировать."
+    mc_pensamiento "И я ничего не мог сделать, чтобы это контролировать."
 
 # game/02_cap1_conexiones.rpy:4088
 translate russian cap1_interconexion_6_f9d327ee:

@@ -10,27 +10,27 @@ translate russian strings:
     # game/10_mj_itsuki.rpy:36
     old "1 km = 1.000 m"
     # english: "1 km = 1,000 m"
-    new "1 км = 1000 м"
+    new "1 km = 1000 m"
 
     # game/10_mj_itsuki.rpy:36
     old "1 h = 60 min"
     # english: "1 h = 60 min"
-    new "1 час = 60 минут"
+    new "1 h = 60 min"
 
     # game/10_mj_itsuki.rpy:36
     old "1 min = 60 s"
     # english: "1 min = 60 s"
-    new "1 минута = 60 секунд"
+    new "1 min = 60 s"
 
     # game/10_mj_itsuki.rpy:36
     old "1 m = 100 cm"
     # english: "1 m = 100 cm"
-    new "1 м = 100 см"
+    new "1 m = 100 cm"
 
     # game/10_mj_itsuki.rpy:36
     old "1 cm = 10 mm"
     # english: "1 cm = 10 mm"
-    new "1 см = 10 мм"
+    new "1 cm = 10 mm"
 
     # game/10_mj_itsuki.rpy:36
     old "Caudal"
@@ -40,12 +40,12 @@ translate russian strings:
     # game/10_mj_itsuki.rpy:36
     old "1 L = 1.000 mL"
     # english: "1 L = 1,000 mL"
-    new "1 л = 1000 мл"
+    new "1 L = 1000 mL"
 
     # game/10_mj_itsuki.rpy:36
     old "1 L = 10 dL"
     # english: "1 L = 10 dL"
-    new "1 л = 10 дл"
+    new "1 L = 10 dL"
 
     # game/10_mj_itsuki.rpy:36
     old "Densidad"
@@ -55,27 +55,27 @@ translate russian strings:
     # game/10_mj_itsuki.rpy:36
     old "1 kg = 1.000 g"
     # english: "1 kg = 1,000 g"
-    new "1 кг = 1000 г"
+    new "1 kg = 1000 g"
 
     # game/10_mj_itsuki.rpy:36
     old "1 m³ = 1.000.000 cm³"
     # english: "1 m³ = 1,000,000 cm³"
-    new "1 м³ = 1 000 000 см³"
+    new "1 m³ = 1000000 cm³"
 
     # game/10_mj_itsuki.rpy:36
     old "1 m³ = 1.000 L"
     # english: "1 m³ = 1,000 L"
-    new "1 м³ = 1000 л"
+    new "1 m³ = 1000 L"
 
     # game/10_mj_itsuki.rpy:36
     old "1 g = 1.000 mg"
     # english: "1 g = 1,000 mg"
-    new "1 г = 1000 мг"
+    new "1 g = 1000 mg"
 
     # game/10_mj_itsuki.rpy:280
     old "{} pasos · {} segundos."
     # english: "{} steps · {} seconds."
-    new "{} шагов · {} секунд."
+    new "Шагов: {} · Секунд: {}."
 
     # game/10_mj_itsuki.rpy:283
     old "Puedes entregar las veces que quieras."
@@ -95,7 +95,7 @@ translate russian strings:
     # game/10_mj_itsuki.rpy:290
     old "«Levantar la mano»: {} por intento, cuesta {} s. El profesor te señala el paso que falla."
     # english: "\"Raise your hand\": {} per attempt, costs {} s. The teacher points out the wrong step."
-    new "«Поднять руку»: {} за попытку, стоит {} с. Учитель указывает на неправильный шаг."
+    new "«Поднять руку»: {} за попытку, стоит {} s. Учитель указывает на неправильный шаг."
 
     # game/10_mj_itsuki.rpy:419
     old "El profesor se acerca y señala el paso {}."
@@ -145,12 +145,12 @@ translate russian strings:
     # game/10_mj_itsuki.rpy:601
     old "Sí: aquí hay cuentas largas, de miles y millones. Ten una calculadora a mano (la del móvil o la del PC) y úsala sin culpa. Se evalúa tu método, no tu paciencia."
     # english: "Yes: there's long arithmetic here, in the thousands and millions. Keep a calculator handy (phone or PC) and use it guilt-free. Your method is graded, not your patience."
-    new "Да: здесь длинные вычисления, тысячи и миллионы. Имей под рукой калькулятор (на телефоне или компьютере) и пользуйся им без угрызений совести. Оценивается твой метод, а не твоё терпение."
+    new "Да: здесь длинные вычисления, тысячи и миллионы. Держи под рукой калькулятор (в телефоне или на ПК) и пользуйся без угрызений совести. Оценивается метод, а не терпение."
 
     # game/10_mj_itsuki.rpy:650
     old "CUADERNO DE CIENCIAS"
     # english: "SCIENCE NOTEBOOK"
-    new "ТЕТРАДЬ ПО ЕСТЕСТВОЗНАНИЮ"
+    new "ТЕТРАДЬ"
 
     # game/10_mj_itsuki.rpy:655
     old "Parte de {} {} y llega a {}."
@@ -175,7 +175,7 @@ translate russian strings:
     # game/10_mj_itsuki.rpy:707
     old "Equivalencia:"
     # english: "Equivalence:"
-    new "Эквивалентность:"
+    new "Соответствие:"
 
     # game/10_mj_itsuki.rpy:716
     old "Llevas: {} {}"
@@ -195,7 +195,7 @@ translate russian strings:
     # game/10_mj_itsuki.rpy:750
     old "Si algún paso no te convence, tócalo en tu hoja (a la izquierda) y rehazlo desde ahí."
     # english: "If a step doesn't look right, tap it on your sheet (on the left) and redo it from there."
-    new "Если какой-либо шаг тебя не убедил, коснись его на листе (слева) и переделай его с этого места."
+    new "Если какой-либо шаг тебя не убедил, коснись его на листе (слева) и переделай с него."
 
     # game/10_mj_itsuki.rpy:763
     old "Entregar"

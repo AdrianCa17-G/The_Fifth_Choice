@@ -26,7 +26,7 @@ translate russian hub_Itsuki_715213d7:
 
     # narrador "Se cortaba en franjas sobre los pupitres vacíos."
     # english: narrador "It fell in strips across the empty desks."
-    narrador "Его разрезали на полоски на пустых столах."
+    narrador "Он падал полосами на пустые парты."
 
 # game/02_cap1_Itsuki.rpy:55
 translate russian hub_Itsuki_4840d8fb:
@@ -54,28 +54,28 @@ translate russian hub_Itsuki_84cfd8cf:
 
     # mc_pensamiento "Tenía el lápiz levantado, quieto, como si llevara así un rato."
     # english: mc_pensamiento "She had her pencil raised, motionless, as if she'd been like that for a while."
-    mc_pensamiento "Он всё ещё держал карандаш поднятым, как будто находился там какое-то время."
+    mc_pensamiento "Она всё ещё держала карандаш поднятым, как будто находилась там какое-то время."
 
 # game/02_cap1_Itsuki.rpy:63
 translate russian hub_Itsuki_99102a91:
 
     # narrador "No me había oído entrar."
     # english: narrador "She hadn't heard me come in."
-    narrador "Он не услышал, как я вошёл."
+    narrador "Она не услышала, как я вошёл."
 
 # game/02_cap1_Itsuki.rpy:65
 translate russian hub_Itsuki_e21fd800:
 
     # narrador "O me había oído y decidió que no era asunto suyo quién entraba."
     # english: narrador "Or she had, and decided it wasn't her business who came in."
-    narrador "Или он услышал меня и решил, что это не его дело, кто вошёл."
+    narrador "Или она услышала меня и решила, что это не её дело, кто вошла."
 
 # game/02_cap1_Itsuki.rpy:67
 translate russian hub_Itsuki_2e0f7653:
 
     # mc_pensamiento "A su lado había tres respuestas tachadas."
     # english: mc_pensamiento "Beside her were three crossed-out answers."
-    mc_pensamiento "Рядом с ним были три перечеркнутых ответа."
+    mc_pensamiento "Рядом с ней были три перечеркнутых ответа."
 
 # game/02_cap1_Itsuki.rpy:69
 translate russian hub_Itsuki_59f98729:
@@ -89,14 +89,14 @@ translate russian hub_Itsuki_279f70dc:
 
     # mc_pensamiento "Y la misma cifra al final de las tres."
     # english: mc_pensamiento "And the same number at the end of all three."
-    mc_pensamiento "И та же цифра в конце тройки."
+    mc_pensamiento "И одна и та же цифра в конце всех трёх."
 
 # game/02_cap1_Itsuki.rpy:75
 translate russian hub_Itsuki_6bf79fe0:
 
     # mc_pensamiento "En el margen, un círculo a lápiz. Repasado hasta hundir el papel."
     # english: mc_pensamiento "In the margin, a pencil circle. Gone over until it dented the paper."
-    mc_pensamiento "На полях кружок карандашом. Пересматривал до тех пор, пока бумага не тонет."
+    mc_pensamiento "На полях кружок карандашом. Обведён столько раз, что бумага продавлена."
 
 # game/02_cap1_Itsuki.rpy:77
 translate russian hub_Itsuki_13901e0d:
@@ -110,14 +110,14 @@ translate russian hub_Itsuki_e0bec257:
 
     # narrador "Me acerqué a buscar la mochila."
     # english: narrador "I went over to get my bag."
-    narrador "Я пошёл искать рюкзак."
+    narrador "Я пошёл забрать свой рюкзак."
 
 # game/02_cap1_Itsuki.rpy:81
 translate russian hub_Itsuki_94bfbe03:
 
     # narrador "Fue entonces cuando levantó la vista."
     # english: narrador "That's when she looked up."
-    narrador "Именно тогда он поднял глаза."
+    narrador "Именно тогда она подняла глаза."
 
 # game/02_cap1_Itsuki.rpy:89
 translate russian hub_Itsuki_e991fab2:
@@ -131,7 +131,7 @@ translate russian hub_Itsuki_77aba63a:
 
     # mc "El cuaderno."
     # english: mc "My notebook."
-    mc "Тетрадь."
+    mc "Моя тетрадь."
 
 # game/02_cap1_Itsuki.rpy:93
 translate russian hub_Itsuki_0c38f10b:
@@ -152,14 +152,14 @@ translate russian hub_Itsuki_7bfdce17:
 
     # narrador "No aparté la vista tan rápido como debería."
     # english: narrador "She didn't look away as fast as she should have."
-    narrador "Я не отводил взгляд так быстро, как следовало бы."
+    narrador "Она не отвела взгляд так быстро, как следовало бы."
 
 # game/02_cap1_Itsuki.rpy:107
 translate russian hub_Itsuki_43dae907:
 
     # narrador "Pasó a una hoja nueva del cuaderno, tapando la anterior con la mano."
     # english: narrador "She flipped to a fresh page, covering the old one with her hand."
-    narrador "Он перешел к новой странице тетради, прикрыв рукой предыдущую."
+    narrador "Она перешла на новый лист тетради, прикрыв рукой предыдущий."
 
 # game/02_cap1_Itsuki.rpy:109
 translate russian hub_Itsuki_69c13382:
@@ -215,7 +215,7 @@ translate russian hub_Itsuki_6208a3ce:
 
     # narrador "No contestó a eso."
     # english: narrador "She didn't answer that."
-    narrador "Он не ответил на это."
+    narrador "Она не ответила на это."
 
 # game/02_cap1_Itsuki.rpy:125
 translate russian hub_Itsuki_add0c25e:
@@ -243,7 +243,7 @@ translate russian hub_Itsuki_db8bc35b:
 
     # mc_pensamiento "Se equivoca siempre en el mismo sitio y no lo encuentra."
     # english: mc_pensamiento "She gets it wrong in the same spot every time and can't find it."
-    mc_pensamiento "Он всегда делает ошибку в одном и том же месте и не может её найти."
+    mc_pensamiento "Она всегда делает ошибку в одном и том же месте и не может её найти."
 
 # game/02_cap1_Itsuki.rpy:133
 translate russian hub_Itsuki_2aa71e8a:
@@ -257,28 +257,28 @@ translate russian hub_Itsuki_9b654ec6:
 
     # itsuki "El tiempo que hace falta."
     # english: itsuki "As long as it takes."
-    itsuki "Время, которое требуется."
+    itsuki "Сколько потребуется."
 
 # game/02_cap1_Itsuki.rpy:137
 translate russian hub_Itsuki_1a546cc0:
 
     # mc "¿Y cuánto es?"
     # english: mc "And how long is that?"
-    mc "И сколько это стоит?"
+    mc "И сколько это займёт времени?"
 
 # game/02_cap1_Itsuki.rpy:139
 translate russian hub_Itsuki_0349b090:
 
     # itsuki "El que haga falta, he dicho."
     # english: itsuki "As long as it takes, I said."
-    itsuki "Чего бы это ни стоило, я сказала."
+    itsuki "Сколько потребуется, сказала я."
 
 # game/02_cap1_Itsuki.rpy:141
 translate russian hub_Itsuki_99ac5984:
 
     # narrador "Me contestó casi con las mismas palabras."
     # english: narrador "She answered with almost the same words."
-    narrador "Он ответил мне почти теми же словами."
+    narrador "Она ответила мне почти теми же словами."
 
 # game/02_cap1_Itsuki.rpy:143
 translate russian hub_Itsuki_b365aa6f:
@@ -292,7 +292,7 @@ translate russian hub_Itsuki_dac70646:
 
     # mc_pensamiento "Esta vez la repitió tal cual."
     # english: mc_pensamiento "This time she repeated it word for word."
-    mc_pensamiento "На этот раз он повторил все как есть."
+    mc_pensamiento "На этот раз она повторила все как есть."
 
 # game/02_cap1_Itsuki.rpy:147
 translate russian hub_Itsuki_563b9cd1:
@@ -369,7 +369,7 @@ translate russian hub_Itsuki_44421978:
 
     # mc_pensamiento "No es que le vaya mal."
     # english: mc_pensamiento "It's not that she's doing badly."
-    mc_pensamiento "Дело не в том, что дела у него идут плохо."
+    mc_pensamiento "Дело не в том, что дела у неё идут плохо."
 
 # game/02_cap1_Itsuki.rpy:172
 translate russian hub_Itsuki_42dc6997:
@@ -446,21 +446,21 @@ translate russian hub_Itsuki_92fc6436:
 
     # mc_pensamiento "Así que no le pregunta a nadie."
     # english: mc_pensamiento "So she doesn't ask anyone."
-    mc_pensamiento "Поэтому он ни у кого не спрашивает."
+    mc_pensamiento "Поэтому она ни у кого не спрашивает."
 
 # game/02_cap1_Itsuki.rpy:197
 translate russian hub_Itsuki_0ae5d351:
 
     # mc_pensamiento "Se queda ahí, hundida sobre la misma página, hasta que se va la luz."
     # english: mc_pensamiento "She stays there, slumped over the same page, until the light goes."
-    mc_pensamiento "Он остается там, на той же странице, пока не отключится электричество."
+    mc_pensamiento "Она остаётся там, сгорбившись над той же страницей, пока не погаснет свет."
 
 # game/02_cap1_Itsuki.rpy:212
 translate russian hub_Itsuki_6a8e2c6e:
 
     # narrador "Dejé la mochila en el suelo."
     # english: narrador "I set my bag on the floor."
-    narrador "Я оставил рюкзак на земле."
+    narrador "Я положил рюкзак на пол."
 
 # game/02_cap1_Itsuki.rpy:214
 translate russian hub_Itsuki_aeab9d39:
@@ -474,14 +474,14 @@ translate russian hub_Itsuki_f05d33f6:
 
     # narrador "Lo suficiente para ver el cuaderno sin que hiciera falta que me lo mostrara."
     # english: narrador "Enough to see the notebook without her having to show me."
-    narrador "Достаточно, чтобы увидеть тетрадь без необходимости показывать его мне."
+    narrador "Достаточно, чтобы увидеть тетрадь без необходимости показывать её мне."
 
 # game/02_cap1_Itsuki.rpy:218
 translate russian hub_Itsuki_22afd1f7:
 
     # narrador "Tres líneas de planteamiento correctas."
     # english: narrador "Three lines of setup, all correct."
-    narrador "Три правильных линии подхода."
+    narrador "Три строки записи, все верные."
 
 # game/02_cap1_Itsuki.rpy:220
 translate russian hub_Itsuki_c71fe02c:
@@ -502,14 +502,14 @@ translate russian hub_Itsuki_70446c68:
 
     # narrador "Porque volvía a copiar el número equivocado del primer intento cada vez que empezaba de nuevo."
     # english: narrador "Every time she started over, she copied the wrong number from her first attempt."
-    narrador "Потому что я копировал неправильный номер с первой попытки каждый раз, когда начинал заново."
+    narrador "Каждый раз, когда она начинала заново, она копировала неверное число с первой попытки."
 
 # game/02_cap1_Itsuki.rpy:226
 translate russian hub_Itsuki_4d9696d5:
 
     # mc_pensamiento "Sabe resolverlo. Solo que no revisa desde el principio."
     # english: mc_pensamiento "She knows how to solve it. She just isn't checking from the start."
-    mc_pensamiento "Он знает, как её решить. Только он не проверяет с самого начала."
+    mc_pensamiento "Она знает, как её решить. Только она не проверяет с самого начала."
 
 # game/02_cap1_Itsuki.rpy:228
 translate russian hub_Itsuki_640f1472:
@@ -523,7 +523,7 @@ translate russian hub_Itsuki_6193e676:
 
     # itsuki "¿Vas a quedarte mirando o vas a buscar tu cuaderno?"
     # english: itsuki "Are you going to stand there staring, or are you going to get your notebook?"
-    itsuki "Ты будешь пялиться или будешь искать свою тетрадь?"
+    itsuki "Ты так и будешь стоять и пялиться или достанешь наконец тетрадь?"
 
 # game/02_cap1_Itsuki.rpy:240
 translate russian hub_Itsuki_fbc4d41d:
@@ -537,7 +537,7 @@ translate russian hub_Itsuki_fedde5bb:
 
     # itsuki "No te dejo."
     # english: itsuki "I won't."
-    itsuki "Я не оставлю тебя."
+    itsuki "Я не позволю."
 
 # game/02_cap1_Itsuki.rpy:247
 translate russian hub_Itsuki_0e8c6173:
@@ -558,21 +558,21 @@ translate russian hub_Itsuki_18d316ca:
 
     # mc_pensamiento "Lo difícil va a ser decírselo."
     # english: mc_pensamiento "The hard part's going to be telling her."
-    mc_pensamiento "Труднее всего будет рассказать ему."
+    mc_pensamiento "Труднее всего будет рассказать ей."
 
 # game/02_cap1_Itsuki.rpy:259
 translate russian hub_Itsuki_74878fee:
 
     # mc_pensamiento "Sigue sin escribir. Y yo sigo aquí de pie." nointeract
     # english: mc_pensamiento "She still isn't writing. And I'm still standing here." nointeract
-    mc_pensamiento "Всё ещё не пишу. И я всё ещё стою здесь." nointeract
+    mc_pensamiento "Она всё ещё не пишет. А я всё ещё стою здесь." nointeract
 
 # game/02_cap1_Itsuki.rpy:280
 translate russian itsuki_m4a_01858dfa:
 
     # narrador "Señalé la línea con el dedo. Sin tocar el papel."
     # english: narrador "I pointed at the line with my finger. Without touching the paper."
-    narrador "Я указал на линию пальцем. Не касаясь бумаги."
+    narrador "Я пальцем указал на строку. Не касаясь бумаги."
 
 # game/02_cap1_Itsuki.rpy:282
 translate russian itsuki_m4a_831453cf:
@@ -628,7 +628,7 @@ translate russian itsuki_m4a_fbdbf0bf:
 
     # narrador "Repasó la línea. Una vez. Dos veces."
     # english: narrador "She went over the line. Once. Twice."
-    narrador "Он перешел черту. Один раз. Дважды."
+    narrador "Она снова провела по строке. Один раз. Дважды."
 
 # game/02_cap1_Itsuki.rpy:301
 translate russian itsuki_m4a_e756d8f0:
@@ -649,7 +649,7 @@ translate russian itsuki_m4a_1f3f4fc3:
 
     # mc "¿Eso lo sabías o te lo estoy diciendo yo?"
     # english: mc "Did you already know that, or am I the one telling you?"
-    mc "Ты это знала ила я тебе говорю?"
+    mc "Ты это знала, или я тебе говорю?"
 
 # game/02_cap1_Itsuki.rpy:310
 translate russian itsuki_m4a_9f306b14:
@@ -670,7 +670,7 @@ translate russian itsuki_m4a_756a6e17:
 
     # narrador "Tachó la línea entera, no solo el número."
     # english: narrador "She crossed out the whole line, not just the number."
-    narrador "Он зачеркнул всю строку, а не только номер."
+    narrador "Она зачеркнула всю строку, а не только номер."
 
 # game/02_cap1_Itsuki.rpy:318
 translate russian itsuki_m4a_d31d3f62:
@@ -684,28 +684,28 @@ translate russian itsuki_m4a_66be3c41:
 
     # mc_pensamiento "No me pidió que me fuera."
     # english: mc_pensamiento "She didn't ask me to leave."
-    mc_pensamiento "Он не просил меня уйти."
+    mc_pensamiento "Она не просила меня уйти."
 
 # game/02_cap1_Itsuki.rpy:322
 translate russian itsuki_m4a_2000efa0:
 
     # mc_pensamiento "Tampoco me pidió que me quedara."
     # english: mc_pensamiento "She didn't ask me to stay, either."
-    mc_pensamiento "Он тоже не просил меня остаться."
+    mc_pensamiento "Она тоже не просила меня остаться."
 
 # game/02_cap1_Itsuki.rpy:324
 translate russian itsuki_m4a_b9e796b3:
 
     # mc_pensamiento "Que me deje quedarme ya dice bastante."
     # english: mc_pensamiento "That she lets me stay already says plenty."
-    mc_pensamiento "Тот факт, что он позволил мне остаться, говорит достаточно."
+    mc_pensamiento "Тот факт, что она позволила мне остаться, говорит достаточно."
 
 # game/02_cap1_Itsuki.rpy:326
 translate russian itsuki_m4a_c3bd866d:
 
     # narrador "Me quedé de pie, sin sentarme, mientras terminaba el paso."
     # english: narrador "I stayed standing, without sitting down, while she finished the step."
-    narrador "Я остался стоять, не сидя, пока закончил шаг."
+    narrador "Я остался стоять, не садясь, пока она не закончила шаг."
 
 # game/02_cap1_Itsuki.rpy:331
 translate russian itsuki_m4a_1292735f:
@@ -733,7 +733,7 @@ translate russian itsuki_m4a_70126d03:
 
     # narrador "No sonaba contenta. Seguía sin mirarme."
     # english: narrador "She didn't sound pleased. She still wasn't looking at me."
-    narrador "Она не казалась счастливой. Он по-прежнему не смотрел на меня."
+    narrador "Она не казалась счастливой. Она по-прежнему не смотрела на меня."
 
 # game/02_cap1_Itsuki.rpy:342
 translate russian itsuki_m4a_f97f783c:
@@ -768,7 +768,7 @@ translate russian itsuki_m4a_7405dfb0:
 
     # narrador "Levantó la vista, un segundo, para comprobar si hablaba en serio."
     # english: narrador "She looked up for a second, to check whether I meant it."
-    narrador "Он на секунду поднял глаза, чтобы проверить, серьезен ли он."
+    narrador "Она на секунду подняла глаза, чтобы проверить, серьёзен ли я."
 
 # game/02_cap1_Itsuki.rpy:355
 translate russian itsuki_m4a_6f72332e:
@@ -810,14 +810,14 @@ translate russian itsuki_m4b_e622e7a5:
 
     # narrador "No del todo."
     # english: narrador "Not all the way."
-    narrador "Нисколько."
+    narrador "Не полностью."
 
 # game/02_cap1_Itsuki.rpy:381
 translate russian itsuki_m4b_7184a8b4:
 
     # narrador "Lo suficiente para que entendiera que la oferta ya estaba rechazada."
     # english: narrador "Just enough for me to understand the offer was already rejected."
-    narrador "Достаточно, чтобы он понял, что предложение уже отклонено."
+    narrador "Достаточно, чтобы я понял, что предложение уже отклонено."
 
 # game/02_cap1_Itsuki.rpy:383
 translate russian itsuki_m4b_eba321c4:
@@ -831,7 +831,7 @@ translate russian itsuki_m4b_fccf80a8:
 
     # itsuki "Bien."
     # english: itsuki "Fine."
-    itsuki "Хороший."
+    itsuki "Хорошо."
 
 # game/02_cap1_Itsuki.rpy:390
 translate russian itsuki_m4b_e4e537e5:
@@ -852,14 +852,14 @@ translate russian itsuki_m4b_b0b7a4bd:
 
     # mc_pensamiento "No dijo que no supiera."
     # english: mc_pensamiento "She didn't say she didn't know."
-    mc_pensamiento "Он не сказал, что не знает."
+    mc_pensamiento "Она не сказала, что не знает."
 
 # game/02_cap1_Itsuki.rpy:396
 translate russian itsuki_m4b_bb14e82b:
 
     # mc_pensamiento "Dijo que no quería que se lo explicara."
     # english: mc_pensamiento "She said she didn't want me to explain it."
-    mc_pensamiento "Он сказал, что не хочет, чтобы я ему это объяснял."
+    mc_pensamiento "Она сказала, что не хочет, чтобы я ей это объяснял."
 
 # game/02_cap1_Itsuki.rpy:398
 translate russian itsuki_m4b_1c33b547:
@@ -908,7 +908,7 @@ translate russian itsuki_m4c_9f49060e:
 
     # mc "Ahorrarte tiempo."
     # english: mc "Saving you time."
-    mc "Сэкономьте время."
+    mc "Сэкономлю тебе время."
 
 # game/02_cap1_Itsuki.rpy:426
 translate russian itsuki_m4c_550e7a57:
@@ -922,7 +922,7 @@ translate russian itsuki_m4c_ac60c476:
 
     # narrador "Lo resolví ahí mismo, de pie, con su propio lápiz."
     # english: narrador "I solved it right there, standing, with her own pencil."
-    narrador "Я решил её тут же, стоя, с его же карандашом."
+    narrador "Я решил его тут же, стоя, с её же карандашом."
 
 # game/02_cap1_Itsuki.rpy:432
 translate russian itsuki_m4c_ded9335b:
@@ -957,14 +957,14 @@ translate russian itsuki_m4c_43288477:
 
     # narrador "Ni me dio las gracias ni discutió."
     # english: narrador "She didn't thank me, and she didn't argue."
-    narrador "Он не поблагодарил меня и не стал спорить."
+    narrador "Она не поблагодарила меня и не стала спорить."
 
 # game/02_cap1_Itsuki.rpy:448
 translate russian itsuki_m4c_2cbd2252:
 
     # mc_pensamiento "Se lo resolví bien."
     # english: mc_pensamiento "I solved it for her, and I solved it right."
-    mc_pensamiento "Я решил это хорошо."
+    mc_pensamiento "Я решил это для неё, и решил правильно."
 
 # game/02_cap1_Itsuki.rpy:450
 translate russian itsuki_m4c_95eee588:
@@ -978,14 +978,14 @@ translate russian itsuki_m4c_d170fdef:
 
     # mc_pensamiento "Y le quité la única cosa que estaba defendiendo."
     # english: mc_pensamiento "And I took away the one thing she was defending."
-    mc_pensamiento "И я забрал единственное, что он защищал."
+    mc_pensamiento "И я забрал единственное, что она защищала."
 
 # game/02_cap1_Itsuki.rpy:454
 translate russian itsuki_m4c_a5fb30c9:
 
     # mc_pensamiento "Hacerlo ella sola."
     # english: mc_pensamiento "Doing it on her own."
-    mc_pensamiento "Сделай это сама."
+    mc_pensamiento "Делает это сама."
 
 # game/02_cap1_Itsuki.rpy:459
 translate russian itsuki_m4c_68e0ff4c:
@@ -1006,7 +1006,7 @@ translate russian itsuki_m4c_806183d4:
 
     # narrador "No volvió a levantar la vista."
     # english: narrador "She didn't look up again."
-    narrador "Он больше не поднял глаз."
+    narrador "Она больше не подняла глаз."
 
 # game/02_cap1_Itsuki.rpy:485
 translate russian itsuki_m5_1d3f66a8:
@@ -1034,21 +1034,21 @@ translate russian itsuki_m5_47430c21:
 
     # mc_pensamiento "Quedan [tiempo_restante!t]."
     # english: mc_pensamiento "[tiempo_restante!tc] left."
-    mc_pensamiento "[tiempo_restante!t] ушёл."
+    mc_pensamiento "Осталось: [tiempo_restante!t]."
 
 # game/02_cap1_Itsuki.rpy:495
 translate russian itsuki_m5_0597ee2a:
 
     # mc_pensamiento "No me dio las gracias. No esperaba que lo hiciera."
     # english: mc_pensamiento "She didn't thank me. I didn't expect her to."
-    mc_pensamiento "Он не поблагодарил меня. Я не ожидал, что он это сделает."
+    mc_pensamiento "Она не поблагодарила меня. Я не ожидал, что она это сделает."
 
 # game/02_cap1_Itsuki.rpy:497
 translate russian itsuki_m5_13c319bb:
 
     # mc_pensamiento "Pero tampoco me dijo que me fuera."
     # english: mc_pensamiento "But she didn't tell me to leave, either."
-    mc_pensamiento "Но он также не сказал мне уйти."
+    mc_pensamiento "Но она также не сказала мне уйти."
 
 # game/02_cap1_Itsuki.rpy:499
 translate russian itsuki_m5_b2bfe659:
@@ -1062,7 +1062,7 @@ translate russian itsuki_m5_d0557763:
 
     # mc_pensamiento "Rechazó la ayuda antes de saber qué era."
     # english: mc_pensamiento "She turned down the help before knowing what it was."
-    mc_pensamiento "Он отказался от помощи, прежде чем понял, в чем дело."
+    mc_pensamiento "Она отказалась от помощи, прежде чем поняла, в чем дело."
 
 # game/02_cap1_Itsuki.rpy:505
 translate russian itsuki_m5_8b82e923:
@@ -1083,7 +1083,7 @@ translate russian itsuki_m5_ee3f9fd1:
 
     # mc_pensamiento "Se lo resolví bien y rápido. Ni siquiera protestó."
     # english: mc_pensamiento "I solved it for her, fast and right. She didn't even protest."
-    mc_pensamiento "Я решил это хорошо и быстро. Он даже не протестовал."
+    mc_pensamiento "Я решил это хорошо и быстро. Она даже не протестовала."
 
 # game/02_cap1_Itsuki.rpy:513
 translate russian itsuki_m5_6c1e5394:

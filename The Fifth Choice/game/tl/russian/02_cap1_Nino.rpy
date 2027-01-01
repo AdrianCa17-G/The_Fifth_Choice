@@ -68,7 +68,7 @@ translate russian hub_Nino_99643740:
 
     # narrador "Tuve que preguntar dos veces en información antes de que alguien recordara haberla visto entrar."
     # english: narrador "I had to ask twice at the information desk before anyone remembered seeing her come in."
-    narrador "Мне пришлось дважды спрашивать информацию, прежде чем кто-нибудь вспомнил, как она вошла."
+    narrador "Мне пришлось дважды спрашивать на стойке информации, прежде чем кто-нибудь вспомнил, как она вошла."
 
 # game/02_cap1_Nino.rpy:67
 translate russian hub_Nino_35ef0cd8:
@@ -89,7 +89,7 @@ translate russian hub_Nino_150347d3:
 
     # narrador "Tenía una caja en cada mano, leyendo la etiqueta de una y después la otra."
     # english: narrador "She had a box in each hand, reading one label and then the other."
-    narrador "В каждой руке он держал по коробке и читал этикетку сначала на одной, затем на другой."
+    narrador "В каждой руке она держала по коробке и читала этикетку сначала на одной, затем на другой."
 
 # game/02_cap1_Nino.rpy:76
 translate russian hub_Nino_cc5ea3d4:
@@ -110,21 +110,21 @@ translate russian hub_Nino_073113c6:
 
     # narrador "Movía los labios leyendo, muy bajo, casi sin sonido."
     # english: narrador "Her lips moved as she read, very quietly, almost without sound."
-    narrador "Он шевелил губами во время чтения, очень тихо, почти беззвучно."
+    narrador "Она шевелила губами во время чтения, очень тихо, почти беззвучно."
 
 # game/02_cap1_Nino.rpy:82
 translate russian hub_Nino_014afbc1:
 
     # mc_pensamiento "Estaba leyendo de corrido, sin traducir nada."
     # english: mc_pensamiento "She was reading straight through, not translating a thing."
-    mc_pensamiento "Я читал до конца, ничего не переводя."
+    mc_pensamiento "Она читала подряд, ничего не переводя."
 
 # game/02_cap1_Nino.rpy:84
 translate russian hub_Nino_3cf4aae8:
 
     # narrador "Sacó una tarjeta de receta del bolsillo y volvió a comparar."
     # english: narrador "She took a recipe card out of her pocket and compared again."
-    narrador "Он достал из кармана карточку с рецептами и ещё раз сравнил."
+    narrador "Она достала из кармана карточку с рецептами и ещё раз сравнила."
 
 # game/02_cap1_Nino.rpy:86
 translate russian hub_Nino_50f92295:
@@ -152,7 +152,7 @@ translate russian hub_Nino_c11ccb9d:
 
     # narrador "Terminó eligiendo una de las dos cajas y la metió en la cesta."
     # english: narrador "She ended up choosing one of the two boxes and dropped it in the basket."
-    narrador "В конце концов он выбрал одну из двух коробок и положил её в корзину."
+    narrador "В конце концов она выбрала одну из двух коробок и положила её в корзину."
 
 # game/02_cap1_Nino.rpy:96
 translate russian hub_Nino_7b1c7e54:
@@ -166,14 +166,14 @@ translate russian hub_Nino_1b716f3a:
 
     # narrador "Giró la cabeza..."
     # english: narrador "She turned her head..."
-    narrador "Он повернул голову..."
+    narrador "Она повернула голову..."
 
 # game/02_cap1_Nino.rpy:100
 translate russian hub_Nino_3b466e1d:
 
     # narrador "Y sus ojos se clavaron en los míos antes de que pudiera disimularlo."
     # english: narrador "And her eyes locked on mine before I could pretend otherwise."
-    narrador "И его глаза встретились с моими прежде, чем я успел это скрыть."
+    narrador "И её глаза встретились с моими прежде, чем я успел это скрыть."
 
 # game/02_cap1_Nino.rpy:114
 translate russian hub_Nino_702a9761:
@@ -236,28 +236,28 @@ translate russian hub_Nino_31d244bf:
 
     # narrador "Cerró la cesta contra su cuerpo, como si yo pudiera ver algo más adentro."
     # english: narrador "She hugged the basket to her body, as if there were something in it I wasn't supposed to see."
-    narrador "Она прижала корзину к своему телу, как будто я мог видеть внутри что-то ещё."
+    narrador "Она прижала корзину к своему телу, как будто внутри было то, чего мне не следовало видеть."
 
 # game/02_cap1_Nino.rpy:135
 translate russian hub_Nino_89d46b5b:
 
     # mc "¿Vienes seguido a este pasillo?"
     # english: mc "Do you come to this aisle often?"
-    mc "Ты часто заходи в этот коридор?"
+    mc "Ты часто сюда заходишь?"
 
 # game/02_cap1_Nino.rpy:137
 translate russian hub_Nino_b0ac1dd5:
 
     # nino "Eso no te importa."
     # english: nino "None of your business."
-    nino "Для тебя это не имеет значения."
+    nino "Не твоё дело."
 
 # game/02_cap1_Nino.rpy:139
 translate russian hub_Nino_3bb7a420:
 
     # narrador "Dio un paso y se interpuso entre la estantería de importados y yo."
     # english: narrador "She took a step and planted herself between the import shelf and me."
-    narrador "Он сделал шаг и встал между мной и полкой с импортными товарами."
+    narrador "Она сделала шаг и встала между мной и полкой с импортными товарами."
 
 # game/02_cap1_Nino.rpy:141
 translate russian hub_Nino_72005fb0:
@@ -306,14 +306,14 @@ translate russian hub_Nino_6208a3ce:
 
     # narrador "No contestó a eso."
     # english: narrador "She didn't answer that."
-    narrador "Он не ответил на это."
+    narrador "Она не ответила на это."
 
 # game/02_cap1_Nino.rpy:155
 translate russian hub_Nino_e9eddbd3:
 
     # narrador "Volvió a mirar las dos cajas de harina, aunque ya había decidido."
     # english: narrador "She went back to the two boxes of flour, though she'd already decided."
-    narrador "Он ещё раз посмотрел на два ящика муки, хотя уже принял решение."
+    narrador "Она ещё раз посмотрела на два ящика муки, хотя уже приняла решение."
 
 # game/02_cap1_Nino.rpy:157
 translate russian hub_Nino_b6f9b46e:
@@ -348,7 +348,7 @@ translate russian hub_Nino_6ae5aa3f:
 
     # narrador "Lo leyó de corrido, sin pensarse ni una palabra."
     # english: narrador "She read it straight through, without having to think about a single word."
-    narrador "Он прочитал её до конца, не думая ни слова."
+    narrador "Она прочитала её до конца, не думая ни слова."
 
 # game/02_cap1_Nino.rpy:167
 translate russian hub_Nino_b8968611:
@@ -362,7 +362,7 @@ translate russian hub_Nino_4b0fa38b:
 
     # narrador "Señalé otra caja, una palabra más larga, de esas que se traban al leerlas."
     # english: narrador "I pointed at another box, a longer word, the kind that trips you up."
-    narrador "Я указал на другую рамку, более длинное слово, одно из тех, которые застревают при чтении."
+    narrador "Я указал на другую коробку — слово было длиннее, из тех, на которых спотыкаешься."
 
 # game/02_cap1_Nino.rpy:171
 translate russian hub_Nino_82f3e835:
@@ -376,7 +376,7 @@ translate russian hub_Nino_7e976212:
 
     # narrador "Y lo pronunció bien."
     # english: narrador "And she pronounced it well."
-    narrador "И он это хорошо произнёс."
+    narrador "И она это хорошо произнесла."
 
 # game/02_cap1_Nino.rpy:175
 translate russian hub_Nino_15f34e5a:
@@ -404,7 +404,7 @@ translate russian hub_Nino_be74c96e:
 
     # narrador "Se detuvo, buscando cómo seguir la frase."
     # english: narrador "She stopped, searching for how to finish the sentence."
-    narrador "Он остановился, пытаясь понять, как следовать предложению."
+    narrador "Она остановилась, пытаясь понять, как следовать предложению."
 
 # game/02_cap1_Nino.rpy:186
 translate russian hub_Nino_3757af4f:
@@ -418,14 +418,14 @@ translate russian hub_Nino_8c92588f:
 
     # narrador "Le costó más terminar esa frase que leer la etiqueta entera."
     # english: narrador "Finishing that sentence was harder for her than reading the entire label."
-    narrador "Ему потребовалось больше усилий, чтобы закончить это предложение, чем прочитать всю этикетку."
+    narrador "Ей потребовалось больше усилий, чтобы закончить это предложение, чем прочитать всю этикетку."
 
 # game/02_cap1_Nino.rpy:192
 translate russian hub_Nino_76db49ac:
 
     # mc "En la cocina me hablaste de ellas."
     # english: mc "In the kitchen you told me about them."
-    mc "На кухне ты рассказал мне о них."
+    mc "На кухне ты рассказала мне о них."
 
 # game/02_cap1_Nino.rpy:194
 translate russian hub_Nino_290b5a47:
@@ -446,7 +446,7 @@ translate russian hub_Nino_c9a0bebf:
 
     # narrador "Pero levantó la vista."
     # english: narrador "But she looked up."
-    narrador "Но он поднял глаза."
+    narrador "Но она подняла глаза."
 
 # game/02_cap1_Nino.rpy:203
 translate russian hub_Nino_5d06c2b7:
@@ -481,7 +481,7 @@ translate russian hub_Nino_1d663238:
 
     # mc "Sí lo haces. Y no solo a mí."
     # english: mc "Yes, you do. And not just me."
-    mc "Да, так и есть. И не только я."
+    mc "Да, так и есть. И не только со мной."
 
 # game/02_cap1_Nino.rpy:215
 translate russian hub_Nino_2e3a4a26:
@@ -495,7 +495,7 @@ translate russian hub_Nino_9776e10f:
 
     # narrador "Ahí sí levantó la vista."
     # english: narrador "That made her look up."
-    narrador "Там он поднял глаза."
+    narrador "Там она подняла глаза."
 
 # game/02_cap1_Nino.rpy:222
 translate russian hub_Nino_5d06c2b7_1:
@@ -516,7 +516,7 @@ translate russian hub_Nino_92e16588:
 
     # nino "Y no es que yo sea así porque sí, ¿sabes?"
     # english: nino "And it's not like I'm like this for no reason, you know?"
-    nino "И дело не в том, что я такой только потому, понимаешь?"
+    nino "И я не такая без причины, понимаешь?"
 
 # game/02_cap1_Nino.rpy:228
 translate russian hub_Nino_9cf4f5bb:
@@ -537,7 +537,7 @@ translate russian hub_Nino_dabe16c0:
 
     # narrador "Se detuvo, pero solo un segundo."
     # english: narrador "She stopped, but only for a second."
-    narrador "Он остановился, но только на секунду."
+    narrador "Она остановилась, но только на секунду."
 
 # game/02_cap1_Nino.rpy:234
 translate russian hub_Nino_e88b92de:
@@ -551,7 +551,7 @@ translate russian hub_Nino_4e47c455:
 
     # narrador "Siguió hablando, más rápido de lo que suele."
     # english: narrador "She kept talking, faster than she usually does."
-    narrador "Он продолжал говорить быстрее, чем обычно."
+    narrador "Она продолжала говорить быстрее, чем обычно."
 
 # game/02_cap1_Nino.rpy:241
 translate russian hub_Nino_7c7b2db0:
@@ -579,14 +579,14 @@ translate russian hub_Nino_280f331c:
 
     # mc_pensamiento "Y me pone en la misma fila sin que yo haya hecho nada todavía."
     # english: mc_pensamiento "And she's putting me in the same line when I haven't done anything yet."
-    mc_pensamiento "И он ставит меня в ту же очередь, хотя я ещё ничего не сделал."
+    mc_pensamiento "И она ставит меня в ту же очередь, хотя я ещё ничего не сделал."
 
 # game/02_cap1_Nino.rpy:249
 translate russian hub_Nino_a9fa8526:
 
     # nino "Mis hermanas se ilusionan cada vez. Cada una a su manera, pero se ilusionan."
     # english: nino "My sisters get their hopes up every time. Each in her own way, but they do."
-    nino "Мои сестры каждый раз волнуются. Каждый по-своему, но они в восторге."
+    nino "Мои сёстры каждый раз надеются. Каждая по-своему, но надеются."
 
 # game/02_cap1_Nino.rpy:251
 translate russian hub_Nino_6525f130:
@@ -600,21 +600,21 @@ translate russian hub_Nino_fe69ffb5:
 
     # narrador "Apretó la tarjeta un poco más fuerte contra el pecho."
     # english: narrador "She pressed the card a little harder against her chest."
-    narrador "Он сильнее прижал карточку к груди."
+    narrador "Она сильнее прижала карточку к груди."
 
 # game/02_cap1_Nino.rpy:257
 translate russian hub_Nino_2fd399ff:
 
     # mc_pensamiento "Lo de sus hermanas ya lo sabía desde la cocina."
     # english: mc_pensamiento "I already knew about her sisters from the kitchen."
-    mc_pensamiento "Он уже знал о своих сестрах из кухни."
+    mc_pensamiento "Я уже знал о её сёстрах из кухни."
 
 # game/02_cap1_Nino.rpy:259
 translate russian hub_Nino_43e5fe8a:
 
     # mc_pensamiento "Lo nuevo era cómo apretaba esa tarjeta mientras lo decía."
     # english: mc_pensamiento "What was new was how hard she gripped that card while she said it."
-    mc_pensamiento "Новым было то, как он сжал эту карточку, произнося это."
+    mc_pensamiento "Новым было то, как она сжала эту карточку, произнося это."
 
 # game/02_cap1_Nino.rpy:263
 translate russian hub_Nino_4108fc2d:
@@ -642,14 +642,14 @@ translate russian hub_Nino_570f230f:
 
     # narrador "Ahí estaba el «olvídalo». Llegó tarde."
     # english: narrador "There was the \"forget it\". It showed up late."
-    narrador "Было «забудь об этом». Он прибыл поздно."
+    narrador "Вот и «забудь об этом». Оно появилось слишком поздно."
 
 # game/02_cap1_Nino.rpy:282
 translate russian hub_Nino_60f6f993:
 
     # narrador "Guardó la tarjeta en su bolsillo."
     # english: narrador "She put the card in her pocket."
-    narrador "Он положил карточку в карман."
+    narrador "Она положила карточку в карман."
 
 # game/02_cap1_Nino.rpy:284
 translate russian hub_Nino_ac543217:
@@ -670,14 +670,14 @@ translate russian hub_Nino_6c62dba4:
 
     # narrador "Se acomodó el uniforme y no volvió sobre el tema."
     # english: narrador "She straightened her uniform and didn't go back to the subject."
-    narrador "Он поправил форму и больше к этой теме не возвращался."
+    narrador "Она поправила форму и больше к этой теме не возвращалась."
 
 # game/02_cap1_Nino.rpy:298
 translate russian hub_Nino_7e985eac:
 
     # narrador "Se agachó a recoger la cesta del suelo, sin mirarme."
     # english: narrador "She crouched to pick the basket up off the floor, without looking at me."
-    narrador "Он наклонился, чтобы поднять корзину с пола, не глядя на меня."
+    narrador "Она наклонилась, чтобы поднять корзину с пола, не глядя на меня."
 
 # game/02_cap1_Nino.rpy:303
 translate russian hub_Nino_af70932d:
@@ -691,28 +691,28 @@ translate russian hub_Nino_dbefa852:
 
     # mc_pensamiento "Me contó más de lo que quería."
     # english: mc_pensamiento "She told me more than she wanted to."
-    mc_pensamiento "Он рассказал мне больше, чем я хотел."
+    mc_pensamiento "Она рассказала мне больше, чем хотела."
 
 # game/02_cap1_Nino.rpy:307
 translate russian hub_Nino_0607944f:
 
     # mc_pensamiento "Lo sé por cómo apretó la tarjeta."
     # english: mc_pensamiento "I can tell by how she gripped the card."
-    mc_pensamiento "Я знаю это по тому, как он сжал карту."
+    mc_pensamiento "Я знаю это по тому, как она сжала карточку."
 
 # game/02_cap1_Nino.rpy:309
 translate russian hub_Nino_dd222f60:
 
     # mc_pensamiento "Lo que diga ahora decide si me pone en la misma fila que los anteriores, o no."
     # english: mc_pensamiento "Whatever I say now decides whether she puts me in the same line as the ones before, or not."
-    mc_pensamiento "То, что я скажу сейчас, решает, поставит ли это меня в один ряд с предыдущими или нет."
+    mc_pensamiento "Что бы я сейчас ни сказал, от этого зависит, поставит ли она меня в один ряд с предыдущими или нет."
 
 # game/02_cap1_Nino.rpy:317
 translate russian hub_Nino_53c6e863:
 
     # mc_pensamiento "Quiere que diga algo. O quiere ver si lo digo." nointeract
     # english: mc_pensamiento "She wants me to say something. Or she wants to see if I will." nointeract
-    mc_pensamiento "Он хочет, чтобы я что-то сказал. Или ты хочешь увидеть, скажу ли я это." nointeract
+    mc_pensamiento "Она хочет, чтобы я что-то сказал. Или она хочет увидеть, скажу ли я это." nointeract
 
 # game/02_cap1_Nino.rpy:338
 translate russian nino_m4a_7b9c8427:
@@ -761,7 +761,7 @@ translate russian nino_m4a_0147613a:
 
     # narrador "Se quedó con la cesta a medio subir, esperando el resto de la frase."
     # english: narrador "She stood with the basket half raised, waiting for the rest of the sentence."
-    narrador "Он стоял с наполовину поднятой корзиной, ожидая окончания предложения."
+    narrador "Она стояла с наполовину поднятой корзиной, ожидая окончания предложения."
 
 # game/02_cap1_Nino.rpy:355
 translate russian nino_m4a_5d06c2b7:
@@ -796,7 +796,7 @@ translate russian nino_m4a_8203b165:
 
     # narrador "Lo pensó un momento. Ya sin tanta hostilidad."
     # english: narrador "She thought about it for a moment. Not as hostile anymore."
-    narrador "Он задумался об этом на мгновение. Без особой враждебности."
+    narrador "Она задумалась об этом на мгновение. Без особой враждебности."
 
 # game/02_cap1_Nino.rpy:368
 translate russian nino_m4a_28d3c23e:
@@ -810,21 +810,21 @@ translate russian nino_m4a_345f967b:
 
     # mc "No dije que lo hicieras."
     # english: mc "I didn't say you did."
-    mc "Я не говорил, что ты это сделал."
+    mc "Я не говорил, что ты это сделала."
 
 # game/02_cap1_Nino.rpy:372
 translate russian nino_m4a_7130b483:
 
     # nino "Bien. Que quede claro."
     # english: nino "Good. Let's be clear."
-    nino "Хороший. Пусть это будет ясно."
+    nino "Хорошо. Пусть это будет ясно."
 
 # game/02_cap1_Nino.rpy:374
 translate russian nino_m4a_85daf683:
 
     # narrador "Se quedó un segundo con la mano sobre el bolsillo de la tarjeta."
     # english: narrador "She stood there a second with her hand over the pocket with the card."
-    narrador "Он постоял секунду, положив руку на карман для карточек."
+    narrador "Она постояла секунду, положив руку на карман для карточек."
 
 # game/02_cap1_Nino.rpy:379
 translate russian nino_m4a_6f120042:
@@ -838,7 +838,7 @@ translate russian nino_m4a_3e37ca1c:
 
     # mc "No dijiste nada de más."
     # english: mc "You didn't say too much."
-    mc "Ты больше ничего не сказал."
+    mc "Ты не сказала ничего лишнего."
 
 # game/02_cap1_Nino.rpy:386
 translate russian nino_m4a_d0f0edaf:
@@ -852,28 +852,28 @@ translate russian nino_m4a_25237af7:
 
     # narrador "Terminó de subir la cesta al brazo y siguió caminando hacia la caja."
     # english: narrador "She hitched the basket back onto her arm and kept walking toward the register."
-    narrador "Он закончил поднимать корзину на руку и продолжил идти к кассе."
+    narrador "Она закончила поднимать корзину на руку и продолжила идти к кассе."
 
 # game/02_cap1_Nino.rpy:393
 translate russian nino_m4a_7c0f2599:
 
     # narrador "No me esperó. Tampoco me dijo que me fuera."
     # english: narrador "She didn't wait for me. She didn't tell me to leave, either."
-    narrador "Он не ждал меня. Он тоже не сказал мне уйти."
+    narrador "Она не ждала меня. Она тоже не сказала мне уйти."
 
 # game/02_cap1_Nino.rpy:395
 translate russian nino_m4a_92244fef:
 
     # mc_pensamiento "No gané su confianza. Todavía no."
     # english: mc_pensamiento "I didn't win her trust. Not yet."
-    mc_pensamiento "Я не заслужил их доверия. Ещё нет."
+    mc_pensamiento "Я не заслужил её доверия. Ещё нет."
 
 # game/02_cap1_Nino.rpy:397
 translate russian nino_m4a_85e43ec2:
 
     # mc_pensamiento "Pero por lo menos entendió que no iba a regalarle promesas vacías."
     # english: mc_pensamiento "But at least she understood I wasn't going to hand her empty promises."
-    mc_pensamiento "Но, по крайней мере, он понимал, что я не собираюсь давать ему пустых обещаний."
+    mc_pensamiento "Но, по крайней мере, она понимала, что я не собираюсь давать ей пустых обещаний."
 
 # game/02_cap1_Nino.rpy:411
 translate russian nino_m4b_82570eb3:
@@ -922,7 +922,7 @@ translate russian nino_m4b_cd3d3a28:
 
     # narrador "Se quedó un segundo sin saber qué contestar a eso."
     # english: narrador "She stood there a second with no idea how to answer that."
-    narrador "Он постоял секунду, не зная, что на это ответить."
+    narrador "Она постояла секунду, не зная, что на это ответить."
 
 # game/02_cap1_Nino.rpy:431
 translate russian nino_m4b_81c68cc6:
@@ -950,7 +950,7 @@ translate russian nino_m4b_9aeb5c81:
 
     # narrador "Terminó caminando a mi lado sin discutirlo."
     # english: narrador "She ended up walking next to me without arguing about it."
-    narrador "В итоге он пошёл рядом со мной, не споря."
+    narrador "В итоге она пошла рядом со мной, не споря."
 
 # game/02_cap1_Nino.rpy:439
 translate russian nino_m4b_0a53e02e:
@@ -985,7 +985,7 @@ translate russian nino_m4b_db2a7b91:
 
     # mc_pensamiento "No dijo nada más de lo que se le escapó."
     # english: mc_pensamiento "She said nothing more than what had slipped out."
-    mc_pensamiento "Больше он не сказал ничего, что ускользнуло бы от него."
+    mc_pensamiento "Больше она не сказала ничего, что ускользнуло бы от неё."
 
 # game/02_cap1_Nino.rpy:452
 translate russian nino_m4b_12e72bdc:
@@ -1027,7 +1027,7 @@ translate russian nino_m4c_a1ca68f0:
 
     # narrador "Se rió, pero no de gracia."
     # english: narrador "She laughed, but not because anything was funny."
-    narrador "Он засмеялся, но не смешно."
+    narrador "Она засмеялась, но не смешно."
 
 # game/02_cap1_Nino.rpy:476
 translate russian nino_m4c_0895475e:
@@ -1062,7 +1062,7 @@ translate russian nino_m4c_162dd8aa:
 
     # mc "¿Entonces qué querías que dijera?"
     # english: mc "Then what did you want me to say?"
-    mc "Так что ты хотел, чтобы я сказал?"
+    mc "Так что ты хотела, чтобы я сказал?"
 
 # game/02_cap1_Nino.rpy:486
 translate russian nino_m4c_7b1d54a3:
@@ -1076,7 +1076,7 @@ translate russian nino_m4c_baf082b6:
 
     # narrador "Terminó de acomodar la cesta en el brazo, ya sin mirarme."
     # english: narrador "She finished settling the basket on her arm, no longer looking at me."
-    narrador "Он закончил расставлять корзину на руке, больше не глядя на меня."
+    narrador "Она закончила расставлять корзину на руке, больше не глядя на меня."
 
 # game/02_cap1_Nino.rpy:490
 translate russian nino_m4c_d59c576f:
@@ -1090,7 +1090,7 @@ translate russian nino_m4c_ac73ac90:
 
     # mc_pensamiento "Le dije exactamente lo que no quería oír."
     # english: mc_pensamiento "I told her exactly what she didn't want to hear."
-    mc_pensamiento "Я сказал ему именно то, чего он не хотел слышать."
+    mc_pensamiento "Я сказал ей именно то, чего она не хотела слышать."
 
 # game/02_cap1_Nino.rpy:497
 translate russian nino_m4c_a9ff46cb:
@@ -1104,7 +1104,7 @@ translate russian nino_m4c_4b81e164:
 
     # narrador "Caminó hacia la caja sin esperarme, con una mano sobre el bolsillo."
     # english: narrador "She headed to the register without waiting for me, one hand over her pocket."
-    narrador "Он подошел к кассе, не дожидаясь меня, держа одну руку в кармане."
+    narrador "Она подошла к кассе, не дожидаясь меня, держа одну руку в кармане."
 
 # game/02_cap1_Nino.rpy:514
 translate russian nino_m5_90abc0f5:
@@ -1125,7 +1125,7 @@ translate russian nino_m5_1d8c7305:
 
     # narrador "Contestó sin mirar la pantalla. Debía saber de memoria quién era."
     # english: narrador "She answered without looking at the screen. She must have known by heart who it was."
-    narrador "Он ответил, не глядя на экран. Должно быть, он знал наизусть, кто он такой."
+    narrador "Она ответила, не глядя на экран. Должно быть, она знала наизусть, кто это."
 
 # game/02_cap1_Nino.rpy:523
 translate russian nino_m5_7b175825:
@@ -1153,7 +1153,7 @@ translate russian nino_m5_d6e23c58:
 
     # narrador "Bajó la voz. No lo suficiente."
     # english: narrador "She lowered her voice. Not enough."
-    narrador "Он понизил голос. Недостаточно."
+    narrador "Она понизила голос. Недостаточно."
 
 # game/02_cap1_Nino.rpy:531
 translate russian nino_m5_38df0476:
@@ -1167,7 +1167,7 @@ translate russian nino_m5_4aedc3ab:
 
     # mc_pensamiento "No dijo mi nombre. No hacía falta."
     # english: mc_pensamiento "She didn't say my name. She didn't need to."
-    mc_pensamiento "Он не сказал моего имени. В этом не было необходимости."
+    mc_pensamiento "Она не сказала моего имени. В этом не было необходимости."
 
 # game/02_cap1_Nino.rpy:535
 translate russian nino_m5_21149622:
@@ -1181,7 +1181,7 @@ translate russian nino_m5_a121c554:
 
     # narrador "Se quedó escuchando lo que fuera que le contestaran del otro lado, con la mandíbula apretada."
     # english: narrador "She listened to whatever they answered on the other end, her jaw clenched."
-    narrador "Он стоял, прислушиваясь к тому, что ему отвечали с другой стороны, стиснув челюсти."
+    narrador "Она стояла, прислушиваясь к тому, что ей отвечали с другой стороны, стиснув челюсти."
 
 # game/02_cap1_Nino.rpy:539
 translate russian nino_m5_a70d5605:
@@ -1202,14 +1202,14 @@ translate russian nino_m5_bdf1d8f7:
 
     # narrador "Guardó el teléfono y siguió caminando hacia la salida, sin voltear a verme."
     # english: narrador "She pocketed the phone and kept walking toward the exit, without turning to look at me."
-    narrador "Он отложил телефон и продолжил идти к выходу, не оборачиваясь ко мне."
+    narrador "Она отложила телефон и продолжила идти к выходу, не оборачиваясь ко мне."
 
 # game/02_cap1_Nino.rpy:545
 translate russian nino_m5_cb1ee93c:
 
     # mc_pensamiento "No dijo por qué."
     # english: mc_pensamiento "She didn't say why."
-    mc_pensamiento "Он не сказал почему."
+    mc_pensamiento "Она не сказала почему."
 
 # game/02_cap1_Nino.rpy:547
 translate russian nino_m5_d8c55a43:
@@ -1223,7 +1223,7 @@ translate russian nino_m5_38739522:
 
     # mc_pensamiento "Parecía que no sabía explicarlo sin hablar de más."
     # english: mc_pensamiento "It seemed she couldn't explain it without saying too much."
-    mc_pensamiento "Похоже, он не знал, как объяснить это, не сказав больше."
+    mc_pensamiento "Похоже, она не знала, как объяснить это, не сказав больше."
 
 # game/02_cap1_Nino.rpy:560
 translate russian nino_m5_48add8c3:
@@ -1258,14 +1258,14 @@ translate russian nino_m5_47430c21:
 
     # mc_pensamiento "Quedan [tiempo_restante!t]."
     # english: mc_pensamiento "[tiempo_restante!tc] left."
-    mc_pensamiento "[tiempo_restante!t] ушёл."
+    mc_pensamiento "Осталось: [tiempo_restante!t]."
 
 # game/02_cap1_Nino.rpy:572
 translate russian nino_m5_fc038905:
 
     # mc_pensamiento "No confía en mí."
     # english: mc_pensamiento "She doesn't trust me."
-    mc_pensamiento "Он мне не доверяет."
+    mc_pensamiento "Она мне не доверяет."
 
 # game/02_cap1_Nino.rpy:574
 translate russian nino_m5_a7152823:
@@ -1279,21 +1279,21 @@ translate russian nino_m5_9a5d2dd6:
 
     # mc_pensamiento "Pero ya no me trató como al siguiente de la fila."
     # english: mc_pensamiento "But she didn't treat me like the next one in line anymore."
-    mc_pensamiento "Но он больше не относился ко мне как к следующему в очереди."
+    mc_pensamiento "Но она больше не относилась ко мне как к следующему в очереди."
 
 # game/02_cap1_Nino.rpy:578
 translate russian nino_m5_a9bae794:
 
     # mc_pensamiento "Ahora todavía no sabe qué pensar de mí."
     # english: mc_pensamiento "Now she doesn't know what to make of me yet."
-    mc_pensamiento "Теперь он до сих пор не знает, что обо мне думать."
+    mc_pensamiento "Теперь она до сих пор не знает, что обо мне думать."
 
 # game/02_cap1_Nino.rpy:582
 translate russian nino_m5_7d8f1809:
 
     # mc_pensamiento "Cargué su cesta y no dijimos nada importante."
     # english: mc_pensamiento "I carried her basket and we didn't say anything important."
-    mc_pensamiento "Я нес его корзину, и мы не сказали ничего важного."
+    mc_pensamiento "Я нес её корзину, и мы не сказали ничего важного."
 
 # game/02_cap1_Nino.rpy:584
 translate russian nino_m5_90663b2d:
@@ -1314,7 +1314,7 @@ translate russian nino_m5_bf6e6cbf:
 
     # mc_pensamiento "Le prometí que iba a durar."
     # english: mc_pensamiento "I promised her I'd last."
-    mc_pensamiento "Я обещал ему, что это продлится долго."
+    mc_pensamiento "Я обещал ей, что продержусь."
 
 # game/02_cap1_Nino.rpy:592
 translate russian nino_m5_ed5816e0:

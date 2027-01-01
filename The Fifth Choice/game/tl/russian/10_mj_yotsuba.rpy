@@ -25,7 +25,7 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:122
     old "Es un relevo de {} tramos: las cinco corren por turnos y el testigo no puede caerse."
     # english: "It's a {}-leg relay: the five take turns running, and the baton can't hit the ground."
-    new "Это эстафета из {} отрезков: пятеро бегут по очереди, и эстафета не должна упасть."
+    new "Это эстафета (отрезков: {}): пятеро бегут по очереди, палочка не должна упасть."
 
     # game/10_mj_yotsuba.rpy:123
     old "Pulsa ¡AHORA! (clic, toque o Espacio) justo cuando la corredora cruce la MARCA dorada."
@@ -35,12 +35,12 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:124
     old "Pronto es salida en falso; tarde, se cae el testigo. Cada error gasta uno de tus {} testigos. Sin testigos, pierdes el intento."
     # english: "Too early is a false start; too late, the baton drops. Each mistake costs one of your {} batons. Out of batons, you lose the attempt."
-    new "Рано — фальстарт; поздно — эстафета падает. Каждая ошибка тратит одну из твоих {} эстафет. Без эстафет ты теряешь попытку."
+    new "Рано — фальстарт; поздно — палочка падает. Ошибка отнимает одну палочку (всего: {}). Без палочек попытка проиграна."
 
     # game/10_mj_yotsuba.rpy:125
     old "Encadena {} aciertos «Perfectos» seguidos y recuperas un testigo."
     # english: "Chain {} \"Perfect\" hits in a row to win back a baton."
-    new "Серия из {} «Идеально» подряд — и ты возвращаешь эстафету."
+    new "Серия из {} «Идеально» подряд — и ты возвращаешь палочку."
 
     # game/10_mj_yotsuba.rpy:126
     old "Cada tramo es más rápido y la ventana de acierto se estrecha."
@@ -60,7 +60,7 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:132
     old "Ojo con los señuelos rojos (×): no son la marca."
     # english: "Watch out for the red decoys (×): they're not the mark."
-    new "Осторожно с красными ложными отметками (×): это не отметка."
+    new "Осторожно: красные крестики (×) — не отметка."
 
     # game/10_mj_yotsuba.rpy:134
     old "En asistencia, salir antes de tiempo no cuenta como error."
@@ -75,7 +75,7 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:201
     old "Testigo recibido."
     # english: "Baton received."
-    new "Эстафета принята."
+    new "Палочка принята."
 
     # game/10_mj_yotsuba.rpy:204
     old "Se lanzó antes de tiempo."
@@ -95,7 +95,7 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:209
     old "Se cayó el testigo."
     # english: "The baton fell."
-    new "Эстафета упала."
+    new "Палочка упала."
 
     # game/10_mj_yotsuba.rpy:431
     old "¡Perfecto!"
@@ -105,7 +105,7 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:443
     old "¡Testigo recuperado!"
     # english: "Baton recovered!"
-    new "Эстафета подобрана!"
+    new "Палочка возвращена!"
 
     # game/10_mj_yotsuba.rpy:465
     old "Todavía no."
@@ -120,7 +120,7 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:531
     old "Relevo de las cinco"
     # english: "Quintuplet Relay"
-    new "Эстафета пяти"
+    new "Эстафета пятерых"
 
     # game/10_mj_yotsuba.rpy:572
     old "TRAMOS"
@@ -130,12 +130,12 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:572
     old "TESTIGOS"
     # english: "BATONS"
-    new "ЭСТАФЕТЫ"
+    new "ПАЛОЧКИ"
 
     # game/10_mj_yotsuba.rpy:579
     old "CORRE"
     # english: "RUNNING"
-    new "БЕГИ"
+    new "БЕЖИТ"
 
     # game/10_mj_yotsuba.rpy:590
     old "RACHA"
@@ -155,12 +155,12 @@ translate russian strings:
     # game/10_mj_yotsuba.rpy:686
     old "EL RELEVO DE LAS CINCO"
     # english: "THE QUINTUPLET RELAY"
-    new "ЭСТАФЕТА ПЯТЕРИХ"
+    new "ЭСТАФЕТА ПЯТЕРЫХ"
 
     # game/10_mj_yotsuba.rpy:690
     old "{} TRAMOS"
     # english: "{} LEGS"
-    new "{} ОТРЕЗКОВ"
+    new "ОТРЕЗКОВ: {}"
 
     # game/10_mj_yotsuba.rpy:729
     old "Probar Y2 · ¿con el boost de Nino?"

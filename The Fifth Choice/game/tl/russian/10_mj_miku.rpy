@@ -105,7 +105,7 @@ translate russian strings:
     # game/10_mj_miku.rpy:842
     old "PATRÓN DEL COMPÁS"
     # english: "BEAT PATTERN"
-    new "РИТМИЧЕСКИЙ РИСУНОК"
+    new "РИТМ"
 
     # game/10_mj_miku.rpy:906
     old "TOCA  ·  cualquier tecla o Espacio"
@@ -135,7 +135,7 @@ translate russian strings:
     # game/10_mj_miku.rpy:969
     old "Pulsa el carril cuando la nota llegue a la línea. Teclas: {}, o toca los carriles ({} carriles). Pulsar donde no hay nota te cuesta concentración. Cuando se apaguen los audífonos, sigue el reloj: vale cualquier tecla (o Espacio) y hay silencios; arriba a la derecha verás el patrón. Cada {} aciertos seguidos recuperas {} % de concentración."
     # english: "Hit the lane when the note reaches the line. Keys: {}, or tap the lanes ({} lanes). Hitting where there's no note costs focus. When the headphones go silent, follow the clock: any key (or Space) works, and there are rests; the pattern is shown at the top right. Every {} hits in a row restores {} % focus."
-    new "Нажимай дорожку, когда нота дойдёт до линии. Клавиши: {} или нажимай на дорожки ({} дорожки). Нажатие там, где нет ноты, стоит концентрации. Когда наушники выключатся, следи за часами: любая клавиша (или Пробел) подходит, есть паузы; вверху справа ты увидишь ритмический рисунок. За каждые {} точных попаданий подряд восстанавливается {} % концентрации."
+    new "Клавиши: {} или нажимай на дорожки (дорожек: {}). Нажатие там, где нет ноты, тратит концентрацию. Когда наушники выключатся, следи за часами: любая клавиша (или Пробел) подходит, есть паузы; вверху справа ты увидишь ритмический рисунок. За каждые {} точных попаданий подряд восстанавливается {} % концентрации."
 
     # game/10_mj_miku.rpy:976
     old "AJUSTE DE SINCRONÍA DE AUDIO"

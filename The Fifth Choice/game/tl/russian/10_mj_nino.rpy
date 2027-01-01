@@ -50,7 +50,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:43
     old "avena instantánea"
     # english: "insutanto ōtsu"
-    new "овсянка быстрого приготовления"
+    new "быстрая овсянка"
 
     # game/10_mj_nino.rpy:43
     old "copos de avena"
@@ -95,17 +95,17 @@ translate russian strings:
     # game/10_mj_nino.rpy:43
     old "mantequilla sin sal"
     # english: "muen batā"
-    new "несоленое сливочное масло"
+    new "несолёное сливочное масло"
 
     # game/10_mj_nino.rpy:43
     old "mantequilla con sal"
     # english: "yūen batā"
-    new "соленое масло"
+    new "солёное масло"
 
     # game/10_mj_nino.rpy:43
     old "mantequilla clarificada"
     # english: "sumashi batā"
-    new "топленое масло"
+    new "топлёное масло"
 
     # game/10_mj_nino.rpy:43
     old "leche entera"
@@ -125,7 +125,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:43
     old "leche condensada"
     # english: "rennyū"
-    new "сгущенное молоко"
+    new "сгущённое молоко"
 
     # game/10_mj_nino.rpy:43
     old "sal marina"
@@ -180,7 +180,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:43
     old "harina con levadura"
     # english: "serufu reizingu furawā"
-    new "самоподнимающаяся мука"
+    new "мука с разрыхлителем"
 
     # game/10_mj_nino.rpy:43
     old "harina para repostería"
@@ -220,7 +220,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:43
     old "azúcar extrafino"
     # english: "kasutā shugā"
-    new "сахар сверхтонкого помола"
+    new "мелкий сахарный песок"
 
     # game/10_mj_nino.rpy:43
     old "azúcar moreno"
@@ -265,7 +265,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:124
     old "Se compra igual aunque nadie la pida."
     # english: "Buy it anyway, even if no one asks."
-    new "Купи в любом случае, даже если никто не просит."
+    new "Купить в любом случае, даже если никто не просит."
 
     # game/10_mj_nino.rpy:124
     old "Dejarlo en blanco"
@@ -285,7 +285,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:124
     old "Con el resultado en la mano."
     # english: "With the results in hand."
-    new "С результатом в руке."
+    new "Когда результат будет на руках."
 
     # game/10_mj_nino.rpy:178
     old "LEE LA LISTA"
@@ -340,7 +340,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:192
     old "Tras la quinta lista queda un hueco en la cesta. Ahí no hay respuesta correcta: elige tú."
     # english: "After the fifth list, there's one spot left in the basket. There's no right answer there: you choose."
-    new "После пятого списка в корзине осталось место. Правильного ответа нет: выбирай ты."
+    new "После пятого списка в корзине осталось одно место. Правильного ответа нет: выбирай ты."
 
     # game/10_mj_nino.rpy:424
     old "Miras la lista · −{} s"
@@ -360,7 +360,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:594
     old "Compras para seis"
     # english: "Shopping for Six"
-    new "Шоппинг на шестерых"
+    new "Покупки на шестерых"
 
     # game/10_mj_nino.rpy:691
     old "COMPRAS PARA SEIS"
@@ -375,7 +375,7 @@ translate russian strings:
     # game/10_mj_nino.rpy:700
     old "5 LISTAS · {} PRODUCTOS"
     # english: "5 LISTS · {} ITEMS"
-    new "5 СПИСКОВ · {} ТОВАРОВ"
+    new "5 СПИСКОВ · ТОВАРОВ: {}"
 
     # game/10_mj_nino.rpy:708
     old "RITMO"
@@ -440,5 +440,5 @@ translate russian strings:
     # game/10_mj_nino.rpy:1079
     old "Probar N1′ · ¿con el boost de Nino?"
     # english: "Test N1′ · with Nino's boost?"
-    new "Попробуй N1' · с усилением Нино?"
+    new "Попробуй N1′ · с усилением Нино?"
 

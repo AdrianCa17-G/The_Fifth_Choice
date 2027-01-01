@@ -5,7 +5,7 @@ translate russian strings:
     # game/16_creditos.rpy:30
     old "The Fifth Choice es un fangame no oficial y gratuito basado en Quintessential Quintuplets (五等分の花嫁), obra de Negi Haruba publicada por Kodansha. El anime es de Tezuka Productions y Bibury Animation Studios."
     # english: "The Fifth Choice is an unofficial, free fan game based on Quintessential Quintuplets (五等分の花嫁), created by Negi Haruba and published by Kodansha. The anime is by Tezuka Productions and Bibury Animation Studios."
-    new "The Fifth Choice — неофициальная бесплатная фан-игра по мотивам Quintessential Quintuplets (五等分の花嫁) Неги Харубы, изданной Kodansha. Аниме создано Tezuka Productions и Bibury Animation Studios."
+    new "The Fifth Choice — неофициальная бесплатная фан-игра по мотивам Quintessential Quintuplets (五等分の花嫁) авторства Неги Харубы (издательство Kodansha). Аниме создано Tezuka Productions и Bibury Animation Studios."
 
     # game/16_creditos.rpy:30
     old "No tiene ninguna afiliación con los titulares de la obra original, ni su autorización ni su patrocinio. Los personajes, nombres y elementos de la historia pertenecen a sus respectivos titulares."

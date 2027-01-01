@@ -35,7 +35,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "¡Testigo recibido!"
     # english: "Got the baton!"
-    new "Эстафета принята!"
+    new "Палочка принята!"
 
     # game/10_mj_chibi.rpy:55
     old "¡Bien! ¡Siguiente!"
@@ -60,12 +60,12 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "¡Falta poco! ¡Poquísimo!"
     # english: "Almost there! So close!"
-    new "Осталось чуть-чуть! Совсем чуть-чуть!"
+    new "Чуть-чуть осталось!"
 
     # game/10_mj_chibi.rpy:55
     old "¡Última vuelta! ¡Última, última!"
     # english: "Last lap! Last one, last one!"
-    new "Последний круг! Последний, последний!"
+    new "Последний круг!"
 
     # game/10_mj_chibi.rpy:55
     old "¡Ups! ¡Muy pronto!"
@@ -75,12 +75,12 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "¡Esperen! ¡Salí antes!"
     # english: "Wait! I jumped the gun!"
-    new "Подождите! Я стартовала раньше времени!"
+    new "Подождите! Стартовала рано!"
 
     # game/10_mj_chibi.rpy:55
     old "¡Ay! ¡El testigo!"
     # english: "Ah! The baton!"
-    new "Ай! Эстафета!"
+    new "Ай! Палочка!"
 
     # game/10_mj_chibi.rpy:55
     old "¡Se cayó! ¡Lo recojo!"
@@ -125,7 +125,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "¡Testigo nuevo! ¡Gracias, equipo!"
     # english: "New baton! Thanks, team!"
-    new "Новая эстафета! Спасибо, команда!"
+    new "Палочка! Спасибо, команда!"
 
     # game/10_mj_chibi.rpy:55
     old "¡Recuperado!"
@@ -135,7 +135,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Tres cosas por lista. Sin perder el tiempo."
     # english: "Three items per list. No wasting time."
-    new "Три вещи в списке. Не теряя времени."
+    new "По три в списке. Быстро!"
 
     # game/10_mj_chibi.rpy:55
     old "Lee bien. No adivines."
@@ -180,7 +180,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Vamos bien. No lo celebres."
     # english: "We're doing fine. Don't celebrate."
-    new "У нас все хорошо. Не празднуй это."
+    new "Идёт хорошо. Не празднуй."
 
     # game/10_mj_chibi.rpy:55
     old "Falta una. Una."
@@ -195,7 +195,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Tsk. Casi igual no es igual."
     # english: "Tsk. Almost the same isn't the same."
-    new "Тск. Почти то же самое — это не то же самое."
+    new "Тск. Почти — не то же самое."
 
     # game/10_mj_chibi.rpy:55
     old "Otra vez. No mires tanto."
@@ -215,12 +215,12 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Queda un hueco. Elige tú."
     # english: "...There's one spot left. You pick."
-    new "...Осталось одно место. Выбирай ты."
+    new "...Одно место. Выбери ты."
 
     # game/10_mj_chibi.rpy:55
     old "Sitio para una cosa más. No me mires."
     # english: "Room for one more thing. Don't look at me."
-    new "Место для ещё одной вещи. Не смотри на меня."
+    new "Влезет ещё одна. Не смотри."
 
     # game/10_mj_chibi.rpy:55
     old "Hecho. Y no lo comentes."
@@ -230,7 +230,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Ya está. Vámonos."
     # english: "...That's it. Let's go."
-    new "...Вот и все. Пойдем."
+    new "...Вот и всё. Пойдём."
 
     # game/10_mj_chibi.rpy:55
     old "Bien. Sigue así."
@@ -240,7 +240,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Tres seguidas. No te confíes."
     # english: "Three in a row. Don't get cocky."
-    new "Три подряд. Не теряй бдительности."
+    new "Три подряд. Не зазнавайся."
 
     # game/10_mj_chibi.rpy:55
     old "Eso. Sin pausas."
@@ -255,7 +255,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Mírala. Pero eso cuesta tiempo."
     # english: "Look at it. But that costs time."
-    new "Посмотри на неё. Но это требует времени."
+    new "Посмотри. На это уйдёт время."
 
     # game/10_mj_chibi.rpy:55
     old "Despacio. Paso a paso."
@@ -315,7 +315,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Profesor. ¿Puede mirar esto?"
     # english: "...Sir. Could you look at this?"
-    new "...Учитель. Можете посмотреть на это?"
+    new "...Учитель, посмотрите?"
 
     # game/10_mj_chibi.rpy:55
     old "Una duda. Solo una."
@@ -350,7 +350,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Cuento hasta cuatro."
     # english: "...I count to four."
-    new "...Я считаю до четырех."
+    new "...Я считаю до четырёх."
 
     # game/10_mj_chibi.rpy:55
     old "...Con los audífonos puestos, sí."
@@ -430,7 +430,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Despacio. ...Despacio."
     # english: "...Slowly. ...Slowly."
-    new "...Медленно. ...Медленно."
+    new "...Медленно. Медленно."
 
     # game/10_mj_chibi.rpy:55
     old "...Se apagaron."
@@ -445,7 +445,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Sin música. ...Sigo."
     # english: "...No music. ...Keep going."
-    new "...Никакой музыки. ...Я продолжаю."
+    new "...Без музыки. Продолжаю."
 
     # game/10_mj_chibi.rpy:55
     old "...Lo oigo. ...Es el reloj."
@@ -460,7 +460,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Sin audífonos suena igual."
     # english: "...It sounds the same without headphones."
-    new "...Без наушников звучит то же самое."
+    new "...Без наушников — так же."
 
     # game/10_mj_chibi.rpy:55
     old "...Ya queda poco."
@@ -505,7 +505,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "¡Telón! ...Las líneas, una a una."
     # english: "Curtain up! ...The lines, one by one."
-    new "Занавес! ...Строки, одна за другой."
+    new "Занавес! Строки — по очереди."
 
     # game/10_mj_chibi.rpy:55
     old "Respira, Ichika. Tú puedes."
@@ -515,7 +515,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Me sé el guion. Falta saber cuál es el mío."
     # english: "I know the script. I just don't know which one is mine."
-    new "Я знаю сценарий. Осталось выяснить, какая из них моя."
+    new "Сценарий знаю. Какая строка моя?"
 
     # game/10_mj_chibi.rpy:55
     old "¡Luces, cámara...!"
@@ -565,27 +565,27 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "¡Improviso! ...Me sale solo."
     # english: "Improvising! ...It just comes out."
-    new "Импровизирую! ...Само выходит."
+    new "Импровизирую! Само выходит."
 
     # game/10_mj_chibi.rpy:55
     old "Ay. Actué sin querer."
     # english: "Oh. I acted without meaning to."
-    new "Ой. Я сыграла непреднамеренно."
+    new "Ой. Сыграла нечаянно."
 
     # game/10_mj_chibi.rpy:55
     old "Actué sin querer. Otra vez."
     # english: "Acted without meaning to. Again."
-    new "Я сыграла непреднамеренно. Снова."
+    new "Сыграла нечаянно. Снова."
 
     # game/10_mj_chibi.rpy:55
     old "Mitad de función. La sonrisa pesa."
     # english: "Halfway through the show. The smile weighs on me."
-    new "Середина спектакля. Улыбка тяжелеет."
+    new "Акт в разгаре. Улыбка давит."
 
     # game/10_mj_chibi.rpy:55
     old "Ya van varias. ...Sigo."
     # english: "That's several now. ...Going on."
-    new "Их уже несколько. ...Я продолжаю."
+    new "Их уже несколько. Продолжаю."
 
     # game/10_mj_chibi.rpy:55
     old "Tres cuartos de sonrisa."
@@ -600,12 +600,12 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Me pesa la cara."
     # english: "My face feels heavy."
-    new "Моё лицо тяжёлое."
+    new "Чувствую тяжесть в лице."
 
     # game/10_mj_chibi.rpy:55
     old "Casi me quedo en blanco."
     # english: "I almost went blank."
-    new "Я чуть не растерялась."
+    new "Чуть не потеряла мысль."
 
     # game/10_mj_chibi.rpy:55
     old "La última. Esta no se actúa."
@@ -625,7 +625,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "...Me quedé en blanco."
     # english: "...I went blank."
-    new "...Я растерялась."
+    new "...Я потеряла мысль."
 
     # game/10_mj_chibi.rpy:55
     old "Se apagaron las luces."
@@ -645,7 +645,7 @@ translate russian strings:
     # game/10_mj_chibi.rpy:55
     old "Sonreí despacio. ...Mejor."
     # english: "I smiled slowly. ...Better."
-    new "Я медленно улыбнулась. ...Лучше."
+    new "Я медленно улыбнулась. Лучше."
 
     # game/10_mj_chibi.rpy:55
     old "Eso no lo ensayé."

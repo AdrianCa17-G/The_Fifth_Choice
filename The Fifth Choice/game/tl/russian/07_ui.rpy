@@ -70,12 +70,12 @@ translate russian strings:
     # game/07_ui.rpy:20
     old "Sala de ensayo"
     # english: "Rehearsal Room"
-    new "Комната для репетиций"
+    new "Репетиционная"
 
     # game/07_ui.rpy:20
     old "Sala de ensayo · Anochecer"
     # english: "Rehearsal Room · Evening"
-    new "Комната для репетиций · Вечер"
+    new "Репетиционная · Вечер"
 
     # game/07_ui.rpy:20
     old "Centro comercial"

@@ -205,7 +205,7 @@ translate russian strings:
     # game/screens.rpy:985
     old "Silenciar todo"
     # english: "Mute All"
-    new "Выключить весь звук"
+    new "Без звука"
 
     # game/screens.rpy:1104
     old "El historial está vacío."
