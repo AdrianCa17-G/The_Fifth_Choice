@@ -27,7 +27,7 @@
 ##  [NUEVO] Fondo con cerezos: ruta en MENU2_FONDO.
 ################################################################################
 
-define audio.menu_cap2 = "<loop 71.54>audio/bgm/cap2/menu.ogg"
+define audio.menu_cap2 = "<loop 71.54>audio/bgm/cap2/main_theme_2.ogg"
 
 define MENU2_FILA_Y = 476                # = generar_ui.py
 define MENU2_FILA_H = 86                 # = generar_ui.py

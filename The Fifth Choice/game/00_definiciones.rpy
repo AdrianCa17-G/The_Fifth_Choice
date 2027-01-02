@@ -295,6 +295,23 @@ image bg_entrada_edificio_tarde = Transform(
 image bg_departamento  = "bg/departamento.webp"
 image bg_departamento_anochecer = "images/bg/departamento_anochecer.webp"
     
+## Cap. 2, cumpleaños (Mov. 20)
+## La calle de vuelta a casa: la misma calle comercial de la cita de Nino, de noche.
+image bg_calle_comercial_noche = Transform(
+    "images/bg/cap2_citas/calle_comercial.webp",
+    matrixcolor = BrightnessMatrix(-0.22) * SaturationMatrix(0.55) * TintMatrix("#7f8fc4")
+)
+
+## [NUEVO] bg_local_cerrado: una calle estrecha, de noche, con una farola. En el centro, un local pequeño con la
+## persiana de metal bajada y oxidada, y encima la marca de un letrero que ya no está. A un lado, una lavandería
+## cerrada; al otro, una tienda de paraguas. Sin letras y sin gente. Hasta que exista, la calle de noche, más cerca.
+image bg_local_cerrado = Transform(
+    "images/bg/cap2_citas/calle_comercial.webp",
+    crop = (560, 250, 1120, 630),
+    xysize = (1920, 1080),
+    matrixcolor = BrightnessMatrix(-0.28) * SaturationMatrix(0.45) * TintMatrix("#7f8fc4")
+)
+
 image bg_negro         = Solid("#000000")
 
 ################################################################################
@@ -312,6 +329,15 @@ image cg_cinco_repasando     = "cg/cinco_repasando.webp"
 
 # Cap. 2, cumpleaños
 image cg_madre_foto          = "images/cg/cap2_cumple/madre_foto.webp"
+
+## [NUEVO] cg_uesugi_restaurante: la descripción está en la escena. Hasta que exista, la calle, borrosa y cálida.
+image cg_uesugi_restaurante = Transform(
+    "images/bg/cap2_citas/calle_comercial.webp",
+    crop = (560, 250, 1120, 630),
+    xysize = (1920, 1080),
+    blur = 24,
+    matrixcolor = BrightnessMatrix(-0.12) * SaturationMatrix(0.6) * TintMatrix("#ffcf94")
+)
 
 ################################################################################
 ##  5. SPRITES
@@ -398,6 +424,14 @@ image itsuki c2_radiante  = "sprites/itsuki_sprites/cap2/itsuki_c2_radiante.png"
 
 ## Raiha emocionada (A13a): mismo tamaño y línea de ojos que raiha_hablando.
 image raiha emocionada = "sprites/raiha_sprites/raiha_emocionada.png"
+
+## SPRITES [NUEVO] de Maruo (A13b): dos, con el mismo cuerpo y la misma altura de ojos. Traje oscuro, camisa
+## lila claro y corbata de pata de gallo, como en cg_maruo_reunion. De pie, muy recto, brazos a los lados.
+##   neutral  mira al frente, sin expresión.
+##   bajo     la mirada hacia abajo y el ceño suelto. No sonríe.
+## PROVISIONAL: la silueta de Ren'Py.
+image maruo neutral = Placeholder("boy")
+image maruo bajo = Placeholder("boy")
 
 
 ################################################################################
@@ -557,6 +591,8 @@ define audio.hub = "audio/bgm/hub.ogg"
 ## "<loop X>" = el bucle vuelve a X segundos; el ogg ya termina en el punto de bucle (GUIA_AUDIO §3)
 define audio.acuario = "<loop 60.07>audio/bgm/cap2/acuario.ogg"
 define audio.cumpleanos = "<loop 33.646>audio/bgm/cap2/cumpleanos.ogg"
+## Tema principal del Cap. 2: sustituye a main_theme (G12, Mov. 13, y G13). El mismo archivo que el menu (audio.menu_cap2)
+define audio.main_theme_2 = "<loop 71.54>audio/bgm/cap2/main_theme_2.ogg"
 
 ## Efectos de interfaz (hub)
 define audio.sfx_hhover = "audio/sfx/hub_hover.mp3"

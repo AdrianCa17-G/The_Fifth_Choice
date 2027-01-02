@@ -18,10 +18,11 @@
 ##   ("aviso", texto)          aviso del sistema, centrado
 ##   ("sale", h) / ("vuelve", h)   «h salió del grupo» / «Yotsuba añadió a h»
 ##   (h, texto) / (h, texto, foto)  mensaje; h = hermana o "mc". foto: "boletin",
-##                                  "almohada", "grupo"
+##                                  "almohada", "grupo", "hoy" (la del 5 de mayo)
 ##   ("pausa", segundos)       espera más larga entre dos mensajes
 ##   ("borra", h)              el último mensaje de h pasa a «Se eliminó este mensaje»
 ##   ("capitulo", texto)       separador de capítulo (historial)
+##   ("nombre", h, texto)      «h cambió el nombre del grupo a «texto»»; cambia también el encabezado
 
 define CHAT_CORAZON = "{font=DejaVuSans.ttf}{size=+8}♥{/size}{/font}"
 
@@ -83,6 +84,8 @@ define CHAT_SABADO_CLIMA = {
     ],
 }
 
+define CHAT_TITULO = _("¡Equipo Quintillizas + Tutor!")
+
 default chat_lista = []
 default chat_n = 0
 default chat_atenuado = False
@@ -133,6 +136,23 @@ init python:
             return store.nombre_jugador
         return quien.capitalize()
 
+    def chat_titulo(lista, n):
+        """El nombre del grupo después de lista[:n]: el último cambio o el de siempre."""
+        titulo = CHAT_TITULO
+        for item in lista[:n]:
+            if item[0] == "nombre":
+                titulo = item[2]
+        return titulo
+
+    def chat_titulo_size(titulo):
+        """Un nombre largo baja de cuerpo para caber en el encabezado."""
+        largo = len(renpy.substitute(__(titulo)))
+        if largo <= 30:
+            return 24
+        if largo <= 35:
+            return 20
+        return 17
+
     def chat_filas(lista, n):
         """Agrupa lista[:n] en filas para la pantalla y dice quién está fuera.
         Fila: ("aviso", texto), ("capitulo", texto) o (quien, [(texto, foto), ...]) con mensajes seguidos."""
@@ -149,6 +169,9 @@ init python:
             if tipo == "vuelve":
                 fuera.discard(item[1])
                 filas.append(("aviso", __("Yotsuba añadió a {}").format(__(chat_nombre(item[1])))))
+                continue
+            if tipo == "nombre":
+                filas.append(("aviso", __("{} cambió el nombre del grupo a «{}»").format(__(chat_nombre(item[1])), __(item[2]))))
                 continue
             if tipo in ("aviso", "capitulo"):
                 filas.append((tipo, item[1]))
@@ -175,6 +198,8 @@ init python:
             return item[1]
         if tipo in ("aviso", "capitulo", "sale", "vuelve", "borra"):
             return 0.7
+        if tipo == "nombre":
+            return 1.3
         if tipo == "mc":
             return 0.6
         espera = min(1.6, 0.5 + 0.03 * len(item[1]))
@@ -381,10 +406,14 @@ init python:
                 renpy.redraw(self, 0)
                 raise renpy.IgnoreEvent()
 
-    def chat_escribir(opcion):
-        """Sábado: el jugador escribe y envía el mensaje que eligió. Devuelve la opción.
+    def chat_escribir(opcion, mensaje=None, previos=None):
+        """El jugador escribe y envía el mensaje que eligió. Devuelve la opción.
+        Sábado (Cap. 1): chat_escribir(0-2). En cualquier otro chat, `mensaje` es la tupla
+        ("mc", texto) y `previos`, la lista de lo que ya se ve.
         En rollback, al cargar o con «Transiciones» apagado sale ya escrito; saltando, pasa."""
-        mensaje = CHAT_SABADO_OPCION[opcion][0]
+        if mensaje is None:
+            mensaje = CHAT_SABADO_OPCION[opcion][0]
+            previos = CHAT_SEMANA
         ventana = store._window
         store._window = False
         store.chat_atenuado = False
@@ -395,7 +424,7 @@ init python:
         store.chat_borrador = ChatBorrador(__(mensaje[1]), tinta, CHAT_LISTA_W - 64 - 40, entero)
         renpy.pause()
         store.chat_borrador = None
-        store.chat_lista = CHAT_SEMANA + [mensaje]
+        store.chat_lista = previos + [mensaje]
         store.chat_n = len(store.chat_lista)
         if not (entero or renpy.is_skipping()):
             renpy.pause(chat_espera(mensaje))
@@ -485,6 +514,14 @@ screen chat_foto_almohada():
 screen chat_foto_grupo():
     add Transform("cg_cinco_aprobadas", xysize=(224, 126))
 
+## La foto del 5 de mayo (Cap. 2, Mov. 19 y 21). Sin archivo, una lámina lisa.
+screen chat_foto_hoy():
+    $ ruta = ALBUM_CUMPLE_HOY.get(clima_cap2, ALBUM_CUMPLE_HOY["amigo"])
+    if renpy.loadable(ruta):
+        add Transform(ruta, xysize=(224, 126), fit="cover")
+    else:
+        add Transform("ui/album/polaroid_foto.png", xysize=(224, 126), matrixcolor=TintMatrix("#F2D9A8"))
+
 screen chat_globo(texto, foto, fondo, tinta, quien):
     frame:
         background chat_redondo(fondo, 16)
@@ -498,6 +535,8 @@ screen chat_globo(texto, foto, fondo, tinta, quien):
                 use chat_foto_almohada
             elif foto == "grupo":
                 use chat_foto_grupo
+            elif foto == "hoy":
+                use chat_foto_hoy
             if foto == "borrado":
                 text texto:
                     size 19
@@ -619,6 +658,7 @@ screen chat_grupo():
     ## Lo de antes (U09) va delante. Lo que ya estaba al abrir no se anima.
     $ antes = chat_antes(chat_lista)
     $ filas, fuera = chat_filas(antes + chat_lista, len(antes) + chat_n)
+    $ titulo = chat_titulo(antes + chat_lista, len(antes) + chat_n)
     default viejas = len(filas)
     default scroll = ChatScroll()
 
@@ -689,9 +729,9 @@ screen chat_grupo():
                 xpos 92
                 yalign 0.5
                 spacing 6
-                text _("¡Equipo Quintillizas + Tutor!"):
+                text titulo:
                     font gui.name_text_font
-                    size 24
+                    size chat_titulo_size(titulo)
                     color cab_tinta
                 hbox:
                     spacing 4

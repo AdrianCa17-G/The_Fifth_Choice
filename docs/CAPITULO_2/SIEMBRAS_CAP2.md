@@ -220,6 +220,8 @@ reclamo va después de la carrera.
 
 ## 9. G13 · La foto, la madre y el chat
 
+**Escrito en borrador el 02/01/2027.** Cobrado todo lo de esta lista; lo que queda para el Cap. 3, en §11.
+
 ### Yotsuba (RV1)
 **La foto que llena el hueco del álbum**
 - En «invitado», la foto coincide con la página: el nombre de él está en el medio y él también.
@@ -284,7 +286,7 @@ Cada variante remata distinto (CAP2_DEFINICION §2, 30/12): la A, sin foto; la B
 
 | Siembra | Sitio | Cuándo sale | Idea |
 |---|---|---|---|
-| El vale por una rueda | Cumple, 7883-7897 | Cita tibia | Lo saca él, para que no se lo tenga que recordar ella |
+| El vale por una rueda | Cumple, 7883-7897 | Cita tibia | Lo saca él, para que no se lo tenga que recordar ella. En el Mov. 21 todavía lo lleva escrito en la muñeca. |
 | El renglón de él, sin regalo, y los 345 días | Cumple, 8073-8079 | Siempre | El 15 de abril cae después de la graduación de marzo: sirve para un epílogo |
 | Los 30 días que contarán sus hermanas | Cumple, 8113-8237 | Beat cálido | Caen en abril: también es epílogo |
 | Su lista privada | Cumple, 4369-4387 | Cita cálida | La declaración |
@@ -292,6 +294,19 @@ Cada variante remata distinto (CAP2_DEFINICION §2, 30/12): la A, sin foto; la B
 | Él no señaló que faltaba su nombre | Cumple, 8302 | Beat frío | Que lo señale |
 | Ichika también sabía lo de los pudines | Beat Y, 605-621; cumple, 8244 | Beat cálido | Que se lo cuenten entre ellas |
 | «¡Yo quiero una!» (una tarde libre) | Beat I, 762 | Beat de Ichika cálido | Si no cupo en la interconexión 5 |
+| El grupo ya lleva su nombre | G13, Mov. 21 | Siempre | El chat del Cap. 3 empieza con «¡Equipo Quintillizas + [nombre]!» |
+| La página del 15 de abril, con el hueco vacío | G13, Mov. 21 | Siempre | La última foto del juego. Va con los 345 días del Mov. 10 y cae después de marzo |
+| Las cinco ideas de regalo | G13, Mov. 21 | Siempre | Que se cumpla alguna; él no las ha visto |
+| «Otro como el de hoy» | G13, Mov. 21 | `deseo` | Lo único que ha pedido |
+| La cena del 5 de mayo siguiente, a las 7 | G13, Mov. 18 | Siempre | Ya sin contrato |
+| Lo que le contestó a Maruo | G13, Mov. 18 | `maruo_respuesta_cap2` | Que Maruo lo recuerde en la graduación |
+| Las dos fotos en el bolsillo de Maruo y los 11 almuerzos | G13, Mov. 19 | Siempre | Broma de los dos padres |
+| «Si se te ocurre qué querías, dímelo» (Maruo a Yotsuba) | G13, Mov. 16 | Siempre | Que se lo diga |
+| La libreta de la madre y el local cerrado | G13, Mov. 20 | Siempre | Qué hace con la deuda ahora que sabe lo que es |
+| «De 3 a 11» en el contrato | G13, Mov. 21 | Siempre | Que Maruo o una de ellas lo encuentre al acabar el contrato |
+| La cucharita o el papel firmado, en el cajón | G13, Mov. 21 | Según los beats | Un objeto para los finales |
+| La caja de Itsuki, lavada y sin devolver | G13, Mov. 21 | Cita cálida | Viene ella a buscarla |
+| Los mensajes de madrugada | G13, Mov. 21 | Cita cálida | Cada uno es la puerta a la declaración de esa hermana |
 
 ---
 

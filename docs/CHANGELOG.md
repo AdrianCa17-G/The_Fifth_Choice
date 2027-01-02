@@ -13,6 +13,10 @@
 - En el cumpleaños se abre el álbum de los cumpleaños y los cinco regalos salen de su caja, cada uno a su manera. La de Yotsuba llega según dónde se escondió la víspera.
 - En el cumpleaños, las cinco saludan en cualquier partida, hay más diálogo y la música cambia con la escena.
 - Sigue el cumpleaños del Capítulo 2: cada hermana le hace un regalo a él, distinto según la cita y lo que se vivió con ella. Si la cita fue especial, con su minijuego. Al final hay un sexto regalo, de las cinco, con dos versiones.
+- Termina el cumpleaños del Capítulo 2: la visita de los dos padres, la foto de las cinco, el camino a casa y el último chat, donde el jugador elige qué contestar. Hay una escena más si los tres momentos del mes salieron bien.
+- El hueco del álbum se llena con la foto de hoy, y el capítulo se cierra con una página nueva.
+- En el chat, el grupo puede cambiar de nombre.
+- El tema principal del Capítulo 2 suena en sus momentos más importantes.
 - En la cita de Nino del Capítulo 2, el verdulero comenta que ahora lleva el pelo corto.
 - Al terminar el Capítulo 1, antes del rol de créditos, la partida guarda una copia de las decisiones que leerá el Capítulo 2 (puntos, ramas, promesas, domingo, chat, motivo y ecos). Repetir el Capítulo 1 desde Extras no la toca.
 - Cinco menús del prólogo y del Capítulo 1 recuerdan qué se eligió (la azotea, «¿Por qué no me rindo?», la cena, el almuerzo de Raiha y las cinco fechas). No cambia ningún texto.

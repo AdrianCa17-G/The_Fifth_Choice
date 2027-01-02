@@ -856,7 +856,7 @@ Son color, no tramas (§7.5).
       una sonrisa mínima, con la boca cerrada: es la única que casi no sonríe.
   - **Lo que no se ve, y no se debe escribir como si se viera:** comida, pastel, regalos, mesa, las manos de Rena, un
     abrazo, ni quién toma la foto. Tampoco se distingue quién es quién entre las cinco.
-  - **Propuesta para la escena, sin decidir (se cierra en G13):** la sonrisa de Rena no se está apagando, está
+  - **En la escena (G13, Mov. 17):** la sonrisa de Rena no se está apagando, está
     empezando. No sabía sonreír cuando se lo pedían, las cinco intentaban hacerla reír y la cámara disparó medio
     segundo antes. Isanari, que es fotógrafo y fue su alumno, es quien lo ve.
   - **Contexto de Adrian para G13:** la madre se llama Rena Nakano. Maruo fue su alumno, después su médico, y se
@@ -915,11 +915,28 @@ su excusa y Raiha hace de árbitro, con el silbato que le da Yotsuba en G11 (Mov
 - **0 o 1:** lo envuelven con el papel de «¡Vivan los novios!» y le escriben encima. El letrero de Nino,
   «No se admiten devoluciones», lo firman las cinco. Él se guarda el papel.
 
-**Para G13:** Maruo (los regalos de papá; su plato no está en la mesa), Isanari («¡Nos vemos
-luego!»), la foto que llena el hueco del álbum, la madre, `mc_motivo` y `chat_opcion`. De G12 le llegan
-la cucharita o el papel firmado, el vale por una rueda (cita tibia de Yotsuba) y la caja que tiene que
-devolverle a Itsuki (cita cálida). Si no los cobra, pueden esperar al Cap. 3.
-Con el beat frío de Ichika, ella sale en la foto con un plato.
+**G13, movimiento a movimiento (borrador del 02/01/2027, sin pulir):**
+
+| Mov. | Label | Qué pasa |
+|---|---|---|
+| 14 | `cap2_cumple_g13` | El fotógrafo: es Isanari. Las nombra sin que nadie se las presente, porque en su casa se habla de ellas en cada cena. Lo contrató Maruo |
+| 15 | `cap2_cumple_m15` | Papá vuelve a casa: Maruo no fue a la guardia que pide cada 5 de mayo. El octavo plato es la hamburguesa que Nino le guarda todos los años. El reencuentro y la foto vieja con «nuestra profesora» |
+| 16 | `cap2_cumple_m16` | La otra mitad: los cinco regalos de Maruo completan los cinco de él, sin haberse puesto de acuerdo. El abrazo de las cinco |
+| 17 | `cap2_cumple_m17` | La foto de Rena. **Solo con los tres beats cálidos** |
+| 18 | `cap2_cumple_m18` | La pregunta de Maruo: «¿Por qué viniste?». Cobra `mc_motivo` y guarda `maruo_respuesta_cap2` |
+| 19 | `cap2_cumple_m19` | La foto de hoy, en dos climas, organizada según el beat de Yotsuba. Maruo sostiene la lámpara y pega la foto en el álbum |
+| 20 | `cap2_cumple_m20` | El local cerrado: el recuerdo de los Uesugi. En todas las rutas |
+| 21 | `cap2_cumple_m21` | El nombre del grupo: el cajón, el chat de medianoche, su respuesta (`chat_cumple_respuesta`) y la página del 15 de abril |
+
+**Hechos que fija G13 y no se contradicen:**
+- **La pregunta del capítulo** se contesta sin explicarla: el grupo pasa de «¡Equipo Quintillizas + Tutor!» a «¡Equipo Quintillizas + [nombre]!», igual en los dos climas.
+- **Maruo:** pedía la guardia todos los 5 de mayo y solo escribía «Felicidades». Estuvo ocho minutos en el pasillo sin atreverse a entrar. Esa noche duerme en casa. Lleva en el bolsillo de dentro la foto vieja y la del abrazo. Invita a cenar el 5 de mayo siguiente, a las 7: el contrato acaba en marzo.
+- **Maruo e Isanari** se tratan por el nombre después del saludo. Isanari le debía 12 almuerzos; quedan 11.
+- **Rena:** la foto la tomó Maruo con la cámara de Isanari, medio segundo antes de que ella se riera. Ese mes nació Raiha.
+- **Los Uesugi:** la madre tenía una risa que se oía desde la calle. Hacía cada noche un plato de más para quien no podía pagar; él, de niño, llevaba las cuentas y lo descubrió. Casi la mitad de la deuda son esos platos. La libreta está en un cajón de Isanari, que llevó el local solo un año y lo cerró al encontrar a su hijo dándole la cena a Raiha a las 12.
+- **El contrato:** en el hueco del 5 de mayo él escribió «De 3 a 11», sin tarifa. Encima guarda la cucharita (2 o 3 beats cálidos) o el papel firmado (0 o 1).
+- **Nadie lo llama «tutor»** después del nombre nuevo; Yotsuba ya lo había tachado en el Mov. 10. En G13 la palabra solo
+  sale en la broma de las presentaciones con Isanari (Mov. 14) y en el chat, cuando él pide que lo dejen así (Mov. 21).
 
 **Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
 cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
@@ -1073,7 +1090,7 @@ cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
 | Marco de los minijuegos | Página del álbum: su polaroid y pegatinas a la izquierda, el área de juego a la derecha: **hecho (M02)**, con entrada y salida de paso de página (MARCO_COMUN §8 ter) |
 | Cuenta atrás (Yotsuba) | Calendario de hojas que se arrancan: **hecho (U05)**, `call calendario_hoja(30, 29)` (GUIA_UI §4) |
 | Barra de progreso | Las páginas del álbum: cinco polaroids con la barra de washi de cada una, flores a lápiz en 30/60/90/100 y la leyenda «Para llegar a su final, ella necesita el 90 %». Techo del 60 % en el Cap. 2 (U06 ✅, 20/12; GUIA_UI §4) |
-| Chat y «Continuará» | El chat es una captura impresa pegada con washi (papel, tinta, globos de papel teñido); el «Continuará» es una página con la polaroid de cierre y los capítulos en washi, el 3 sin color (U06 ✅, 20/12). Los mensajes del 5 de mayo ya están (G11); falta el chat de G13 (C07) y la pantalla del chat individual (U20) |
+| Chat y «Continuará» | El chat es una captura impresa pegada con washi (papel, tinta, globos de papel teñido); el «Continuará» es una página con la polaroid de cierre y los capítulos en washi, el 3 sin color (U06 ✅, 20/12). Los mensajes del 5 de mayo ya están (G11); el de G13, también (02/01), con cambio de nombre del grupo; falta la pantalla del chat individual (U20), que usan la llegada y los mensajes de las citas cálidas del Mov. 21 |
 | Tarjetas de Finales (Extras) | La silueta se va aclarando con el progreso hasta el sprite de boda (U07 ✅, 20/12, ver abajo) |
 
 #### Tarjetas de Finales que crecen con el progreso (U07)
@@ -1144,10 +1161,9 @@ Palabras de diálogo, todas las ramas:
 | Víspera (medida) | 7.585 |
 | Cumpleaños 1, G11 (tras RV1, 30/12) | 7.428 |
 | Cumpleaños 2, G12 (medida) | 10.040 |
-| Cumpleaños 3 y chat, G13 | 2.600 |
+| Cumpleaños 3 y chat, G13 (borrador, con la escena de la madre) | 9.340 |
 | Final malo | 1.800 |
-| Escena de la madre | 1.000 |
-| **Total** | **~59.600** |
+| **Total** | **~65.400** |
 
 - **Regla de las citas (Adrian, 19/12/2026): unas 2.500 palabras cada una.** Se cuentan las palabras
   de diálogo sumando ramas, sin las opciones de menú. Solo se amplía la de Miku y, quizá, la de Nino;
@@ -1214,7 +1230,9 @@ Lista de partida. Cada asset se confirma cuando su escena esté escrita.
 | Cumpleaños, G13: `cg_maruo_pregunta` [NUEVO] | 1 |
 | Cumpleaños, G12: 5 individuales, `cg_<h>_cumple`, antes de cada minijuego [NUEVO] | 5 |
 | Final malo: `cg_final_malo_sala` (§2) [NUEVO] | 1 |
-| Cumpleaños: por elegir, hasta los 27 de la sección (A33) [NUEVO] | 4 |
+| Cumpleaños, G13: `cg_uesugi_restaurante`, los cuatro Uesugi en el restaurante, unos diez años antes (fijo) [NUEVO] | 1 |
+| Cumpleaños, G13: `cg_maruo_abrazo`, las cinco abrazan a Maruo (candidato, A33) [NUEVO] | 1 |
+| Cumpleaños: por elegir, hasta los 27 de la sección (A33) [NUEVO] | 2 |
 | **Total del Cap. 2** | **hasta 68, provisional** |
 
 Reparto (Adrian, 28/12/2026): 41 en las secciones de las hermanas y 27 en la sección «Capítulo 2»:
@@ -1269,6 +1287,8 @@ desenfocado o cortado).
 | Departamento decorado (edición de `departamento.webp`) | Cumpleaños |
 | Departamento decorado, de noche y con las lámparas prendidas (`bg_departamento_cumple_noche`; hoy, `departamento_anochecer.webp`) [NUEVO] (A15b) | Cumpleaños, desde G12 Mov. 12 |
 | Cocina con la luz apagada (`bg_cocina_oscuras`, por Transform; sin arte nuevo) | Cumpleaños, G12 Mov. 12 sin cita cálida |
+| El local cerrado de los Uesugi, de noche (`bg_local_cerrado`; hoy, la calle comercial recortada) [NUEVO] | Cumpleaños, G13 Mov. 20 |
+| Calle comercial de noche (`bg_calle_comercial_noche`, por Transform; sin arte nuevo) | Cumpleaños, G13 Mov. 20 |
 | (Opcional) Calle con cerezos | Interconexiones de las vacaciones |
 | Fondo de primavera con cerezos para la foto del menú [NUEVO] (A23; hoy, el parque) | Menú principal del Cap. 2 |
 
@@ -1334,7 +1354,8 @@ apertura y `bg_entrada_edificio_tarde` (`bg_entrada_edificio` con tono de atarde
 | `escondite_cap2` (`refrigerador` / `mesa` / `cojines` / `nada`; `None` hasta la víspera) | Dónde escondió los regalos; `nada` si se agota la cuenta. `default` en `03_cap2_vispera.rpy` |
 | `vispera_rapida` (`True` / `False`) | Salta los collages de Itsuki, Miku y Yotsuba. `default` en `03_cap2_vispera.rpy` |
 | `sala_hora` (`8:54` / `9:35` / `9:55`) | Hora del reloj de `bg_sala` en la víspera; cambia en los Mov. 4 y 5. `default` en `03_cap2_vispera.rpy` |
-| `maruo_respuesta_cap2` | La respuesta a Maruo, para el Cap. 3 |
+| `maruo_respuesta_cap2` (`invitacion` / `ganas` / `espejo`) | Por qué fue al cumpleaños, según le dijo a Maruo. Para el Cap. 3 |
+| `chat_cumple_respuesta` (`comida` / `manana` / `deseo`; `""` hasta ahí) | Lo que contestó al nombre nuevo del grupo. Con `deseo`, sale en la página del 15 de abril. Para el Cap. 3. `default` en `03_cap2_cumpleanos.rpy` |
 | `cumple_mj` | Resultados de los minijuegos (equivalente a `e6_mj`) |
 | `cumple_res`, `cumple_datos`, `cumple_ganado`, `cumple_limpio`, `cumple_hueco`, `cumple_cartel`, `cumple_ultima`, `cumple_libreta`, `cumple_eco` | Auxiliares de G12: el resultado de cada minijuego y el eco que toca. Solo se usan en sus escenas; no las lee nadie más. `default` en `03_cap2_cumpleanos.rpy` |
 | `persistent.cap1_estado`, `persistent.cap2_completado`, `persistent.cap2_estado` | Continuidad entre capítulos. `cap2_estado` (C09): la copia del Cap. 2 que leerá el Cap. 3; tiene que salir ya en la v1.2 |

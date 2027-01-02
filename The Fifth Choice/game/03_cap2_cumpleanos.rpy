@@ -3,7 +3,7 @@
 ##
 ##  G11 · «Cumpleaños 1» (movimientos 1 a 7). Pulido el 29/12/2026.
 ##  G12 · «Cumpleaños 2» (movimientos 8 a 13), a partir de cap2_cumple_g12. Escrito el 29/12/2026.
-##  G13 sigue en este mismo archivo, a partir de cap2_cumple_g13.
+##  G13 · «Cumpleaños 3» (movimientos 14 a 21), a partir de cap2_cumple_g13. Borrador del 02/01/2027, sin pulir.
 ##
 ##  Mov. 1  cap2_cumpleanos    La puerta: 5 de mayo, los mensajes, la llegada, los saludos.
 ##  Mov. 2  cap2_cumple_m2     Siete personas, seis sillas: la merienda. CG de la mesa (A16).
@@ -23,7 +23,7 @@
 ##          cita_yotsuba (cita cálida; su tema en el minijuego) → descubrimiento (beat cálido de Yotsuba) →
 ##          Mov. 11: cita_nino (cita cálida; su tema en el minijuego) → hogar (el pelo) → cena; en lo demás,
 ##          nino → cena → Mov. 12: cita_itsuki (cita cálida; su tema en el minijuego) o itsuki (lo demás) →
-##          Mov. 13: cumpleanos → main_theme (solo con 2 o 3 beats cálidos).
+##          Mov. 13: cumpleanos → main_theme_2 (solo con 2 o 3 beats cálidos).
 ##
 ##  Lee: clima_cap2 (se calcula al abrir el Mov. 1), <h>_visitada_cap2, <h>_rama_cap2, ichika_beat_cap2,
 ##       miku_beat_cap2, yotsuba_beat_cap2, escondite_cap2, marca_beat("miku"),
@@ -31,7 +31,8 @@
 ##  CG [NUEVO]: cg_cumple_puerta, cg_cumple_banquito, cg_cumple_mesa, cg_cumple_velas,
 ##       cg_regalos_abiertos y cg_cumple_llaveros. Al entrar uno: scene + with dissolve en su marca,
 ##       fuera los show de su tramo y, al acabar, scene del departamento con las que sigan.
-##  Escribe: nada que lean otras escenas (solo auxiliares del chat y de los regalos).
+##  Escribe: G11 y G12, nada que lean otras escenas (solo auxiliares). G13: maruo_respuesta_cap2 y
+##       chat_cumple_respuesta, las dos para el Cap. 3.
 ##  Las líneas de Miku van con miku_c2 y SIN «...»: se lo añade el hablante.
 ################################################################################
 
@@ -344,6 +345,15 @@ define REGALO_RITMO = {
     "itsuki":  (0.35, 0.15, 0.20, 0.30),
     "yotsuba": (0.45, 1.20, 0.80, 0.90),
 }
+## Cómo suena cada una al abrirse: (momento, archivo, volumen). La de Nino cae a plomo; Miku despega
+## la cinta despacio; Itsuki arranca el papel; la de Yotsuba tintinea.
+define REGALO_SFX = {
+    "ichika":  [("cae", "papel_mesa.mp3", 0.6), ("tapa", "hoja.mp3", 0.6)],
+    "nino":    [("cae", "mochila_suelo.mp3", 1.6), ("tapa", "hoja.mp3", 1.1)],
+    "miku":    [("cae", "papel_mesa.mp3", 0.4), ("tapa", "cinta.ogg", 0.5), ("sale", "hoja.mp3", 0.4)],
+    "itsuki":  [("cae", "papel_mesa.mp3", 1.0), ("tapa", "hoja.mp3", 1.6), ("sale", "taza_mesa.mp3", 0.8)],
+    "yotsuba": [("cae", "papel_mesa.mp3", 0.8), ("tapa", "hoja.mp3", 0.6), ("sale", "llavero.ogg", 1.0)],
+}
 ## La caja de Yotsuba: (frente, tapa, giro).
 define REGALO_DANO = {
     "refrigerador": ("regalo_frente_nabo", "regalo_tapa", 0),
@@ -471,11 +481,15 @@ init 600 python:
             capas.append(At(regalo_archivo("regalo_" + h), regalo_quieto((x, y), 0, 1.1, 1.0)))
         return Fixed(*capas, xysize=(1920, 1080))
 
+    def regalo_suena(ritmo, sonidos):
+        """Cada sonido a su tiempo: "cae" (el golpe), "tapa" (el papel) o "sale" (el regalo)."""
+        t_cae, t_espera, t_tapa, t_sube = ritmo
+        cuando = {"cae": t_cae, "tapa": t_cae + t_espera, "sale": t_cae + 0.14 + t_espera + t_tapa * 0.6}
+        for momento, archivo, volumen in sonidos:
+            renpy.play(["<silence %.2f>" % cuando[momento], "audio/sfx/" + archivo], channel="audio", relative_volume=volumen)
+
     def regalo_sonidos(h):
-        """El golpe de la caja, el papel y el destello, a su tiempo."""
-        t_cae, t_espera, t_tapa, t_sube = REGALO_RITMO[h]
-        renpy.sound.play(["<silence %.2f>" % t_cae, "audio/sfx/papel_mesa.mp3"])
-        renpy.play(["<silence %.2f>" % (t_cae + t_espera), "audio/sfx/hoja.mp3"], channel="audio")
+        regalo_suena(REGALO_RITMO[h], REGALO_SFX[h])
 
 
 label regalo_abrir(quien):
@@ -10783,7 +10797,7 @@ label cap2_cumple_m13:
         play sound audio.sfx_silbato volume 0.6
         narrador "Raiha pitó. Era la señal. Ya podía darme la vuelta."
 
-        play music main_theme fadeout 1.5 fadein 1.5 volume 0.75
+        play music main_theme_2 fadeout 1.5 fadein 1.5 
 
         ## --- CG 46 [NUEVO] · cg_cumple_pudin (A24). Solo con 2 o 3 beats cálidos: sostiene 20 líneas ---
         ## Plano POV, sentado: él mira un poco hacia arriba. Las cinco, de noche, en la sala decorada, muy juntas, hombro
@@ -11213,7 +11227,5026 @@ label cap2_cumple_m13:
     jump cap2_cumple_g13
 
 
-## PROVISIONAL: aquí sigue G13 (Maruo, Isanari y la foto), en este mismo archivo.
+################################################################################
+##  G13 · CUMPLEAÑOS 3: LOS DOS PADRES, LA FOTO Y EL CIERRE (movimientos 14 a 21)
+##  Mov. 14 cap2_cumple_g13   El fotógrafo: Isanari en la puerta.
+##  Mov. 15 cap2_cumple_m15   Papá vuelve a casa: Maruo, el plato que le guardaba Nino, la foto vieja.
+##  Mov. 16 cap2_cumple_m16   La otra mitad: los cinco regalos de Maruo.
+##  Mov. 17 cap2_cumple_m17   La foto de Rena. Solo con los tres beats cálidos.
+##  Mov. 18 cap2_cumple_m18   La pregunta de Maruo.
+##  Mov. 19 cap2_cumple_m19   La foto de hoy: dos climas. Llena el hueco del álbum.
+##  Mov. 20 cap2_cumple_m20   El local cerrado: el recuerdo de los Uesugi.
+##  Mov. 21 cap2_cumple_m21   El nombre del grupo: el chat y la tapa del álbum.
+##  En pantalla, nunca más de seis: el padre que habla ocupa el sitio de Raiha (0.10). Cuando
+##  hablan los dos padres entre ellos, las cinco salen: Isanari 0.25 y Maruo 0.75.
+##
+##  Música: cumpleanos → extraneza (quién contrató al fotógrafo) → Mov. 15: contrato → cotidiano → hogar (el plato
+##          de Nino) → tregua (la foto vieja) → cumpleanos → Mov. 16: yotsuba (su regalo) → hogar (el abrazo) →
+##          cumpleanos → Mov. 17: tregua → main_theme_2 (la sonrisa) → Mov. 18: contrato → descubrimiento (la
+##          pregunta) → cumpleanos → Mov. 19: main_theme_2 (la foto y el álbum) → cumpleanos → Mov. 20: acuario
+##          (la calle) → hogar (el recuerdo) → Mov. 21: main_theme_2 (el nombre nuevo, hasta que se cierra el álbum).
+##  Lee: mc_motivo, chat_opcion, clima_cap2, los tres beats, mj_beats_calidos(), marca_beat("miku"),
+##       <h>_visitada_cap2, <h>_rama_cap2 y nombre_jugador.
+##  Escribe: maruo_respuesta_cap2 ("invitacion", "ganas" o "espejo") y chat_cumple_respuesta ("comida", "manana" o "deseo").
+################################################################################
+
+
+################################################################################
+##  LA FOTO DE HOY EN EL ÁLBUM — Mov. 19
+##
+##  El hueco que quedó vacío en el Mov. 3 (U21) se llena. Según clima_cap2, una foto u otra.
+##
+##      call album_cumple_hoy           # el álbum abierto, con las cinco fotos, el hueco y los nombres
+##      $ album_cumple_pegar()          # la foto cae en su sitio, debajo de las cuatro esquinas
+##      $ album_cumple_creditos()       # «Luz: papá» y «Cámara: Isanari», al lado
+##      call album_cumple_guardar       # se quita sin cerrar la tapa: se cierra al final del capítulo
+##
+##  [NUEVO] Las fotos son los CG de la foto de hoy (A16). Mientras no existan, sale una lámina lisa.
+##  Recorte de las esquinas: ui/album/album_cumple_foto_mascara.png (hecho).
+##  Prueba: consola (Shift+O) → jump album_hoy_prueba
+################################################################################
+
+define ALBUM_CUMPLE_HOY = {
+    "invitado": "images/cg/cap2_cumple/foto_invitado.webp",
+    "amigo": "images/cg/cap2_cumple/foto_amigo.webp",
+}
+
+init 600 python:
+
+    def album_cumple_foto_hoy(espera=None):
+        """La foto de hoy en su hueco. espera = segundos hasta que cae; None = ya pegada."""
+        w, alto = ALBUM_CUMPLE_HUECO_VENTANA
+        ruta = ALBUM_CUMPLE_HOY.get(clima_cap2, ALBUM_CUMPLE_HOY["amigo"])
+        if renpy.loadable(ruta):
+            foto = Transform(ruta, xysize=(w, alto), fit="cover")
+        else:
+            foto = Transform("ui/album/polaroid_foto.png", xysize=(w, alto), matrixcolor=TintMatrix("#F2D9A8"))
+        foto = AlphaMask(Fixed(foto, xysize=(w, alto)), "ui/album/album_cumple_foto_mascara.png")
+        pagina_foto = Fixed(At(foto, corcho_colocar(ALBUM_CUMPLE_HUECO, 0, 1.0, 1.0)), xysize=(1920, 1080))
+        if espera is not None:
+            return At(pagina_foto, citac_cae(espera))
+        return pagina_foto
+
+    def album_cumple_pegar():
+        renpy.sound.play("audio/sfx/papel_mesa.mp3")
+        renpy.show("album_cumple_foto_hoy", what=album_cumple_foto_hoy(album_cumple_espera()), tag="album_cumple_foto_hoy")
+
+    def album_cumple_creditos_lamina():
+        """Los dos que no salen en la foto."""
+        return Fixed(
+            album_cumple_letras(_("Luz: papá"), 26, (1722, 540), 4),
+            album_cumple_letras(_("Cámara: Isanari"), 26, (1720, 576), 4),
+            xysize=(1920, 1080))
+
+    def album_cumple_creditos():
+        renpy.sound.play("audio/sfx/rotulador.ogg")
+        renpy.show("album_cumple_creditos", what=album_cumple_creditos_lamina(), tag="album_cumple_creditos")
+
+
+label album_cumple_hoy:
+
+    $ quick_menu = False
+
+    scene album_cumple_tapa
+    with dissolve
+
+    pause 0.8
+
+    scene album_cumple_libro
+    $ renpy.show("album_cumple_lamina", what=album_cumple_lamina(), tag="album_cumple_lamina")
+    with pagina
+
+    return
+
+
+label album_cumple_guardar:
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    $ quick_menu = True
+
+    return
+
+
+## PRUEBA — consola (Shift+O), en una partida de prueba: jump album_hoy_prueba
+label album_hoy_prueba:
+
+    call album_cumple_hoy from _call_album_cumple_hoy_prueba
+
+    narrador "Un clic para pegar la foto."
+
+    $ album_cumple_pegar()
+    with dissolve
+
+    narrador "Un clic para los créditos."
+
+    $ album_cumple_creditos()
+    with dissolve
+
+    narrador "Un clic para salir."
+
+    call album_cumple_guardar from _call_album_cumple_guardar_prueba
+
+    return
+
+
+## EL CHAT DE LA MEDIANOCHE Y LA ÚLTIMA PÁGINA DEL ÁLBUM — Mov. 21
+##
+##  Necesita 15_chat_grupo.rpy con el tipo de mensaje ("nombre", h, texto), que cambia el nombre del grupo.
+##
+##      call chat_ver(chat_noche(2), len(chat_noche(1)))   # enseña el tramo 2
+##      $ chat_escribir(0, CHAT_NOCHE_MC[0], chat_noche(2))    # él escribe y envía
+##      call album_cumple_final         # la página del 15 de abril y la tapa; acaba en negro
+##
+##  Arte hecho: ui/album/album_cumple_siguiente.webp (herramientas/generar_album_siguiente.py).
+##  Pruebas: consola (Shift+O) → jump album_final_prueba · jump cap2_cumple_m21
+
+default chat_cumple_respuesta = ""      # "comida", "manana" o "deseo": lo que él contesta al nombre nuevo
+
+## Lo que escribe él: 0 y 1, sin elegir; 2, 3 y 4, los del menú; 5, lo que pide si eligió el 4.
+define CHAT_NOCHE_MC = [
+    ("mc", _("No. Hoy no.")),
+    ("mc", _("«Tutor» está bien. Déjenlo así.")),
+    ("mc", _("Gracias por la comida.")),
+    ("mc", _("¿A qué hora es mañana?")),
+    ("mc", _("Ya sé qué quiero para mi cumpleaños.")),
+    ("mc", _("Otro como el de hoy.")),
+]
+
+init python:
+
+    def chat_noche_miku(con, sin):
+        """Miku lleva «...» si su última rama no es cálida, igual que miku_c2."""
+        if marca_beat("miku") == "calida":
+            return ("miku", sin)
+        return ("miku", con)
+
+    def chat_noche_tramo(n):
+        """Los tramos del chat de la medianoche, en orden."""
+        if n == 0:                      # lo que ya estaba: en «amigo», los mensajes del mediodía
+            if store.clima_cap2 == "amigo":
+                return chat_cumple_grupo()
+            return []
+        if n == 1:
+            return [
+                ("aviso", _("6 de mayo")),
+                ("yotsuba", _("¡¡LA FOTO DE HOY!! ¡¡CON FOTÓGRAFO INCLUIDO!!"), "hoy"),
+                ("yotsuba", _("¡¡Ya pasó la medianoche!! ¡¡FALTAN 344!!")),
+                chat_noche_miku(_("...¿No eran 365?"), _("¿No eran 365?")),
+                ("yotsuba", _("¡¡Esos son para el nuestro!! ¡¡El suyo va primero!!")),
+                ("ichika", _("La puse de fondo de pantalla.")),
+                ("nino", _("Yo también. Solo porque salgo bien.")),
+                ("itsuki", _("Yo también. La luz es excelente.")),
+                ("pausa", 1.4),
+                ("ichika", _("Hablando de la luz. Papá se durmió en el sofá. Está roncando.")),
+                ("nino", _("Ya lo oigo. Estoy en la cocina.")),
+                chat_noche_miku(_("...Yo lo oigo desde mi cuarto."), _("Yo lo oigo desde mi cuarto.")),
+                ("yotsuba", _("¡¡Hacía años que no oía ese ruido!!")),
+                ("pausa", 1.4),
+                ("ichika", _("Que nadie lo despierte. De eso sé mucho.")),
+            ]
+        if n == 2:                      # solo si el sábado del Cap. 1 escribió «Para eso me pagan»
+            return [
+                ("nino", _("Oye, tú.")),
+                ("nino", _("¿También te pagan por venir?")),
+            ]
+        if n == 3:
+            return [
+                CHAT_NOCHE_MC[0],
+                ("pausa", 1.8),
+                ("nino", _("Ah.")),
+                ("pausa", 1.2),
+                ("nino", _("Mejor.")),
+                ("ichika", _("Nino se está riendo sola en la cocina.")),
+                ("nino", _("Mentira.")),
+            ]
+        if n == 4:
+            return [
+                ("yotsuba", _("¡¡UN MOMENTO!!")),
+                ("yotsuba", _("¡¡El nombre del grupo está mal!!")),
+                chat_noche_miku(_("...Lleva dos meses igual."), _("Lleva dos meses igual.")),
+                ("yotsuba", _("¡¡Pues lleva dos meses mal!!")),
+                ("nombre", "yotsuba", _("¡Equipo Quintillizas + !")),
+                ("itsuki", _("¿Más qué?")),
+                ("yotsuba", _("¡¡Se me fue el dedo!!")),
+                ("nombre", "itsuki", _("Merienda")),
+                ("nombre", "ichika", _("Silencio, la mayor duerme")),
+                ("nombre", "miku", _("Ejército Takeda")),
+                ("nino", _("Dejen el nombre en paz.")),
+                ("nombre", "nino", _("La que cocina manda")),
+                ("itsuki", _("Exijo una votación.")),
+            ]
+        if n == 5:
+            return [
+                CHAT_NOCHE_MC[1],
+                ("pausa", 1.6),
+                ("nino", _("No.")),
+                ("ichika", _("No.")),
+                chat_noche_miku(_("...No."), _("No.")),
+                ("itsuki", _("No.")),
+                ("yotsuba", _("¡¡NO!!")),
+                ("itsuki", _("Cinco contra uno.")),
+            ]
+        if n == 6:
+            return [("nombre", "yotsuba", _("¡Equipo Quintillizas + [mc]!"))]
+        if n == 7:
+            return [
+                ("yotsuba", _("¿¿Sigues ahí??")),
+                ("nino", _("Lo rompimos.")),
+                ("ichika", _("Denle un minuto.")),
+                ("itsuki", _("Lleva cuatro. Escribe y borra.")),
+                chat_noche_miku(_("...Yo también hago eso."), _("Yo también hago eso.")),
+            ]
+        return []
+
+    def chat_noche(n):
+        """Todo lo del chat hasta el tramo n incluido."""
+        lista = []
+        for k in range(n + 1):
+            if k in (2, 3) and store.chat_opcion != 2:
+                continue
+            lista = lista + chat_noche_tramo(k)
+        return lista
+
+    def chat_noche_final(respuesta):
+        """Lo que contestan las cinco. Con «deseo», él escribe otra vez y sigue chat_noche_deseo()."""
+        if respuesta == "comida":
+            return [
+                CHAT_NOCHE_MC[2],
+                ("nino", _("La hice yo. De nada.")),
+                chat_noche_miku(_("...Yo ayudé con el pastel."), _("Yo ayudé con el pastel.")),
+                ("ichika", _("Yo ayudé a poner la mesa. Con la mirada.")),
+                ("itsuki", _("Yo ayudé a que no sobrara.")),
+                ("yotsuba", _("¡¡GRACIAS POR VENIR A COMÉRTELA!!")),
+            ] + CHAT_NOCHE_ADIOS
+        if respuesta == "manana":
+            return [
+                CHAT_NOCHE_MC[3],
+                ("nino", _("A la de siempre. No llegues tarde.")),
+                chat_noche_miku(_("...Puedes llegar antes."), _("Puedes llegar antes.")),
+                ("itsuki", _("Antes hay merienda.")),
+                ("ichika", _("Yo llegaré tarde. Y vivo aquí.")),
+                ("yotsuba", _("¡¡TE ABRO YO!!")),
+            ] + CHAT_NOCHE_ADIOS
+        return [
+            CHAT_NOCHE_MC[4],
+            ("yotsuba", _("¡¡¿¿QUÉ??!!")),
+            ("yotsuba", _("¡¡DILO!! ¡¡YA TENGO EL ROTULADOR!!")),
+            ("itsuki", _("Un pastel.")),
+            chat_noche_miku(_("...Un casco."), _("Un casco.")),
+            ("ichika", _("Dormir. Es lo que pediría yo.")),
+            ("nino", _("Cállense y déjenlo escribir.")),
+        ]
+
+    def chat_noche_deseo():
+        return [
+            CHAT_NOCHE_MC[5],
+            ("pausa", 2.2),
+            ("yotsuba", _("¡¡APUNTADO!!")),
+            ("itsuki", _("Aprobado por unanimidad.")),
+        ] + CHAT_NOCHE_ADIOS
+
+    def chat_noche_privado(quien):
+        """Solo si su cita de este capítulo fue cálida: le escribe aparte. Nadie declara nada."""
+        if quien == "ichika":
+            return [("ichika", _("Buenas noches. Ya estoy dormida.")), ("pausa", 1.5), ("ichika", _("Mentira. No puedo dormir."))]
+        if quien == "nino":
+            return [("nino", _("Te dejaste algo en la cocina.")), ("pausa", 1.5), ("nino", _("Nada. Solo quería ver si contestabas."))]
+        if quien == "miku":
+            return [("miku", _("¿Sigues despierto?")), ("pausa", 1.5), ("miku", _("Yo también."))]
+        if quien == "yotsuba":
+            return [("yotsuba", _("buenas noches")), ("pausa", 1.5), ("yotsuba", _("te lo escribo bajito"))]
+        return [("itsuki", _("Me acosté y no tengo hambre.")), ("pausa", 1.5), ("itsuki", _("Nunca me había pasado."))]
+
+    ## --- La página siguiente ---
+
+    def album_final_texto(texto, size, xy, anclaje=0.5):
+        """Una línea a mano que se escribe en su sitio. anclaje: 0.0 a la izquierda, 0.5 centrada."""
+        t = Text(texto, font=gui.libreta_font, size=size, color=CORCHO_TINTA)
+        if citac_animar():
+            return Fixed(At(t, album_final_escrito(xy, anclaje)), xysize=(1920, 1080))
+        return Fixed(Transform(t, pos=xy, anchor=(anclaje, 0.5)), xysize=(1920, 1080))
+
+    def album_final_escribe(etiqueta, texto, size, xy, anclaje=0.5):
+        renpy.sound.play("audio/sfx/rotulador.ogg")
+        renpy.show(etiqueta, what=album_final_texto(texto, size, xy, anclaje), tag=etiqueta)
+
+    def album_final_regalo(k):
+        """La idea de cada una, en su renglón (0-4, en el orden de las flores)."""
+        album_final_escribe("album_final_regalo_" + str(k), ALBUM_FINAL_REGALOS[k], 33, (232, 300 + 92 * k), 0.0)
+
+    def album_final_lamina(animada=False):
+        """La página del 15 de abril entera, para la Galería (U14). Mismas medidas que album_cumple_final."""
+        lineas = [(_("¿Qué le regalamos?"), 50, (530, 186), 0.5)]
+        for k, idea in enumerate(ALBUM_FINAL_REGALOS):
+            lineas.append((idea, 33, (232, 300 + 92 * k), 0.0))
+        if chat_cumple_respuesta == "deseo":
+            lineas.append((_("Él: «Otro como el de hoy»"), 33, (232, 760), 0.0))
+        lineas.append((_("15 de abril"), 74, (1395, 240), 0.5))
+        lineas.append((None, 60, (1395, 722), 0.5))
+        lineas.append((_("¡¡Faltan 344!!"), 44, (1395, 806), 0.5))
+        capas = []
+        for k, (texto, size, xy, anclaje) in enumerate(lineas):
+            if texto is None:
+                ## substitute=False: un nombre con corchetes no rompe nada.
+                t = Text(persistent.nombre_jugador or nombre_jugador, font=gui.libreta_font, size=size, color=CORCHO_TINTA, substitute=False)
+            else:
+                t = Text(texto, font=gui.libreta_font, size=size, color=CORCHO_TINTA)
+            if animada:
+                capas.append(At(t, album_final_escrito(xy, anclaje, 0.5 + 0.6 * k)))
+            else:
+                capas.append(Transform(t, pos=xy, anchor=(anclaje, 0.5)))
+        hueco = Fixed("ui/album/album_cumple_hueco.png", xysize=(1920, 1080))
+        if animada:
+            hueco = At(hueco, citac_cae(0.5 + 0.6 * (len(lineas) - 2)))
+        return Fixed(hueco, *capas, xysize=(1920, 1080))
+
+    def album_dos_fotos():
+        """El escritorio, de noche: la foto de su familia y, apoyada al lado, la de hoy."""
+        ruta = ALBUM_CUMPLE_HOY.get(clima_cap2, ALBUM_CUMPLE_HOY["amigo"])
+        if renpy.loadable(ruta):
+            hoy = Transform(ruta, xysize=(752, 423), fit="cover")
+        else:
+            hoy = Transform("ui/album/polaroid_foto.png", xysize=(752, 423), matrixcolor=TintMatrix("#F2D9A8"))
+        familia = Transform("cg/foto_familiar.webp", crop=(348, 142, 1220, 752), xysize=(820, 505))
+        return Fixed(
+            Transform("cg/foto_familiar.webp", xysize=(1920, 1080), blur=40, matrixcolor=BrightnessMatrix(-0.10)),
+            Transform(familia, pos=(90, 190)),
+            Transform(Solid("#14101C"), xysize=(792, 463), pos=(1016, 215)),
+            Transform(hoy, pos=(1036, 235)),
+            xysize=(1920, 1080))
+
+define CHAT_NOCHE_ADIOS = [
+    ("pausa", 1.4),
+    ("ichika", _("Ahora sí. Todo el mundo a dormir.")),
+    ("yotsuba", _("¡¡BUENAS NOCHES!!")),
+]
+
+## Sus cinco ideas, en el orden de las flores de la página: Ichika, Nino, Miku, Yotsuba, Itsuki.
+define ALBUM_FINAL_REGALOS = [
+    _("Una mañana entera para dormir"),
+    _("Calcetines. Los suyos están cosidos"),
+    _("Un casco. De verdad, no de papel"),
+    _("¡¡UN PERRO!! (idea de Raiha)"),
+    _("Un pastel. Él lo comparte"),
+]
+
+image album_cumple_siguiente = "ui/album/album_cumple_siguiente.webp"
+
+transform album_final_escrito(xy, anclaje, espera=0):
+    pos xy anchor (anclaje, 0.5)
+    alpha 0.0
+    pause espera
+    linear 0.45 alpha 1.0
+
+
+## Ninguna línea: solo lo que escriben ellas mientras él duerme. Cada clic adelanta una pausa.
+label album_cumple_final:
+
+    $ quick_menu = False
+    window hide
+
+    ## Las dos páginas de hoy, con la foto ya pegada.
+    scene album_cumple_libro
+    $ renpy.show("album_cumple_lamina", what=album_cumple_lamina(), tag="album_cumple_lamina")
+    $ renpy.show("album_cumple_foto_hoy", what=album_cumple_foto_hoy(), tag="album_cumple_foto_hoy")
+    $ renpy.show("album_cumple_creditos", what=album_cumple_creditos_lamina(), tag="album_cumple_creditos")
+    with Dissolve(1.5)
+
+    pause 2.5
+
+    ## Alguien pasa la hoja.
+    play sound "audio/sfx/pagina.mp3"
+    scene album_cumple_siguiente
+    with pagina
+
+    pause 1.0
+
+    $ album_final_escribe("album_final_titulo", _("¿Qué le regalamos?"), 50, (530, 186))
+
+    pause 1.3
+
+    $ album_final_regalo(0)
+    pause 1.5
+
+    $ album_final_regalo(1)
+    pause 1.5
+
+    $ album_final_regalo(2)
+    pause 1.5
+
+    $ album_final_regalo(3)
+    pause 1.5
+
+    $ album_final_regalo(4)
+    pause 1.5
+
+    if chat_cumple_respuesta == "deseo":
+        $ album_final_escribe("album_final_deseo", _("Él: «Otro como el de hoy»"), 33, (232, 760), 0.0)
+        pause 1.5
+
+    $ album_final_escribe("album_final_fecha", _("15 de abril"), 74, (1395, 240))
+    pause 1.3
+
+    ## El hueco, vacío: el de la foto que falta.
+    $ album_cumple_hueco()
+    pause 1.5
+
+    $ album_final_escribe("album_final_nombre", "[mc]", 60, (1395, 722))
+    pause 1.5
+
+    $ album_final_escribe("album_final_faltan", _("¡¡Faltan 344!!"), 44, (1395, 806))
+    pause 3.5
+
+    ## Y se cierra, con la foto dentro. Última imagen del capítulo.
+    play sound "audio/sfx/pagina.mp3"
+    scene album_cumple_tapa
+    with pagina
+
+    ## Para su cuadro de la Galería (U14).
+    $ renpy.mark_image_seen("cap2_album_cierre")
+
+    pause 2.5
+
+    stop music fadeout 4.0
+
+    scene bg_negro
+    with Dissolve(2.5)
+
+    pause 1.0
+
+    $ quick_menu = True
+    window auto
+
+    return
+
+
+## PRUEBA — consola (Shift+O), en una partida de prueba: jump album_final_prueba
+label album_final_prueba:
+
+    call album_cumple_final from _call_album_cumple_final_prueba
+
+    return
+
+
+################################################################################
+##  LOS REGALOS DE PAPÁ — Mov. 16
+##
+##  La otra mitad de los cinco de G11: misma animación (U22), en papel gris y con su etiqueta.
+##  Después, el regalo de Maruo se aparta y llega a su lado el que le hizo él a esa hermana.
+##
+##      call regalo_papa("nino")        # cae, se abre y sale; se queda en pantalla
+##      call regalo_mitad("nino")       # los dos juntos: el de él (izquierda) y el de Maruo
+##      call regalo_diez                # los diez, por parejas
+##      call regalo_cerrar              # el mismo de G11
+##
+##  Arte en ui/album/ (herramientas/generar_regalos_papa.py): regalo_papa_*.png.
+##  Ichika recibe un sobre; la caja de Yotsuba es la más pequeña.
+##  Prueba: consola (Shift+O) → jump regalo_papa_prueba
+################################################################################
+
+## (caída, espera, tapa, subida), en segundos. Aquí Itsuki abre con cuidado: el pastel no se inclina.
+define REGALO_PAPA_RITMO = {
+    "itsuki":  (0.45, 0.60, 1.30, 1.00),
+    "nino":    (0.25, 0.60, 0.60, 1.00),
+    "miku":    (0.30, 0.90, 1.20, 1.00),
+    "ichika":  (0.70, 0.50, 0.60, 0.80),
+    "yotsuba": (0.40, 1.30, 0.80, 0.90),
+}
+define REGALO_PAPA_SFX = {
+    "itsuki":  [("cae", "taza_mesa.mp3", 0.9), ("tapa", "hoja.mp3", 0.6)],
+    "nino":    [("cae", "lapiz_mesa.mp3", 1.6), ("tapa", "hoja.mp3", 1.0), ("sale", "crujido.ogg", 0.7)],
+    "miku":    [("cae", "mochila_suelo.mp3", 0.9), ("tapa", "hoja.mp3", 0.5), ("sale", "pagina.mp3", 1.0)],
+    "ichika":  [("cae", "papel_mesa.mp3", 0.5), ("tapa", "hoja.mp3", 0.8)],
+    "yotsuba": [("cae", "lapiz_mesa.mp3", 0.5), ("tapa", "hoja.mp3", 0.6), ("sale", "llavero.ogg", 0.8)],
+}
+## Las parejas del cuadro final, en el orden en que se abren.
+define REGALO_PAPA_ORDEN = ["itsuki", "nino", "miku", "ichika", "yotsuba"]
+
+
+transform regalo_aparta(xy0, xy1, t):
+    pos xy0 anchor (0.5, 0.5) zoom 1.0
+    ease t pos xy1 zoom 0.92
+
+transform regalo_llega(x1, y1, espera, t):
+    xpos -320 ypos y1 anchor (0.5, 0.5) zoom 0.92
+    pause espera
+    easein t xpos x1
+
+transform regalo_pareja(xy, espera):
+    pos xy anchor (0.5, 0.5) zoom 0.64
+    alpha 0.0 yoffset -70
+    pause espera
+    parallel:
+        linear 0.20 alpha 1.0
+    parallel:
+        easein 0.35 yoffset 0
+
+
+init 600 python:
+
+    def regalo_papa_lamina(h, animada=False):
+        """El regalo de Maruo para h. animada = la caja (o el sobre) cae y se abre."""
+        color = hub_claro(PETALO_COLOR[h], 0.30)
+        rayos = Transform(regalo_archivo("regalo_rayos"), matrixcolor=TintMatrix(color))
+        regalo = regalo_archivo("regalo_papa_" + h)
+        centro = (960, 270)
+        if not animada:
+            return Fixed(
+                Transform(Solid("#1B1220"), alpha=0.62),
+                At(rayos, regalo_quieto(centro, 0, 1.0, 0.85)),
+                At(regalo, regalo_quieto(centro, 0, 1.0, 1.0)),
+                xysize=(1920, 1080))
+        t_cae, t_espera, t_tapa, t_sube = REGALO_PAPA_RITMO[h]
+        sale = t_cae + 0.14 + t_espera + t_tapa * 0.6
+        caja = (960, 400)
+        tam = 1.0
+        if h == "yotsuba":
+            tam = 0.5
+        capas = [
+            At(Solid("#1B1220"), regalo_velo(0.62)),
+            At(rayos, regalo_brilla(centro, sale)),
+            SnowBlossom("ui/caida_" + h + "_flor.png", count=6, border=50, yspeed=(60, 130), xspeed=(-30, 30)),
+        ]
+        if h == "ichika":
+            tapa = regalo_archivo("regalo_papa_sobre_tapa")
+            frente = regalo_archivo("regalo_papa_sobre_frente")
+        else:
+            tapa = regalo_archivo("regalo_papa_tapa")
+            ## La etiqueta: el nombre de la hermana no se traduce.
+            frente = Fixed(
+                regalo_archivo("regalo_papa_frente"),
+                Text(h.capitalize(), font="DejaVuSans.ttf", size=40, kerning=3, color="#3A4150", pos=(500, 590), anchor=(0.5, 0.5)),
+                xysize=(1000, 800))
+            dentro = Transform(regalo_archivo("regalo_papa_dentro"), zoom=tam)
+            capas.append(At(dentro, regalo_cae(caja, 0, t_cae)))
+        capas.append(At(regalo, regalo_sube(centro, sale, t_sube)))
+        capas.append(At(Transform(frente, zoom=tam), regalo_cae(caja, 0, t_cae)))
+        capas.append(At(Transform(tapa, zoom=tam), regalo_tapa_sale(caja, 0, t_cae, t_espera, t_tapa)))
+        return Fixed(*capas, xysize=(1920, 1080))
+
+    def regalo_mitad_lamina(h, animada=False):
+        """Los dos regalos de h: el de él, a la izquierda; el de Maruo, a la derecha."""
+        color = hub_claro(PETALO_COLOR[h], 0.30)
+        rayos = Transform(regalo_archivo("regalo_rayos"), matrixcolor=TintMatrix(color))
+        suyo = regalo_archivo("regalo_" + h)
+        papa = regalo_archivo("regalo_papa_" + h)
+        izq, der = (660, 300), (1260, 300)
+        if animada:
+            suyo = At(suyo, regalo_llega(izq[0], izq[1], 0.15, 0.60))
+            papa = At(papa, regalo_aparta((960, 270), der, 0.60))
+        else:
+            suyo = At(suyo, regalo_quieto(izq, 0, 0.92, 1.0))
+            papa = At(papa, regalo_quieto(der, 0, 0.92, 1.0))
+        return Fixed(
+            Transform(Solid("#1B1220"), alpha=0.62),
+            At(rayos, regalo_quieto((960, 300), 0, 1.0, 0.85)),
+            papa,
+            suyo,
+            xysize=(1920, 1080))
+
+    def regalo_diez_lamina(animada=False):
+        """Los diez, por parejas: arriba los de él, abajo los de Maruo."""
+        capas = [Transform(Solid("#1B1220"), alpha=0.62)]
+        for k, h in enumerate(REGALO_PAPA_ORDEN):
+            x = 230 + 365 * k
+            for fila, ruta, y in ((0, "regalo_" + h, 205), (1, "regalo_papa_" + h, 560)):
+                if animada:
+                    capas.append(At(regalo_archivo(ruta), regalo_pareja((x, y), 0.30 * k + 0.15 * fila)))
+                else:
+                    capas.append(At(regalo_archivo(ruta), regalo_quieto((x, y), 0, 0.64, 1.0)))
+        return Fixed(*capas, xysize=(1920, 1080))
+
+    def regalo_poner(lamina):
+        renpy.show("regalo", what=lamina, tag="regalo", zorder=90)
+
+
+label regalo_papa(quien):
+
+    $ regalo_anima = citac_animar()
+
+    $ regalo_poner(regalo_papa_lamina(quien, regalo_anima))
+
+    if regalo_anima:
+
+        $ regalo_suena(REGALO_PAPA_RITMO[quien], REGALO_PAPA_SFX[quien])
+
+        $ renpy.pause(sum(REGALO_PAPA_RITMO[quien]) + 0.35)
+
+    else:
+
+        with dissolve
+
+    return
+
+
+label regalo_mitad(quien):
+
+    $ regalo_anima = citac_animar()
+
+    $ regalo_poner(regalo_mitad_lamina(quien, regalo_anima))
+
+    if regalo_anima:
+
+        $ renpy.play(["<silence 0.55>", "audio/sfx/acierto.mp3"], channel="audio", relative_volume=0.6)
+
+        $ renpy.pause(0.90)
+
+    else:
+
+        with dissolve
+
+    return
+
+
+label regalo_diez:
+
+    $ regalo_anima = citac_animar()
+
+    $ regalo_poner(regalo_diez_lamina(regalo_anima))
+
+    if regalo_anima:
+
+        $ renpy.pause(1.90)
+
+    else:
+
+        with dissolve
+
+    return
+
+
+## PRUEBA — consola (Shift+O), en una partida de prueba: jump regalo_papa_prueba
+label regalo_papa_prueba:
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    $ regalo_h = renpy.display_menu([("Itsuki", "itsuki"), ("Nino", "nino"), ("Miku", "miku"), ("Ichika", "ichika"), ("Yotsuba", "yotsuba"), ("Los diez", "diez"), ("Salir", "")])
+
+    if not regalo_h:
+
+        return
+
+    if regalo_h == "diez":
+
+        call regalo_diez from _call_regalo_diez_prueba
+
+    else:
+
+        call regalo_papa(regalo_h) from _call_regalo_papa_prueba
+
+        narrador "Un clic para ver las dos mitades."
+
+        call regalo_mitad(regalo_h) from _call_regalo_mitad_prueba
+
+    narrador "Un clic para seguir."
+
+    call regalo_cerrar from _call_regalo_cerrar_papa_prueba
+
+    jump regalo_papa_prueba
+
+
+################################################################################
+##  MOV. 14 · EL FOTÓGRAFO
+################################################################################
+
 label cap2_cumple_g13:
+
+    play music cumpleanos if_changed fadeout 1.5 fadein 1.5
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    narrador "Ya era tarde. En la sala quedaban globos a medio desinflar. Y cinco hermanas, igual."
+
+    show ichika c2_neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_calla(0.50)
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with dissolve
+
+    if ichika_beat_cap2 == "fria":
+
+        narrador "Raiha estaba en el baño, lavándose las manos. Ichika ya recogía los vasos."
+
+    else:
+
+        narrador "Raiha estaba en el baño, lavándose las manos. Ichika ya había elegido cojín."
+
+    play sound audio.sfx_toque_puerta volume 1.5
+
+    narrador "Entonces alguien tocó la puerta."
+
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "¿Quién viene a estas horas?"
+
+    show nino c2_neutral at pj_calla(0.30)
+    show itsuki c2_orgullosa at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Que traiga comida. Que traiga comida."
+
+    show itsuki c2_orgullosa at pj_calla(0.90)
+    show yotsuba c2_saludando at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "¡Abro yo!"
+
+    play sound audio.sfx_puerta_abre volume 1.0
+
+    narrador "Abrió. Y oí una voz que conozco demasiado bien."
+
+    isanari "¡Buenas noches! ¿Es aquí la boda de las cinco novias?"
+
+    mc_pensamiento "No."
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_neutral at pj_calla(0.60)
+    show yotsuba c2_saludando at pj_habla(0.75)
+    show itsuki c2_orgullosa at pj_calla(0.90)
+    with mover
+
+    show yotsuba c2_saludando at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.10)
+    with dissolve
+
+    isanari "Perdón. El cumpleaños de las cinco hermanas. Se me mezclan los trabajos."
+
+    ## Cobra «¡Y se peinó!» (Mov. 1) y «Una familia. Muy numerosa» (víspera, Mov. 5).
+
+    show isanari sonriendo at pj_calla(0.10)
+    with disolucion_lenta
+
+    narrador "Era mi padre. Con la cámara al cuello, una lámpara al hombro y una maleta en cada mano."
+
+    mc_pensamiento "Se había peinado. O eso creía él."
+
+    mc_pensamiento "«Una familia. Muy numerosa.» Anoche me lo contó a la cara, y no le di más vueltas."
+
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Vengo a hacer la foto. Me contrataron para esta noche."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show ichika c2_sonriendo at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "¿Un fotógrafo de verdad? ¿Para nosotras?"
+
+    ## Cobra «¡¡La próxima, con fotógrafo incluido!!» (chat del Evento 6).
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show yotsuba c2_radiante at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Lo pedí yo! ¡En el grupo! ¡El día que aprobamos los exámenes!"
+
+    show yotsuba c2_radiante at pj_calla(0.75)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Lo pediste en un chat de seis personas. Ahí no hay fotógrafos."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Tardó un poco. Pero funcionó."
+
+    ## --- «Mucho gusto» ---
+
+    narrador "Mi padre las saludó una por una, con una reverencia cada vez. A mí me tendió la mano."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Encantado. ¿Y este joven quién es?"
+
+    show isanari sonriendo at pj_calla(0.10)
+    with disolucion_lenta
+
+    narrador "Me guiñó un ojo. Tuve dos segundos para decidir."
+
+    mc_pensamiento "Si contaba la verdad, me esperaba una noche entera de anécdotas. Le di la mano."
+
+    mc "El tutor. Mucho gusto."
+
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "¡El tutor! ¿Y te pagan bien?"
+
+    mc "No me quejo."
+
+    isanari "Pues cómprate otra camisa."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show nino c2_sonriendo at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Por fin alguien se lo dice."
+
+    ## --- La prueba de luz: las nombra sin que nadie se las presente ---
+
+    show nino c2_sonriendo at pj_calla(0.45)
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "A ver, las cinco. Quietas ahí, que voy a probar la luz."
+
+    play sound audio.sfx_interruptor volume 1.0
+
+    narrador "Encendió la lámpara. Cinco caras iguales parpadearon a la vez."
+
+    mc_pensamiento "Ahora venía lo de siempre: que cuál es cuál, que qué parecidas."
+
+    isanari "Ichika, un paso a la derecha. Nino, no frunzas el ceño. Miku, levanta la barbilla."
+
+    isanari "Yotsuba, quieta. Más quieta. Itsuki, eso es una lámpara. No se come."
+
+    narrador "Las cinco se quedaron heladas. Y no era por la foto."
+
+    show isanari neutral at pj_calla(0.10)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Disculpe. Todavía no nos hemos presentado."
+
+    narrador "Mi padre se dio cuenta. Yo me puse a mirar la pecera. Un pez me miraba con lástima."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Nadie acierta a la primera."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show ichika c2_guino at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Nuestro tutor tardó semanas. Y venía todas las tardes."
+
+    show ichika c2_guino at pj_calla(0.30)
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Es el oficio. Tengo muy buen ojo."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Nadie tiene tan buen ojo."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "He fotografiado más de 200 bodas."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "¿Y se sabía el nombre de las novias antes de llegar?"
+
+    narrador "Mi padre buscó una respuesta. Yo busqué la puerta. Entonces se abrió la del baño."
+
+    hide isanari
+    show itsuki c2_neutral at pj_calla(0.90)
+    show raiha hablando at pj_habla(0.10)
+    with dissolve
+
+    raiha "¡Ya me lavé las...!"
+
+    show raiha emocionada at pj_habla(0.10)
+    with disolucion_lenta
+
+    raiha "¿¡Papá!?"
+
+    narrador "El pez dio media vuelta y se escondió. Me habría ido con él."
+
+    show raiha emocionada at pj_calla(0.10)
+    show yotsuba c2_saludando at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¿¡Papá!? ¿¡Es el papá de Raiha!?"
+
+    show yotsuba c2_saludando at pj_calla(0.75)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Entonces también es el de..."
+
+    mc "Sí."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿¡Y le diste la mano!? ¿¡«Mucho gusto»!?"
+
+    mc "Fue un reflejo."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show raiha preocupada at pj_habla(0.10)
+    with disolucion_lenta
+
+    raiha "¿Le diste la mano a papá?"
+
+    hide raiha
+    show isanari sonriendo at pj_habla(0.10)
+    with dissolve
+
+    isanari "Un buen apretón de manos. Estoy orgulloso."
+
+    ## --- «En mi casa se cena con ustedes» ---
+
+    show isanari sonriendo at pj_calla(0.10)
+    show itsuki c2_orgullosa at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Señor Uesugi, es un honor. Su hija hace unas bolitas de arroz extraordinarias."
+
+    show itsuki c2_orgullosa at pj_calla(0.90)
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Lo sé. Esta mañana me dejó probar dos. Por la tercera me pegó en la mano."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show ichika c2_sonriendo at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Por eso se sabía nuestros nombres."
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Claro. En mi casa se cena con ustedes todas las noches."
+
+    show isanari neutral at pj_calla(0.10)
+    show yotsuba c2_neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¿Con nosotras?"
+
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Que si Nino gritó. Que si Ichika se durmió de pie. Que si Miku corrigió un libro."
+
+    isanari "Que si Itsuki repitió otro plato. Que si Yotsuba se cayó de una silla que no se movía."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show yotsuba c2_sonrojada at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Se movía un poco!"
+
+    mc "Yo no hablo tanto."
+
+    show yotsuba c2_sonrojada at pj_calla(0.75)
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Él habla poco. Pero cuando habla, habla de ustedes. Así acierta cualquiera."
+
+    narrador "Se me quedaron mirando las cinco. Busqué al pez. Seguía escondido."
+
+    ## --- Las pistas de la víspera: solo las de sus citas cálidas ---
+
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Y lo que no cuenta, se le nota."
+
+    mc "Papá."
+
+    isanari "Estoy trabajando, hijo. No me distraigas."
+
+    if contar_ramas_cap("calida", 2) > 0:
+
+        if ichika_visitada_cap2 and ichika_rama_cap2 == "calida":
+
+            isanari "La lámpara de su cuarto. Hasta las dos de la mañana. ¿De quién es la culpa?"
+
+            narrador "Ichika levantó la mano, muy despacio."
+
+            show isanari sonriendo at pj_calla(0.10)
+            show ichika c2_sonrojada at pj_habla(0.30)
+            with disolucion_lenta
+
+            ichika "...Mándeme a mí el recibo."
+
+            show ichika c2_sonrojada at pj_calla(0.30)
+            show isanari sonriendo at pj_habla(0.10)
+            with disolucion_lenta
+
+            isanari "Ni hablar. Es el único recibo que pago contento."
+
+        if nino_visitada_cap2 and nino_rama_cap2 == "calida":
+
+            isanari "Un día volvió con el cuello perfecto. Y en mi casa nadie sabe doblar un cuello."
+
+            show isanari sonriendo at pj_calla(0.10)
+            show nino c2_sonrojada at pj_habla(0.45)
+            with disolucion_lenta
+
+            nino "¿Y usted por qué lo deja salir así?"
+
+            show nino c2_sonrojada at pj_calla(0.45)
+            show isanari sonriendo at pj_habla(0.10)
+            with disolucion_lenta
+
+            isanari "Porque siempre vuelve mejor de como salió."
+
+            narrador "Nino venía lista para regañarlo. Se quedó sin nada que regañar."
+
+        if miku_visitada_cap2 and miku_rama_cap2 == "calida":
+
+            isanari "Los tambores. Estudia con tambores. Ya me los sé enteros."
+
+            narrador "Los tarareó. Se saltó la mitad, pero con mucho sentimiento."
+
+            show isanari sonriendo at pj_calla(0.10)
+            show miku c2_sonriendo at pj_habla(0.60)
+            with disolucion_lenta
+
+            miku_c2 "¿Y qué ve cuando los oye?"
+
+            show miku c2_sonriendo at pj_calla(0.60)
+            show isanari sonriendo at pj_habla(0.10)
+            with disolucion_lenta
+
+            isanari "¿Yo? La cara de mi hijo. Mira por la ventana y no pasa la página."
+
+            show isanari sonriendo at pj_calla(0.10)
+            show miku c2_sonrojada at pj_habla(0.60)
+            with disolucion_lenta
+
+            miku_c2 "Yo tampoco la paso."
+
+            show miku c2_sonrojada at pj_calla(0.60)
+            with disolucion_lenta
+
+        if yotsuba_visitada_cap2 and yotsuba_rama_cap2 == "calida":
+
+            isanari "Y cuatro días lavando los platos con una sola mano."
+
+            narrador "Yotsuba escondió las dos suyas detrás de la espalda."
+
+            show isanari sonriendo at pj_calla(0.10)
+            show yotsuba c2_sonrojada at pj_habla(0.75)
+            with disolucion_lenta
+
+            yotsuba "¡Yo no sé nada de ninguna mano!"
+
+            show yotsuba c2_sonrojada at pj_calla(0.75)
+            show ichika c2_guino at pj_habla(0.30)
+            with disolucion_lenta
+
+            ichika "Nadie te ha preguntado, Yotsuba."
+
+            show ichika c2_guino at pj_calla(0.30)
+            with disolucion_lenta
+
+        if itsuki_visitada_cap2 and itsuki_rama_cap2 == "calida":
+
+            isanari "Y la cara que pone cuando huele a salsa."
+
+            show isanari sonriendo at pj_calla(0.10)
+            show itsuki c2_neutral at pj_habla(0.90)
+            with disolucion_lenta
+
+            itsuki "¿Qué cara?"
+
+            narrador "Mi padre la imitó: los ojos entrecerrados y una sonrisa de tonto."
+
+            show itsuki c2_sonrojada at pj_habla(0.90)
+            with disolucion_lenta
+
+            itsuki "...Yo pongo la misma."
+
+            show itsuki c2_sonrojada at pj_calla(0.90)
+            with disolucion_lenta
+
+        mc_pensamiento "Llevaba semanas guardándome todo eso. Mi padre lo soltó en un minuto."
+
+        show isanari sonriendo at pj_calla(0.10)
+        with disolucion_lenta
+
+    else:
+
+        isanari "El otro día se rió solo, lavando los platos."
+
+        show isanari sonriendo at pj_calla(0.10)
+        show ichika c2_guino at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "¿Y de qué se reía?"
+
+        mc "De un chiste."
+
+        show ichika c2_guino at pj_calla(0.30)
+        show miku c2_neutral at pj_habla(0.60)
+        with disolucion_lenta
+
+        miku_c2 "Tú no te sabes ningún chiste."
+
+        show miku c2_neutral at pj_calla(0.60)
+        show isanari sonriendo at pj_habla(0.10)
+        with disolucion_lenta
+
+        isanari "¡Eso mismo le contesté yo!"
+
+        show isanari sonriendo at pj_calla(0.10)
+        show yotsuba c2_radiante at pj_habla(0.75)
+        with disolucion_lenta
+
+        yotsuba "¡Se ríe de nosotras! ¡Qué bien!"
+
+        mc_pensamiento "No lo negué. Fue peor."
+
+        show yotsuba c2_radiante at pj_calla(0.75)
+        with disolucion_lenta
+
+    ## --- Montar el equipo: cada una con lo suyo ---
+
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Bueno. A trabajar. Necesito diez minutos y un enchufe."
+
+    narrador "Abrió las maletas en medio de la sala. Las cinco se acercaron a mirar. A eso lo llaman ayudar."
+
+    show isanari neutral at pj_calla(0.10)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Esa cámara tiene marcas. ¿Estuvo en alguna batalla?"
+
+    show miku c2_neutral at pj_calla(0.60)
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "En un bautizo. Fue terrible."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "¿Y en esa otra maleta qué hay?"
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Una impresora."
+
+    narrador "A Itsuki se le fue toda la esperanza por los hombros."
+
+    hide isanari
+    show raiha hablando at pj_habla(0.10)
+    with dissolve
+
+    raiha "¡Es la de las bodas! ¡Saca las fotos ahí mismo, para los invitados!"
+
+    show raiha hablando at pj_calla(0.10)
+    show yotsuba c2_radiante at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¿¡Ahí mismo!? ¿¡Hoy!? ¡Voy por el álbum!"
+
+    play sound audio.sfx_correr volume 1.0
+
+    hide yotsuba
+    with dissolve
+
+    narrador "Subió la escalera de dos en dos. Nino sujetó la lámpara para que no se cayera."
+
+    if ichika_beat_cap2 == "fria":
+
+        show ichika c2_sonriendo at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "¿Le traigo un té, señor Uesugi? ¿Agua? ¿Un cojín?"
+
+        hide raiha
+        show ichika c2_sonriendo at pj_calla(0.30)
+        show isanari neutral at pj_habla(0.10)
+        with dissolve
+
+        isanari "Lo que quiero es que te sientes. Me vas a salir movida."
+
+        show isanari neutral at pj_calla(0.10)
+        show ichika c2_guino at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "Esa es otra hermana."
+
+    else:
+
+        show ichika c2_sonriendo at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "Señor Uesugi, ¿en la foto hay que estar de pie?"
+
+        hide raiha
+        show ichika c2_sonriendo at pj_calla(0.30)
+        show isanari sonriendo at pj_habla(0.10)
+        with dissolve
+
+        isanari "¿Por qué lo preguntas?"
+
+        show isanari sonriendo at pj_calla(0.10)
+        show ichika c2_guino at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "Por nada. Por mi salud."
+
+    ## Cobra «La que tienes últimamente» (víspera, Mov. 5).
+
+    narrador "Mi padre pasó por mi lado con un cable en la mano y bajó la voz."
+
+    show ichika c2_guino at pj_calla(0.30)
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Ahí está otra vez."
+
+    mc "¿El qué?"
+
+    isanari "La cara de anoche."
+
+    narrador "Siguió desenrollando el cable y no esperó a que le contestara."
+
+    ## --- El cliente ---
+
+    play music extraneza fadeout 2.0 fadein 2.0
+
+    show isanari neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Oiga. ¿Y a usted quién lo contrató?"
+
+    show nino c2_neutral at pj_calla(0.45)
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "El cliente."
+
+    show isanari neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿Qué cliente?"
+
+    show nino c2_neutral at pj_calla(0.45)
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Uno muy serio. Me llamó tres veces para confirmar la hora."
+
+    show isanari sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "Y una cuarta, para preguntarme si la corbata era obligatoria."
+
+    narrador "Nino soltó la lámpara. Ninguna se rió."
+
+    show isanari sonriendo at pj_calla(0.10)
+    show ichika c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Corbata."
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Nuestro padre trabaja el 5 de mayo. Todos los años. Pide él la guardia."
+
+    show yotsuba c2_neutral at pj_calla(0.75)
+    with dissolve
+
+    narrador "Yotsuba volvía con el álbum en brazos. Se paró en el último escalón."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show yotsuba c2_sonriendo at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Pero nos escribe! ¡Nunca se le olvida! ¡Siempre es el primero!"
+
+    show yotsuba c2_sonriendo at pj_calla(0.75)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "«Felicidades.» Una palabra. Para las cinco."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Así que será otro. O le habrá salido una urgencia. Siempre le sale una."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show isanari neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    isanari "A mí me confirmó que venía."
+
+    show isanari neutral at pj_calla(0.10)
+    with disolucion_lenta
+
+    narrador "Ninguna contestó. Yotsuba dejó el álbum en la mesa, con mucho cuidado."
+
+    narrador "Ichika miró la puerta. Después, Itsuki. Al final la estábamos mirando todos."
+
+    play sound audio.sfx_toque_puerta volume 1.0
+
+    narrador "Dos golpes secos, exactamente iguales."
+
+    narrador "Nadie se levantó."
+
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "...Él tiene llave."
+
+    jump cap2_cumple_m15
+
+
+################################################################################
+##  MOV. 15 · PAPÁ VUELVE A CASA
+################################################################################
+
+label cap2_cumple_m15:
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_calla(0.50)
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with dissolve
+
+    narrador "Fue a abrir Nino. Caminó hasta la puerta como si quedara lejísimos."
+
+    play sound audio.sfx_puerta_abre volume 1.0
+
+    play music contrato fadeout 1.5 fadein 1.5 volume 0.6
+
+    narrador "Maruo estaba en el pasillo. Traje oscuro, corbata, y una bolsa enorme en cada mano."
+
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Tienes llave."
+
+    maruo "Sí."
+
+    nino "¿Y por qué tocas? Esta es tu casa."
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show nino c2_neutral at pj_habla(0.45)
+    show miku c2_neutral at pj_calla(0.60)
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with mover
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with dissolve
+
+    maruo "Se oía una fiesta. No sabía si debía entrar."
+
+    narrador "Nino no le contestó. Abrió la puerta del todo y se hizo a un lado."
+
+    narrador "Maruo entró. Las otras cuatro se habían puesto en fila, muy derechas, sin darse cuenta."
+
+    maruo "Feliz cumpleaños."
+
+    ## Cobra «Una palabra. Para las cinco.» (Mov. 14).
+
+    show maruo neutral at pj_calla(0.10)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Son dos palabras."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show ichika c2_guino at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "El año pasado fue una. Vamos mejorando."
+
+    show ichika c2_guino at pj_calla(0.30)
+    show yotsuba c2_radiante at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Viniste! ¡Viniste de verdad! ¡Y con corbata!"
+
+    show yotsuba c2_radiante at pj_calla(0.75)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "El fotógrafo no me aclaró si era obligatoria."
+
+    narrador "Yotsuba iba a abrazarlo. Se frenó a medio paso y le dio un apretón de manos."
+
+    maruo "Gracias por recibirme."
+
+    mc_pensamiento "Un padre y sus cinco hijas, dándose las gracias como en una reunión de trabajo."
+
+    narrador "Entonces Raiha se le plantó delante, con la tarjeta de la invitación en alto."
+
+    hide maruo
+    show raiha emocionada at pj_habla(0.10)
+    with dissolve
+
+    raiha "¡Buenas noches! ¡Soy Raiha! ¡Soy la invitada especial!"
+
+    show raiha hablando at pj_habla(0.10)
+    with disolucion_lenta
+
+    raiha "¿Usted es el papá de las cinco? ¿De las cinco a la vez?"
+
+    hide raiha
+    show maruo neutral at pj_habla(0.10)
+    with dissolve
+
+    maruo "A la vez."
+
+    hide maruo
+    show raiha preocupada at pj_habla(0.10)
+    with dissolve
+
+    raiha "Debe de estar cansadísimo."
+
+    hide raiha
+    show maruo neutral at pj_habla(0.10)
+    with dissolve
+
+    narrador "Maruo se lo pensó. Creo que nadie se lo había comentado nunca."
+
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "...Un poco."
+
+    ## --- El reencuentro · CG [NUEVO], PROVISIONAL · cg_reencuentro (candidato, A33): de «Nakano.» a «con uniforme» ---
+
+    ## Plano medio, de noche, en la sala decorada. Isanari, con las gafas en la frente y un cable al hombro, abre
+
+    ## los brazos; Maruo, de traje, le tiende la mano, muy recto. Ninguno cede. Entre los dos, la lámpara del
+
+    ## fotógrafo encendida. Sin las cinco ni el protagonista. Mientras no exista, la escena va con sprites.
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play music cotidiano fadeout 1.5 fadein 1.5 volume 0.6
+
+    narrador "Mi padre salió de detrás de la lámpara, con un cable enrollado en el hombro."
+
+    show isanari neutral at pj_habla(0.25)
+    show maruo neutral at pj_calla(0.75)
+    with dissolve
+
+    isanari "Nakano."
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Uesugi."
+
+    narrador "Uno abrió los brazos. El otro tendió la mano. Ninguno de los dos pensaba cambiar de idea."
+
+    narrador "Acabó siendo un apretón de manos con palmada en la espalda. La palmada la puso mi padre."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Llegas tarde, Maruo. En el instituto te habrías puesto una falta tú mismo."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Hubo un contratiempo."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "El ascensor sonó hace un buen rato. ¿Cuánto llevas ahí fuera?"
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo bajo at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "...Ocho minutos."
+
+    if e6_estado_entrada == "bueno":
+
+        ## Cobra «Una noche estuve diez minutos en el pasillo. No entré.» (e6_s2_bueno).
+
+        mc_pensamiento "En la semana de exámenes se quedó diez minutos en el pasillo, oyéndolas. No entró."
+
+        mc_pensamiento "Hoy le habían bastado ocho. Y había tocado la puerta."
+
+    else:
+
+        mc_pensamiento "Ocho minutos delante de su propia puerta, con una bolsa en cada mano."
+
+        mc_pensamiento "No supe si eran muchos o pocos. Pero al final había tocado."
+
+    show maruo bajo at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Por fin me vas a pagar algo. Llevo esperando desde el instituto."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Tú me debes once almuerzos, Isanari."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "¿Todavía los cuentas?"
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Doce. No conté el del festival."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Tienes canas."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Tú tienes las mismas gafas."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Las mismas. Nunca las pagué."
+
+    narrador "Mi padre se reía con toda la cara. Maruo no. Pero tardó mucho en soltarle la mano."
+
+    mc_pensamiento "Por un momento me los imaginé a los dos con uniforme."
+
+    ## --- Fin del tramo · cg_reencuentro ---
+
+    ## --- «¿Cenaste?» Cobra la llamada de las 11 (Cap. 1, interconexión 5) ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_neutral at pj_calla(0.60)
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show itsuki c2_neutral at pj_calla(0.90)
+    show maruo neutral at pj_calla(0.10)
+    with dissolve
+
+    narrador "Después ya nadie supo qué más hacer. Maruo seguía de pie junto a la entrada, como una visita."
+
+    show ichika c2_guino at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Papá, puedes pasar más adentro. No cobramos entrada."
+
+    narrador "Dio un paso. Uno solo."
+
+    show ichika c2_guino at pj_calla(0.30)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿Cenaste?"
+
+    mc_pensamiento "Una noche me llamó desde el hospital. Eran más de las 11."
+
+    mc_pensamiento "Solo quería saber si sus hijas habían cenado. Hoy se lo preguntaban a él."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "No hace falta que se molesten."
+
+    show maruo neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "No te pregunté eso."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "...No. No he cenado."
+
+    narrador "Las cinco se miraron. Ya no quedaba comida en toda la casa. De eso se había encargado Itsuki."
+
+    show maruo bajo at pj_calla(0.10)
+    show itsuki c2_sonrojada at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Lo busqué todo. Armarios, refrigerador y debajo del sofá. No queda nada."
+
+    ## Cobra los siete platos (beat de Yotsuba, Mov. 3).
+
+    show itsuki c2_sonrojada at pj_calla(0.90)
+    show yotsuba c2_neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "Apunté siete platos. Hace un mes. Los conté varias veces."
+
+    show yotsuba c2_sonrojada at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "Y el tuyo no lo conté."
+
+    show yotsuba c2_sonrojada at pj_calla(0.75)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Hiciste bien la cuenta. Nunca he venido."
+
+    narrador "No había ningún reproche en la frase. Por eso sonó peor."
+
+    show maruo neutral at pj_calla(0.10)
+    show yotsuba c2_neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Pues estaba mal! ¡Son ocho!"
+
+    play sound audio.sfx_correr volume 1.0
+
+    narrador "Corrió a la cocina y volvió con un plato limpio. Lo puso en la mesa con las dos manos."
+
+    show yotsuba c2_radiante at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Ocho!"
+
+    play sound audio.sfx_silla volume 1.0
+
+    narrador "Ichika arrastró una silla hasta ponérsela detrás."
+
+    show yotsuba c2_radiante at pj_calla(0.75)
+    show ichika c2_sonriendo at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Siéntate, papá."
+
+    if ichika_beat_cap2 == "fria":
+
+        show ichika c2_sonriendo at pj_calla(0.30)
+        show miku c2_neutral at pj_habla(0.60)
+        with disolucion_lenta
+
+        miku_c2 "Mira quién habla."
+
+        show miku c2_neutral at pj_calla(0.60)
+        with disolucion_lenta
+
+    else:
+
+        show ichika c2_guino at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "Hazme caso. De sentarse sé más que nadie en esta casa."
+
+        show ichika c2_guino at pj_calla(0.30)
+        with disolucion_lenta
+
+    narrador "Maruo se sentó. Delante tenía un plato muy limpio y completamente vacío."
+
+    narrador "Nino llevaba un rato sin hablar. De pronto se dio la vuelta y entró en la cocina."
+
+    ## --- El plato que Nino le guarda cada año ---
+
+    play music hogar fadeout 2.0 fadein 2.0 volume 0.6
+
+    play sound audio.sfx_manija volume 1.0
+
+    scene bg_cocina
+    with dissolve
+
+    narrador "Abrió el horno. Estaba apagado. Dentro había un plato tapado con otro plato."
+
+    narrador "Levantó el de arriba. Era una hamburguesa."
+
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_calla(0.50)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with dissolve
+
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "¿¡Estaba en el horno!? ¿¡Todo este tiempo!?"
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Revisaste los armarios, el refrigerador y el sofá. Ya sabía dónde no ibas a mirar."
+
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_habla(0.50)
+    with disolucion_lenta
+
+    miku_c2 "¿Y para quién la guardabas?"
+
+    show miku c2_neutral at pj_calla(0.50)
+    show nino c2_sonrojada at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Para nadie. Hice una de más."
+
+    narrador "Itsuki se había quedado muy quieta, mirando el plato."
+
+    show nino c2_sonrojada at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Nino. El 6 de mayo, cuando me levanto, siempre hay una hamburguesa en el horno."
+
+    itsuki "Todos los años. Es mi desayuno."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Ya lo sé."
+
+    show nino c2_neutral at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Yo creía que la dejabas para mí."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Era para papá. Pero él no venía, y tú te levantabas con hambre."
+
+    show nino c2_neutral at pj_calla(0.30)
+    with disolucion_lenta
+
+    narrador "Me di la vuelta. Maruo estaba en la puerta de la cocina. Se había levantado de la silla."
+
+    ## Cobra «Sobraba una silla» / «Y sobró comida» (Mov. 2, la mesa).
+
+    mc_pensamiento "Lo contaron ellas mismas en la merienda. El año pasado sobró una silla. Y sobró comida."
+
+    mc_pensamiento "No sobraban. Las dos eran para él."
+
+    scene bg_cocina
+    with dissolve
+
+    show maruo bajo at pj_habla(0.10)
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_calla(0.50)
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with dissolve
+
+    maruo "¿Todos los años?"
+
+    ## El primero fue el de los pudines: «No encontré ni una olla» (Mov. 13).
+
+    show maruo bajo at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "El primero no. Acabábamos de mudarnos y no encontraba ni una olla."
+
+    show nino c2_sonrojada at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Y no pongas esa cara. Es una hamburguesa. Está fría."
+
+    show nino c2_sonrojada at pj_calla(0.30)
+    show miku c2_neutral at pj_habla(0.50)
+    with disolucion_lenta
+
+    miku_c2 "La caliento yo."
+
+    show miku c2_neutral at pj_calla(0.50)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "A 160."
+
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_sonriendo at pj_habla(0.50)
+    with disolucion_lenta
+
+    miku_c2 "Ya lo sé. Esa lección me la aprendí."
+
+    show miku c2_sonriendo at pj_calla(0.50)
+    show itsuki c2_sonrojada at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Mañana desayunaré... otra cosa."
+
+    narrador "Le tembló la voz al final. Yotsuba le puso una mano en el hombro."
+
+    ## --- Come. Con cita de Nino cálida o tibia llevan miel; en lo demás, no ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_neutral at pj_calla(0.60)
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show itsuki c2_neutral at pj_calla(0.90)
+    show maruo neutral at pj_calla(0.10)
+    with dissolve
+
+    narrador "Comió despacio, con la espalda muy recta. Las cinco lo miraban desde el otro lado de la mesa."
+
+    if nino_visitada_cap2 and nino_rama_cap2 == "calida":
+
+        show maruo bajo at pj_habla(0.10)
+        with disolucion_lenta
+
+        maruo "Lleva miel."
+
+        show maruo bajo at pj_calla(0.10)
+        show nino c2_neutral at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "Una cucharada. ¿Cómo lo sabes?"
+
+        show nino c2_neutral at pj_calla(0.45)
+        show maruo bajo at pj_habla(0.10)
+        with disolucion_lenta
+
+        maruo "Las he comido antes. Hace muchos años. Se notaba al final."
+
+        narrador "Nino apretó un lazo entre los dedos. Esta vez no había ninguna cebolla a la que echarle la culpa."
+
+        show maruo bajo at pj_calla(0.10)
+        show nino c2_sonrojada at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "...Come. Que se enfría otra vez."
+
+    elif nino_visitada_cap2 and nino_rama_cap2 == "tibia":
+
+        show maruo bajo at pj_habla(0.10)
+        with disolucion_lenta
+
+        maruo "Lleva miel."
+
+        show maruo bajo at pj_calla(0.10)
+        show nino c2_neutral at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "La medida exacta. ¿Está igual?"
+
+        show nino c2_neutral at pj_calla(0.45)
+        show maruo bajo at pj_habla(0.10)
+        with disolucion_lenta
+
+        maruo "No. Esta la hiciste tú."
+
+        narrador "Nino se quedó pensando si eso era bueno. Maruo ya iba por la mitad del plato."
+
+        show maruo bajo at pj_calla(0.10)
+        show nino c2_sonrojada at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "...Se te va a enfriar otra vez."
+
+    else:
+
+        show maruo neutral at pj_habla(0.10)
+        with disolucion_lenta
+
+        maruo "Está buena."
+
+        show maruo neutral at pj_calla(0.10)
+        show nino c2_neutral at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "No hace falta que seas amable."
+
+        show nino c2_neutral at pj_calla(0.45)
+        show maruo neutral at pj_habla(0.10)
+        with disolucion_lenta
+
+        maruo "No soy amable. Está buena."
+
+        narrador "Nino se puso a buscar algo en un cajón. En ese cajón solo había manteles."
+
+        show maruo neutral at pj_calla(0.10)
+        show nino c2_sonrojada at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "...Pues come. Que se enfría otra vez."
+
+    narrador "No dejó ni una miga. Itsuki se acercó a comprobarlo."
+
+    show nino c2_sonrojada at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Gracias por la comida."
+
+    maruo "¿A qué hora se cena aquí el 5 de mayo?"
+
+    show maruo neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "A la de siempre."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "No sé cuál es."
+
+    narrador "Nadie supo qué cara poner. Nino fue la primera en hablar."
+
+    show maruo bajo at pj_calla(0.10)
+    show nino c2_sonrojada at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "...A las 7."
+
+    play sound audio.sfx_lapiz_raya volume 1.0
+
+    narrador "Maruo sacó una agenda negra, buscó el año que viene y lo apuntó."
+
+    show nino c2_sonrojada at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "A las 7."
+
+    ## --- La foto vieja, en todas las rutas. Ellas no la ven: reconocerían a su madre ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play music tregua fadeout 2.0 fadein 2.0 volume 0.6
+
+    narrador "Después, las cinco se fueron a la cocina a lavar el plato. Uno solo. Entre las cinco."
+
+    narrador "Tardaban mucho. Se oía el grifo, y de vez en cuando alguien se sonaba la nariz."
+
+    narrador "Mi padre aprovechó para sentarse delante de Maruo. Sacó un sobre viejo del bolsillo."
+
+    show isanari neutral at pj_habla(0.25)
+    show maruo neutral at pj_calla(0.75)
+    with dissolve
+
+    isanari "Encontré esto buscando la impresora. Estaba en el fondo de una caja."
+
+    ## --- CG [NUEVO], PROVISIONAL · cg_tres_foto (A20): hasta que Maruo se guarda la foto ---
+
+    ## Foto vieja, apaisada, con los bordes gastados. Dos estudiantes de uniforme: Isanari, rubio, riéndose y despeinado;
+
+    ## Maruo, muy serio y derecho. En medio, su profesora, joven, de pelo rojo oscuro y ojos azules, con camisa blanca:
+
+    ## mira a la cámara sin sonreír. Detrás, un aula. Sin letras. Mientras no exista, la escena va con sprites.
+
+    narrador "Era una foto de un aula. Dos chicos de uniforme. Uno se reía. El otro parecía estar en un funeral."
+
+    mc "¿Ese es usted, señor?"
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Sí."
+
+    mc "¿Se había muerto alguien?"
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Esa era su cara de estar contento."
+
+    narrador "Entre los dos había una mujer joven, de pelo rojo y ojos muy azules. Tampoco sonreía."
+
+    mc "¿Y ella?"
+
+    show isanari neutral at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Nuestra profesora. La única que nos aguantó a los dos."
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "A ti te aguantó. Yo no daba problemas."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari neutral at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Tú le dabas uno peor. No preguntabas nunca nada, aunque no lo entendieras."
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo bajo at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Ella se daba cuenta."
+
+    show maruo bajo at pj_calla(0.75)
+    show isanari neutral at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Ella se daba cuenta de todo. Nos dejaba castigados después de clase y se quedaba con nosotros."
+
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Nos aprobó a los dos. A él, con un 100. A mí, con mucha paciencia."
+
+    narrador "Mi padre le acercó la foto por encima de la mesa."
+
+    show isanari neutral at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Quédatela. Yo ya me la sé de memoria."
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "No es necesario."
+
+    narrador "Lo contestó mientras la guardaba. En el bolsillo de dentro de la chaqueta, junto al pecho."
+
+    ## --- Fin del tramo · cg_tres_foto (17 líneas) ---
+
+    if yotsuba_beat_cap2 == "calida" and ichika_beat_cap2 == "calida" and miku_beat_cap2 == "calida":
+
+        ## Siembra del Mov. 17: la foto que se secaba debajo del trapo (víspera, Mov. 5).
+
+        show maruo bajo at pj_habla(0.75)
+        with disolucion_lenta
+
+        maruo "¿Y la otra?"
+
+        show maruo bajo at pj_calla(0.75)
+        show isanari neutral at pj_habla(0.25)
+        with disolucion_lenta
+
+        isanari "Terminada. Cuando tú quieras."
+
+        narrador "Maruo miró hacia la cocina. Todavía se oía el grifo."
+
+        show isanari neutral at pj_calla(0.25)
+        show maruo bajo at pj_habla(0.75)
+        with disolucion_lenta
+
+        maruo "Después."
+
+        show maruo bajo at pj_calla(0.75)
+        with disolucion_lenta
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Entonces, con esto ya estamos en paz."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "No. Son doce almuerzos."
+
+    ## --- Puente al Mov. 16 ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play music cumpleanos fadeout 1.5 fadein 1.5
+
+    narrador "El grifo se cerró. Salieron las cinco, con los ojos rojos y un plato limpísimo."
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_sonriendo at pj_calla(0.60)
+    show yotsuba c2_sonriendo at pj_calla(0.75)
+    show itsuki c2_neutral at pj_calla(0.90)
+    show maruo neutral at pj_calla(0.10)
+    with dissolve
+
+    show ichika c2_sonriendo at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Es que insistimos mucho."
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show yotsuba c2_neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "Papá. ¿Y esas bolsas tan grandes?"
+
+    narrador "Seguían junto a la puerta. Con las prisas, nadie se había acordado de ellas."
+
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Los regalos."
+
+    narrador "Cinco caras de sorpresa. Nunca las había visto tan iguales."
+
+    show maruo neutral at pj_calla(0.10)
+    show itsuki c2_orgullosa at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "¿Alguno se come?"
+
+    show itsuki c2_orgullosa at pj_calla(0.90)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Uno."
+
+    jump cap2_cumple_m16
+
+
+################################################################################
+##  MOV. 16 · LA OTRA MITAD
+################################################################################
+
+label cap2_cumple_m16:
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_neutral at pj_calla(0.60)
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show itsuki c2_orgullosa at pj_calla(0.90)
+    show maruo neutral at pj_calla(0.10)
+    with dissolve
+
+    narrador "Maruo puso las dos bolsas en la mesa. Sacó cinco paquetes y los dejó en fila, a la misma distancia."
+
+    narrador "Estaban envueltos en papel gris. Cada uno llevaba una etiqueta con un nombre, escrita a máquina."
+
+    show ichika c2_guino at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Qué alegría de papel. Parece que nos llegó la cuenta de la luz."
+
+    show ichika c2_guino at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "El mío es el más grande. Solicito empezar yo."
+
+    ## --- Itsuki: el pastel entero (beat de Yotsuba: «Uno para mí sola») ---
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Ábrelo con cuidado. No se puede inclinar."
+
+    call regalo_papa("itsuki") from _call_regalo_papa_itsuki
+
+    narrador "Itsuki quitó el papel sin respirar. Era un pastel de fresa. Entero, redondo y con todas las fresas."
+
+    call regalo_cerrar from _call_regalo_cerrar_papa_itsuki
+
+    show maruo neutral at pj_calla(0.10)
+    show itsuki c2_radiante at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Un pastel. Uno para mí sola."
+
+    show itsuki c2_radiante at pj_calla(0.90)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "En la pastelería me preguntaron para cuántas personas. Respondí que para ti."
+
+    show maruo neutral at pj_calla(0.10)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Ichika, aléjate dos metros."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show ichika c2_sonriendo at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "¡Me caí en uno hace años! ¡Una sola vez!"
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Dos metros."
+
+    call regalo_mitad("itsuki") from _call_regalo_mitad_itsuki
+
+    if itsuki_visitada_cap2 and itsuki_rama_cap2 == "calida":
+
+        narrador "Buscó algo con la mirada. Su caja de almuerzo la tenía yo, llena de comida de los seis puestos."
+
+        call regalo_cerrar from _call_regalo_cerrar_mitad_itsuki
+
+        show itsuki c2_sonrojada at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Un trozo de este pastel cabría muy bien en mi caja. Cuando me la devuelvas."
+
+        mc "Te la devuelvo vacía. Eso prometí."
+
+        itsuki "...Pues no tardes."
+
+        show itsuki c2_sonrojada at pj_calla(0.90)
+        with disolucion_lenta
+
+    else:
+
+        narrador "Fue corriendo por la caja de almuerzo que le regalé yo y la puso al lado del pastel."
+
+        call regalo_cerrar from _call_regalo_cerrar_mitad_itsuki_1
+
+        show itsuki c2_orgullosa at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Cabe un trozo exacto. Ni una miga más. Parece que los hicieron juntos."
+
+        mc "Yo compré la caja en una tienda de la estación."
+
+        show itsuki c2_orgullosa at pj_calla(0.90)
+        with disolucion_lenta
+
+    ## --- Nino: el cuchillo japonés ---
+
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿Y este? Pesa."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Ese no lo sacudas."
+
+    call regalo_papa("nino") from _call_regalo_papa_nino
+
+    narrador "Dentro había una caja de madera. Nino levantó la tapa y se quedó sorprendida."
+
+    narrador "Era un cuchillo japonés. De los buenos. El que llevaba un mes pidiendo."
+
+    call regalo_cerrar from _call_regalo_cerrar_papa_nino
+
+    show maruo neutral at pj_calla(0.10)
+    show yotsuba c2_sonrojada at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Es el de la tienda! ¡Fuimos las cuatro a verlo! ¡Costaba más que nuestro sofá!"
+
+    show yotsuba c2_sonrojada at pj_calla(0.75)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Por eso te compramos el delantal."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show nino c2_sonrojada at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "...El delantal me gusta mucho de todas maneras."
+
+    narrador "Lo sostuvo en la mano. Encajaba tan bien que volvió a mirarlo."
+
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿Por qué no me queda grande? Todos me quedan grandes."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "El mango está hecho a tu medida. Le llevé un guante al artesano."
+
+    show maruo neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿Un guante mío?"
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "De Ichika. Es la misma mano."
+
+    show maruo neutral at pj_calla(0.10)
+    show ichika c2_guino at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "¡Así que no lo perdí! ¡Llevo tres semanas buscándolo!"
+
+    call regalo_mitad("nino") from _call_regalo_mitad_nino
+
+    narrador "Nino dejó el cuchillo en la mesa, justo al lado de la piedra de afilar que le regalé yo."
+
+    call regalo_cerrar from _call_regalo_cerrar_mitad_nino
+
+    hide maruo
+    show ichika c2_guino at pj_calla(0.30)
+    show raiha preocupada at pj_habla(0.10)
+    with dissolve
+
+    ## Cobra «Entonces va a tener dos cuchillos que cortan» (víspera, Mov. 2).
+
+    raiha "Hermanito. Con esa piedra, Nino va a tener dos cuchillos que cortan."
+
+    mc "Ya te lo avisé anoche."
+
+    raiha "Da más miedo ahora que los veo."
+
+    ## --- Miku: el libro de los estandartes ---
+
+    hide raiha
+    show maruo neutral at pj_habla(0.10)
+    with dissolve
+
+    narrador "Miku ya tenía el suyo en las piernas. Tocó el paquete con los dedos, de una esquina a la otra."
+
+    show maruo neutral at pj_calla(0.10)
+    show miku c2_sonriendo at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Es un libro. Es grande."
+
+    call regalo_papa("miku") from _call_regalo_papa_miku
+
+    narrador "Era el de los estandartes del Sengoku. Hacían falta las dos manos para abrirlo."
+
+    call regalo_mitad("miku") from _call_regalo_mitad_miku
+
+    narrador "Sacó la lupa que le regalé y la puso sobre la primera página. Se olvidó de todos nosotros."
+
+    call regalo_cerrar from _call_regalo_cerrar_mitad_miku
+
+    show miku c2_sonriendo at pj_calla(0.60)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Tengo una pregunta sobre la página 212."
+
+    narrador "Miku levantó la cabeza muy despacio."
+
+    show maruo neutral at pj_calla(0.10)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "¿Lo leíste?"
+
+    show miku c2_neutral at pj_calla(0.60)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Por las noches, cuando hacía de guardia. Completo."
+
+    maruo "Los mensajeros de Takeda llevaban un ciempiés en el estandarte. No entiendo por qué un ciempiés."
+
+    show maruo neutral at pj_calla(0.10)
+    show miku c2_radiante at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Porque un ciempiés solo camina hacia delante. Nunca retrocede."
+
+    show miku c2_radiante at pj_calla(0.60)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "...Ya veo. Tiene sentido."
+
+    show maruo bajo at pj_calla(0.10)
+    show miku c2_radiante at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Hay más. En la 215 hay una rana."
+
+    show miku c2_radiante at pj_calla(0.60)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "La rana tampoco la entendí."
+
+    narrador "Estuvieron así un buen rato, con la cabeza metida en el mismo libro. Nadie los interrumpió."
+
+    mc_pensamiento "Él no sabía cómo hablar con Miku. Así que se leyó 400 páginas para tener algo que preguntarle."
+
+    ## --- «Recibido»: cómo lo supo ---
+
+    show maruo bajo at pj_calla(0.10)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Un momento. El pastel, el cuchillo, el libro. ¿Cómo sabías lo que queríamos?"
+
+    show nino c2_neutral at pj_calla(0.45)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Recibí la lista."
+
+    show maruo neutral at pj_calla(0.10)
+    show yotsuba c2_neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¿¡La mía!? ¡Te la mandé hace un mes! ¡Y solo me contestaste «Recibido»!"
+
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "La había recibido."
+
+    narrador "Mi padre se tapó la cara con la mano. Le temblaban los hombros de la risa."
+
+    ## --- Ichika: el reposo hasta el mediodía ---
+
+    show maruo neutral at pj_calla(0.10)
+    show ichika c2_sonriendo at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "Entonces el mío no se puede comprar. Yo pedí dormir."
+
+    call regalo_papa("ichika") from _call_regalo_papa_ichika
+
+    narrador "El suyo era solo un sobre. Dentro había una hoja con el membrete del hospital y un sello rojo."
+
+    call regalo_cerrar from _call_regalo_cerrar_papa_ichika
+
+    show ichika c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "«La paciente Ichika Nakano debe guardar reposo absoluto hasta el mediodía.»"
+
+    ichika "«Válido una vez al mes. Firmado: doctor Nakano.»"
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "¿Eso es legal?"
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Es una receta."
+
+    show maruo neutral at pj_calla(0.10)
+    show ichika c2_radiante at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "¡Me recetaron dormir! ¡Voy a enmarcarla!"
+
+    narrador "Se rieron todas. Maruo esperó a que terminaran."
+
+    show ichika c2_radiante at pj_calla(0.30)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "No es una broma. Cuando vuelvo del hospital, la luz de tu cuarto sigue encendida."
+
+    narrador "Ichika seguía sonriendo, pero se le había olvidado para qué."
+
+    show maruo bajo at pj_calla(0.10)
+    show ichika c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "...¿Tanto se me nota?"
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Soy médico. Y soy tu padre. Debí darme cuenta antes."
+
+    if ichika_beat_cap2 == "fria":
+
+        narrador "Nino le quitó de las manos los vasos que llevaba. Ichika no se resistió."
+
+        show maruo bajo at pj_calla(0.10)
+        show nino c2_neutral at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "Ya oíste al médico."
+
+        show nino c2_neutral at pj_calla(0.45)
+        show ichika c2_sonrojada at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "Empiezo mañana. Te lo prometo. Mañana."
+
+    else:
+
+        narrador "Ichika dobló la hoja por la mitad y se la guardó pegada al pecho."
+
+        show maruo bajo at pj_calla(0.10)
+        show ichika c2_sonrojada at pj_habla(0.30)
+        with disolucion_lenta
+
+        ichika "...Gracias, papá."
+
+    ## Cobra «Habría comprado el liso» (Mov. 5).
+
+    call regalo_mitad("ichika") from _call_regalo_mitad_ichika
+
+    narrador "Después, para que no la viéramos así, se puso el antifaz. Los dos ojos pintados apuntaron a Maruo."
+
+    call regalo_cerrar from _call_regalo_cerrar_mitad_ichika
+
+    show ichika c2_guino at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "¿Te gusta? Había otro liso. Apostamos a que tú habrías comprado ese."
+
+    narrador "Maruo miró los ojos pintados. Los ojos pintados lo miraron a él. Duró bastante."
+
+    show ichika c2_guino at pj_calla(0.30)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "...Habría comprado el liso."
+
+    narrador "Las cinco se echaron a reír. Esta vez, Maruo no esperó a que terminaran: tosió para disimular."
+
+    ## --- Yotsuba: «Cuatro nombres. Yo tengo cinco hijas.» ---
+
+    play music yotsuba fadeout 2.0 fadein 2.0
+
+    narrador "Quedaba el más pequeño. Yotsuba había aplaudido con los otros cuatro, pero por ese no preguntó."
+
+    maruo "En tu lista había cuatro nombres."
+
+    show maruo neutral at pj_calla(0.10)
+    show yotsuba c2_neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Sí! ¡Ichika, Nino, Miku e Itsuki!"
+
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Yo tengo cinco hijas."
+
+    narrador "A Yotsuba se le quedaron las manos juntas, a mitad de un aplauso."
+
+    if yotsuba_beat_cap2 == "calida":
+
+        show maruo bajo at pj_calla(0.10)
+        show nino c2_neutral at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "Nosotras también tardamos en verlo. Ya lo arreglamos."
+
+        show nino c2_neutral at pj_calla(0.45)
+        show miku c2_sonriendo at pj_habla(0.60)
+        with disolucion_lenta
+
+        miku_c2 "Ahora tiene su renglón. Y el año que viene contamos nosotras."
+
+        show miku c2_sonriendo at pj_calla(0.60)
+        show yotsuba c2_sonrojada at pj_habla(0.75)
+        with disolucion_lenta
+
+        yotsuba "Es que... cuando te la mandé, todavía no me había apuntado."
+
+        show yotsuba c2_sonrojada at pj_calla(0.75)
+        with disolucion_lenta
+
+    else:
+
+        show maruo bajo at pj_calla(0.10)
+        show nino c2_neutral at pj_habla(0.45)
+        with disolucion_lenta
+
+        nino "¿Cómo que cuatro? Yotsuba, ¿no te pusiste en tu propia lista?"
+
+        show nino c2_neutral at pj_calla(0.45)
+        show yotsuba c2_sonrojada at pj_habla(0.75)
+        with disolucion_lenta
+
+        yotsuba "¡Es que yo voy en el calendario! ¡Yo solo cuento los días!"
+
+        show yotsuba c2_sonrojada at pj_calla(0.75)
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Dividimos los gastos entre cuatro. Y ninguna de nosotras lo notó."
+
+        if yotsuba_beat_cap2 == "tibia":
+
+            mc_pensamiento "Yo sí lo noté. Le pregunté una vez, me contestó lo mismo y no insistí."
+
+        else:
+
+            mc_pensamiento "Yo sí lo noté. Hace un mes. Y me callé."
+
+        show itsuki c2_neutral at pj_calla(0.90)
+        with disolucion_lenta
+
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Llevo un mes pensando qué habrías escrito tú. No lo sé. Debería saberlo."
+
+    show maruo bajo at pj_calla(0.10)
+    show yotsuba c2_neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡No pasa nada! ¡Yo tampoco lo sé!"
+
+    call regalo_papa("yotsuba") from _call_regalo_papa_yotsuba
+
+    narrador "Maruo se lo puso en la palma de la mano. Dentro había una llave."
+
+    call regalo_cerrar from _call_regalo_cerrar_papa_yotsuba
+
+    yotsuba "¿Qué abre?"
+
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Una bicicleta. Está abajo, en la entrada. Es verde."
+
+    show maruo bajo at pj_calla(0.10)
+    show yotsuba c2_sonriendo at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "¡Así puedo llevar a Itsuki a clase! ¡Y a Miku! ¡Y las bolsas de Nino!"
+
+    show yotsuba c2_sonriendo at pj_calla(0.75)
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "No puedes. Tiene un solo asiento."
+
+    narrador "Yotsuba se quedó mirando la llave."
+
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Es solo para ti."
+
+    call regalo_mitad("yotsuba") from _call_regalo_mitad_yotsuba
+
+    narrador "Enganchó la llave en el llavero del tiburón ballena. Ya tenía su primera llave."
+
+    call regalo_cerrar from _call_regalo_cerrar_mitad_yotsuba
+
+    ## --- El abrazo de las cinco ---
+
+    show maruo bajo at pj_calla(0.10)
+    show yotsuba c2_sonrojada at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "...Gracias, papá."
+
+    narrador "Dio un paso hacia él y se frenó, igual que en la puerta. No sabía si podía."
+
+    narrador "Las otras cuatro estaban igual. Cada una había dado un paso. Ninguna daba el segundo."
+
+    show yotsuba c2_sonrojada at pj_calla(0.75)
+    show ichika c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    ichika "¿Quién va primero?"
+
+    show ichika c2_neutral at pj_calla(0.30)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Propongo que no vaya nadie primero."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "A la vez. Como con el piedra, papel o tijera."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show nino c2_sonrojada at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Ay, qué pesadas. ¡Ya!"
+
+    ## --- CG [NUEVO], PROVISIONAL · cg_maruo_abrazo (candidato, fuera de la lista: se decide en A33): hasta «Se me resbaló el dedo» ---
+
+    ## De noche, en la sala decorada. Las cinco abrazan a Maruo a la vez: lo rodean, apretadas, con los ojos cerrados o
+
+    ## riéndose, ninguna más delante que otra. Ichika, apoyada en su hombro; Nino, con la frente contra la corbata y la cara
+
+    ## roja; Miku, agarrada a la manga; Yotsuba e Itsuki, a los lados. Él, en medio, muy recto y mirando hacia abajo, con los
+
+    ## dos brazos en el aire, sin saber dónde ponerlos. Ropa de calle. Sin el protagonista. Mientras no exista, va con sprites.
+
+    play music hogar fadeout 1.5 fadein 1.5 volume 0.6
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_sonriendo at pj_calla(0.08)
+    show nino c2_sonrojada at pj_calla(0.24)
+    show miku c2_sonriendo at pj_calla(0.40)
+    show maruo bajo at pj_calla(0.57)
+    show yotsuba c2_radiante at pj_calla(0.74)
+    show itsuki c2_sonrojada at pj_calla(0.91)
+    with dissolve
+
+    narrador "Chocaron contra él las cinco a la vez. Maruo dio un paso atrás para no caerse."
+
+    narrador "Se quedó tieso, con los dos brazos en el aire. Me miró a mí. Miró a mi padre."
+
+    isanari "Ahora se bajan los brazos, Maruo."
+
+    narrador "Los bajó muy despacio. Eran dos brazos para cinco hijas. No sabía por dónde empezar."
+
+    show ichika c2_sonriendo at pj_habla(0.08)
+    with disolucion_lenta
+
+    ichika "Cabemos todas. Tú solo no te muevas."
+
+    show ichika c2_sonriendo at pj_calla(0.08)
+    show miku c2_sonriendo at pj_habla(0.40)
+    with disolucion_lenta
+
+    miku_c2 "Está temblando."
+
+    show miku c2_sonriendo at pj_calla(0.40)
+    show maruo bajo at pj_habla(0.57)
+    with disolucion_lenta
+
+    maruo "No estoy temblando."
+
+    show maruo bajo at pj_calla(0.57)
+    show nino c2_sonrojada at pj_habla(0.24)
+    with disolucion_lenta
+
+    nino "No hables. Lo vas a estropear."
+
+    show nino c2_sonrojada at pj_calla(0.24)
+    show itsuki c2_sonrojada at pj_habla(0.91)
+    with disolucion_lenta
+
+    itsuki "Huele a hospital."
+
+    show itsuki c2_sonrojada at pj_calla(0.91)
+    show yotsuba c2_radiante at pj_habla(0.74)
+    with disolucion_lenta
+
+    yotsuba "¡Y a hamburguesa!"
+
+    show yotsuba c2_radiante at pj_calla(0.74)
+    show nino c2_sonrojada at pj_habla(0.24)
+    with disolucion_lenta
+
+    nino "...A la mía."
+
+    show nino c2_sonrojada at pj_calla(0.24)
+    show maruo bajo at pj_habla(0.57)
+    with disolucion_lenta
+
+    maruo "¿Cuánto dura esto?"
+
+    show maruo bajo at pj_calla(0.57)
+    show ichika c2_guino at pj_habla(0.08)
+    with disolucion_lenta
+
+    ichika "Depende. ¿Mañana a qué hora entras a trabajar?"
+
+    show ichika c2_guino at pj_calla(0.08)
+    show maruo bajo at pj_habla(0.57)
+    with disolucion_lenta
+
+    maruo "A las 8."
+
+    show maruo bajo at pj_calla(0.57)
+    show ichika c2_guino at pj_habla(0.08)
+    with disolucion_lenta
+
+    ichika "Entonces hasta las 8."
+
+    narrador "Nadie lo soltó. Él tampoco pidió que lo soltaran."
+
+    show ichika c2_guino at pj_calla(0.08)
+    show maruo bajo at pj_habla(0.57)
+    with disolucion_lenta
+
+    maruo "Yotsuba. Lo de la lista. Si se te ocurre qué querías, dímelo."
+
+    narrador "No le dio tiempo a contestar. Contestaron las cinco."
+
+    quintillizas "Que vinieras."
+
+    narrador "Sonó una sola voz. Maruo bajó la cabeza, y desde donde yo estaba ya no se le veía la cara."
+
+    maruo "...Feliz cumpleaños."
+
+    narrador "Eran las mismas dos palabras de antes, en la puerta. Esta vez le costó mucho más terminarlas."
+
+    play sound audio.sfx_camara volume 1.5
+
+    narrador "Clic."
+
+    isanari "Perdón. Se me resbaló el dedo."
+
+    ## --- Fin del tramo · cg_maruo_abrazo ---
+
+    ## --- La otra mitad: los diez regalos juntos ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play music cumpleanos fadeout 1.5 fadein 1.5
+
+    call regalo_diez from _call_regalo_diez
+
+    narrador "En la mesa quedaron los diez regalos, por parejas. Nadie los había ordenado así a propósito."
+
+    mc_pensamiento "La caja y el pastel. La piedra y el cuchillo. La lupa y el libro."
+
+    mc_pensamiento "El antifaz y la receta. El llavero y la llave."
+
+    mc_pensamiento "Yo compré lo que podía pagar. Él trajo la otra mitad."
+
+    call regalo_cerrar from _call_regalo_cerrar_diez
+
+    show isanari sonriendo at pj_habla(0.25)
+    show maruo neutral at pj_calla(0.75)
+    with dissolve
+
+    isanari "Oigan, ustedes dos. ¿Se pusieron de acuerdo?"
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "No."
+
+    mc "No."
+
+    narrador "Lo contestamos a la vez. Maruo me miró un momento."
+
+    maruo "La piedra es de grano fino. Es buena elección."
+
+    mc "Gracias, señor."
+
+    mc_pensamiento "Viniendo de él, era un discurso."
+
+    ## --- El pastel se reparte ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_sonriendo at pj_calla(0.60)
+    show yotsuba c2_radiante at pj_calla(0.75)
+    show itsuki c2_neutral at pj_calla(0.90)
+    show raiha hablando at pj_calla(0.10)
+    with dissolve
+
+    show raiha hablando at pj_habla(0.10)
+    with disolucion_lenta
+
+    raiha "¿Y ahora qué hacemos con el pastel?"
+
+    narrador "Itsuki lo protegió con los dos brazos. Llevaba un mes esperando ese regalo: uno para ella sola."
+
+    narrador "Miró las fresas. Después nos miró a nosotros, uno por uno."
+
+    show raiha hablando at pj_calla(0.10)
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "...Nino. ¿Ese cuchillo corta bien?"
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Ahora lo vemos. ¿En cuántos trozos?"
+
+    show nino c2_neutral at pj_calla(0.45)
+    show itsuki c2_sonrojada at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "En nueve."
+
+    show itsuki c2_sonrojada at pj_calla(0.90)
+    show nino c2_sonriendo at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿Estás segura?"
+
+    show nino c2_sonriendo at pj_calla(0.45)
+    show itsuki c2_orgullosa at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Estoy segura. Pero no me lo preguntes otra vez."
+
+    narrador "Éramos nueve. Nino cortó nueve trozos iguales y el cuchillo no hizo ni un ruido."
+
+    narrador "Itsuki eligió el más grande. Nadie le recordó que los nueve eran iguales."
+
+    ## Hacia la foto de Rena (tres beats cálidos) o, en lo demás, hacia la pregunta de Maruo.
+
+    if yotsuba_beat_cap2 == "calida" and ichika_beat_cap2 == "calida" and miku_beat_cap2 == "calida":
+
+        narrador "Mi padre dejó su plato en la mesa y se acercó a Maruo. Ya no se estaba riendo."
+
+        isanari "Maruo. Ya es «después»."
+
+        jump cap2_cumple_m17
+
+    else:
+
+        narrador "Mientras comíamos, vi a Maruo apartarse del grupo. Se quedó solo, junto a la ventana, con su plato."
+
+        jump cap2_cumple_m18
+
+
+################################################################################
+##  MOV. 17 · LA FOTO DE RENA
+################################################################################
+
+label cap2_cumple_m17:
+
+    ## Solo con los tres beats cálidos. La lleva Isanari; Maruo es quien tiene lo que falta por contar.
+
+    ## Música: tregua (hasta la lupa) → main_theme_2 (desde que Miku ve la sonrisa). Sin silencios.
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play music tregua fadeout 2.5 fadein 2.5 volume 0.6
+
+    narrador "Maruo esperó a que se acabara el pastel. Después se puso de pie y se abrochó la chaqueta."
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_neutral at pj_calla(0.60)
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show itsuki c2_neutral at pj_calla(0.90)
+    show maruo neutral at pj_calla(0.10)
+    with dissolve
+
+    show maruo neutral at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Siéntense, por favor. Falta una cosa."
+
+    show maruo neutral at pj_calla(0.10)
+    with disolucion_lenta
+
+    narrador "No lo pidió como una orden. Las cinco se sentaron en el suelo, muy juntas."
+
+    ## Cobra lo que Isanari tapó con el trapo (víspera, Mov. 5).
+
+    narrador "Mi padre sacó de la maleta algo plano, envuelto en un trapo limpio. Lo reconocí."
+
+    mc_pensamiento "Anoche se estaba secando en su mesa. «Es de hace muchos años», me contestó. Y no hizo ninguna broma."
+
+    narrador "Le hice una seña a Raiha. Aquello era de ellos. Nos levantamos para irnos a la cocina."
+
+    show nino c2_neutral at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "¿Adónde van ustedes dos?"
+
+    mc "A darles un momento."
+
+    show nino c2_neutral at pj_calla(0.45)
+    show miku c2_neutral at pj_habla(0.60)
+    with disolucion_lenta
+
+    miku_c2 "Siéntate. Nos tapas la luz."
+
+    narrador "Raiha se metió entre Yotsuba e Itsuki. Yo me senté detrás. Nadie volvió a hablar del tema."
+
+    show miku c2_neutral at pj_calla(0.60)
+    show maruo bajo at pj_habla(0.10)
+    with disolucion_lenta
+
+    maruo "Tengo una foto que nunca les he enseñado. Se estropeó hace tiempo, por la humedad."
+
+    maruo "Le pedí a Isanari que la arreglara. Debí hacerlo antes."
+
+    hide maruo
+    show isanari neutral at pj_habla(0.10)
+    with dissolve
+
+    isanari "Me llevó tres semanas. El agua se había comido media ventana y una esquina del suelo."
+
+    isanari "Pero a ellas no las tocó."
+
+    play sound audio.sfx_hoja volume 0.8
+
+    narrador "Le dio la foto a Yotsuba, que estaba en el medio. Y Yotsuba quitó el trapo."
+
+    ## --- CG · cg_madre_foto (A25, hecho). Fijo: dura hasta que se levantan ---
+
+    scene cg_madre_foto
+    with disolucion_lenta
+
+    narrador "Una sala de tatami, vieja y pequeña. Cinco niñas arrodilladas en fila, con las manos en las piernas."
+
+    narrador "El mismo vestido blanco. El mismo lazo lila. El mismo pelo, larguísimo."
+
+    narrador "Detrás había una mujer de pelo rojo oscuro, con la camisa blanca abotonada hasta el cuello."
+
+    narrador "Durante un rato solo se oyó el refrigerador."
+
+    nino "...Mamá."
+
+    mc_pensamiento "Yo ya la había visto esta noche. Más joven, en un aula, entre dos chicos de uniforme."
+
+    narrador "Busqué a Maruo. Tenía la mano puesta encima del bolsillo de la chaqueta."
+
+    yotsuba "Es la sala de antes. ¡Miren la ventana! ¡Está la carpa de tela!"
+
+    yotsuba "Mamá la colgaba una vez al año. Esta foto es de un 5 de mayo."
+
+    itsuki "La pared está igual. Se le caía la pintura a trozos, y ella ponía libros delante."
+
+    ## --- Nadie sabe quién es quién ---
+
+    raiha "¿Y cuál es Nino?"
+
+    nino "Esta."
+
+    ichika "Esa soy yo."
+
+    miku_c2 "Yo creía que esa era yo."
+
+    yotsuba "¡Yo soy una de las que se ríen! ¡Seguro! ¡Una de las dos!"
+
+    itsuki "No lo sabemos, Raiha. Ni nosotras nos distinguimos."
+
+    maruo "Ella sí. Las llamaba desde la cocina, sin mirarlas, y nunca se equivocaba."
+
+    ichika "Señor Uesugi, ¿usted también la conocía?"
+
+    isanari "Fue nuestra profesora. De él y mía. Y la única persona que me dio miedo en todo el instituto."
+
+    narrador "Se oyó una risa pequeña. Se apagó enseguida."
+
+    ## --- De dónde les viene lo que hacen. Sin los pudines y sin la receta ---
+
+    miku_c2 "Cuéntenos algo de ella. Algo que no sepamos."
+
+    isanari "Me llamaba todos los años después del 5 de mayo. Me contaba todo, minuto a minuto."
+
+    isanari "Cobraba poco y ustedes eran cinco. No podía comprarles nada. Así que les daba un trabajo."
+
+    yotsuba "¡El mío era el número! ¡Me dejaba decir cuántos días faltaban! ¡Todas las mañanas!"
+
+    nino "Yo me subía a un banquito para vigilar la sartén. Solo vigilar. No me dejaba tocarla."
+
+    miku_c2 "Yo ayudaba con el pastel. Lo quemaba todos los años."
+
+    ichika "¿Tú o ella?"
+
+    miku_c2 "Ella. Siempre ponía el horno muy fuerte. Tenía prisa por que lo probáramos."
+
+    itsuki "La noche antes contaba las monedas en una libreta. Yo escribía el total."
+
+    itsuki "Ella me decía: «Si lo apuntas, no se pierde.»"
+
+    narrador "Faltaba Ichika. Tardó un poco más que las otras."
+
+    ichika "Yo no tenía trabajo. Le pregunté cuál era el mío, y me contestó que descansar con ella."
+
+    ichika "Ese día no iba a trabajar. Era el único del año. Su regalo era ese. El día entero."
+
+    mc_pensamiento "El número. El banquito. El horno a 230. La libreta. Media hora sin hacer nada."
+
+    mc_pensamiento "Llevaba dos meses viendo a esa mujer todos los días, repartida entre cinco. Y no lo sabía."
+
+    ## --- El plan: hacerla sonreír ---
+
+    nino "Está muy seria. Siempre salía seria en las fotos."
+
+    isanari "En las de clase también. Sabía sonreír. Lo que no sabía era hacerlo cuando se lo pedían."
+
+    yotsuba "Por eso ese año hicimos un plan. ¿Se acuerdan?"
+
+    itsuki "No teníamos dinero para un regalo. Así que íbamos a regalarle una foto en la que sonriera."
+
+    ichika "Cada una a su manera. Dos se reían a gritos. Otra ponía esa cara tan dulce."
+
+    miku_c2 "Otra torcía la cabeza. Y la última enseñaba todos los dientes."
+
+    yotsuba "¡Ensayamos una semana! ¡A escondidas!"
+
+    narrador "Nino pasó el dedo por encima de la foto, sin llegar a tocarla. Señaló la boca de su madre."
+
+    nino "Y no funcionó."
+
+    itsuki "No. No funcionó."
+
+    mc_pensamiento "Hablaban de un plan de cuando eran pequeñas. Todavía les dolía igual."
+
+    ## --- Quién tomó la foto ---
+
+    narrador "Mi padre no miraba la foto. Miraba a Maruo."
+
+    isanari "Esa foto tenía que haberla hecho yo. Ella me lo pidió. Pero ese mes nació Raiha y no pude ir."
+
+    raiha "¿Por mi culpa?"
+
+    isanari "Gracias a ti. Como no pude ir, le presté mi cámara a otro. Cuéntaselo, Maruo."
+
+    narrador "Maruo tardó tanto que pensé que no iba a contestar."
+
+    maruo "La tomé yo."
+
+    miku_c2 "Había un señor. Muy alto, con un maletín. Yo me acuerdo del maletín."
+
+    maruo "Yo era su médico. Ese día iba a llevarle unos resultados. Le llevé también la cámara."
+
+    narrador "Nadie preguntó qué resultados eran. Ya lo sabían todos."
+
+    maruo "Me pidió que la tomara yo. No había hecho una foto en mi vida. Apreté demasiado pronto."
+
+    maruo "Siempre he creído que la estropeé."
+
+    isanari "Llevo media vida mirando caras en fotos. Y tres semanas mirando esta. No la estropeaste."
+
+    isanari "Miku. ¿Tienes ahí esa lupa?"
+
+    ## --- La lupa ---
+
+    narrador "Miku la sacó del bolsillo. Se inclinó sobre la foto y acercó el cristal a la cara de su madre."
+
+    narrador "Se quedó así muchísimo rato."
+
+    miku_c2 "Las puntas de la boca."
+
+    nino "¿Qué les pasa?"
+
+    play music main_theme_2 fadeout 2.5 fadein 2.5 
+
+    miku_c2 "Están subiendo."
+
+    narrador "La lupa fue pasando de mano en mano. Nino. Ichika. Itsuki. Yotsuba. Ninguna quería soltarla."
+
+    isanari "No estaba seria. Estaba empezando a sonreír. Maruo tomó la foto medio segundo antes."
+
+    ichika "Medio segundo..."
+
+    yotsuba "¿Y después? ¿Qué pasó después del clic?"
+
+    narrador "Se giraron las cinco hacia Maruo."
+
+    mc_pensamiento "En la foto, las cinco miran a la cámara. Su madre estaba detrás de ellas."
+
+    mc_pensamiento "No la vieron. El único que la tenía de frente era él."
+
+    maruo "Se rió."
+
+    narrador "Lo contó en voz muy baja. Igual se oyó en toda la casa."
+
+    maruo "Se tapó la boca con la mano, para que no la oyeran. Se reía tanto que le temblaban los hombros."
+
+    maruo "Después ustedes se dieron la vuelta, y ella ya estaba seria otra vez."
+
+    itsuki "...Nos preguntó por qué habíamos hecho tanto ruido."
+
+    maruo "Sí. Y cuando salieron a jugar, volvió a reírse. Tuvo que sentarse."
+
+    narrador "Nino ya no intentaba esconderlo. Se le caían las lágrimas y las dejaba caer."
+
+    nino "¿Y por qué no nos lo contaste nunca?"
+
+    maruo "No sabía que ustedes no lo sabían."
+
+    maruo "Nunca les pregunté por ese día. Ni por ningún otro. Creí que hablar de ella les haría daño."
+
+    ichika "Nosotras creíamos que te lo hacía a ti."
+
+    narrador "Se quedaron mirándose los seis. Nadie sabía por dónde empezar a pedir perdón."
+
+    miku_c2 "Entonces funcionó."
+
+    yotsuba "¡Funcionó! ¡El plan funcionó!"
+
+    ichika "Claro que funcionó. El plan era mío."
+
+    itsuki "Era mío. Está apuntado."
+
+    narrador "Se reían y lloraban a la vez, las cinco igual. Por un momento volvieron a ser las de la foto."
+
+    narrador "Maruo las miraba de pie, con las manos a la espalda. Él estaba detrás. Como ella."
+
+    nino "Papá. ¿Cómo era? Cuando se reía."
+
+    narrador "Maruo se agachó hasta quedar a la altura de las cinco. Le crujió una rodilla."
+
+    maruo "Hace un rato, con lo del antifaz, ustedes se rieron las cinco a la vez."
+
+    maruo "Así. Ella se reía así."
+
+    narrador "Nadie pudo contestarle."
+
+    ## --- Fin del CG · cg_madre_foto ---
+
+    ## --- La foto se queda en la mesa ---
+
+    scene bg_departamento_cumple_noche
+    with disolucion_lenta
+
+    narrador "Pusieron la foto en el mueble de la sala, donde se viera desde cualquier sitio."
+
+    show ichika c2_sonrojada at pj_calla(0.30)
+    show nino c2_sonrojada at pj_calla(0.45)
+    show miku c2_sonriendo at pj_calla(0.60)
+    show yotsuba c2_sonrojada at pj_calla(0.75)
+    show itsuki c2_sonrojada at pj_calla(0.90)
+    with dissolve
+
+    narrador "Raiha volvió a mi lado sin hacer ruido y me agarró la mano."
+
+    show raiha preocupada at pj_habla(0.10)
+    with dissolve
+
+    raiha "Hermanito. ¿Mamá también se reía así?"
+
+    narrador "No supe qué contestarle. Miré a mi padre. Él tampoco tenía ninguna broma preparada."
+
+    hide raiha
+    show isanari neutral at pj_habla(0.10)
+    with dissolve
+
+    isanari "Luego te lo cuento. En casa."
+
+    ## Lo recoge el Mov. 20.
+
+    narrador "Se sonó la nariz con el trapo limpio y volvió a su cámara."
+
+    show isanari neutral at pj_calla(0.10)
+    show yotsuba c2_sonriendo at pj_habla(0.75)
+    with disolucion_lenta
+
+    yotsuba "Hoy toca otra foto. Esta vez sonreímos todas."
+
+    show yotsuba c2_sonriendo at pj_calla(0.75)
+    show nino c2_sonriendo at pj_habla(0.45)
+    with disolucion_lenta
+
+    nino "Y que nadie la tome antes de tiempo."
+
+    narrador "Miré alrededor para ver si Maruo la había oído. Ya no estaba en el círculo."
+
+    narrador "Estaba solo, junto a la ventana, de espaldas a nosotros. Otra vez se había apartado."
+
+    jump cap2_cumple_m18
+
+
+################################################################################
+##  MOV. 18 · LA PREGUNTA DE MARUO
+################################################################################
+
+label cap2_cumple_m18:
+
+    ## La única decisión de G13. Sin puntos. Cobra mc_motivo (prólogo) y guarda maruo_respuesta_cap2 para el Cap. 3.
+
+    ## Entra por dos caminos: el Mov. 17 (tres beats cálidos) o el Mov. 16 (lo demás).
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play music contrato fadeout 2.5 fadein 2.5 volume 0.5
+
+    narrador "Me acerqué a la ventana. Maruo tenía el plato vacío en la mano."
+
+    show maruo neutral at pj_habla(0.5)
+    with dissolve
+
+    mc "¿Le llevo el plato, señor?"
+
+    maruo "No. Hoy eres un invitado. Los invitados no recogen los platos."
+
+    ## --- CG [NUEVO], PROVISIONAL · cg_maruo_pregunta (candidato, A33): hasta «Te estoy informando de la hora» ---
+
+    ## De noche, junto al ventanal de la sala. Maruo de espaldas, a contraluz, muy recto, con un plato en la mano. En el
+
+    ## cristal se ven las luces de la ciudad y, encima, el reflejo de la fiesta: cinco siluetas de colores y los globos,
+
+    ## desenfocados, y la cara de él, seria, mirándolas. Sin el protagonista. Mientras no exista, la escena va con sprites.
+
+    mc_pensamiento "Creí que estaba mirando la ciudad. Después vi el cristal. Era de noche, y se reflejaba toda la sala."
+
+    narrador "Las estaba mirando a ellas."
+
+    if yotsuba_beat_cap2 == "calida" and ichika_beat_cap2 == "calida" and miku_beat_cap2 == "calida":
+
+        narrador "En el reflejo, las cinco seguían sentadas delante del mueble. Hablando de la foto."
+
+    else:
+
+        narrador "En el reflejo, Nino probaba el cuchillo con una servilleta. Itsuki buscaba migas. Miku leía de pie."
+
+        narrador "Yotsuba hacía sonar su llave. Ichika le enseñaba a Raiha la receta, para darle envidia."
+
+    maruo "Desde aquí se las ve a las cinco."
+
+    if clima_cap2 == "amigo":
+
+        ## Cobra «es el único desde donde se las ve a las cinco a la vez» (Mov. 2, el banquito).
+
+        mc_pensamiento "Eso mismo pensé yo esta tarde, sentado en el banquito."
+
+    show maruo bajo at pj_habla(0.5)
+    with disolucion_lenta
+
+    maruo "Entre semana, cuando llego, ya están dormidas."
+
+    mc "No se pierde nada. A esa hora gritan menos."
+
+    narrador "Era un chiste. Maruo lo pensó como si fuera un dato."
+
+    show maruo neutral at pj_habla(0.5)
+    with disolucion_lenta
+
+    maruo "Antes de venir revisé tu contrato."
+
+    mc "¿Hice algo mal?"
+
+    maruo "El 5 de mayo está en blanco. No hay horario ni tarifa. No estabas obligado a venir."
+
+    ## Cobra el cajón del contrato (víspera, Mov. 5).
+
+    mc "Lo sé. Yo también lo revisé. Anoche."
+
+    narrador "Nos quedamos callados los dos. Me pareció que a él también le daba un poco de vergüenza."
+
+    ## --- mc_motivo: por qué aceptó el trabajo. Maruo le quita ese motivo ---
+
+    maruo "Tu padre me contó por qué aceptaste este trabajo."
+
+    if mc_motivo == "raiha":
+
+        maruo "Fue por tu hermana. Me pareció un buen motivo."
+
+        maruo "Pero hoy ella tenía su propia invitación. Podía venir sin ti."
+
+    elif mc_motivo == "no_rendirse":
+
+        maruo "Fue porque nunca dejas un problema a medias. Me pareció un buen motivo."
+
+        maruo "Pero mis hijas ya aprobaron. Hoy no había ningún problema que resolver."
+
+    else:
+
+        maruo "Fue por el dinero. Me pareció un motivo honesto."
+
+        maruo "Pero hoy no te pago."
+
+    narrador "Seguía de espaldas. Me miró a través del cristal."
+
+    show maruo bajo at pj_habla(0.5)
+    with disolucion_lenta
+
+    maruo "Entonces, ¿por qué viniste?"
+
+    ## La pregunta del capítulo (apertura, el tren), dada la vuelta.
+
+    mc_pensamiento "Hace dos meses, en el tren del acuario, me pregunté qué era yo para ellas."
+
+    mc_pensamiento "Él me estaba preguntando lo contrario: qué eran ellas para mí."
+
+    play music descubrimiento fadeout 2.0 fadein 2.0 volume 0.6
+
+    menu:
+
+        mc_pensamiento "Esta vez no podía contestar con el contrato."
+
+        "Porque me invitaron.":
+
+            $ maruo_respuesta_cap2 = "invitacion"
+
+            mc "Porque me invitaron."
+
+            show maruo neutral at pj_habla(0.5)
+            with disolucion_lenta
+
+            maruo "Yotsuba invita a todo el mundo. Una vez invitó al técnico del ascensor."
+
+            mc "¿Y vino?"
+
+            maruo "Se quedó a cenar."
+
+            if clima_cap2 == "invitado":
+
+                mc "A mí me guardaron una silla. Tenía una tarjeta con mi nombre."
+
+                maruo "¿Quién la escribió?"
+
+                mc "Itsuki. Y por detrás, las otras cuatro."
+
+            else:
+
+                mc "A mí me tocó el banquito. Y entre las cinco me llenaron el plato."
+
+                maruo "¿Las cinco?"
+
+                mc "Las cinco. No me dejaron ni elegir el tenedor."
+
+            narrador "Maruo volvió a mirar el reflejo. Tardó un buen rato en contestarme."
+
+            show maruo bajo at pj_habla(0.5)
+            with disolucion_lenta
+
+            maruo "Al técnico no le hicieron eso."
+
+        "Porque quería estar aquí.":
+
+            $ maruo_respuesta_cap2 = "ganas"
+
+            mc "Porque quería estar aquí."
+
+            show maruo neutral at pj_habla(0.5)
+            with disolucion_lenta
+
+            maruo "Eso no es un motivo."
+
+            mc "Es el único que tengo."
+
+            if mc_motivo == "raiha":
+
+                mc "Mi hermana vino porque tenía una invitación. Yo vine por mí."
+
+            elif mc_motivo == "no_rendirse":
+
+                mc "Llevo todo el día buscando uno mejor. No lo encontré."
+
+            else:
+
+                mc "Y además me costó dinero. Yo nunca gasto dinero."
+
+            maruo "Un motivo así no se puede escribir en un contrato."
+
+            mc "No, señor."
+
+            show maruo bajo at pj_habla(0.5)
+            with disolucion_lenta
+
+            maruo "Son los que más me preocupan."
+
+            narrador "Tardó un momento en terminar la frase."
+
+            maruo "Y los que más duran."
+
+        "Por lo mismo que usted, señor.":
+
+            $ maruo_respuesta_cap2 = "espejo"
+
+            mc "Por lo mismo que usted, señor."
+
+            narrador "Maruo dejó de mirarlas a ellas. En el cristal, me miró a mí."
+
+            show maruo neutral at pj_habla(0.5)
+            with disolucion_lenta
+
+            maruo "Yo soy su padre."
+
+            mc "Y estuvo ocho minutos en el pasillo, sin saber si podía entrar."
+
+            mc "Yo estuve cinco en la puerta del edificio. Con una bolsa de arroz."
+
+            show maruo bajo at pj_habla(0.5)
+            with disolucion_lenta
+
+            maruo "¿Tú también lo dudaste?"
+
+            mc "Yo también."
+
+            narrador "Miró su plato vacío. Todavía quedaba una miga de pastel."
+
+            maruo "...Pero entraste."
+
+            mc "Usted también."
+
+    ## --- Cierre (común): la hora de la cena ---
+
+    narrador "Detrás de nosotros, las cinco se rieron de algo. Maruo esperó a que terminaran para hablar."
+
+    show maruo neutral at pj_habla(0.5)
+    with disolucion_lenta
+
+    maruo "El contrato termina en marzo, cuando se gradúen."
+
+    mc "Lo sé, señor."
+
+    maruo "El 5 de mayo que viene ya no habrá contrato."
+
+    mc "No."
+
+    maruo "La cena es a las 7. Lo tengo apuntado."
+
+    narrador "Me costó entender lo que acababa de pasar."
+
+    mc "¿Me está invitando, señor?"
+
+    maruo "Te estoy informando de la hora."
+
+    ## --- Fin del tramo · cg_maruo_pregunta ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play music cumpleanos fadeout 1.5 fadein 1.5
+
+    isanari "¡Maruo! ¡Ven! ¡Necesito a alguien con el pulso firme!"
+
+    show maruo neutral at pj_habla(0.5)
+    with dissolve
+
+    maruo "Soy médico."
+
+    isanari "¡Por eso! ¡Me vas a sostener la lámpara!"
+
+    narrador "Maruo dejó de mirar por la ventana. Cruzó la sala y llevó él mismo su plato a la cocina."
+
+    narrador "Nino lo vio pasar con el plato y no hizo ningún comentario. Le costó muchísimo."
+
+    jump cap2_cumple_m19
+
+
+################################################################################
+##  MOV. 19 · LA FOTO DE HOY
+################################################################################
+
+label cap2_cumple_m19:
+
+    ## Dos climas (clima_cap2): «invitado», él en el medio; «amigo», en la punta. Quién organiza depende del beat de Yotsuba.
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    narrador "Mi padre apartó la mesa, colgó una sábana entre dos globos y puso la cámara en un trípode."
+
+    show isanari neutral at pj_habla(0.25)
+    show maruo neutral at pj_calla(0.75)
+    with dissolve
+
+    isanari "Maruo, la lámpara. Más arriba. Un poco más. Ahí. Y no te muevas."
+
+    narrador "Maruo la sostuvo con los dos brazos en alto. No se movió. Ni siquiera parpadeaba."
+
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "¿Estás cómodo?"
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Me pediste que no me moviera."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Hablar sí puedes."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "No lo especificaste."
+
+    ## --- Quién organiza la foto (yotsuba_beat_cap2) ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_calla(0.50)
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with dissolve
+
+    if yotsuba_beat_cap2 == "calida":
+
+        narrador "Yotsuba iba a dar órdenes. Se acordó de algo y se olvidó."
+
+        show yotsuba c2_neutral at pj_habla(0.70)
+        with disolucion_lenta
+
+        yotsuba "¿Dónde me pongo yo?"
+
+        narrador "Sus hermanas se quedaron quietas. Nunca se lo habían oído preguntar."
+
+        show yotsuba c2_neutral at pj_calla(0.70)
+        show nino c2_sonriendo at pj_habla(0.30)
+        with disolucion_lenta
+
+        nino "Aquí. A mi lado. Y suelta el álbum, que no va a escaparse."
+
+        show nino c2_sonriendo at pj_calla(0.30)
+        show ichika c2_sonriendo at pj_habla(0.10)
+        with disolucion_lenta
+
+        ichika "La mayor coloca a las demás. Yo me siento, y ustedes se acercan."
+
+        show ichika c2_sonriendo at pj_calla(0.10)
+        with disolucion_lenta
+
+    elif yotsuba_beat_cap2 == "tibia":
+
+        show yotsuba c2_saludando at pj_habla(0.70)
+        with disolucion_lenta
+
+        yotsuba "¡Ichika, ahí! ¡Nino, a su lado! ¡Miku, más al medio!"
+
+        narrador "Llegó hasta Itsuki y se quedó mirando la fila. Faltaba una."
+
+        show yotsuba c2_saludando at pj_calla(0.70)
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Ahora tú, Yotsuba. Te coloco yo."
+
+        show itsuki c2_neutral at pj_calla(0.90)
+        show yotsuba c2_sonrojada at pj_habla(0.70)
+        with disolucion_lenta
+
+        yotsuba "¡Ah! ¡Sí! ...¿Así?"
+
+        show yotsuba c2_sonrojada at pj_calla(0.70)
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Un poco más a la izquierda. Perfecto."
+
+        show itsuki c2_neutral at pj_calla(0.90)
+        with disolucion_lenta
+
+    else:
+
+        show yotsuba c2_saludando at pj_habla(0.70)
+        with disolucion_lenta
+
+        yotsuba "¡Todas en fila! ¡Ichika, ahí! ¡Miku, más al medio! ¡Nino, sonríe! ¡Itsuki, deja de masticar!"
+
+        yotsuba "¡Y a la de tres corro yo! ¡Una! ¡Dos!"
+
+        show yotsuba c2_saludando at pj_calla(0.70)
+        show miku c2_neutral at pj_habla(0.50)
+        with disolucion_lenta
+
+        miku_c2 "Yotsuba. Hay un fotógrafo."
+
+        narrador "Yotsuba miró a mi padre. Miró la cámara. Ya tenía un pie en el aire."
+
+        show miku c2_neutral at pj_calla(0.50)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
+        with disolucion_lenta
+
+        yotsuba "¡Es verdad! ¡Hoy no tengo que correr!"
+
+        show yotsuba c2_sonriendo at pj_calla(0.70)
+        with disolucion_lenta
+
+    if ichika_beat_cap2 == "fria":
+
+        narrador "Ichika fue la última en llegar. Venía de la cocina, con un plato de servilletas en la mano."
+
+    show ichika c2_sonriendo at pj_calla(0.30)
+    show nino c2_sonriendo at pj_calla(0.45)
+    show miku c2_neutral at pj_calla(0.60)
+    show yotsuba c2_neutral at pj_calla(0.75)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with mover
+
+    show raiha regano at pj_habla(0.10)
+    with dissolve
+
+    raiha "¡Más juntas! ¡Que no se vea la sábana!"
+
+    play sound audio.sfx_silbato volume 0.6
+
+    narrador "Pitó. Nadie sabía qué falta era, pero las cinco se apretaron."
+
+    ## --- «Hoy la tomo yo»: cobra «Los que toman la foto nunca salen en ella» (final del Cap. 1) ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    narrador "Yo me puse en mi sitio de siempre: detrás de la cámara, al lado de mi padre."
+
+    show isanari neutral at pj_habla(0.5)
+    with dissolve
+
+    isanari "¿Qué haces aquí?"
+
+    mc "Ayudarte."
+
+    isanari "No necesito ayuda. Necesito que salgas en la foto."
+
+    mc "Tú me enseñaste que los que toman la foto nunca salen en ella."
+
+    show isanari sonriendo at pj_habla(0.5)
+    with disolucion_lenta
+
+    isanari "Claro. Y hoy la tomo yo."
+
+    narrador "Me agarró por los hombros, me dio la vuelta y me empujó hacia ellas."
+
+    ## --- Dónde se pone él, según el clima ---
+
+    if clima_cap2 == "invitado":
+
+        scene bg_departamento_cumple_noche
+        with dissolve
+
+        show ichika c2_neutral at pj_calla(0.10)
+        show nino c2_neutral at pj_calla(0.30)
+        show miku c2_neutral at pj_calla(0.50)
+        show yotsuba c2_neutral at pj_calla(0.70)
+        show itsuki c2_neutral at pj_calla(0.90)
+        with dissolve
+
+        narrador "Las cinco estaban muy juntas. Pero en el medio habían dejado un hueco. Era de mi tamaño."
+
+        mc "Me pongo en la punta. Así no tapo a nadie."
+
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Ese no es tu sitio. Tu sitio es este."
+
+        show itsuki c2_neutral at pj_calla(0.90)
+        show nino c2_sonrojada at pj_habla(0.30)
+        with disolucion_lenta
+
+        nino "Date prisa. No puedo aguantar esta sonrisa toda la noche."
+
+        show nino c2_sonrojada at pj_calla(0.30)
+        show ichika c2_guino at pj_habla(0.10)
+        with disolucion_lenta
+
+        ichika "Lo medimos. Lo hizo Miku, con la mano."
+
+        show ichika c2_guino at pj_calla(0.10)
+        show miku c2_sonriendo at pj_habla(0.50)
+        with disolucion_lenta
+
+        miku_c2 "Lo comprobé dos veces. Cabes justo."
+
+        show miku c2_sonriendo at pj_calla(0.50)
+        show yotsuba c2_radiante at pj_habla(0.70)
+        with disolucion_lenta
+
+        yotsuba "¡Y Raiha va delante! ¡Como en los equipos de fútbol!"
+
+        narrador "Entré en el hueco. Se cerró enseguida, por los dos lados. Ya no podía moverme ni queriendo."
+
+        show yotsuba c2_radiante at pj_calla(0.70)
+        with disolucion_lenta
+
+    else:
+
+        scene bg_departamento_cumple_noche
+        with dissolve
+
+        show ichika c2_neutral at pj_calla(0.10)
+        show nino c2_neutral at pj_calla(0.30)
+        show miku c2_neutral at pj_calla(0.50)
+        show yotsuba c2_neutral at pj_calla(0.70)
+        show itsuki c2_neutral at pj_calla(0.90)
+        with dissolve
+
+        narrador "Me puse en la punta, al lado de Itsuki. Me pareció el sitio más fácil."
+
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "¿Ves bien desde ahí?"
+
+        mc "Perfectamente."
+
+        isanari "Más cerca, hijo. No muerden."
+
+        show itsuki c2_orgullosa at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Hoy ya cené."
+
+        narrador "Di medio paso. Raiha se puso delante de mí e hizo una mueca."
+
+        show itsuki c2_orgullosa at pj_calla(0.90)
+        show ichika c2_guino at pj_habla(0.10)
+        with disolucion_lenta
+
+        ichika "Todavía puedes acercarte dos pasos más."
+
+        mc "Aquí estoy bien."
+
+        narrador "Nadie insistió. Se cerraron un poco hacia mi lado, y ya está."
+
+        show ichika c2_guino at pj_calla(0.10)
+        with disolucion_lenta
+
+    ## --- Seis intentos, como en el álbum ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    show ichika c2_neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_calla(0.50)
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with dissolve
+
+    isanari "¡Quietas! ¡Miren aquí! ¡Una, dos y...!"
+
+    play sound audio.sfx_camara volume 1.5
+
+    narrador "Clic."
+
+    isanari "Ichika salió con los ojos cerrados."
+
+    show ichika c2_sonriendo at pj_habla(0.10)
+    with disolucion_lenta
+
+    ichika "Estaba pestañeando. Despacio."
+
+    play sound audio.sfx_camara volume 1.5
+
+    narrador "Clic."
+
+    isanari "Itsuki está masticando."
+
+    show ichika c2_sonriendo at pj_calla(0.10)
+    show itsuki c2_sonrojada at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Era la última fresa. No podía esperar."
+
+    play sound audio.sfx_camara volume 1.5
+
+    narrador "Clic."
+
+    isanari "Nino le está arreglando el pelo a Miku."
+
+    show itsuki c2_sonrojada at pj_calla(0.90)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Porque lo tenía torcido."
+
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_habla(0.50)
+    with disolucion_lenta
+
+    miku_c2 "Era a propósito."
+
+    play sound audio.sfx_camara volume 1.5
+
+    narrador "Clic."
+
+    isanari "Hay una mancha verde."
+
+    show miku c2_neutral at pj_calla(0.50)
+    show yotsuba c2_sonrojada at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "¡Pero si no corrí! ¡Solo respiré muy fuerte!"
+
+    play sound audio.sfx_camara volume 1.5
+
+    narrador "Clic."
+
+    isanari "Y en esta mi hija está pitando."
+
+    maruo "Llevo once minutos con la lámpara en alto."
+
+    isanari "¿Te pesa?"
+
+    maruo "No. Solo lo informo."
+
+    narrador "Mi padre se pasó la mano por la cara. Ni en 200 bodas había sudado tanto."
+
+    isanari "Último intento. Cuando cuente tres, todos gritan «arroz». ¿Entendido?"
+
+    show yotsuba c2_neutral at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "¿Por qué «arroz»?"
+
+    raiha "¡Porque los regalos eran arroz!"
+
+    isanari "Una. Dos. ¡Tres!"
+
+    quintillizas "¡ARROZ!"
+
+    narrador "Lo gritamos todos, yo también. Y cuando ya nos habíamos callado, se oyó una voz muy seria."
+
+    maruo "Arroz."
+
+    narrador "Había llegado tarde. Lo soltó como si leyera un análisis de sangre."
+
+    narrador "Las cinco se dieron la vuelta para mirarlo. Y se echaron a reír. Las cinco a la vez."
+
+    if yotsuba_beat_cap2 == "calida" and ichika_beat_cap2 == "calida" and miku_beat_cap2 == "calida":
+
+        ## Cobra el Mov. 17: aquella se tomó medio segundo antes de la risa.
+
+        narrador "Mi padre tenía el dedo en el botón. Esta vez esperó medio segundo más."
+
+    else:
+
+        narrador "Mi padre ya tenía el dedo en el botón."
+
+    play sound audio.sfx_camara volume 1.5
+
+    narrador "Clic."
+
+    ## --- CG [NUEVO], PROVISIONAL · cg_cumple_foto_invitado / cg_cumple_foto_amigo (A16): hasta «Esa es la cara» ---
+
+    ## Es la foto misma, apaisada. Sala decorada, de noche, con una sábana blanca detrás y globos. Las cinco, de pie y muy
+
+    ## juntas, a mitad de una carcajada, mirando a la cámara. Raiha, delante, con los brazos en alto y el silbato colgando.
+
+    ## Nítida: nadie sale movido. Nadie más en la foto: ni Maruo ni Isanari. Sin letras.
+
+    ## invitado  él en el medio, entre las cinco. No mira a la cámara: tiene la cara vuelta hacia ellas, así que solo se le
+
+    ## ven la nuca, la oreja y el pelo.
+
+    ## amigo     él en la punta derecha, medio paso separado, también con la cara vuelta hacia ellas.
+
+    ## Con el beat frío de Ichika, ella sostiene un plato: se resuelve con una variante recortada o se queda solo en el texto.
+
+    ## Las cuatro esquinas de la foto quedan tapadas en el álbum (un 20 % de cada lado): que no haya caras ahí.
+
+    ## Mientras no exista, la escena va con sprites, tal como está.
+
+    play sound audio.sfx_hoja volume 1.2
+
+    ## Dura hasta que se guarda el álbum: la foto, el hueco y los créditos van con el mismo tema.
+    play music main_theme_2 fadeout 1.5 fadein 1.5
+
+    narrador "La impresora zumbó un rato y sacó una hoja todavía tibia. Nos amontonamos todos encima."
+
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show ichika c2_radiante at pj_habla(0.10)
+    with disolucion_lenta
+
+    ichika "¡Salgo despierta! ¡Con los dos ojos! Quiero diez copias."
+
+    if ichika_beat_cap2 == "fria":
+
+        narrador "Después se acercó más. En la foto llevaba un plato de servilletas en la mano."
+
+        show ichika c2_neutral at pj_habla(0.10)
+        with disolucion_lenta
+
+        ichika "...Creía que lo había soltado."
+
+        show ichika c2_neutral at pj_calla(0.10)
+        show nino c2_neutral at pj_habla(0.30)
+        with disolucion_lenta
+
+        nino "El año que viene te lo quito yo."
+
+        show nino c2_neutral at pj_calla(0.30)
+        with disolucion_lenta
+
+    show ichika c2_radiante at pj_calla(0.10)
+    show nino c2_sonriendo at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Tengo un lazo torcido. ...Da igual. Que se quede así."
+
+    show nino c2_sonriendo at pj_calla(0.30)
+    show miku c2_sonriendo at pj_habla(0.50)
+    with disolucion_lenta
+
+    miku_c2 "No sale ninguna mano robando comida."
+
+    show miku c2_sonriendo at pj_calla(0.50)
+    show itsuki c2_orgullosa at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Las tenía ocupadas. Me estaba riendo."
+
+    show itsuki c2_orgullosa at pj_calla(0.90)
+    show yotsuba c2_neutral at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "Un momento. ¿Esa soy yo?"
+
+    narrador "Acercó tanto la cara que casi tocó el papel con la nariz."
+
+    show yotsuba c2_radiante at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "¡No me veo borrosa! ¡Salgo completa! ¡Tengo cara!"
+
+    ## Cobra la foto del acuario: «te corté la cabeza».
+
+    raiha "¡Hermanito! ¡Y tú tienes cabeza! ¡En la del acuario no tenías!"
+
+    narrador "Era verdad. Salía entero. Pero yo era el único que no miraba a la cámara."
+
+    if clima_cap2 == "invitado":
+
+        show yotsuba c2_radiante at pj_calla(0.70)
+        show nino c2_neutral at pj_habla(0.30)
+        with disolucion_lenta
+
+        nino "¿Y tú qué estabas mirando?"
+
+        show nino c2_neutral at pj_calla(0.30)
+        with disolucion_lenta
+
+        narrador "Las cinco siguieron con el dedo la dirección de mis ojos."
+
+        narrador "Las estaba mirando a ellas."
+
+        narrador "Ninguna hizo un chiste. Yo esperaba por lo menos uno de Ichika."
+
+        show itsuki c2_sonrojada at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "...Salió una buena foto."
+
+        show itsuki c2_sonrojada at pj_calla(0.90)
+        show miku c2_sonrojada at pj_habla(0.50)
+        with disolucion_lenta
+
+        miku_c2 "Sí."
+
+        show miku c2_sonrojada at pj_calla(0.50)
+        with disolucion_lenta
+
+    else:
+
+        show yotsuba c2_radiante at pj_calla(0.70)
+        show nino c2_neutral at pj_habla(0.30)
+        with disolucion_lenta
+
+        nino "¿Y tú por qué miras para este lado? La cámara estaba enfrente."
+
+        mc "Se estaban riendo. Me distraje."
+
+        narrador "Las cinco volvieron a mirarla. Yo estaba en la punta, casi fuera, con la cara vuelta hacia ellas."
+
+        show nino c2_neutral at pj_calla(0.30)
+        show yotsuba c2_sonriendo at pj_habla(0.70)
+        with disolucion_lenta
+
+        yotsuba "¡La próxima te pones más cerca! ¡Así no tienes que estirar el cuello!"
+
+        show yotsuba c2_sonriendo at pj_calla(0.70)
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Lo apunto."
+
+        show itsuki c2_neutral at pj_calla(0.90)
+        with disolucion_lenta
+
+    ## Cobra «Esa no. Esa ya la tengo.» / «La que tienes últimamente.» (víspera, Mov. 5).
+
+    narrador "Mi padre la miraba por encima de mi hombro. Me puso la mano en la cabeza, como cuando era niño."
+
+    isanari "Esa es la cara que te pedía yo anoche."
+
+    ## --- Fin del tramo · cg_cumple_foto_* ---
+
+    ## --- El hueco del álbum (U21) ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    play sound audio.sfx_correr volume 0.8
+
+    narrador "Yotsuba fue por el álbum y lo abrió en el suelo. Nos sentamos alrededor. Los nueve."
+
+    call album_cumple_hoy from _call_album_cumple_hoy
+
+    narrador "El hueco seguía vacío, con los siete nombres escritos debajo."
+
+    yotsuba "¿Quién la pega?"
+
+    narrador "Levantamos la mano todos. Todos menos uno."
+
+    nino "Que la pegue papá. Tiene buen pulso."
+
+    maruo "Yo no salgo en la foto."
+
+    miku_c2 "Por eso. Así haces algo."
+
+    narrador "Maruo se arrodilló con el traje puesto. Tomó la foto por los bordes, sin tocar la imagen."
+
+    $ album_cumple_pegar()
+
+    with dissolve
+
+    narrador "La metió debajo de las cuatro esquinas a la primera. No quedó torcida ni un milímetro."
+
+    if clima_cap2 == "invitado":
+
+        narrador "En la lista, mi nombre estaba en el medio, rodeado por los de ellas. En la foto, yo también."
+
+    else:
+
+        narrador "En la lista, mi nombre estaba en el medio. En la foto, yo estaba en la punta."
+
+        mc_pensamiento "Yotsuba había escrito los nombres un mes antes. Lo de la punta había sido cosa mía."
+
+    yotsuba "¡Falta una cosa!"
+
+    narrador "Destapó el rotulador y escribió dos líneas más, al lado de la foto."
+
+    $ album_cumple_creditos()
+
+    with dissolve
+
+    yotsuba "«Luz: papá.» «Cámara: Isanari.» ¡Ya está! ¡Ahora sí estamos todos!"
+
+    narrador "Nadie cerró el álbum. Nos quedamos mirándolo un rato más."
+
+    call album_cumple_guardar from _call_album_cumple_guardar
+
+    ## --- La otra foto: la del abrazo (Mov. 16, «Se me resbaló el dedo») ---
+
+    play music cumpleanos fadeout 2.0 fadein 2.0 volume 0.7
+
+    narrador "Mientras ellas le enseñaban a Raiha las fotos viejas, la impresora volvió a zumbar. Bajito."
+
+    show isanari neutral at pj_habla(0.25)
+    show maruo neutral at pj_calla(0.75)
+    with dissolve
+
+    isanari "Toma. Esta no va en el álbum. Es para ti."
+
+    narrador "Era la del abrazo. Maruo, tieso, con los ojos muy abiertos y cinco hijas agarradas a la chaqueta."
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Creí que se te había resbalado el dedo."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Se me resbaló con mucha puntería."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo bajo at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Salgo mal."
+
+    show maruo bajo at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Sales fatal. Es la mejor foto que he hecho en años."
+
+    narrador "Maruo la miró bastante más tiempo del que hacía falta para ver si salía mal."
+
+    narrador "Después se la guardó en el bolsillo de dentro, junto a la otra."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "¿Cuánto te debo?"
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Descuéntame un almuerzo."
+
+    show isanari sonriendo at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "Once."
+
+    show maruo neutral at pj_calla(0.75)
+    show isanari sonriendo at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "Once."
+
+    narrador "Y se dieron la mano otra vez. Ahora ninguno de los dos tuvo que pensar cómo."
+
+    jump cap2_cumple_m20
+
+
+################################################################################
+##  MOV. 20 · EL LOCAL CERRADO
+################################################################################
+
+label cap2_cumple_m20:
+
+    ## En todas las rutas y entero. Con los tres beats cálidos, además, contesta la pregunta de Raiha del Mov. 17.
+
+    ## Música: cumpleanos (viene de la foto del abrazo) → acuario (la calle) → hogar (el recuerdo). Sin silencios.
+
+    ## --- La puerta ---
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    narrador "Eran casi las 11 cuando mi padre cerró la última maleta. Las cinco nos acompañaron a la puerta."
+
+    show ichika c2_neutral at pj_calla(0.10)
+    show nino c2_neutral at pj_calla(0.30)
+    show miku c2_neutral at pj_calla(0.50)
+    show yotsuba c2_neutral at pj_calla(0.70)
+    show itsuki c2_neutral at pj_calla(0.90)
+    with dissolve
+
+    show itsuki c2_neutral at pj_habla(0.90)
+    with disolucion_lenta
+
+    itsuki "Comida para mañana. Son tres raciones. Las conté dos veces y no me comí ninguna."
+
+    show itsuki c2_neutral at pj_calla(0.90)
+    show nino c2_neutral at pj_habla(0.30)
+    with disolucion_lenta
+
+    nino "Las cajas me las devuelven. Lavadas."
+
+    show nino c2_neutral at pj_calla(0.30)
+    show ichika c2_guino at pj_habla(0.10)
+    with disolucion_lenta
+
+    ichika "Hoy duermo con el antifaz. Si mañana llego a clase con él puesto, no me despiertes."
+
+    show ichika c2_guino at pj_calla(0.10)
+    show miku c2_sonriendo at pj_habla(0.50)
+    with disolucion_lenta
+
+    miku_c2 "Raiha. Vuelve cuando quieras. No hace falta invitación."
+
+    show miku c2_sonriendo at pj_calla(0.50)
+    show yotsuba c2_radiante at pj_habla(0.70)
+    with disolucion_lenta
+
+    yotsuba "¡Y el próximo es dentro de 365 días! ¡Ya empecé a contar!"
+
+    if clima_cap2 == "invitado":
+
+        show yotsuba c2_radiante at pj_calla(0.70)
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Vuelvan pronto. Los tres."
+
+        show itsuki c2_neutral at pj_calla(0.90)
+        show nino c2_sonrojada at pj_habla(0.30)
+        with disolucion_lenta
+
+        nino "Y tú, avisa cuando llegues. Que luego no contestas."
+
+        show nino c2_sonrojada at pj_calla(0.30)
+        with disolucion_lenta
+
+    else:
+
+        show yotsuba c2_radiante at pj_calla(0.70)
+        show itsuki c2_neutral at pj_habla(0.90)
+        with disolucion_lenta
+
+        itsuki "Gracias por venir. A los tres."
+
+        show itsuki c2_neutral at pj_calla(0.90)
+        show nino c2_neutral at pj_habla(0.30)
+        with disolucion_lenta
+
+        nino "Y avisen cuando lleguen."
+
+        show nino c2_neutral at pj_calla(0.30)
+        with disolucion_lenta
+
+    scene bg_departamento_cumple_noche
+    with dissolve
+
+    narrador "Maruo estaba detrás de ellas, en el pasillo. Se había quitado la chaqueta."
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo neutral at pj_calla(0.75)
+    with dissolve
+
+    show isanari neutral at pj_habla(0.25)
+    with disolucion_lenta
+
+    isanari "¿Bajas con nosotros?"
+
+    show isanari neutral at pj_calla(0.25)
+    show maruo neutral at pj_habla(0.75)
+    with disolucion_lenta
+
+    maruo "No. Hoy duermo aquí."
+
+    narrador "A su espalda, las cinco se miraron. Nadie gritó. Yotsuba se tapó la boca con las dos manos."
+
+    ## --- La calle ---
+
+    scene bg_calle_comercial_noche
+    with disolucion_lenta
+
+    play music acuario fadeout 2.5 fadein 2.5 volume 0.5
+
+    narrador "A esa hora no había nadie en la calle. Solo se oían las ruedas de las maletas."
+
+    show raiha hablando at pj_calla(0.30)
+    show isanari neutral at pj_calla(0.70)
+    with dissolve
+
+    show raiha hablando at pj_habla(0.30)
+    with disolucion_lenta
+
+    raiha "No tengo sueño. Que conste."
+
+    show raiha hablando at pj_calla(0.30)
+    show isanari sonriendo at pj_habla(0.70)
+    with disolucion_lenta
+
+    isanari "Llevas bostezando desde el ascensor."
+
+    narrador "En la esquina, mi padre dobló a la izquierda. Nosotros siempre vamos por la derecha."
+
+    mc "Papá. Es por aquí."
+
+    show isanari neutral at pj_habla(0.70)
+    with disolucion_lenta
+
+    isanari "Hoy vamos por esta."
+
+    mc_pensamiento "Yo sabía lo que había en esa calle. Por la derecha se tarda cuatro minutos más."
+
+    mc_pensamiento "Llevo años yendo por la derecha. Creía que mi padre no se había dado cuenta."
+
+    isanari "Yo también doy la vuelta. Cuatro minutos. Los tengo contados."
+
+    narrador "Nos miramos. Los dos llevábamos años haciendo lo mismo, y ninguno se lo había contado al otro."
+
+    show isanari neutral at pj_calla(0.70)
+    show raiha hablando at pj_habla(0.30)
+    with disolucion_lenta
+
+    raiha "Yo paso por ahí todos los días."
+
+    narrador "Nos giramos los dos hacia ella."
+
+    raiha "Es el camino corto a la escuela. El de ustedes es larguísimo."
+
+    ## --- El local ---
+
+    scene bg_local_cerrado
+    with disolucion_lenta
+
+    narrador "El local seguía ahí, entre una lavandería cerrada y una tienda de paraguas."
+
+    narrador "La persiana de metal estaba oxidada. Del letrero solo quedaban los agujeros de los tornillos."
+
+    show raiha hablando at pj_calla(0.30)
+    show isanari neutral at pj_calla(0.70)
+    with dissolve
+
+    show raiha hablando at pj_habla(0.30)
+    with disolucion_lenta
+
+    raiha "La persiana también tiene un agujero. Por aquí se ve todo."
+
+    narrador "Se agachó y pegó el ojo al metal, igual que al cristal del acuario."
+
+    raiha "Hay una barra. Y un taburete muy alto. Y una olla enorme que nadie se llevó."
+
+    mc "¿Sabías que era el nuestro?"
+
+    show raiha preocupada at pj_habla(0.30)
+    with disolucion_lenta
+
+    raiha "Claro. Pero cuando pregunto, los dos se ponen serios. Así que ya no pregunto."
+
+    narrador "Mi padre soltó las maletas."
+
+    if yotsuba_beat_cap2 == "calida" and ichika_beat_cap2 == "calida" and miku_beat_cap2 == "calida":
+
+        ## Cobra «¿Mamá también se reía así?» / «Luego te lo cuento. En casa.» (Mov. 17).
+
+        show raiha preocupada at pj_calla(0.30)
+        show isanari neutral at pj_habla(0.70)
+        with disolucion_lenta
+
+        isanari "Hace un rato me preguntaste si mamá se reía como la profesora. Te debo la respuesta."
+
+        show isanari neutral at pj_calla(0.70)
+        show raiha hablando at pj_habla(0.30)
+        with disolucion_lenta
+
+        raiha "Dijiste que en casa."
+
+        show raiha hablando at pj_calla(0.30)
+        show isanari neutral at pj_habla(0.70)
+        with disolucion_lenta
+
+        isanari "Esto también cuenta como casa."
+
+        isanari "Y no. La profesora se tapaba la boca para que no la oyeran. A tu madre se la oía desde la calle."
+
+    else:
+
+        show raiha preocupada at pj_calla(0.30)
+        show isanari neutral at pj_habla(0.70)
+        with disolucion_lenta
+
+        isanari "Pregúntame hoy. Si me pongo serio, me pitas."
+
+        show isanari neutral at pj_calla(0.70)
+        show raiha hablando at pj_habla(0.30)
+        with disolucion_lenta
+
+        raiha "...¿Cómo era mamá?"
+
+        show raiha hablando at pj_calla(0.30)
+        show isanari sonriendo at pj_habla(0.70)
+        with disolucion_lenta
+
+        isanari "Ruidosa. Se reía tan fuerte que se la oía desde la calle."
+
+        show isanari neutral at pj_habla(0.70)
+        with disolucion_lenta
+
+        isanari "Yo sabía si era un buen día antes de abrir la puerta."
+
+    show isanari neutral at pj_calla(0.70)
+    show raiha hablando at pj_habla(0.30)
+    with disolucion_lenta
+
+    raiha "¿Y dónde se ponía?"
+
+    show raiha hablando at pj_calla(0.30)
+    show isanari neutral at pj_habla(0.70)
+    with disolucion_lenta
+
+    isanari "Mira otra vez por el agujero. Yo te voy diciendo."
+
+    ## --- CG [NUEVO], FIJO · cg_uesugi_restaurante: hasta «no volví a abrir» ---
+
+    ## El restaurante por dentro, hace unos diez años, de noche y lleno de luz cálida. Local pequeño: una barra de madera
+
+    ## gastada, una olla muy grande con vapor y carteles en blanco (sin letras). Plano desde el lado de los clientes.
+
+    ## la madre   detrás de la barra, de frente, riéndose con la boca abierta. Pelo negro con flequillo de lado y una coleta
+
+    ## baja sobre el hombro (la de cg_familia), delantal. Deja en la barra un plato tapado con otro plato.
+
+    ## Raiha      bebé, dormida, atada a la espalda de la madre con un pañuelo. Asoma la cabecita por encima del hombro.
+
+    ## él         de unos siete años, de espaldas, sentado en un taburete alto con dos cojines, inclinado sobre una libreta,
+
+    ## con un lápiz. Pelo negro con dos mechones de punta. No se le ve la cara.
+
+    ## Isanari   más joven, al fondo, entrando por la puerta con la cámara al cuello y riéndose. Más pequeño que los demás.
+
+    ## Salen los cuatro. Al lado del niño, un sitio vacío, delante del plato tapado.
+
+    ## Hasta que exista: la calle del local, borrosa y en tono cálido.
+
+    scene cg_uesugi_restaurante
+    with disolucion_lenta
+
+    play music hogar fadeout 2.5 fadein 2.5
+
+    isanari "La olla estaba siempre en el fuego, y tu madre delante. Servía y hablaba con todos a la vez."
+
+    raiha "¿Y yo dónde estaba?"
+
+    isanari "En su espalda. Te ataba con un pañuelo y trabajaba así todo el día. Solo te dormías ahí."
+
+    raiha "¿Con ese ruido?"
+
+    isanari "El ruido te daba igual. Te despertabas cuando ella se callaba."
+
+    narrador "Raiha no contestó. Pero se acercó más al agujero."
+
+    raiha "¿Y mi hermano?"
+
+    isanari "En la barra, encima de dos cojines. Si no, no llegaba. Hacía la tarea ahí todas las tardes."
+
+    isanari "La acababa en diez minutos y pedía más. Así que tu madre le daba las cuentas del día."
+
+    mc_pensamiento "De eso me acordaba un poco. Del olor a caldo. De la barra, que se me pegaba a los codos."
+
+    isanari "No fallaba ni una. Hasta que un día vino a buscarme, muy serio, con la libreta en la mano."
+
+    isanari "Me dijo: «Papá, mamá cobra mal»."
+
+    mc "¿Yo dije eso?"
+
+    isanari "Habías contado los platos. Todas las noches faltaba por cobrar uno. A veces, tres."
+
+    ## --- El plato de más ---
+
+    isanari "Ella siempre hacía un plato de más. Lo tapaba y lo dejaba en la barra, por si llegaba alguien."
+
+    raiha "¿Y llegaba alguien?"
+
+    isanari "Siempre. Un estudiante a fin de mes. El dueño de la lavandería, cuando tuvo que cerrar."
+
+    isanari "Se quedaban en la puerta, mirando los precios. Ella los veía antes que nadie."
+
+    isanari "Les ponía el plato delante y se iba a lavar ollas. Así no tenían que darle explicaciones."
+
+    raiha "¿Y a la hora de pagar?"
+
+    isanari "Les decía que ya estaba pagado. Que había invitado el cliente de antes."
+
+    mc_pensamiento "Un plato tapado con otro plato, para que no se enfriara. Entonces me acordé."
+
+    mc_pensamiento "Y esta misma noche había visto uno igual. Estaba en el horno de Nino, esperando a su padre."
+
+    mc "Le pregunté si apuntaba ese plato. Me contestó que sí. Que lo apuntara, pero que no lo sumara."
+
+    narrador "Mi padre tardó en seguir."
+
+    isanari "No sabía que te acordabas."
+
+    mc "Yo tampoco."
+
+    isanari "Esa libreta la tengo yo. En el cajón, debajo de las cartas del banco."
+
+    isanari "Un día me senté a sumar lo que tú no sumaste. Es casi la mitad de lo que debemos."
+
+    narrador "Nadie me lo había contado nunca."
+
+    mc_pensamiento "Me sé esa deuda de memoria. Siempre creí que era el precio de un negocio que salió mal."
+
+    mc_pensamiento "La mitad eran cenas de gente que no podía pagarlas."
+
+    raiha "¿Y mamá sabía que no salían las cuentas?"
+
+    isanari "Mejor que nadie. Se las hacía tu hermano."
+
+    isanari "Una noche me enojé. Le dije que, si seguía así, íbamos a tener que cerrar."
+
+    isanari "Me contestó: «Pues cerramos. Pero antes, que cene todo el mundo»."
+
+    raiha "Es que quería que volvieran."
+
+    isanari "¿Cómo?"
+
+    ## Cobra la frase de Raiha de la víspera (Mov. 4 y 5).
+
+    raiha "Uno solo gasta dinero en la gente que quiere volver a ver. Lo digo siempre."
+
+    isanari "...Sí. Y volvían."
+
+    ## --- El año que lo llevó solo ---
+
+    isanari "Cuando ella falleció, lo abrí yo. Aguanté un año. Yo solo, con esa olla."
+
+    isanari "Quemaba el arroz todos los días. Y la gente seguía viniendo. Los del plato de más, los primeros."
+
+    isanari "Se comían todo y me decían que estaba riquísimo. Dejaban el dinero y se iban corriendo."
+
+    isanari "Cuando iba a recoger, siempre había de más."
+
+    narrador "Se le fue la voz. Tosió, y esperó hasta que le volvió."
+
+    isanari "Una noche llegué a casa a las 12. Tú le estabas dando la cena a Raiha."
+
+    isanari "Ella estaba llorando y tú le cantabas las tablas de multiplicar. Al día siguiente no volví a abrir."
+
+    ## --- Fin del CG · cg_uesugi_restaurante ---
+
+    scene bg_local_cerrado
+    with disolucion_lenta
+
+    narrador "Raiha se apartó de la persiana. Se le había quedado la marca del metal alrededor del ojo."
+
+    show raiha preocupada at pj_calla(0.30)
+    with dissolve
+
+    show raiha preocupada at pj_habla(0.30)
+    with disolucion_lenta
+
+    raiha "Hermanito. ¿Me llevas?"
+
+    narrador "Me agaché y se me subió a la espalda. Apoyó la cabeza en mi hombro. Al minuto ya dormía."
+
+    ## --- Padre e hijo ---
+
+    scene bg_local_cerrado
+    with dissolve
+
+    show isanari neutral at pj_calla(0.5)
+    with dissolve
+
+    show isanari neutral at pj_habla(0.5)
+    with disolucion_lenta
+
+    isanari "Me pidió que cuidara tres cosas. A ti, a Raiha y esto."
+
+    narrador "Puso la mano abierta sobre la persiana."
+
+    isanari "Esto lo perdí. Y encima te pasé a ti la cuenta."
+
+    mc "Las cuentas ya las hacía antes."
+
+    isanari "No es lo mismo, hijo."
+
+    narrador "No lo era. Llevaba años esperando a que yo me enojara por eso. Y yo no estaba enojado."
+
+    mc "Te pidió tres cosas. Cumpliste dos."
+
+    isanari "...Sí."
+
+    mc "Dos de tres. Con eso se aprueba."
+
+    narrador "Intentó hacer una broma. No le salió ninguna."
+
+    isanari "¿Así, sin repasar?"
+
+    ## Cobra «Examen sorpresa aprobado» (final del Cap. 1), al revés.
+
+    show isanari neutral at pj_calla(0.5)
+    with disolucion_lenta
+
+    mc "Es un examen sorpresa, papá. No se repasa."
+
+    narrador "Se bajó las gafas de sol de la frente y se las puso. Eran más de las 11 de la noche."
+
+    narrador "Estuvimos un rato callados, mirando la persiana. Raiha respiraba despacio contra mi cuello."
+
+    show isanari neutral at pj_habla(0.5)
+    with disolucion_lenta
+
+    isanari "Maruo me contó que hoy no te pagaba."
+
+    mc "No. Hoy no."
+
+    isanari "Y fuiste igual. Con cinco regalos, que los pagaste tú."
+
+    show isanari sonriendo at pj_habla(0.5)
+    with disolucion_lenta
+
+    isanari "Tampoco sabes cobrar. Eso no lo sacaste de mí."
+
+    narrador "No supe qué contestarle. Le acomodé los pies a Raiha para que no le colgaran."
+
+    isanari "Si te hubiera visto esta noche en esa mesa, con toda esa gente, la habrías oído reírse desde aquí."
+
+    show isanari sonriendo at pj_calla(0.5)
+    with disolucion_lenta
+
+    mc_pensamiento "La deuda seguía donde estaba. Mañana iba a ser la misma cantidad."
+
+    mc_pensamiento "Pero ya sabía qué estaba pagando. Y no me importaba seguir pagándolo."
+
+    narrador "Antes de irnos, mi padre se plantó delante de la persiana y juntó las manos."
+
+    ## Cobra «Así lo decía tu madre» (final del Cap. 1).
+
+    show isanari neutral at pj_habla(0.5)
+    with disolucion_lenta
+
+    isanari "Gracias por la comida."
+
+    mc "Gracias por la comida."
+
+    raiha "...por la comida."
+
+    narrador "Estaba dormida. Lo murmuró igual, sin despegar la cara de mi espalda."
+
+    narrador "Después seguimos recto por esa calle, los tres. Llegamos a casa cuatro minutos antes."
+
+    jump cap2_cumple_m21
+
+
+################################################################################
+##  MOV. 21 · EL NOMBRE DEL GRUPO (final del capítulo)
+################################################################################
+
+label cap2_cumple_m21:
+
+    ## El final del capítulo. Los dos climas comparten la escena; cambian los recuerdos, el chat y la respuesta.
+
+    ## Música: hogar (viene del Mov. 20) → main_theme_2, desde el nombre nuevo hasta que se cierra el álbum.
+
+    ## --- Raiha ---
+
+    scene bg_sala
+    with disolucion_lenta
+
+    narrador "Mi padre dejó las maletas en la entrada y se quedó dormido antes de quitarse los zapatos."
+
+    narrador "Yo acosté a Raiha. El silbato no se lo pude quitar: lo tenía agarrado con toda la mano."
+
+    raiha "...Hermanito. ¿Volvemos mañana?"
+
+    mc "Mañana tienes escuela."
+
+    raiha "...Pasado."
+
+    narrador "Se dio la vuelta y siguió durmiendo."
+
+    ## --- El cajón ---
+
+    scene bg_cuarto_mc
+    with dissolve
+
+    narrador "En mi cuarto encendí la lámpara y me vacié los bolsillos encima del escritorio."
+
+    if mj_beats_calidos() >= 2:
+
+        narrador "Solo había una cucharita de plástico. La lavé, la sequé con la camisa y la dejé bajo la luz."
+
+        mc_pensamiento "En la tienda las regalan. Esta no la cambiaría por la vajilla entera de Maruo."
+
+    else:
+
+        narrador "Solo había un papel de boda doblado muchas veces. Lo abrí y lo alisé con la mano."
+
+        mc_pensamiento "«Frágil.» «¡¡URGENTE!!» «No se admiten devoluciones.» Y debajo, cinco firmas."
+
+    if yotsuba_visitada_cap2 and yotsuba_rama_cap2 == "tibia":
+
+        narrador "En la muñeca todavía se leía «Vale por una rueda». Me lavé las manos sin mojar esa parte."
+
+    if itsuki_visitada_cap2 and itsuki_rama_cap2 == "calida":
+
+        narrador "Lavé también la caja de Itsuki. Si tardo en devolvérsela, va a venir ella a buscarla."
+
+        mc_pensamiento "Pensé en tardar un poco."
+
+    narrador "Abrí el cajón. Encima de todo estaba el contrato, donde lo dejé anoche."
+
+    mc_pensamiento "El 5 de mayo seguía en blanco. Ni horario ni tarifa."
+
+    narrador "Agarré un lápiz y escribí en ese hueco: «De 3 a 11»."
+
+    mc_pensamiento "Ocho horas. Lo más que había durado en esa casa eran tres."
+
+    narrador "Al lado va lo que cobro. Iba a poner un cero, por costumbre. No lo puse."
+
+    ## Cobra «Que lo apuntara, pero que no lo sumara» (Mov. 20).
+
+    mc_pensamiento "Mi madre me enseñó a hacerlo de otra manera. Hay días que se apuntan y no se suman."
+
+    if mj_beats_calidos() >= 2:
+
+        narrador "Puse la cucharita encima del contrato y cerré el cajón despacio."
+
+    else:
+
+        narrador "Puse el papel encima del contrato y cerré el cajón despacio."
+
+    ## --- La foto de siempre ---
+
+    scene cg_familia
+    with disolucion_lenta
+
+    narrador "La foto de mi familia estaba donde siempre, junto a la lámpara."
+
+    mc_pensamiento "Mi madre sale sonriendo con la boca cerrada. Siempre pensé que era una mujer callada."
+
+    mc_pensamiento "Ahora sé que no. El fotógrafo le pediría que se estuviera quieta un segundo."
+
+    mc_pensamiento "Y seguro que se echó a reír justo después del clic."
+
+    narrador "Me quedé un rato mirándola. Casi podía oírla."
+
+    ## --- El chat ---
+
+    scene bg_cuarto_mc
+    with dissolve
+
+    narrador "Entonces vibró el celular. Eran las 12:04."
+
+    $ quick_menu = False
+
+    call chat_ver(chat_noche(1), len(chat_noche(0))) from _call_chat_noche_1
+
+    mc_pensamiento "El mío también estaba roncando. Debe de ser cosa de padres."
+
+    if chat_opcion == 2:
+
+        ## Cobra «Si algo sale mal, la culpa es mía. Para eso me pagan.» (sábado del Cap. 1).
+
+        call chat_ver(chat_noche(2), len(chat_noche(1))) from _call_chat_noche_2
+
+        mc_pensamiento "«Para eso me pagan.» Lo escribí yo, hace dos meses, en este mismo chat. Nino no se olvida de nada."
+
+        $ chat_escribir(0, CHAT_NOCHE_MC[0], chat_noche(2))
+
+        call chat_ver(chat_noche(3), len(chat_noche(2)) + 1) from _call_chat_noche_3
+
+        mc_pensamiento "Lo contestó en medio segundo. Se estaba riendo."
+
+    ## --- El nombre del grupo. Cobra «Yotsuba nunca lo cambió» (Cap. 1, Evento 6) ---
+
+    call chat_ver(chat_noche(4), len(chat_noche(3))) from _call_chat_noche_4
+
+    narrador "En menos de un minuto, el grupo se había llamado de cinco maneras distintas."
+
+    mc_pensamiento "Se iban a pasar así toda la noche. Y todo, por una palabra que a mí no me molestaba."
+
+    $ chat_escribir(0, CHAT_NOCHE_MC[1], chat_noche(4))
+
+    call chat_ver(chat_noche(5), len(chat_noche(4)) + 1) from _call_chat_noche_5
+
+    narrador "Después se quedaron calladas las cinco. Solo quedó un aviso: «Yotsuba está escribiendo...»"
+
+    narrador "Y desaparecía. Y volvía a salir."
+
+    play music main_theme_2 fadeout 2.5 fadein 2.5
+
+    call chat_ver(chat_noche(6), len(chat_noche(5))) from _call_chat_noche_6
+
+    narrador "Nadie añadió nada más."
+
+    mc_pensamiento "Ese grupo lo creó Yotsuba el primer mes. Nunca le había querido cambiar el nombre."
+
+    narrador "Donde antes ponía mi trabajo, ahora ponía mi nombre."
+
+    narrador "Lo leí dos veces. La segunda me costó, porque la pantalla se veía borrosa."
+
+    narrador "La limpié con la manga. Seguía borrosa."
+
+    call chat_ver(chat_noche(7), len(chat_noche(6))) from _call_chat_noche_7
+
+    narrador "Me reí solo, en mi cuarto, con la manga mojada."
+
+    ## --- Lo que contesta. Sin puntos: guarda chat_cumple_respuesta para el Cap. 3 ---
+
+    menu:
+
+        mc_pensamiento "La noche de los boletines no supe qué contestarles. Esta vez sí."
+
+        "Gracias por la comida.":
+
+            $ chat_cumple_respuesta = "comida"
+
+            $ chat_escribir(0, CHAT_NOCHE_MC[2], chat_noche(7))
+
+            call chat_ver(chat_noche(7) + chat_noche_final("comida"), len(chat_noche(7)) + 1) from _call_chat_noche_8
+
+            mc_pensamiento "Lo escribí como lo decía ella. Por la comida y por todo lo demás."
+
+        "¿A qué hora es mañana?":
+
+            $ chat_cumple_respuesta = "manana"
+
+            $ chat_escribir(0, CHAT_NOCHE_MC[3], chat_noche(7))
+
+            call chat_ver(chat_noche(7) + chat_noche_final("manana"), len(chat_noche(7)) + 1) from _call_chat_noche_9
+
+            mc_pensamiento "La hora la pone el contrato, y me la sé de memoria. Solo quería que me la dijeran ellas."
+
+        "Ya sé qué quiero para mi cumpleaños.":
+
+            ## Cobra «Todavía no lo sé» (Mov. 10).
+
+            $ chat_cumple_respuesta = "deseo"
+
+            $ chat_escribir(0, CHAT_NOCHE_MC[4], chat_noche(7))
+
+            call chat_ver(chat_noche(7) + chat_noche_final("deseo"), len(chat_noche(7)) + 1) from _call_chat_noche_10
+
+            mc_pensamiento "Esta tarde me lo preguntó Yotsuba y no supe contestarle. Nunca pido nada."
+
+            $ chat_escribir(0, CHAT_NOCHE_MC[5], chat_noche(7) + chat_noche_final("deseo"))
+
+            call chat_ver(chat_noche(7) + chat_noche_final("deseo") + chat_noche_deseo(), len(chat_noche(7) + chat_noche_final("deseo")) + 1) from _call_chat_noche_11
+
+            mc_pensamiento "Era lo único que quería. Y lo pedí."
+
+    hide screen chat_grupo
+
+    with dissolve
+
+    $ quick_menu = True
+
+    ## --- Las que tuvieron una cita cálida le escriben aparte (de ninguna a tres) ---
+
+    if (ichika_visitada_cap2 and ichika_rama_cap2 == "calida") or (nino_visitada_cap2 and nino_rama_cap2 == "calida") or (miku_visitada_cap2 and miku_rama_cap2 == "calida") or (yotsuba_visitada_cap2 and yotsuba_rama_cap2 == "calida") or (itsuki_visitada_cap2 and itsuki_rama_cap2 == "calida"):
+
+        narrador "Ya había dejado el celular en la mesa cuando volvió a vibrar. Esta vez no era el grupo."
+
+        if ichika_visitada_cap2 and ichika_rama_cap2 == "calida":
+
+            call chat_privado_ver("ichika", chat_noche_privado("ichika")) from _call_chat_noche_ichika
+
+        if nino_visitada_cap2 and nino_rama_cap2 == "calida":
+
+            call chat_privado_ver("nino", chat_noche_privado("nino")) from _call_chat_noche_nino
+
+        if miku_visitada_cap2 and miku_rama_cap2 == "calida":
+
+            call chat_privado_ver("miku", chat_noche_privado("miku")) from _call_chat_noche_miku
+
+        if yotsuba_visitada_cap2 and yotsuba_rama_cap2 == "calida":
+
+            call chat_privado_ver("yotsuba", chat_noche_privado("yotsuba")) from _call_chat_noche_yotsuba
+
+        if itsuki_visitada_cap2 and itsuki_rama_cap2 == "calida":
+
+            call chat_privado_ver("itsuki", chat_noche_privado("itsuki")) from _call_chat_noche_itsuki
+
+        narrador "Contesté. Tardé más que con el grupo, y eso que escribí la mitad."
+
+    ## --- Las dos fotos. Cobra «La otra deja fuera a alguien... Yo» y «Yotsuba dijo que salgo en la próxima» (Cap. 1) ---
+
+    narrador "Puse la foto de hoy en la pantalla y apoyé el celular en el marco de la otra."
+
+    $ renpy.scene()
+
+    $ renpy.show("cumple_dos_fotos", what=album_dos_fotos(), tag="cumple_dos_fotos")
+
+    with disolucion_lenta
+
+    mc_pensamiento "Yotsuba me prometió que en la próxima salía yo."
+
+    mc_pensamiento "Dos fotos, una al lado de la otra. Ahora salgo en las dos."
+
+    mc "Buenas noches."
+
+    narrador "Se lo dije a todos. A los de una foto y a los de la otra."
+
+    narrador "Me dormí antes de que se apagara la pantalla."
+
+    scene bg_negro
+    with disolucion_lenta
+
+    ## --- El álbum, mientras él duerme. Si se hace el ending, entra aquí: antes de la barra ---
+
+    call album_cumple_final from _call_album_cumple_final
 
     jump cap2_barra

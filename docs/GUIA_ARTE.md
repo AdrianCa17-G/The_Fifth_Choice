@@ -412,6 +412,7 @@ de Ren'Py. Requieren Python de python.org con `pillow`, `numpy` y `scipy`.
 | `quitar_fondo_ia.py` |	Quita el fondo de un render con rembg (modelo de anime). Flujo: este → `normalizar_sprite.py` → `limpiar_halo.py --solo-halo` |
 | `generar_fondos_collage.py` |	Fondos de pétalos del collage del beat casa, 1920×1080 WebP 90; con `album`, los de la víspera del Cap. 2 |
 | `generar_album_cumple.py`, `generar_regalos_cumple.py` | Álbum de los cumpleaños y cajas de regalo del Cap. 2 (`game/ui/album/album_cumple_*` y `regalo_*`). Con playwright y pillow; los dos, en la misma carpeta |
+| `generar_album_siguiente.py`, `generar_regalos_papa.py` | La página del 15 de abril (`album_cumple_siguiente.webp`) y los cinco regalos de Maruo (`regalo_papa_*`), en la misma carpeta que los dos anteriores. La máscara de la foto (`album_cumple_foto_mascara.png`) no tiene generador |
 | `componer_vispera/` | Compone `bg_sala` y los 4 CG de la víspera (A28) con los renders de `renders_crudos/a28/`, que no están en el repo: `python componer.py`. Con `opencv-python`, `numpy`, `pillow`, `scipy` y `cairosvg`. En `comun.py`, `caja()` dibuja los regalos de campanitas en perspectiva: sirve para otros CG con los mismos regalos. Aparte, `relojes.py` cambia la hora del reloj de `bg_sala` (recortes `images/bg/sala_reloj_*.webp`) sin necesitar los renders, solo con `numpy` y `pillow` |
 | `ajustar_transiciones.py` |	Cambia `fade` por `dissolve` en BG↔CG y escenas seguidas. Solo informa; `--aplicar escribe` |
 

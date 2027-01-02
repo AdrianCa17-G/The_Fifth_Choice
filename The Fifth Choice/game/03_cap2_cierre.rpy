@@ -8,6 +8,8 @@
 ################################################################################
 
 label cap2_barra:
+    call cortinilla_cap2_fin from _call_cortinilla_cap2_fin
+
     ## Solo lee puntos_*. Escribe persistent.prog_mejor (U07): es un máximo, y
     ## las elecciones quedan fijas (V01), así que volver atrás no lo infla.
     call progreso_chicas from _call_progreso_chicas_cap2

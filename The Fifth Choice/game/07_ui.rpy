@@ -51,6 +51,8 @@ init -5 python:
         "bg_salon_actos_una_luz": _("Salón de actos"),
         "bg_calle_comercial": _("Calle comercial"),
         "bg_calle_comercial_tarde": _("Calle comercial · Tarde"),
+        "bg_calle_comercial_noche": _("Calle comercial · Noche"),
+        "bg_local_cerrado": "",
         "bg_museo_sengoku": _("Museo de historia"),
         "bg_museo_sengoku_cierre": _("Museo de historia · Al cierre"),
         "bg_parque_diversiones": _("Parque de diversiones"),

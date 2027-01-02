@@ -87,7 +87,7 @@ guion del cumpleaños pulido. El 68 es el máximo.
 ## Capítulo 2 · Sección propia (27)
 
 **10 fijos:** apertura (4), víspera (4) y final malo (2). **17 sitios para el cumpleaños:** los de la tabla (9 a 21) son
-candidatos, no la lista final, salvo `madre_foto`, que ya está hecho. La lista del cumpleaños se cierra el dom 3 de enero
+candidatos, no la lista final, salvo `madre_foto`, que ya está hecho, y `uesugi_restaurante` (24), que es fijo. La lista del cumpleaños se cierra el dom 3 de enero
 (A33), con G11, G12 y G13 pulidos: escenas con peso, de unas 11-13 líneas como mínimo y sin máximo fijo; nada de
 relleno. Si sobran sitios, pueden ir a las interconexiones, sin obligación: se decide el vie 8, ya escritas.
 
@@ -107,16 +107,18 @@ relleno. Si sobran sitios, pueden ir a las interconexiones, sin obligación: se 
 | 12 | `cumple_velas` | Cumpleaños, G11 | 4 · El pastel | Siempre | Falta (nuevo) |
 | 13 | `regalos_abiertos` | Cumpleaños, G11 | 5 · «¡Vivan los novios!» | Siempre | Falta |
 | 14 | `cumple_llaveros` | Cumpleaños, G11 | 6 · La última caja | Siempre | Falta (nuevo) |
-| 15 | Reencuentro de Maruo e Isanari | Cumpleaños, G13 | Sin escribir | Siempre | Falta |
-| 16 | `tres_foto` | Cumpleaños, G13 | Sin escribir | Siempre | Falta |
-| 17 | `madre_foto` | Cumpleaños, G13 | Sin escribir | 3 de 3 beats cálidos | ✅ |
-| 18 | `maruo_pregunta` | Cumpleaños, G13 | Sin escribir | Siempre | Falta |
+| 15 | `reencuentro` | Cumpleaños, G13 | 15 · Papá vuelve a casa (22 líneas) | Siempre | Falta |
+| 16 | `tres_foto` | Cumpleaños, G13 | 15 · Papá vuelve a casa (17 líneas) | Siempre | Falta |
+| 17 | `madre_foto` | Cumpleaños, G13 | 17 · La foto de Rena | 3 de 3 beats cálidos | ✅ |
+| 18 | `maruo_pregunta` | Cumpleaños, G13 | 18 · La pregunta de Maruo (~40 por partida) | Siempre | Falta |
 | 19 | `cumple_pudin` (CG 46) | Cumpleaños, G12 | 13 · El sexto | 2 o 3 beats cálidos | Falta |
-| 20 | La foto, invitado | Cumpleaños, G13 | La foto | Clima invitado | Falta |
-| 21 | La foto, amigo | Cumpleaños, G13 | La foto | Clima amigo | Falta |
+| 20 | La foto, invitado | Cumpleaños, G13 | 19 · La foto de hoy (26 sumando ramas) | Clima invitado | Falta |
+| 21 | La foto, amigo | Cumpleaños, G13 | 19 · La foto de hoy (26 sumando ramas) | Clima amigo | Falta |
 | 22 | `final_malo_sala` | Final malo, G17 | Cierre: él solo en la sala | Dos citas frías (A y B) | Falta (nuevo) |
 | 23 | La foto, final malo | Final malo, G17 | Remate de la B | Dos citas frías, variante B | Falta |
-| 24-27 | Por elegir | Cumpleaños o, si sobran, interconexiones | A33 | | |
+| 24 | `uesugi_restaurante` | Cumpleaños, G13 | 20 · El local cerrado (47 líneas) | Siempre | Falta (nuevo, **fijo**) |
+| 25 | `maruo_abrazo` | Cumpleaños, G13 | 16 · La otra mitad (24 líneas) | Siempre | Falta (nuevo, candidato) |
+| 26-27 | Por elegir | Cumpleaños o, si sobran, interconexiones | A33 | | |
 
 ## Capítulo 2 · Escenas animadas (9)
 
@@ -125,8 +127,10 @@ relleno. Si sobran sitios, pueden ir a las interconexiones, sin obligación: se 
 | 1 | El opening | Al terminar la apertura | En curso |
 | 2-6 | Los cinco collages | Víspera, tras el Mov. 5 | ✅ |
 | 7 | El álbum de los cumpleaños, con el hueco vacío | Cumpleaños, Mov. 3 | Arte y código hechos; faltan 5 fotos |
-| 8 | Los regalos se abren | Cumpleaños, Mov. 5 y 6 | Arte y código hechos |
-| 9 | El cierre: la foto en el hueco y el álbum se cierra | Cumpleaños, G13 | Sin escribir |
+| 8 | Los regalos se abren, con los de Maruo | Cumpleaños, Mov. 5, 6 y 16 | Arte y código hechos |
+| 9 | El cierre: la foto en el hueco, la página del 15 de abril y el álbum se cierra | Cumpleaños, Mov. 19 y 21 | Arte y código hechos; falta la foto de hoy |
+
+Si se aprueba el ending del Cap. 2 (U23), será la 10.
 
 ## Prólogo y Capítulo 1 (51)
 

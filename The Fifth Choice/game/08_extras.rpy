@@ -57,6 +57,7 @@ define GALERIA = [
         ("cg_cumple_pudin", "???"),
         ("cg_cumple_foto_invitado", "???"),
         ("cg_cumple_foto_amigo", "???"),
+        ("cg_uesugi_restaurante", "???"),
         ("cg_cumple_foto_malo", "???"),
     ]),
     ## Las escenas animadas no son CG: tienen su botón y no cuentan en el total.
@@ -69,7 +70,7 @@ define GALERIA = [
         ("collage_album_itsuki", COLLAGE_ALBUM_NOTA["itsuki"]),
         ("album_cumple_libro", _("El álbum de los cumpleaños")),
         ("regalo", _("¡Vivan los novios!")),
-        ("cap2_album_cierre", "???"),
+        ("cap2_album_cierre", _("¿Qué le regalamos?")),
     ]),
     ("ichika", _("Ichika"), "ichika", [
         ("cg_ichika_puerta", _("Bienvenido")),
@@ -279,6 +280,8 @@ init python:
             return Fixed("ui/album/album_cumple_libro.webp", album_cumple_lamina(), xysize=(1920, 1080))
         if nombre == "regalo":
             return regalo_miniatura()
+        if nombre == "cap2_album_cierre":
+            return Fixed("album_cumple_siguiente", album_final_lamina(), xysize=(1920, 1080))
         h = galeria_collage(nombre)
         if h is None:
             return nombre
@@ -292,7 +295,7 @@ init python:
     def galeria_visor(nombre, rotulo):
         if nombre.startswith("collage_album_"):
             return Show("visor_collage", h=nombre[len("collage_album_"):], rotulo=rotulo, album=True)
-        if nombre in ("album_cumple_libro", "regalo"):
+        if nombre in ("album_cumple_libro", "regalo", "cap2_album_cierre"):
             return Show("visor_escena", nombre=nombre, rotulo=rotulo)
         h = galeria_collage(nombre)
         if h is None:
@@ -303,9 +306,20 @@ init python:
         """Lo que enseña visor_escena: (fondo, animada, quieta, segundos) por cada clic."""
         if nombre == "album_cumple_libro":
             return [("album_cumple_libro", album_cumple_lamina(0.6), album_cumple_lamina(), 6.4)]
+        if nombre == "cap2_album_cierre":
+            lamina, creditos = album_cumple_lamina(), album_cumple_creditos_lamina()
+            return [
+                ("album_cumple_libro", Fixed(lamina, album_cumple_foto_hoy(0.6), creditos), Fixed(lamina, album_cumple_foto_hoy(), creditos), 1.6),
+                ("album_cumple_siguiente", album_final_lamina(True), album_final_lamina(), 7.0),
+                ("album_cumple_tapa", Null(), Null(), 0.1),
+            ]
         pasos = []
         for h in ("ichika", "nino", "miku", "itsuki", "yotsuba"):
             pasos.append(("bg_departamento_cumple", regalo_lamina(h, True), regalo_lamina(h), regalo_dura(h)))
+        ## Los de Maruo son del Mov. 16: hasta llegar ahí, no se enseñan.
+        if renpy.seen_label("regalo_papa"):
+            for h in REGALO_PAPA_ORDEN:
+                pasos.append(("bg_departamento_cumple_noche", regalo_papa_lamina(h, True), regalo_papa_lamina(h), sum(REGALO_PAPA_RITMO[h]) + 0.35))
         return pasos
 
     def galeria_autocomprobar():
