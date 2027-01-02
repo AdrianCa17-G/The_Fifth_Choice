@@ -130,7 +130,7 @@ relleno. Si sobran sitios, pueden ir a las interconexiones, sin obligación: se 
 | 8 | Los regalos se abren, con los de Maruo | Cumpleaños, Mov. 5, 6 y 16 | Arte y código hechos |
 | 9 | El cierre: la foto en el hueco, la página del 15 de abril y el álbum se cierra | Cumpleaños, Mov. 19 y 21 | Arte y código hechos; falta la foto de hoy |
 
-Si se aprueba el ending del Cap. 2 (U23), será la 10.
+Cuando se haga el ending del Cap. 2 (U23, aprobado el 02/01), ocupará la 9: el cierre del álbum pasa a ser su final. Siguen siendo 9.
 
 ## Prólogo y Capítulo 1 (51)
 
