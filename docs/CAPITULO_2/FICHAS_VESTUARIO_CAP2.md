@@ -29,6 +29,8 @@ cinco prompts son los que salieron bien. Detalle en §0 y §2.
 
 **Revisión del 30/12/2026 (A28, arte de la víspera):** prompts, keepers, composición y lecciones de `bg_sala` y de los 4 CG de la víspera, al final de §2bis.
 
+**Repaso del 31/12/2026 (Adrian, a mano):** los 25 sprites de calle y Raiha `emocionada`, sin restos blancos en el contorno (GUIA_ARTE §4), y `cg_miku_vestibulo`, sin la mancha café de la cara.
+
 Fuentes: CAP2_DEFINICION §10 y §11, CRONOGRAMA_CAP2 §3, GUIA_ARTE §1, §2, §3, §6, §7,
 §8 y §9, la apertura y las referencias canónicas que pasó Adrian.
 
@@ -1467,7 +1469,8 @@ líneas escritas», l. 465).
 
 ### cg_miku_vestibulo · Llegada
 
-**Semilla:** ____ · **Keeper:** render 4 de la primera tanda. **Retoque:** ninguno.
+**Semilla:** ____ · **Keeper:** render 4 de la primera tanda. **Retoque:** mancha café de la cara, bajo el ojo
+que tapa el flequillo, borrada a mano por Adrian (31/12/2026).
 
 **Líneas:** 15 de tronco común (l. 98-126) y, sobre el mismo CG, las 5 o 6 de la Llegada de cada
 rama (l. 128-199): 20-21 por partida. Por eso no sale nada de una sola rama (ni las latas de la

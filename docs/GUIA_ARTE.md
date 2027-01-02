@@ -391,6 +391,12 @@ la salida de `limpiar_halo.py`:
 
 El interior de estos recortes mide alfa 254, no 255: al terminar se sube a 255.
 
+**Repaso a mano de los sprites del Cap. 2 (Adrian, 31/12/2026).** Quitó lo blanco que los scripts no
+alcanzaban en los 25 `c2` y en `raiha_emocionada.png`: el filo de las antenas de Nino, los huecos entre
+mechones de Itsuki y motas sueltas lejos del cuerpo. Lienzo, altura del cuerpo y pose no cambian. **Los del
+repo son ya los buenos:** si se vuelve a pasar `normalizar_sprite.py` o `limpiar_halo.py` desde el render, se
+pierde el repaso.
+
 ---
 
 ## 5. Herramientas de post

@@ -86,9 +86,9 @@ guion del cumpleaños pulido. El 68 es el máximo.
 
 ## Capítulo 2 · Sección propia (27)
 
-**10 fijos:** apertura (4), víspera (4) y final malo (2). **17 sitios para el cumpleaños:** los de la tabla (9 a 21) son
+**10 fijos:** apertura (4), víspera (4) y final malo (2). **17 sitios para el cumpleaños:** los de la tabla (9 a 21, 24 y 25) son
 candidatos, no la lista final, salvo `madre_foto`, que ya está hecho, y `uesugi_restaurante` (24), que es fijo. La lista del cumpleaños se cierra el dom 3 de enero
-(A33), con G11, G12 y G13 pulidos: escenas con peso, de unas 11-13 líneas como mínimo y sin máximo fijo; nada de
+(A33), con G11, G12 y G13 pulidos: escenas con peso, de unas 17 líneas como mínimo desde G13 (antes, 11-13) y sin máximo fijo; nada de
 relleno. Si sobran sitios, pueden ir a las interconexiones, sin obligación: se decide el vie 8, ya escritas.
 
 | # | CG | Dónde | Movimiento | Sale | Estado |

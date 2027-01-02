@@ -12,6 +12,7 @@ Lo que cambió al aprobarla:
 
 - **Dentro:** inicio, apertura, hubs, las cinco citas, los tres beats, víspera y cumpleaños (G11 y G12).
 - **Fuera, para la segunda parte:** conexiones, G13 y su chat, final malo, Prólogo y Cap. 1.
+- **Después de esta tabla (02/01/2027):** el pudín del Mov. 13 pasa de `main_theme` a `main_theme_2` (el mismo archivo que `menu_cap2`), y G13 ya trae su música y sus efectos, sin escuchar: se revisan en la segunda parte.
 - **Números de línea:** los de antes de aplicar los cambios. «Antes de 943» = la orden va justo encima de esa línea.
 - **Vueltas:** a 4 s por línea; en las pistas con `<loop>` solo cuenta el trozo que se repite.
 

@@ -18,7 +18,8 @@ game/audio/bgm/bgm_hermanas/   ichika_tema, nino_tema, miku_tema,
 
 game/audio/bgm/cap2/           cita_yotsuba, cita_nino, cita_ichika,
                                cita_miku, cita_itsuki,
-                               acuario, cumpleanos, menu   (.ogg)
+                               acuario, cumpleanos,
+                               main_theme_2                (.ogg)
 
 game/audio/sfx/    papel_mesa, timbre, silla, toque_puerta,
                    manija, puerta_abre, correr, portazo,
@@ -138,7 +139,7 @@ volver a exportarlo comprime dos veces.
 | `cita_miku` (Cap. 2) | そらいろ自転車 (Noru) | OpenTracks |
 | `cita_itsuki` (Cap. 2) | マカロンとマグカップ (Crep) | OpenTracks |
 | `cumpleanos` (Cap. 2) | 風のお便り (しんさんわーくす) | OpenTracks |
-| `menu_cap2` (Cap. 2) | «Day 1» (Red Velvet), cover de piano | Marco D. Piano Tutorial (con permiso) |
+| `menu_cap2` y `main_theme_2` (Cap. 2, el mismo archivo) | «Day 1» (Red Velvet), cover de piano | Marco D. Piano Tutorial (con permiso) |
 
 **Redes en inglés (22/12/2026):**
 - `main_theme` se usa también en un reel en inglés. Falta confirmar que el permiso de
@@ -570,6 +571,7 @@ primera.
 | `tregua` | Beat de Itsuki |
 | `hub` | Mapa de los tres hubs |
 | `main_theme` | Menú principal del Cap. 1 (hasta terminar la apertura del Cap. 2), mesa del evento 6, créditos |
+| `main_theme_2` | Cap. 2: el pudín (G12), la sonrisa de Rena, la foto de hoy y el final del cumpleaños (G13) |
 
 Una pista de 60-75 s (`cena`, `cotidiano`, `hub`, `ichika_tema`, el viento) no debe
 dar más de unas tres vueltas seguidas, a 4 s por línea de diálogo. Quedan apenas por
@@ -606,4 +608,4 @@ también suenan en el Cap. 1. Al añadir una entrada nueva de esas pistas, poner
 **Medido (AU02, 30/12):** a 4 s por línea, solo tres entradas pasan de 3 vueltas, todas entre 3,2 y
 3,3: `cotidiano` al abrir el beat de Yotsuba, `cena` al abrir la víspera y `yotsuba` en su cita
 cálida. Antes, `acuario` daba casi 17. Detalle y medidas de cada pista: `CAPITULO_2/AU02_TABLA.md`.
-Falta la segunda parte: conexiones, G13 y su chat, y el final malo.
+Falta la segunda parte: conexiones, G13 y su chat (ya llevan música y efectos, sin escuchar), y el final malo.

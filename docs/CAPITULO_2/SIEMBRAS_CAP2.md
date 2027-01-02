@@ -6,7 +6,7 @@ escena futura. Lo leen los chats de G13, G14, G15 y G17 antes de escribir.
 - **Empezado en RV1 (Yotsuba, 30/12/2026).** RV2 a RV6 añaden sus filas en cada escena.
 - **Son intenciones, no guion.** Solo hay una línea suelta cuando aclara la idea.
 - **Si algo choca:** manda el `.rpy`; después, CAP2_DEFINICION; después, este documento.
-- **Los números de línea** son los de los archivos tras aplicar RV1. Si no cuadran, buscar el texto.
+- **Los números de línea** son los de los archivos del 02/01/2027, con el borrador de G13. Si no cuadran, buscar el texto.
 - **Archivos:** «beat Y», «beat I» y «beat M» son `03_cap2_beat_Yotsuba.rpy`, `03_cap2_beat_Ichika.rpy`
   y `03_cap2_beat_Miku.rpy`. «Cumple» es `03_cap2_cumpleanos.rpy`.
 
@@ -61,8 +61,8 @@ Siempre en cifras. El 1 ya está escrito en la víspera (1200-1260).
 | Mar 4 de mayo | Víspera | 1 |
 | Mié 5 de mayo | Cumpleaños | — |
 
-La cita 3 no puede ser el 1 de mayo: el corazón de la muñeca dura cuatro días (víspera, 2833) y el 4 ya
-se borró. **Para RV5:** el collage de Itsuki dice «Un sábado quedamos» (víspera, 2511) y no vale si su cita
+La cita 3 no puede ser el 1 de mayo: el corazón de la muñeca dura cuatro días (víspera, 2857) y el 4 ya
+se borró. **Para RV5:** el collage de Itsuki dice «Un sábado quedamos» (víspera, 2535) y no vale si su cita
 es la tercera.
 
 ### Yotsuba: no cansar con la cuenta (RV1)
@@ -81,8 +81,8 @@ es la tercera.
   - Tibia: a él le manda sus tiempos de la pista.
   - Fría: a Raiha le escribe con confianza y a él, como al tutor.
   - Sin visita: le recuerda las vueltas que le debe, solo si es una promesa pendiente (`e6_promesas`).
-- **Cobra:** el trato del llavero (apertura, 2039) y «¿La próxima vez puedo venir?» (apertura, 2182).
-- **Prepara:** que Raiha le dé la dirección por ese celular (víspera, 631).
+- **Cobra:** el trato del llavero (apertura, 2046) y «¿La próxima vez puedo venir?» (apertura, 2190).
+- **Prepara:** que Raiha le dé la dirección por ese celular (víspera, 641).
 - **No debe:** contar los días, anunciar el sorteo de las entradas ni decir qué quiere.
 
 ---
@@ -127,10 +127,10 @@ Ver «La reacción de Yotsuba a su cita», en la sección 8. Aquí no hay celos.
   - Cálida: le nota algo en la cara, pero no pregunta.
   - Tibia: lo mira un momento y sigue con la clase.
   - Fría y sin cita: nada.
-- **Cobra:** «También el 15. De ese no le hablé a nadie.» (beat Y, 762), «Déjame ese renglón» (beat Y,
-  621), «Esto es cosa nuestra» (beat Y, 711).
-- **Tiene que cuadrar con:** cumple, 4658-4755 (el huevo frito, el ejercicio 4 y las dos versiones del 20) y
-  víspera, 2781 y 2787.
+- **Cobra:** «También el 15. De ese no le hablé a nadie.» (beat Y, 766), «Déjame ese renglón» (beat Y,
+  621), «Esto es cosa nuestra» (beat Y, 715).
+- **Tiene que cuadrar con:** cumple, 4685-4782 (el huevo frito, el ejercicio 4 y las dos versiones del 20) y
+  víspera, 2805 y 2811.
 - **No debe:** nombrar el cumpleaños de él, su edad ni los pudines.
 
 ---
@@ -153,8 +153,8 @@ Ver «La reacción de Yotsuba a su cita», en la sección 8. Aquí no hay celos.
 
 ### Yotsuba (RV1)
 - **Qué hace:** tres o cuatro líneas. Comprueba varias veces que de verdad van a ir a verla.
-- **Cobra:** «¿Todas? ¿En la grada? ¿Por mí?» (beat I, 400) y, si cabe, «¡Una tarde libre! ¡Yo quiero una!»
-  (beat I, 762; solo con el beat de Ichika cálido).
+- **Cobra:** «¿Todas? ¿En la grada? ¿Por mí?» (beat I, 402) y, si cabe, «¡Una tarde libre! ¡Yo quiero una!»
+  (beat I, 765; solo con el beat de Ichika cálido).
 - **No debe:** ocupar la escena. Yotsuba ya sale en la víspera ella sola. Este es el mejor sitio para dar
   líneas a Itsuki y Nino.
 
@@ -176,8 +176,8 @@ reclamo va después de la carrera.
   - Sin cita: corre mejor porque alguien mira.
 - **Según su beat:** toca el 3 y el calendario está en casa. En el cálido y el tibio lo dice él, desde la
   grada. En el frío lo dice ella, en la salida.
-- **Cobra:** la grada (beat I, 393 y 400), la chica del club que corrió por ella (cita, 707; solo cálida),
-  el relevo contado (cita, 1082; solo tibia) y «¡Soy más rápida cuando alguien mira!» (Cap. 1, evento de
+- **Cobra:** la grada (beat I, 395 y 402), la chica del club que corrió por ella (cita, 714; solo cálida),
+  el relevo contado (cita, 1091; solo tibia) y «¡Soy más rápida cuando alguien mira!» (Cap. 1, evento de
   Yotsuba, 255).
 - **Prepara:** «Le dije a Yotsuba que del pastel me encargaba yo. Cree que voy a comprarlo.» (beat M, 182).
 - **No debe:** quedar segunda otra vez (ya pasó en la cita), notar los celos de Miku ni convertirse en otra
@@ -196,9 +196,9 @@ reclamo va después de la carrera.
 - **Si tampoco tuvo tarde en el Cap. 1:** una línea sobre las vueltas que él le sigue debiendo.
 - **Tiene que cuadrar con:** «Me ofreció una entrada para el parque. Le dije que no. Me dio las gracias por
   contestar.» y «Yotsuba también sonríe cuando se queda con las ganas de algo. Tardé dos meses en notarlo.»
-  (víspera, 2865 y 2869). Él ve la sonrisa, pero todavía no la entiende.
+  (víspera, 2889 y 2893). Él ve la sonrisa, pero todavía no la entiende.
 - **No debe:** reconocer que quería ir. Admitir que algo no le da igual lo hace por primera vez en el
-  cumpleaños (cumple, 4489). Tampoco debe repetir «no pasa nada» como remate ni reprocharle a la hermana
+  cumpleaños (cumple, 4516). Tampoco debe repetir «no pasa nada» como remate ni reprocharle a la hermana
   elegida.
 
 ---
@@ -210,10 +210,10 @@ reclamo va después de la carrera.
 - **Fría:** «tutor», otra vez cuenta en voz alta, y el boleto sigue en el escritorio de él. Una línea, sin
   reproche.
 - **Según su beat, si ya pasó:** se respeta quién dice el número (sección 1).
-- **Tiene que cuadrar con:** los platos lavados con una mano (víspera, 1887 y 2833), la manga (víspera, 2851)
-  y el boleto (cita, 1125).
+- **Tiene que cuadrar con:** los platos lavados con una mano (víspera, 1910 y 2857), la manga (víspera, 2875)
+  y el boleto (cita, 1135).
 - **No debe:** contarles la cita a sus hermanas. Ni Raiha ni ellas saben qué es el dibujo de la muñeca: si se
-  enteran, se rompen la escena de la lámpara (víspera, 984-986) y la lista privada (cumple, 4369-4387).
+  enteran, se rompen la escena de la lámpara (víspera, 998-1000) y la lista privada (cumple, 4396-4414).
 - En la cálida no repite la escena del Cap. 1 (él recibe un número y un corazón torcido).
 
 ---
@@ -229,25 +229,25 @@ reclamo va después de la carrera.
 - Según su beat: cálido, deja que la organice otro; tibio, coloca a la mitad y luego se deja colocar; frío,
   dirige y cuenta hasta tres.
 - Sale nítida por primera vez, porque nadie corre desde el temporizador.
-- **Cobra:** los siete nombres (cumple, 2699-2703), sus fotos movidas (cumple, 2665-2681 y 7615).
+- **Cobra:** los siete nombres (cumple, 2717-2721), sus fotos movidas (cumple, 2683-2699 y 7647).
 
 **Maruo**
-- Contó siete platos (beat Y, 417) y ninguno era para su padre (cumple, 4080). Que lo note ella y vaya por el
-  octavo. Ojo: ya no queda comida (cumple, 9635).
+- Contó siete platos (beat Y, 420) y ninguno era para su padre (cumple, 4106). Que lo note ella y vaya por el
+  octavo. Ojo: ya no queda comida (cumple, 9670).
 
 **La escena de la madre** (solo con los tres beats cálidos, así que el de Yotsuba siempre lo es)
 - La carpa de tela de la foto le dice que es 5 de mayo.
 - Entiende de dónde le viene contar un mes antes: su madre hablaba del cumpleaños todo el mes.
-- **Cobra:** «Con mamá nunca se nos pasaba.» (beat Y, 340-342).
+- **Cobra:** «Con mamá nunca se nos pasaba.» (beat Y, 343-345).
 
 **El chat**
 - Lo creó ella y es quien sube la foto.
-- Pasada la medianoche, el número que manda es el de él: 344 (cumple, 8079).
+- Pasada la medianoche, el número que manda es el de él: 344 (cumple, 8113).
 
 **No debe:**
-- Nombrar los pudines ni descubrir que Ichika lo sabía (cumple, 8244).
+- Nombrar los pudines ni descubrir que Ichika lo sabía (cumple, 8278).
 - Decir quién es quién en la foto vieja.
-- Llamarlo «tutor»: lo tachó en el Mov. 10 (cumple, 8003).
+- Llamarlo «tutor»: lo tachó en el Mov. 10 (cumple, 8037).
 - **Pendiente de Adrian (PC2):** CRONOGRAMA §8 bis propone una línea de reclamo por cada hermana sin cita en
   este chat. RV1 recomienda no hacerlo, porque el reclamo ya va en la interconexión 6.
 - Buscar la lágrima con ella en la foto, en la escena de la madre y en el chat. Sus cierres ya están en
@@ -261,8 +261,8 @@ reclamo va después de la carrera.
 Cada variante remata distinto (CAP2_DEFINICION §2, 30/12): la A, sin foto; la B, con la foto de las cinco con Raiha.
 
 ### Yotsuba (RV1)
-- **Punto de partida:** lo invitó hace un mes, en el beat (beat Y, 256-262), en todas las rutas. También apuntó
-  siete platos (beat Y, 417). A Raiha la invita ella, en persona.
+- **Punto de partida:** lo invitó hace un mes, en el beat (beat Y, 259-265), en todas las rutas. También apuntó
+  siete platos (beat Y, 420). A Raiha la invita ella, en persona.
 - **Variante A:** pregunta una vez en qué tarde lo pone. Él contesta que con las clases basta.
 - **Variante B:** se entera de que él rechazó la invitación de Maruo. Lo acepta demasiado rápido, como cuando
   regaló el llavero.
@@ -286,14 +286,14 @@ Cada variante remata distinto (CAP2_DEFINICION §2, 30/12): la A, sin foto; la B
 
 | Siembra | Sitio | Cuándo sale | Idea |
 |---|---|---|---|
-| El vale por una rueda | Cumple, 7883-7897 | Cita tibia | Lo saca él, para que no se lo tenga que recordar ella. En el Mov. 21 todavía lo lleva escrito en la muñeca. |
-| El renglón de él, sin regalo, y los 345 días | Cumple, 8073-8079 | Siempre | El 15 de abril cae después de la graduación de marzo: sirve para un epílogo |
-| Los 30 días que contarán sus hermanas | Cumple, 8113-8237 | Beat cálido | Caen en abril: también es epílogo |
-| Su lista privada | Cumple, 4369-4387 | Cita cálida | La declaración |
-| Nino iba a preguntar por la lista | Cumple, 8278 | Beat tibio | Que lo pregunte Nino |
-| Él no señaló que faltaba su nombre | Cumple, 8302 | Beat frío | Que lo señale |
-| Ichika también sabía lo de los pudines | Beat Y, 605-621; cumple, 8244 | Beat cálido | Que se lo cuenten entre ellas |
-| «¡Yo quiero una!» (una tarde libre) | Beat I, 762 | Beat de Ichika cálido | Si no cupo en la interconexión 5 |
+| El vale por una rueda | Cumple, 7916-7930 | Cita tibia | Lo saca él, para que no se lo tenga que recordar ella. En el Mov. 21 todavía lo lleva escrito en la muñeca. |
+| El renglón de él, sin regalo, y los 345 días | Cumple, 8107-8113 | Siempre | El 15 de abril cae después de la graduación de marzo: sirve para un epílogo |
+| Los 30 días que contarán sus hermanas | Cumple, 8147-8271 | Beat cálido | Caen en abril: también es epílogo |
+| Su lista privada | Cumple, 4396-4414 | Cita cálida | La declaración |
+| Nino iba a preguntar por la lista | Cumple, 8312 | Beat tibio | Que lo pregunte Nino |
+| Él no señaló que faltaba su nombre | Cumple, 8336 | Beat frío | Que lo señale |
+| Ichika también sabía lo de los pudines | Beat Y, 608-624; cumple, 8278 | Beat cálido | Que se lo cuenten entre ellas |
+| «¡Yo quiero una!» (una tarde libre) | Beat I, 765 | Beat de Ichika cálido | Si no cupo en la interconexión 5 |
 | El grupo ya lleva su nombre | G13, Mov. 21 | Siempre | El chat del Cap. 3 empieza con «¡Equipo Quintillizas + [nombre]!» |
 | La página del 15 de abril, con el hueco vacío | G13, Mov. 21 | Siempre | La última foto del juego. Va con los 345 días del Mov. 10 y cae después de marzo |
 | Las cinco ideas de regalo | G13, Mov. 21 | Siempre | Que se cumpla alguna; él no las ha visto |

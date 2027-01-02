@@ -39,6 +39,7 @@
 ### Arreglos
 - Los jingles de las tarjetas, el mapa, los minijuegos y la barra de progreso siguen ahora el volumen de Sonido, no el de Música: con la música silenciada se siguen oyendo.
 - El menú principal decía «v1.0».
+- En el Capítulo 2, los personajes ya no tienen restos blancos en el contorno.
 - En el minijuego de Itsuki, «arrastrado» salía en español al jugar en inglés.
 
 ### Partidas

@@ -448,7 +448,7 @@ corta.
 - **Nunca seis personajes en un solo prompt de PixAI.**
 - **Duración en pantalla:** los CG individuales de hermana duran 11-25 líneas; los
   demás, al menos 10.
-- **Los del cumpleaños (Adrian, 30/12/2026)** se eligen con todo su guion pulido. Mínimo, unas 11-13 líneas; el máximo
+- **Los del cumpleaños (Adrian, 30/12/2026)** se eligen con todo su guion pulido. Mínimo, unas 17 líneas desde G13 (02/01; antes, 11-13); el máximo
   no es fijo: depende del peso de la escena y de qué diálogos le sirven. Cada CG tiene que ser significativo:
   ninguno de relleno, ni líneas añadidas para alargarlo.
 - **Interconexiones: CG opcionales.** Solo si el cumpleaños ya tiene los que necesita y sobran sitios de los 27, o si se
@@ -803,7 +803,7 @@ Son color, no tramas (§7.5).
   ```
 
   Hecho (G11, Mov. 3), con variante si se jugó su cita. El texto definitivo es el del .rpy. El álbum
-  ya no es solo texto: es la animación U21, con cinco fotos (A32) y un hueco vacío que se llena en G13.
+  ya no es solo texto: es la animación U21, con cinco fotos (A32) y un hueco vacío que se llena en G13 (Mov. 19) con la foto de hoy.
 
 - **Cuidado en G11:** si se jugó la cita de Nino, él ya oyó al verdulero. Las preguntas de él
   necesitan una variante en la que ya lo sabe.
@@ -939,7 +939,7 @@ su excusa y Raiha hace de árbitro, con el silbato que le da Yotsuba en G11 (Mov
   sale en la broma de las presentaciones con Isanari (Mov. 14) y en el chat, cuando él pide que lo dejen así (Mov. 21).
 
 **Ecos de los beats que cobra el cumpleaños (G12).** Lo que dicen los .rpy de G07 y G08;
-cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
+cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13 (Mov. 19):
 
 | Siembra | Valores | Dónde se cobra |
 |---|---|---|
@@ -1082,7 +1082,7 @@ cobrado en G12 (29/12), salvo el plato de Ichika en la foto, que es de G13:
 | Tarjeta de capítulo | `cortinilla_cap2_inicio`: «La lista de invitados», cinta «Primavera». **Hecha (U05)**; sale al final de la apertura (27/12) (GUIA_UI §4) |
 | Mapa del hub | Plano de la ciudad en un corcho, con la polaroid de cada plan. Ninguna hermana conserva el sprite del Cap. 1: **hecho (U04a)**, «Flor de rutas» (GUIA_UI §4), con las cinco fotos de PixAI (A21) |
 | Cortinillas entre bloques | Obturador de cámara o paso de página: **hechas (U02)**, `with obturador` y `with pagina` (GUIA_UI §4) |
-| Otras tarjetas (como las del Cap. 1) | Encuentro con cada hermana, «5 de mayo» (la del inicio, cuya cinta cambia: abre el cumpleaños), «Cinco deseos» (al sentarse a la mesa), fin del capítulo y final malo: **hechas (U15)** (GUIA_UI §4). Encuentro ya sale en `cap2_hub`, y «5 de mayo» y «Cinco deseos», en el cumpleaños (C07a); fin y final malo se enganchan en C07 y C10 |
+| Otras tarjetas (como las del Cap. 1) | Encuentro con cada hermana, «5 de mayo» (la del inicio, cuya cinta cambia: abre el cumpleaños), «Cinco deseos» (al sentarse a la mesa), fin del capítulo y final malo: **hechas (U15)** (GUIA_UI §4). Encuentro ya sale en `cap2_hub`, y «5 de mayo» y «Cinco deseos», en el cumpleaños (C07a); fin, en `cap2_barra` (C07); final malo se engancha en C10 |
 | Caja «DECISIÓN» de las decisiones con peso | La misma caja con el «vestido» del álbum (papel teñido de su color, washi en dos esquinas), como las polaroids: **hecha (U03)**. Las cajas de diálogo se quedan como en el Cap. 1 |
 | «Hora de decidir» | Un visor que enfoca: **hecho (U03)**, el visor se cierra y enfoca, «clic» y entran la pregunta y las tarjetas (GUIA_UI §4) |
 | Tarjetas de decisión | Polaroids: **hechas (U03)**, marco blanco con pie ancho, inclinadas ±1–2°, cinta washi y la flor pequeña (GUIA_UI §4) |
