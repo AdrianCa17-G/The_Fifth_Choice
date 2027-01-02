@@ -747,7 +747,7 @@ Estados: ⬜ pendiente · 🟨 en curso · ✅ hecho · ⚠️ con problemas (ex
 | A17 | `cg_maruo_reunion` rehecho | F5 | — (A13 solo si no se adelanta) | S7 | ⬜ | Dom 17. Conservar el encuadre (sale en escenas ya publicadas) y corbata azul lisa. La cara, la de sus sprites; si se adelanta, la fija este CG (§3). **Adelanto el mar 5 de enero, en ChatGPT, con límite el mié 13, antes de A13b**; si no sale, se queda el dom 17 |
 | P06 | Beta cerrada (build privado + guía de prueba) | F5 | P01, T07, A16, A20, A28 | S7 | ⬜ | Dom 17 → beta del 17 al 19 (§8). **Sale con el juego completo, sin placeholders** |
 | P02 | Reportes de la beta + checklist jugada | F5 | P06 | S8 | ⬜ | 19 y 20 de enero, con su inglés |
-| X02 | Integrar ruso, turco y voces del Cap. 1 recibidos | F5 | Corte 08/01 | S8 | ⬜ | **Movido al mar 19** (antes sáb 16). **Ruso:** primera pasada adelantada al 23/12; queda la segunda entrega y la build privada (PLAN_TRADUCCION, R4). **Turco:** 3 archivos ya integrados según llegan (T2, T2b, T2c); faltan los demás |
+| X02 | Integrar ruso, turco y voces del Cap. 1 recibidos | F5 | Corte 08/01 | S8 | ⬜ | **Movido al mar 19** (antes sáb 16). **Ruso (01/01):** segunda entrega integrada y revisada, lista para la build privada (plan de traducción, R4). Antes: primera pasada adelantada al 23/12; queda la segunda entrega y la build privada (PLAN_TRADUCCION, R4). **Turco:** 3 archivos ya integrados según llegan (T2, T2b, T2c); faltan los demás |
 | D03 | CHANGELOG v1.2 + GUIA_UI + MARCO_COMUN + CAP2_DEFINICION | F6 | P02 | S8 | ⬜ | |
 | P05 | Encuesta del Cap. 2 en ES y EN | F6 | — | S8 | ⬜ | |
 | P03 | Builds + prueba en Android real | F6 | P02, X02 | S8 | ⬜ | |
